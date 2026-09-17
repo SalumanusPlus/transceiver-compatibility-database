@@ -19,7 +19,7 @@ Sixteen characters, in this order:
 | Position | Field | Values |
 |---|---|---|
 | 1-3 | Module type | `Q28` QSFP28 · `QDD` QSFP-DD 400G · `Q00` QSFP-DD 800G · `Q0D` QSFP-DD 2x100G · `Q4D` QSFP-DD 2x200G · `QSD` SFP-DD · also CFP, CFP2, CFP4, QSFP56, SFP28, SFP+, XFP |
-| 4 | Data rate | `S` single rate · `D` dual rate · `M` multi rate |
+| 4 | Data rate | `S` single rate — 400GbE or 200GbE or 100GbE or 40GbE or 25GbE · `D` dual rate — 400GbE/200GbE, 100GbE/OTU4, 40GbE/OTU3, or 10/25GbE · `M` multi rate |
 | 5 | Medium type | `S` single-mode · `M` multimode · `U` universal (MM/SM) · `C` copper |
 | 6 | Connector type | `L` LC/UPC · `S` SC/UPC · `M` MPO/MPT · `R` RJ45 · `F` fixed · `C` CS |
 | 7-8 | Bandwidth | `85` 850 nm · `OC` CWDM (1271, 1291, 1311, 1331 nm) · `OL` LAN-WDM (1295.56, 1300.05, 1304.58, 1309.14 nm) · `OB` one wavelength in the O-band (1260-1360 nm) · `AL`/`BL` 4WDM-20 BiDi A/B side · `AB`/`BB` single lambda BiDi A/B side · `xx` CWDM single lambda · DWDM tunable codes `06`, `12`, `25`, `50`, `00` · WDM `27` 1270 nm, `33` 1330 nm |
@@ -66,6 +66,12 @@ not interoperate. Worth knowing when reading a purchase order.
 **`QDDSSMOBQE0-5CGP` carries `OB`, one wavelength in the O-band, with `Q`, four
 lasers.** Four transmitters on the same wavelength is what parallel optics means,
 and the scheme expresses it exactly. The record's `wdm: null` is consistent.
+
+**One character separates a single-rate part from its dual-rate twin.** Position 4 is the only
+difference between `Q28SSLOLQE010CGP` and `Q28DSLOLQE010CGP`: same QSFP28, same single-mode
+duplex LC, same LAN-WDM grid, same four EML lasers, same 10 km, same commercial temperature.
+The `D` adds OTU4 alongside 100GbE. A transposed character in an order is not a cosmetic error
+here — it is the difference between a module that will carry OTU4 and one that will not.
 
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode
