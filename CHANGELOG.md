@@ -3,6 +3,27 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.14.0] - 2026-09-17
+
+### Added
+- Modules `Q28SSLABWE010CGP` and `Q28SSLBBWE010CGP` (GBC Photonics QSFP28 100G-LR1, BiDi A-side and B-side, EML + PIN, 10 km) from datasheet v.221006.01E. Twelfth and thirteenth modules, and the second complete BiDi pair. One document covers both sides, names both part numbers in its ordering table and gives a wavelength row for each, so both are recorded from it rather than one being derived.
+
+### The same optics as the duplex single-lambda module
+- All fifteen optical parameters the two datasheets share are identical to `Q28SSLOBSE010CGP`: transmit OMA, average launch power, both OMA-minus-TDECQ limits, TDECQ, SMSR, extinction ratio, average receive power, receive OMA, sensitivity, reflectance and return loss tolerance. Both claim the same 100G Lambda MSA 100G-LR specification. The link budget is the same 6.8 dB over the same 10 km. What differs is the fibre: the duplex part uses two strands at 1310 nm, this pair uses one strand at 1271 and 1331 nm, and it costs 0.5 W more — 4.5 W against 4.0 W. A cabling argument, not a performance one.
+- Where the two datasheets differ, this one is the more complete. It prints the sensitivity as a formula, `MAX(-6.1, SECQ - 7.5)`, where the duplex datasheet gives the bare -6.1 dBm; it supplies a stressed sensitivity of -4.1 dBm where that one gives none; and it separates an absolute maximum operating case temperature of -5 to +75 C from the recommended 0 to +70 C, which no other GBC datasheet here does. LOS thresholds differ between the two: -26/-12 and -10 dBm here against -30 and -15 dBm there. The optics are shared, the LOS circuit is not.
+
+### Two BiDi families on one wavelength pair
+- The 10 km and 20 km pairs both run 1271 nm against 1331 nm and their part numbers differ only in the distance field. They are built to different MSA specifications, carry different receiver thresholds and are coded separately, so the shared wavelengths are not a licence to mix them; the record says so and makes no interoperability claim. The 40 km pair is the one that differs optically, on LAN-WDM.
+
+### Rounding, not error
+- The datasheet part descriptions say 1270 nm and 1330 nm where the optical table gives 1271 and 1331. Both figures sit in the same lane window, so this is rounding inside one document — unlike the 20 km parts, whose product pages name wavelengths outside the window their own datasheet prints. The distinction is recorded on each module so the two cases are not confused.
+
+### Stated, not inferred
+- This datasheet says "BiDi LC receptacles" in as many words, where the 20 km and 40 km datasheets say only "LC" and those records carry the simplex reading as an inference. It is also the only GBC document here that cites a management specification with a revision, SFF-8636 Rev 2.10a.
+
+### Empty coding register, published as such
+- Seven registers now stand empty: all five BiDi parts, `QDDSSLOCQE010CGP` and `Q28DSLOLQE010CGP`.
+
 ## [0.13.0] - 2026-09-17
 
 ### Added

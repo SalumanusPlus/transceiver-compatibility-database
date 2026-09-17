@@ -1,0 +1,206 @@
+{
+  "id": "Q28SSLABWE010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-LR1",
+  "standard_note": "The datasheet claims the 100G Lambda MSA 100G-LR specification — the same claim the duplex single-lambda module Q28SSLOBSE010CGP makes — and its optical figures are identical to that module in all fifteen parameters the two datasheets share: transmit OMA, average launch power, both OMA-minus-TDECQ limits, TDECQ, SMSR, extinction ratio, average receive power, receive OMA, sensitivity, reflectance and return loss tolerance. What differs is the fibre arrangement. That part works duplex, 1310 nm in both directions on two fibres; this pair works BiDi, one fibre, 1271 nm one way and 1331 nm the other. Whether the MSA specification itself contemplates BiDi operation is not stated on the datasheet and no copy of it is held here.",
+  "msa": "100G Lambda MSA 100G-LR specification; QSFP28 MSA; SFF-8636 Rev 2.10a",
+  "msa_note": "SFF-8636 is cited with a revision, Rev 2.10a. This is the only GBC datasheet in this dataset that gives a revision for a management specification; the others name the document alone.",
+  "ieee": null,
+  "ieee_note": "A 100G Lambda MSA specification, not an IEEE 802.3 PMD. The datasheet makes no IEEE claim at all.",
+  "description": "QSFP28 BiDi TX: 1270nm 10km LC SINGLE RATE 100GbE Single Mode EML+PIN",
+  "description_note": "The datasheet part description rounds the transmit wavelength to 1270 nm where its own optical table gives 1271 nm. That is rounding within one document and both figures sit in the same lane window. It is not the kind of error the 20 km parts carry, where the product page names a wavelength outside the window its datasheet prints.",
+  "lanes": 1,
+  "lane_baud_gbd": 53.125,
+  "lane_rate_gbps": 106.25,
+  "aggregate_rate_gbps": 100.0,
+  "rate_note": "One wavelength each way at 53.125 GBd PAM4, so a 106.25 Gb/s line rate carrying 100 Gb/s of payload plus FEC overhead.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "receiver": "PIN",
+  "wdm": "BiDi",
+  "bidi": {
+    "side": "A",
+    "tx_nm": 1271.0,
+    "rx_nm": 1331.0,
+    "counterpart_part_number": "Q28SSLBBWE010CGP",
+    "counterpart_note": "Confirmed by the datasheet itself: this document covers both sides of the pair, names both part numbers in its ordering table and gives a wavelength row for each.",
+    "note": "A BiDi link needs one module of each side. Note that this pair and the 20 km pair use the same two wavelengths, 1271 and 1331 nm, and differ only in the distance field of the part number. The wavelengths being compatible does not make the parts interchangeable: the two pairs are built to different MSA specifications, carry different receiver thresholds and are coded separately. No claim is made here that a 10 km side will work against a 20 km side."
+  },
+  "wavelengths_nm": {
+    "tx": {
+      "min": 1264.5,
+      "typ": 1271.0,
+      "max": 1277.5
+    },
+    "rx": {
+      "min": 1324.5,
+      "typ": 1331.0,
+      "max": 1337.5
+    }
+  },
+  "wavelengths_note": "Lanes 1 and 4 of the CWDM grid this dataset holds for Q28SSLOCQD002CGP — 1271 nm and 1331 nm are exactly its lane0 and lane3 centres.",
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says only \"Up to 10km over SMF\" and names no fibre grade.",
+  "reach_m": {
+    "SMF": 10000
+  },
+  "connector": "LC simplex (BiDi)",
+  "connector_note": "The datasheet says \"BiDi LC receptacles\" in as many words. The 20 km and 40 km BiDi datasheets say only \"LC\", which is why those records carry the simplex reading as an inference; here it is stated.",
+  "electrical_interface": "4x25G",
+  "electrical_interface_note": "A 4x25G electrical interface feeding one 53.125 GBd PAM4 carrier means a gearbox inside the module, as on Q28SSLOBSE010CGP. Unlike that datasheet, this one does not annotate its electrical eye figures with a PAM4 hit count, so there is no internal contradiction to record here.",
+  "ddm": true,
+  "laser_safety": "Class 1",
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85,
+    "absolute_max_case_min": -5,
+    "absolute_max_case_max": 75
+  },
+  "temperature_note": "This is the only GBC datasheet in this dataset that separates an absolute maximum operating case temperature, -5 to +75 C, from the recommended 0 to +70 C. The wider pair is a survival range, not an operating one.",
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "fec_required": true,
+  "fec_note": "The feature list says \"Up to 10km over SMF with FEC\" and datasheet note 5 specifies the receiver sensitivity at 2.4 x 10^-4 BER, a pre-FEC figure.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-bidi-tx-1270nm-10km-lc-single-14023-100000-33395.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers both sides of the pair. Copyright notice reads 2020 while the revision string is dated 2022-10-06.",
+    "revision": "v.221006.01E",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 4.5,
+    "power_note": "4.5 W, where the duplex single-lambda Q28SSLOBSE010CGP with the same optical figures draws 4.0 W. The BiDi filter and the second wavelength are not free.",
+    "absolute_maximum": {
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "operating_case_temperature_c": {
+        "min": -5,
+        "max": 75
+      },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "rx_damage_threshold_dbm_min": 5.5
+    },
+    "tx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_nm": {
+        "min": 1264.5,
+        "typ": 1271.0,
+        "max": 1277.5
+      },
+      "smsr_db_min": 30,
+      "extinction_ratio_db_min": 3.5,
+      "oma_dbm": {
+        "min": 0.7,
+        "max": 4.7
+      },
+      "avg_launch_power_dbm": {
+        "min": -1.4,
+        "max": 4.5
+      },
+      "oma_outer_minus_tdecq_dbm_min_er_ge_4_5": -0.7,
+      "oma_outer_minus_tdecq_dbm_min_er_lt_4_5": -0.6,
+      "tdecq_db_max": 3.4,
+      "launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "rin_db_hz_max": -136,
+      "optical_return_loss_tolerance_db_max": 15.6,
+      "reflectance_db_max": -26,
+      "note": "Datasheet note 1: the minimum average launch power is informative and not the principal indicator of signal strength. Notes 2 and 3 select the OMA-minus-TDECQ limit by extinction ratio, -0.7 dBm at ER of 4.5 dB or better and -0.6 dBm below it — the same two-case construction as Q28SSLOBSE010CGP, and the datasheet ER minimum of 3.5 dB again leaves a compliant module able to fall either side. Note 4 defines transmitter reflectance looking into the transmitter and is attached to the return loss row, as on that module."
+    },
+    "rx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_nm": {
+        "min": 1324.5,
+        "typ": 1331.0,
+        "max": 1337.5
+      },
+      "damage_threshold_dbm_min": 5.5,
+      "receive_power_oma_outer_dbm_max": 4.7,
+      "avg_receive_power_dbm": {
+        "min": -7.7,
+        "max": 4.5
+      },
+      "sensitivity_oma_outer_dbm_max": "MAX(-6.1, SECQ - 7.5)",
+      "sensitivity_note": "Printed as a formula, not a number: the sensitivity is the greater of -6.1 dBm and SECQ minus 7.5 dB. Q28SSLOBSE010CGP prints the bare -6.1 dBm for the same quantity, so this datasheet is the more complete of the two. Note 5: specified at 2.4 x 10^-4 BER, pre-FEC.",
+      "stressed_sensitivity_dbm_max": -4.1,
+      "stressed_sensitivity_note": "Q28SSLOBSE010CGP gives no stressed sensitivity at all; this pair does.",
+      "reflectance_db_max": -26,
+      "los_assert_dbm": {
+        "min": -26,
+        "max": -12
+      },
+      "los_deassert_dbm_max": -10,
+      "los_note": "LOS thresholds differ from Q28SSLOBSE010CGP, which asserts at -30 dBm and de-asserts at -15 dBm against -26/-12 and -10 here. The optics are shared; the LOS circuit is not."
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp_typ": 900,
+        "differential_input_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        }
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp_max": 900,
+        "differential_output_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "output_rise_fall_time_ps_min": 12,
+        "output_rise_fall_note": "20% to 80%",
+        "eye_width_ui_min": 0.57,
+        "eye_height_differential_mv_min": 228,
+        "eye_note": "At TP4, 1E-15.",
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        }
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured.",
+    "oma_link_budget_db": {
+      "value": 6.8,
+      "formula": "tx.oma_dbm.min - the -6.1 dBm branch of rx.sensitivity_oma_outer_dbm_max = 0.7 - (-6.1). Where SECQ exceeds 1.4 dB the other branch governs and the budget shrinks."
+    },
+    "stressed_oma_link_budget_db": {
+      "value": 4.8,
+      "formula": "tx.oma_dbm.min - rx.stressed_sensitivity_dbm_max = 0.7 - (-4.1)"
+    },
+    "comparison_note": "Identical budget to the duplex Q28SSLOBSE010CGP, 6.8 dB over the same 10 km, for 0.5 W more. What the extra half watt buys is the fibre: this pair runs the link on one strand instead of two. That is the trade, and it is a cabling argument rather than a performance one.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The 100G Lambda MSA 100G-LR specification states the channel insertion loss allowance. No copy is held here, so the figure is left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Safety certification: TUV / UL / FDA (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

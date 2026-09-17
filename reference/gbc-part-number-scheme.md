@@ -58,6 +58,8 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SSLBBWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 20 km |
+| `Q28SSLABWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 10 km |
+| `Q28SSLBBWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 10 km |
 | `Q28SSLABWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 20 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
@@ -97,6 +99,12 @@ The A/B substitution has been tested once and held. `Q28SSLBBWE020CGP` was predi
 arrived and matched, wavelengths mirrored exactly. `tools/validate.py` now checks that mirror
 whenever both sides of a pair are in `data/modules/`, so a one-nanometre slip in a transcription
 fails the build instead of failing in a cage.
+
+**Two BiDi families share a wavelength pair and are told apart only by distance.** The 10 km and
+20 km pairs both run 1271 nm against 1331 nm; `Q28SSLABWE010CGP` and `Q28SSLABWE020CGP` differ in
+nothing but the distance field. They are built to different MSA specifications, carry different
+receiver thresholds and are coded separately, so matching wavelengths is not a licence to mix
+them. The 40 km pair is the one that differs optically, on LAN-WDM.
 
 **The bandwidth field is the only place a BiDi side is written down.** `Q28SSLABWE040CGP` carries
 `AB`, single lambda BiDi A-side; the scheme's `BB` is the B-side, which implies
