@@ -8,6 +8,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 |---|---|---|
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ untested | - (untested) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | 740-058734 (QSFP-100GBASE-SR4) (untested), 740-061405 (JNP-QSFP-100G-SR4) (untested) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | 740-061408 (JNP-QSFP-100G-CWDM) (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP-100G-LR4-D (740-073859) (compatible) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ untested | 740-085351 (QDD-400G-DR4) (untested) |

@@ -9,6 +9,7 @@
 | Moduł | Status | Numer części OEM |
 |---|---|---|
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | MMA1B00-C100D (nietestowany) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | MMA1L10-CR (kompatybilny) |
 
 ## Rekordy testów

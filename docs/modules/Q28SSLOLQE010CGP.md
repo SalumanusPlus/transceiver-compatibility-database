@@ -116,7 +116,7 @@ OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, L
 | Ciena | XCVR-Q10V01 | equivalent | ❌ incompatible | - | part number known only from the coding register; OEM datasheet not yet linked |
 | Ciena | XCVR-Q10V31 | equivalent | ✅ compatible | - | part number known only from the coding register; OEM datasheet not yet linked |
 | Cisco | QSFP-100G-LR | variant | · no coding in register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
-| Cisco | QSFP-100G-LR-S | variant | · no coding in register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR-S | variant | · no coding in register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the LR4 register; coding for it is recorded on the single-lambda module Q28SSLOBSE010CGP, see data/oem-modules/100g-lr1-qsfp28.json |
 | Cisco | QSFP-100G-LR4 | equivalent | · no coding in register | - | no coding for this exact part number in the register |
 | Cisco | QSFP-100G-LR4-I | variant | · no coding in register | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C; no coding for this exact part number in the register |
 | Cisco | QSFP-100G-LR4-S | equivalent | ✅ compatible | - |  |

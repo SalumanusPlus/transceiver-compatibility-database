@@ -1,0 +1,57 @@
+{
+  "id": "100g-lr1-qsfp28",
+  "standard": "100G-LR1",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers marketed for single-wavelength 100G over 10 km SMF (1310 nm, 53.125 GBd PAM4, LC duplex, host FEC required). The interface has three names in circulation — 100G-LR in the 100G Lambda MSA, 100GBASE-LR1 in IEEE 802.3cu Clause 140, and both in vendor catalogues — which is why Cisco's part is QSFP-100G-LR-S and Edgecore's is ET7402-LR1 for the same thing. relation=equivalent means the same single-wavelength 10 km link. Extreme, Juniper and NVIDIA / Mellanox appear in the coding register with no part number of their own, and so does the GBC row. Do not confuse these parts with 100GBASE-LR4: LR4 reaches the same 10 km with four 25G NRZ carriers and no FEC requirement, and the two do not interoperate.",
+  "gbc_modules": [
+    "Q28SSLOBSE010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SSLOBSE010CGP, read 2026-09-17. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Ciena",
+      "part_number": "160-9433-900",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-LR-S",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Edgecore",
+      "part_number": "ET7402-LR1",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

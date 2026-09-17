@@ -1,0 +1,126 @@
+{
+  "id": "Q28SSLOBSE010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-LR1",
+  "msa": "100G Lambda MSA, 100G-LR specification; QSFP28 MSA",
+  "msa_note": "The datasheet claims compliance with the 100G Lambda MSA 100G-LR specification and names no revision of it. Three names are in circulation for this interface: the MSA calls it 100G-LR, IEEE 802.3cu Clause 140 calls it 100GBASE-LR1, and vendors use both — Cisco sells QSFP-100G-LR-S, Edgecore sells ET7402-LR1. They refer to the same 10 km single-wavelength PAM4 link.",
+  "ieee": null,
+  "ieee_note": "The datasheet claims the 100G Lambda MSA and makes no IEEE 802.3 claim. IEEE 802.3cu Clause 140 specifies 100GBASE-LR1 for the same application; whether this module also meets that clause is not stated on the datasheet and is not assumed here.",
+  "description": "QSFP28 SINGLE LAMBDA LR1 1310 nm 10km LC SINGLE RATE 100GbE Single Mode EML",
+  "lanes": 1,
+  "lane_baud_gbd": 53.125,
+  "lane_rate_gbps": 106.25,
+  "aggregate_rate_gbps": 100.0,
+  "rate_note": "One optical lane at 53.125 GBd PAM4, two bits per symbol, so a 106.25 Gb/s line rate carrying 100 Gb/s of payload plus FEC overhead. Datasheet states 'Supports 100Gbps'.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "receiver": null,
+  "receiver_note": "Neither the datasheet nor the product page states the detector type. The other GBC modules in this dataset name it — 'PIN and TIA array on the receiver side' — and this one does not, and the product page has no receiver row at all where every other module here has one. A PIN detector is the ordinary choice for a 10 km 1310 nm link, but ordinary is not stated, so the field is left null. Worth asking the manufacturer.",
+  "wdm": null,
+  "wdm_note": "Single wavelength. The 'single lambda' in the name is the point of the module: one 1310 nm carrier at 53.125 GBd PAM4 replaces the four 25G NRZ carriers of LR4, which is why it needs FEC where LR4 does not.",
+  "fec_required": true,
+  "fec_note": "The feature list says 'Up to 10km over SMF with FEC'. Receiver sensitivity is specified at 2.4 x 10^-4 BER, which is a pre-FEC figure and the KP4 FEC threshold. Both say the same thing: the 10 km reach is a host-FEC figure.",
+  "wavelengths_nm": {
+    "lane1": { "min": 1304.5, "typ": 1310, "max": 1317.5 }
+  },
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says only 'Up to 10km over SMF' and names no fibre grade.",
+  "reach_m": { "SMF": 10000 },
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G",
+  "electrical_interface_note": "The feature list says '4x25G electrical interface', which for a single-lambda optical output means a gearbox inside the module converting four electrical lanes to one optical carrier. The electrical characteristics table contradicts this: it annotates eye width and eye height '@TP4, all 3 PAM4 eyes', and PAM4 has three eyes where NRZ has one. The eye figures themselves — 0.57 UI and 228 mV — are the NRZ values used on the SR4 and SWDM4 datasheets in this dataset, while the PAM4 annotation matches the DR4 datasheet. One of the two is carried over from another document. Recorded as printed, unresolved.",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 5, "max": 85 },
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-single-lambda-lr1-1310-nm-10k-3077-100000-22984.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice on the document reads 2020 while the revision string is dated 2021-04-01.",
+    "revision": "v.210401.01E",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 4.0,
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "rx_damage_threshold_dbm_min": 5.5
+    },
+    "tx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_nm": { "min": 1304.5, "typ": 1310, "max": 1317.5 },
+      "smsr_db_min": 30,
+      "extinction_ratio_db_min": 3.5,
+      "oma_dbm": { "min": 0.7, "max": 4.7 },
+      "avg_launch_power_dbm": { "min": -1.4, "max": 4.5 },
+      "oma_outer_minus_tdecq_dbm_min_er_ge_4_5": -0.7,
+      "oma_outer_minus_tdecq_dbm_min_er_lt_4_5": -0.6,
+      "oma_outer_minus_tdecq_note": "Two limits, selected by the transmitter's extinction ratio: -0.7 dBm when ER is 4.5 dB or better, -0.6 dBm when it is below. The datasheet's own ER minimum is 3.5 dB, so a compliant module can fall in either case.",
+      "tdecq_db_max": 3.4,
+      "optical_return_loss_tolerance_db_max": 15.6,
+      "note": "Datasheet note 1: the minimum average launch power is informative and not the principal indicator of signal strength — a transmitter below it cannot be compliant, but being above it does not make one compliant. Note 4 reads 'Transmitter reflectance is defined looking into the transmitter', but it is attached to the optical return loss tolerance row and there is no transmitter reflectance row in the table. The note is orphaned."
+    },
+    "rx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_nm": { "min": 1304.5, "typ": 1310, "max": 1317.5 },
+      "damage_threshold_dbm_min": 5.5,
+      "receive_power_oma_outer_dbm_max": 4.7,
+      "avg_receive_power_dbm": { "min": -7.7, "max": 4.5 },
+      "sensitivity_oma_outer_dbm_max": -6.1,
+      "reflectance_db_max": -26,
+      "los_assert_dbm_min": -30,
+      "los_deassert_dbm_max": -15,
+      "los_hysteresis_db_min": 0.5,
+      "note": "Datasheet note 5: sensitivity is specified at 2.4 x 10^-4 BER, pre-FEC. This datasheet gives no stressed receiver sensitivity, unlike the QSFP-DD DR4 module in this dataset, so no stressed budget can be derived."
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp_typ": 900,
+        "differential_input_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "stressed_eye_width_ui_min": 0.57,
+        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 }
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp_max": 900,
+        "differential_output_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "output_rise_fall_time_ps_min": 9.5,
+        "output_rise_fall_note": "20% to 80%",
+        "eye_width_ui_min": 0.57,
+        "eye_height_differential_mv_min": 228,
+        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "note": "Datasheet note 1 on this table: Vcm is generated by the host and the specification includes ground offset effects. See electrical_interface_note on the eye annotations."
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The datasheet gives no stressed receiver sensitivity and no channel insertion loss allowance, so only the unstressed budget can be formed here.",
+    "oma_link_budget_db": {
+      "value": 6.8,
+      "formula": "tx.oma_dbm.min - rx.sensitivity_oma_outer_dbm_max = 0.7 - (-6.1)"
+    },
+    "tdecq_adjusted_budget_db": {
+      "value": 5.4,
+      "formula": "tx.oma_outer_minus_tdecq_dbm_min_er_ge_4_5 - rx.sensitivity_oma_outer_dbm_max = -0.7 - (-6.1). For a transmitter with ER below 4.5 dB the figure is 5.5 dB, from -0.6."
+    },
+    "comparison_note": "The four-lane LR4 module in this dataset reaches the same 10 km with a 7.3 dB unstressed OMA budget and no FEC requirement. This module trades roughly half a decibel of budget and a hard dependency on host FEC for a single laser instead of four. That is a cost and sparing argument, not a performance one.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The 100G Lambda MSA 100G-LR specification states the channel insertion loss allowance. No copy of the MSA document is held here, so the figure is left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Safety certification: TUV / UL / FDA (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

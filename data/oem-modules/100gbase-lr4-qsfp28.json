@@ -205,7 +205,7 @@
       "datasheet_url": null,
       "source": "oem-optics-db:net:cisco-wayback",
       "coding_status": null,
-      "coding_note": "no coding for this exact part number in the register"
+      "coding_note": "no coding for this exact part number in the LR4 register; coding for it is recorded on the single-lambda module Q28SSLOBSE010CGP, see data/oem-modules/100g-lr1-qsfp28.json"
     },
     {
       "vendor": "Cisco",

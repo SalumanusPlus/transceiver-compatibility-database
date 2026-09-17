@@ -45,6 +45,13 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | NVIDIA / Mellanox | MMA1B00-C100D | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Nokia | 1AB474800004 | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ➖ nicht getestet |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | GBC Photonics | - | ✅ kompatibel |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ➖ nicht getestet |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ➖ nicht getestet |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Edgecore | ET7402-LR1 | ➖ nicht getestet |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Extreme | - | ➖ nicht getestet |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Juniper | - | ➖ nicht getestet |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | NVIDIA / Mellanox | - | ➖ nicht getestet |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | GBC Photonics | Q28SSLOCQD002CGP | ✅ kompatibel |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ➖ nicht getestet |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ➖ nicht getestet |

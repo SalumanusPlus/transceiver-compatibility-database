@@ -3,6 +3,30 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.7.0] - 2026-09-17
+
+### Added
+- Module `Q28SSLOBSE010CGP` (GBC Photonics QSFP28 100G-LR1, single wavelength PAM4, EML, LC duplex) from datasheet v.210401.01E. First single-lane module in the dataset.
+- `data/compatibility/Q28SSLOBSE010CGP.json`: 6 host-vendor codings plus the native GBC coding, all host rows `untested`.
+- `data/oem-modules/100g-lr1-qsfp28.json`: 3 OEM part numbers. Extreme, Juniper and NVIDIA / Mellanox are in the register with no part number of their own, and so is the GBC row.
+
+### Cross-reference corrected
+- `data/oem-modules/100gbase-lr4-qsfp28.json` listed Cisco `QSFP-100G-LR-S` as a variant of LR4 with "no coding for this exact part number in the register". True of the LR4 register, and misleading on its own: the part is single-lambda PAM4 and the coding for it is in this release, on this module. The note now points there.
+
+### Receiver type is not recorded, because it is not stated
+- Neither the datasheet nor the product page says what the detector is. Every other GBC module in this dataset names it ("PIN and TIA array on the receiver side") and every other product page has a receiver row; this one has neither. `receiver` is null with the gap explained, rather than filled with the ordinary answer. `tools/build_docs.py` now prints "not stated" instead of "None" for a missing transmitter or receiver.
+
+### Recorded from the datasheet rather than resolved
+- The feature list says "4x25G electrical interface", which for a single-lambda output implies a gearbox. The electrical table contradicts it, annotating eye figures "@TP4, all 3 PAM4 eyes" — PAM4 has three eyes, NRZ has one. The eye values themselves (0.57 UI, 228 mV) are the NRZ figures used on the SR4 and SWDM4 datasheets here, while the annotation matches the DR4 datasheet. One of the two is carried over from another document.
+- Note 4 reads "Transmitter reflectance is defined looking into the transmitter" but is attached to the optical return loss row, and no transmitter reflectance row exists in the table. The note is orphaned.
+- The launch power limit has two values selected by extinction ratio: -0.7 dBm at ER of 4.5 dB or better, -0.6 dBm below it. The datasheet's own ER minimum is 3.5 dB, so a compliant module can fall either side.
+
+### Compared with the LR4 module in this dataset
+- Both reach 10 km on SMF. LR4 does it with four 25G NRZ carriers, a 7.3 dB budget and no FEC requirement. This one does it with one 53.125 GBd PAM4 carrier, a 6.8 dB budget and a hard host-FEC dependency — sensitivity is specified at 2.4 x 10^-4 BER, the KP4 threshold. The trade is one laser instead of four; it is a cost and sparing argument, not a performance one, and the record says so.
+
+### Not changed
+- No new test records, no measured batches. All six modules in the dataset remain datasheet-only.
+
 ## [0.6.0] - 2026-09-17
 
 ### Added
