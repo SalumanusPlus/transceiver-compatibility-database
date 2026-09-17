@@ -8,6 +8,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | MMA1B00-C100D (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | MMA1L10-CR (kompatibel) |
 
 ## Testprotokolle

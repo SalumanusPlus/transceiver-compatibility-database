@@ -16,6 +16,25 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Module | Host vendor | OEM part number | Status |
 |---|---|---|---|
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | GBC Photonics | Q28SMM85QV010CGP | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Arista | QSFP-100G-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Aruba (HPE) | JL309A | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Broadcom | - | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Brocade | 100G-QSFP28-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Cisco | QSFP-100G-SR4-S | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Dell | QSFP28-100G-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | ECI | OTR100Q28-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Edgecore | ET7402-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Emerge | - | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Extreme | 100G-QSFP28-SR4-I | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Huawei | 02311GBW | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Huawei | 02313URQ | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Infinera | TOM-100G-Q-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Juniper | 740-058734 (QSFP-100GBASE-SR4) | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Juniper | 740-061405 (JNP-QSFP-100G-SR4) | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | NVIDIA / Mellanox | MMA1B00-C100D | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Nokia | 1AB474800004 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ➖ untested |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | GBC Photonics | Q28SSLOCQD002CGP | ✅ compatible |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ➖ untested |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ➖ untested |

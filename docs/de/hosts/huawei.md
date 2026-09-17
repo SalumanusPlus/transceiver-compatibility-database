@@ -8,6 +8,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | 02311GBW (nicht getestet), 02313URQ (nicht getestet) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | 02311MNN (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | QSFP28-100G-LR4 (kompatibel), 02311KNU (kompatibel), 02311KNU-I (kompatibel), 02312BSS (kompatibel) |
 

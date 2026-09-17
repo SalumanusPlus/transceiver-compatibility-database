@@ -8,6 +8,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | 1AB474800004 (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | 3HE10550AA (kompatibel), 3AL82074AA (kompatibel), 3FE73400AA (kompatibel) |
 
 ## Testprotokolle

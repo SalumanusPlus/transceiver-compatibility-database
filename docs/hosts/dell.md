@@ -6,6 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | QSFP28-100G-SR4 (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | QSFP-100G-CWDM4 (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | 407-BCDH (compatible), 407-BCDH-I (compatible), QSFP28-100G-LR4 (untested) |
 

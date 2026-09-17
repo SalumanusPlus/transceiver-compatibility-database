@@ -1,0 +1,153 @@
+{
+  "id": "Q28SMM85QV010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100GBASE-SR4",
+  "msa": "QSFP28 MSA; SFF-8636 for management",
+  "ieee": "IEEE 802.3bm Clause 95 (100GBASE-SR4)",
+  "description": "QSFP28 SR4 850nm 100m MPO SINGLE RATE 100GbE Multi Mode VCSEL+PIN",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "modulation": "NRZ",
+  "transmitter": "VCSEL array",
+  "receiver": "PIN photodetector array",
+  "wdm": null,
+  "wdm_note": "Parallel optics, not WDM. Four fibre pairs in one MPO, all four lanes at 850 nm.",
+  "fec_required": true,
+  "fec_note": "IEEE 802.3bm Clause 95 places 100GBASE-SR4 behind the Clause 91 RS-FEC sublayer. The datasheet confirms it from the other side: it prints two receiver sensitivities, -11 dBm at BER < 5E-5 and -7.5 dBm at BER < 1E-12. The 3.5 dB between them is the coding gain the link depends on. See derived.uncoded_link_budget_db.",
+  "wavelengths_nm": {
+    "lane_all": {
+      "min": 840,
+      "typ": 850,
+      "max": 860
+    }
+  },
+  "wavelengths_note": "All four lanes share the same 850 nm window; the datasheet gives one range for the transmitter and the same one for the receiver.",
+  "fiber": "MMF (OM3, OM4)",
+  "reach_m": {
+    "OM3": 70,
+    "OM4": 100
+  },
+  "reach_note": "The product page lists a single figure of 100 m. That is the OM4 number; on OM3 the datasheet states 70 m. Substituting OM3 for OM4 at full length is the most common way this module is misapplied.",
+  "connector": "MPO",
+  "electrical_interface": "4x25G NRZ",
+  "ddm": true,
+  "laser_safety": "Class 1",
+  "temperature_c": {
+    "case_min": 0,
+    "case_typ": 25,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 5,
+    "max": 95
+  },
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-sr4-850nm-100m-mpo-single-rat-2371-100000-20582.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice on the document reads 2020.",
+    "revision": "v.200903.01",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 2.5,
+    "supply_current_a_max": 0.75,
+    "absolute_maximum": {
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 4.0
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 5,
+        "max": 95
+      }
+    },
+    "tx": {
+      "launch_power_per_lane_dbm": {
+        "min": -8.4,
+        "max": 2.4
+      },
+      "launch_power_note": "Datasheet note 1 reads 'The optical power is launched into OM3 SMF'. OM3 is multimode; SMF is single-mode. The two cannot both be true and the note is transcribed here as printed rather than corrected.",
+      "center_wavelength_nm": {
+        "min": 840,
+        "typ": 850,
+        "max": 860
+      },
+      "extinction_ratio_db_min": 2,
+      "extinction_ratio_note": "Measured with PRBS 2^31-1 at 25.78125 Gbps.",
+      "spectral_width_rms_nm_max": 0.6,
+      "tdp_db_max": 4.3,
+      "optical_return_loss_tolerance_db_max": 12,
+      "eye_diagram": "IEEE Std 802.3bm compatible"
+    },
+    "rx": {
+      "center_wavelength_nm": {
+        "min": 840,
+        "typ": 850,
+        "max": 860
+      },
+      "sensitivity_avg_dbm_max_fec": -11.0,
+      "sensitivity_avg_dbm_max_uncoded": -7.5,
+      "sensitivity_note": "Both figures are average received power, PRBS 2^31-1 at 25.78125 Gb/s. -11 dBm holds at BER < 5E-5, which is the pre-FEC error rate the RS-FEC sublayer corrects. -7.5 dBm holds at BER < 1E-12, which is the uncoded requirement.",
+      "overload_avg_dbm_min": 2.5,
+      "damage_threshold_dbm_min": 3.4,
+      "optical_reflectance_db_max": -12,
+      "los_assert_dbm_min": -30,
+      "los_deassert_dbm_max": -11.5,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "tx": {
+        "input_differential_impedance_ohm_typ": 100,
+        "differential_input_swing_mv_pp": {
+          "min": 180,
+          "max": 900
+        }
+      },
+      "rx": {
+        "output_differential_impedance_ohm_typ": 100,
+        "differential_output_swing_mv_pp": {
+          "min": 300,
+          "max": 850
+        },
+        "transition_time_ps_min": 12,
+        "transition_time_note": "20% to 80%"
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The two budgets below are the whole argument for why this module is not usable without FEC.",
+    "fec_link_budget_db": {
+      "value": 2.6,
+      "formula": "tx.launch_power_per_lane_dbm.min - rx.sensitivity_avg_dbm_max_fec = -8.4 - (-11.0)"
+    },
+    "uncoded_link_budget_db": {
+      "value": -0.9,
+      "formula": "tx.launch_power_per_lane_dbm.min - rx.sensitivity_avg_dbm_max_uncoded = -8.4 - (-7.5). Negative: at the worst-case end of the launch window the link does not close at all without RS-FEC, before any fibre or connector loss is counted."
+    },
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "IEEE 802.3bm Clause 95 states the channel insertion loss allowance for OM3 and OM4 separately. No copy of the standard is held here, so the figures are left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS-6",
+    "IEC 60825-1 Class 1 laser safety (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

@@ -8,6 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | 1AB474800004 (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 3HE10550AA (kompatybilny), 3AL82074AA (kompatybilny), 3FE73400AA (kompatybilny) |
 
 ## Rekordy testów

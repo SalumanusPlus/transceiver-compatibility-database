@@ -1,0 +1,36 @@
+{
+  "module": "Q28SMM85QV010CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested — the published list establishes that coding exists, nothing more. Rows will be upgraded to compatible only against a register snapshot or a test record.",
+    "snapshot_date": "2026-09-17"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SMM85QV010CGP",
+      "status": "compatible",
+      "source": "vendor-register",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others', meaning the generic coding accepted by hosts that do not enforce a vendor check."
+    },
+    { "host_vendor": "Arista", "oem_pn": "QSFP-100G-SR4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Aruba (HPE)", "oem_pn": "JL309A", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Broadcom", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Broadcom part number of its own." },
+    { "host_vendor": "Brocade", "oem_pn": "100G-QSFP28-SR4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-SR4-S", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Dell", "oem_pn": "QSFP28-100G-SR4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "ECI", "oem_pn": "OTR100Q28-SR4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Edgecore", "oem_pn": "ET7402-SR4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Emerge", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Emerge part number of its own." },
+    { "host_vendor": "Extreme", "oem_pn": "100G-QSFP28-SR4-I", "status": "untested", "source": "vendor-register", "notes": "The -I suffix marks the industrial temperature version of the Extreme part (-40 to 85 C). This module is commercial, 0 to 70 C. Coding may well be accepted; the temperature rating of the original is not reproduced. Check the deployment environment before substituting." },
+    { "host_vendor": "Huawei", "oem_pn": "02311GBW", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Huawei", "oem_pn": "02313URQ", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Infinera", "oem_pn": "TOM-100G-Q-SR4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Juniper", "oem_pn": "740-058734 (QSFP-100GBASE-SR4)", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Juniper", "oem_pn": "740-061405 (JNP-QSFP-100G-SR4)", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "NVIDIA / Mellanox", "oem_pn": "MMA1B00-C100D", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Nokia", "oem_pn": "1AB474800004", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "UfiSpace", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no UfiSpace part number of its own." }
+  ],
+  "last_updated": "2026-09-17"
+}

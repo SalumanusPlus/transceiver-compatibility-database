@@ -18,6 +18,25 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Modul | Hersteller des Hosts | OEM-Teilenummer | Status |
 |---|---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | GBC Photonics | Q28SMM85QV010CGP | ✅ kompatibel |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Arista | QSFP-100G-SR4 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Aruba (HPE) | JL309A | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Broadcom | - | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Brocade | 100G-QSFP28-SR4 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Cisco | QSFP-100G-SR4-S | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Dell | QSFP28-100G-SR4 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ECI | OTR100Q28-SR4 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Edgecore | ET7402-SR4 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Emerge | - | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Extreme | 100G-QSFP28-SR4-I | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Huawei | 02311GBW | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Huawei | 02313URQ | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Infinera | TOM-100G-Q-SR4 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Juniper | 740-058734 (QSFP-100GBASE-SR4) | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Juniper | 740-061405 (JNP-QSFP-100G-SR4) | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | NVIDIA / Mellanox | MMA1B00-C100D | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Nokia | 1AB474800004 | ➖ nicht getestet |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ➖ nicht getestet |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | GBC Photonics | Q28SSLOCQD002CGP | ✅ kompatibel |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ➖ nicht getestet |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ➖ nicht getestet |

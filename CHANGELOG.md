@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.4.0] - 2026-09-17
+
+### Added
+- Module `Q28SMM85QV010CGP` (GBC Photonics QSFP28 100GBASE-SR4, 850 nm VCSEL + PIN, MPO) from datasheet v.200903.01. First multimode and first parallel-optics module in the dataset.
+- `data/compatibility/Q28SMM85QV010CGP.json`: 18 host-vendor codings plus the native GBC coding. Source is the vendor published compatibility list, so every host row is `untested`. New register vendors: Broadcom, ECI.
+- `data/oem-modules/100gbase-sr4-qsfp28.json`: 15 OEM part numbers (14 equivalent, 1 variant). Broadcom, Emerge and UfiSpace are in the register with no part number of their own and so have no row.
+
+### Recorded from the datasheet rather than resolved
+- The module carries two receiver sensitivities: -11 dBm at BER < 5E-5 and -7.5 dBm at BER < 1E-12. Both are kept. The derived block computes a link budget from each: 2.6 dB with RS-FEC, and **-0.9 dB without it** — at the worst-case end of the launch window the link does not close uncoded, before any fibre or connector loss. That is the numeric form of the Clause 91 RS-FEC requirement.
+- Datasheet note 1 reads "The optical power is launched into OM3 SMF". OM3 is multimode, SMF is single-mode. Transcribed as printed.
+- Reach is 70 m on OM3 and 100 m on OM4. The product page gives only the 100 m figure; both are recorded, since substituting OM3 at full OM4 length is the common misapplication.
+
+### Noted for substitution
+- The Extreme cross-reference `100G-QSFP28-SR4-I` is the industrial-temperature part (-40 to 85 C) while this module is commercial (0 to 70 C). Marked `variant`, with the mismatch stated in both the register and the OEM list.
+
+### Not changed
+- No new test records, no measured batches. All three modules in the dataset remain datasheet-only.
+
 ## [0.3.0] - 2026-09-17
 
 ### Added
