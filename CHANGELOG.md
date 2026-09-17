@@ -3,6 +3,29 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.10.0] - 2026-09-17
+
+### Added
+- Module `Q28DSLOLQE010CGP` (GBC Photonics QSFP28, dual rate 100GBASE-LR4 and OTU4 4I1-9D1F, EML + PIN) from datasheet v.201029.02H. Eighth module, first dual-rate entry.
+- Module records may carry `rates` and `datasheet.modes`. `tools/build_docs.py` renders a Rates row and a parameter block per mode; records without the fields are untouched. No schema change needed.
+- `reference/gbc-part-number-scheme.md`: eighth module decoded, and a caveat that the legend differs between datasheet revisions — the QSFP28 page omits codes the QSFP-DD page lists, so an absent code is not evidence of an invalid field.
+
+### The Ethernet mode is the sibling, to the digit
+- All nineteen optical figures of the 100GBASE-LR4 table match `Q28SSLOLQE010CGP` exactly, as do the four wavelength windows, the eye mask and the 1.1544 A supply current. The two part numbers differ in position 4 alone, S against D. Recorded in `sibling_note`: same optics, one extra mode, not two designs.
+
+### The OTU4 table prints two values per row and does not say why
+- Every OTU4 row carries `a|b`. The datasheet never explains the notation. The values pair into two extinction ratio cases and three independent checks confirm it: each case's total launch power equals four times its per-lane maximum (2.9 dBm x 4 = 8.9 dBm, 4.0 dBm x 4 = 10.0 dBm), both cases give the same 7.8 dB budget, and both leave the same 1.5 dB between minimum receive power and sensitivity. Recorded as two named cases with the basis stated, since the datasheet does not name them.
+
+### More throughput and more budget, both bought with FEC
+- OTU4 runs 111.81 Gb/s against the Ethernet mode's 103.125 Gb/s on the same optics, at a clock tolerance of ±20 ppm against ±100 ppm, and its 7.8 dB budget does not suffer for it. The reason is the BER each mode is specified at: 5E-5 with FEC for OTU4, 1E-12 without FEC for Ethernet. `fec_required` is false for the module because the default Ethernet mode needs none; the per-mode answer is in `rates[].fec`. The two budgets are on different metrics — OMA for Ethernet, average power for OTU4 — and the derived block says so rather than inviting a direct comparison.
+
+### Recorded from the datasheet rather than resolved
+- Page 1 says "Maximum power consumption 4W"; the operating conditions table says 4.5 W. Half a watt apart in one document. 4.5 W is recorded, from the parameter table, and a host power budget should use it. The single-rate sibling's datasheet says 4.0 W.
+- A minimum link distance of 2 m is stated. No other GBC datasheet in this dataset gives a lower bound; below it the receiver is overloaded.
+
+### Empty coding register, published as such
+- `data/compatibility/Q28DSLOLQE010CGP.json` has no records. No compatibility list arrived and the module is absent from the 2026-07-03 snapshot. The codings of `Q28SSLOLQE010CGP` are deliberately not carried across: coding identifies the part number to the host, and these are two part numbers however alike the optics.
+
 ## [0.9.0] - 2026-09-17
 
 ### Added

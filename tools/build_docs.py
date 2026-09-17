@@ -132,6 +132,10 @@ def module_page(lang, L, m):
         ("Transmitter / receiver",
          f"{m.get('transmitter') or 'not stated'} / {m.get('receiver') or 'not stated'}"),
     ]
+    if m.get("rates"):
+        rows.append(("Rates", " · ".join(
+            f"{x['name']} {x.get('aggregate_gbps','')} Gb/s"
+            + (" with FEC" if x.get("fec") else "") for x in m["rates"])))
     if m.get("breakout", {}).get("modes"):
         rows.append(("Operating modes", " or ".join(m["breakout"]["modes"])))
     rows += [
@@ -148,6 +152,10 @@ def module_page(lang, L, m):
         rows.append((f"TX {k}", fmt_range(v)))
     for k, v in m["datasheet"].get("rx", {}).items():
         rows.append((f"RX {k}", fmt_range(v)))
+    for mode, spec in (m["datasheet"].get("modes") or {}).items():
+        for side in ("tx", "rx"):
+            for k, v in (spec.get(side) or {}).items():
+                rows.append((f"{mode} {side.upper()} {k}", fmt_range(v)))
     s += [f"| {esc(k)} | {esc(v)} |" for k, v in rows]
     if m.get("derived"):
         s += ["", f"## {lb['derived']}", "", "| Value | Result | Basis |", "|---|---|---|"]

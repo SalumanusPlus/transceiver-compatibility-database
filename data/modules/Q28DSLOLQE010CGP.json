@@ -1,0 +1,184 @@
+{
+  "id": "Q28DSLOLQE010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100GBASE-LR4 / OTU4 4I1-9D1F",
+  "msa": "QSFP28 MSA",
+  "ieee": "IEEE 802.3ba (100GBASE-LR4)",
+  "otn": "OTU4 4I1-9D1F",
+  "otn_note": "4I1-9D1F is an ITU-T G.959.1 application code. The datasheet names it and cites no revision of the recommendation.",
+  "description": "QSFP28 LR4 1310nm 10km LC DUAL RATE 100GbE/OTU4 Single Mode EML+PIN",
+  "dual_rate": true,
+  "rates": [
+    { "name": "100GBASE-LR4", "aggregate_gbps": 103.125, "lane_gbps": 25.78125, "tolerance": "±100 ppm", "fec": false },
+    { "name": "OTU4 4I1-9D1F", "aggregate_gbps": 111.81, "lane_gbps": 27.9525, "tolerance": "±20 ppm", "fec": true }
+  ],
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "lane_rate_gbps_otu4": 27.9525,
+  "aggregate_rate_gbps": 103.125,
+  "aggregate_rate_gbps_otu4": 111.81,
+  "rate_note": "Two rates on the same optics. The Ethernet mode runs 25.78125 Gb/s per lane at ±100 ppm; the OTU4 mode runs 27.9525 Gb/s per lane at ±20 ppm — 8.4 % faster on a clock tolerance five times tighter. The datasheet gives a separate optical table for each and they are not interchangeable.",
+  "modulation": "NRZ",
+  "transmitter": "EML",
+  "receiver": "PIN",
+  "wdm": "LAN-WDM",
+  "wdm_note": "Four LAN-WDM lanes with MUX/DEMUX in the module, on one duplex pair. Same grid as the single-rate Q28SSLOLQE010CGP.",
+  "fec_required": false,
+  "fec_note": "Mode-dependent, which is the whole point of this module. In 100GBASE-LR4 the sensitivity is specified at BER 1E-12 without FEC. In OTU4 it is specified at BER 5E-5 with FEC, and the OTU4 figures are unusable without it. `fec_required` is false because the Ethernet mode — the one a buyer reaches for by default — does not need it; see rates[].fec for the per-mode answer.",
+  "wavelengths_nm": {
+    "lane1": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
+    "lane2": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
+    "lane3": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
+    "lane4": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+  },
+  "wavelengths_note": "Datasheet states only the min and max of each lane window; typ is the LAN-WDM nominal centre, the midpoint of each window. Both optical tables use the same four windows, so the wavelength plan does not change with the rate.",
+  "fiber": "SMF G.652",
+  "reach_m": { "SMF": 10000 },
+  "reach_note": "The datasheet also gives a minimum link distance of 0.002 km — 2 m. Below that the receiver is overloaded and an attenuator is needed. None of the other GBC datasheets in this dataset states a lower bound.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G and 4x28G, 38-pin hot pluggable",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 10, "max": 85 },
+  "humidity_note": "Lower limit 10 %. The GBC datasheets in this dataset give three different lower limits — 5 %, 10 % and 15 % — with no evident pattern.",
+  "sibling_note": "The 100GBASE-LR4 optical table of this module is numerically identical to Q28SSLOLQE010CGP, the single-rate LR4 in this dataset: all nineteen transmitter and receiver figures match, as do the four wavelength windows, the eye mask and the supply current. The two parts differ in position 4 of the part number, S against D, and the dual-rate part adds the OTU4 table. Treat them as the same optics with one extra mode, not as two designs.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-lr4-1310nm-10km-lc-dual-rate-2353-100000-22333.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 and the revision string is dated 2020-10-29, which makes this document older than the v.221114.01H datasheet of the single-rate sibling.",
+    "revision": "v.201029.02H",
+    "retrieved": "2026-09-17",
+    "conditions": "EOL, case 0 to +70 C, Vcc 3.135 to 3.465 V",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 4.5,
+    "power_draw_note": "The feature list on page 1 says 'Maximum power consumption 4W'. The recommended operating conditions table says 4.5 W. The datasheet contradicts itself by half a watt; 4.5 W is recorded as the figure from the parameter table, and a host power budget should use it. The single-rate sibling's datasheet gives 4.0 W.",
+    "supply_current_a_max": 1.1544,
+    "link_distance_km": { "min": 0.002, "max": 10 },
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 10, "max": 85 },
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "rx_damage_threshold_per_lane_dbm_min": 5.5
+    },
+    "modes": {
+      "100GBASE-LR4": {
+        "tx": {
+          "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
+          "total_avg_launch_power_dbm_max": 10.5,
+          "avg_launch_power_per_lane_dbm": { "min": -4.3, "max": 4.5 },
+          "oma_per_lane_dbm": { "min": -1.3, "max": 4.5 },
+          "extinction_ratio_db_min": 4,
+          "smsr_db_min": 30,
+          "oma_minus_tdp_per_lane_dbm_min": -2.3,
+          "tdp_per_lane_db_max": 2.2,
+          "reflectance_db_max": -12,
+          "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 },
+          "eye_mask_note": "Datasheet note 1: hit ratio 5 x 10^-5."
+        },
+        "rx": {
+          "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
+          "avg_receive_power_per_lane_dbm": { "min": -10.6, "max": 4.5 },
+          "receive_power_oma_per_lane_dbm_max": 4.5,
+          "channel_power_difference_db_max": 5.5,
+          "damage_threshold_per_lane_dbm_min": 5.5,
+          "sensitivity_oma_per_lane_dbm_max": -8.6,
+          "stressed_sensitivity_oma_per_lane_dbm_max": -6.8,
+          "los_assert_dbm_min": -26,
+          "los_deassert_dbm_max": -13,
+          "los_hysteresis_db_min": 0.5,
+          "reflectance_db_max": -26,
+          "vecp_per_lane_db_typ": 1.8,
+          "j2_jitter_per_lane_ui_typ": 0.3,
+          "j9_jitter_per_lane_ui_typ": 0.47,
+          "sensitivity_note": "Datasheet note 2: sensitivity is specified at BER 1E-12 without FEC."
+        }
+      },
+      "OTU4 4I1-9D1F": {
+        "note": "This table prints two values per row separated by a vertical bar. The datasheet does not explain the notation. The values pair consistently into two extinction ratio cases, and three independent checks confirm the pairing: the total launch power of each case equals four times its per-lane maximum (2.9 dBm x 4 = 8.9 dBm; 4.0 dBm x 4 = 10.0 dBm), both cases yield the same 7.8 dB link budget, and both leave the same 1.5 dB between minimum receive power and sensitivity. Recorded as two named cases on that basis, with the basis stated because the datasheet does not name them.",
+        "tx": {
+          "signaling_speed_gbps_per_lane": "27.9525 ± 20 ppm",
+          "case_high_er_extinction_ratio_db_min": 7,
+          "case_high_er_total_avg_launch_power_dbm_max": 8.9,
+          "case_high_er_avg_launch_power_per_lane_dbm": { "min": -2.5, "max": 2.9 },
+          "case_low_er_extinction_ratio_db": { "min": 4, "max": 7 },
+          "case_low_er_total_avg_launch_power_dbm_max": 10.0,
+          "case_low_er_avg_launch_power_per_lane_dbm": { "min": -0.6, "max": 4.0 },
+          "max_channel_power_difference_db": 5,
+          "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 },
+          "eye_mask_note": "Datasheet note 1: hit ratio 5 x 10^-5. Same mask as the Ethernet mode."
+        },
+        "rx": {
+          "signaling_speed_gbps_per_lane": "27.9525 ± 20 ppm",
+          "case_high_er_avg_receive_power_per_lane_dbm": { "min": -8.8, "max": 2.9 },
+          "case_low_er_avg_receive_power_per_lane_dbm": { "min": -6.9, "max": 4.0 },
+          "channel_power_difference_db_max": 5.5,
+          "damage_threshold_per_lane_dbm_min": 5.5,
+          "case_high_er_equivalent_sensitivity_dbm_max": -10.3,
+          "case_low_er_equivalent_sensitivity_dbm_max": -8.4,
+          "los_assert_dbm_min": -26,
+          "los_deassert_dbm_max": -13,
+          "los_hysteresis_db_min": 0.5,
+          "reflectance_db_max": -26,
+          "sensitivity_note": "Datasheet note 2: sensitivity is specified at BER 5E-5 with FEC. The OTU4 mode is not usable without it. Note also that these are equivalent sensitivity figures in average power, while the Ethernet mode states OMA — the two modes are not directly comparable number for number."
+        }
+      }
+    },
+    "electrical": {
+      "tx": {
+        "data_rate_per_lane_gbps_typ": "25.78125 / 27.9525",
+        "differential_input_voltage_swing_mv_max": 900,
+        "differential_input_voltage_note": "At 1 MHz.",
+        "transition_time_ps_min": 10,
+        "transition_time_note": "20% to 80%",
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "eye_width_ui_min": 0.46,
+        "eye_height_mv_min": 95
+      },
+      "rx": {
+        "data_rate_per_lane_gbps_typ": "25.78125 / 27.9525",
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "differential_output_voltage_swing_mv_pp_max": 900,
+        "common_mode_noise_rms_mv_max": 17.5,
+        "transition_time_ps_min": 12,
+        "transition_time_note": "20% to 80%",
+        "eye_width_ui_min": 0.57,
+        "eye_height_mv_min": 228
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The two modes are budgeted on different metrics — the Ethernet mode in OMA, the OTU4 mode in average power — so the figures below are not a like-for-like comparison and should not be read as one.",
+    "oma_link_budget_ethernet_db": {
+      "value": 7.3,
+      "formula": "modes['100GBASE-LR4'].tx.oma_per_lane_dbm.min - modes['100GBASE-LR4'].rx.sensitivity_oma_per_lane_dbm_max = -1.3 - (-8.6)"
+    },
+    "stressed_oma_link_budget_ethernet_db": {
+      "value": 5.5,
+      "formula": "modes['100GBASE-LR4'].tx.oma_per_lane_dbm.min - modes['100GBASE-LR4'].rx.stressed_sensitivity_oma_per_lane_dbm_max = -1.3 - (-6.8)"
+    },
+    "avg_power_link_budget_otu4_db": {
+      "value": 7.8,
+      "formula": "Both extinction ratio cases give the same answer: -2.5 - (-10.3) for ER >= 7 dB, and -0.6 - (-8.4) for ER 4 to 7 dB. Average power, not OMA."
+    },
+    "rate_vs_budget_note": "OTU4 carries 8.4 % more traffic than the Ethernet mode on the same optics, and its budget does not suffer for it. The reason is on the other side of the link: OTU4 is specified at BER 5E-5 with FEC while the Ethernet mode is specified at BER 1E-12 with none. The extra throughput and the extra budget are both bought with FEC, not with better optics.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "IEEE 802.3 Clause 88 states the channel insertion loss allowance for 100GBASE-LR4, and ITU-T G.959.1 states it for 4I1-9D1F. Neither document is held here, so the figure is left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS 2.0"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

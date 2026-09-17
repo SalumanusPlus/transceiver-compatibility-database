@@ -33,6 +33,16 @@ The bandwidth codes beginning with the letter `O` are printed in the datasheet
 in a font where letter O and digit zero are hard to tell apart. The part numbers
 themselves use the letter, which matches the meaning: O-band.
 
+## The legend is not identical in every datasheet
+
+This file is built from the QSFP-DD datasheet v.230320.02E. The QSFP28 datasheet
+v.201029.02H carries the same page with a narrower legend: its data rate entry omits the
+400GbE/200GbE pairing, and its distance list omits `007` (70 m), `0.5` (500 m) and `020`
+(20 km) while adding cable types under bandwidth. The two agree on every code they both
+list, and each appears to enumerate the range its own series covers. So a code absent from
+one page is not evidence that it is unused — check the legend on the datasheet of the part
+in hand before concluding that a field is invalid.
+
 ## Decoded against the dataset
 
 Every module in `data/modules/` decodes without contradiction. Checked
@@ -42,6 +52,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 |---|---|---|---|---|---|---|---|---|
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
+| `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |

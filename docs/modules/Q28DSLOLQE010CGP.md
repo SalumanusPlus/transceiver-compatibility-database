@@ -1,0 +1,105 @@
+# Q28DSLOLQE010CGP - GBC Photonics QSFP28 100GBASE-LR4 / OTU4 4I1-9D1F
+
+QSFP28 LR4 1310nm 10km LC DUAL RATE 100GbE/OTU4 Single Mode EML+PIN
+
+- Source: [`data/modules/Q28DSLOLQE010CGP.json`](../../data/modules/Q28DSLOLQE010CGP.json)
+- Datasheet: [v.201029.02H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-lr4-1310nm-10km-lc-dual-rate-2353-100000-22333.pdf) (retrieved 2026-09-17)
+
+## Datasheet
+
+| Parameter | Value |
+|---|---|
+| Form factor / MSA | QSFP28 / QSFP28 MSA |
+| Standard | 100GBASE-LR4 / OTU4 4I1-9D1F (IEEE 802.3ba (100GBASE-LR4)) |
+| Lanes x rate | 4 x 25.78125 Gb/s (NRZ) |
+| Transmitter / receiver | EML / PIN |
+| Rates | 100GBASE-LR4 103.125 Gb/s · OTU4 4I1-9D1F 111.81 Gb/s with FEC |
+| Fiber / reach | SMF G.652 / SMF 10000 m |
+| Connector | LC duplex |
+| DDM | yes |
+| Case temperature | 0 to 70 °C |
+| Supply voltage | min 3.135, typ 3.3, max 3.465 V |
+| Power draw max | 4.5 W |
+| Wavelength lane1 | min 1294.53, typ 1295.56, max 1296.59 nm |
+| Wavelength lane2 | min 1299.02, typ 1300.05, max 1301.09 nm |
+| Wavelength lane3 | min 1303.54, typ 1304.58, max 1305.63 nm |
+| Wavelength lane4 | min 1308.09, typ 1309.14, max 1310.19 nm |
+| 100GBASE-LR4 TX signaling_speed_gbps_per_lane | 25.78125 ± 100 ppm |
+| 100GBASE-LR4 TX total_avg_launch_power_dbm_max | 10.5 |
+| 100GBASE-LR4 TX avg_launch_power_per_lane_dbm | min -4.3, max 4.5 |
+| 100GBASE-LR4 TX oma_per_lane_dbm | min -1.3, max 4.5 |
+| 100GBASE-LR4 TX extinction_ratio_db_min | 4 |
+| 100GBASE-LR4 TX smsr_db_min | 30 |
+| 100GBASE-LR4 TX oma_minus_tdp_per_lane_dbm_min | -2.3 |
+| 100GBASE-LR4 TX tdp_per_lane_db_max | 2.2 |
+| 100GBASE-LR4 TX reflectance_db_max | -12 |
+| 100GBASE-LR4 TX eye_mask | X1 0.25, X2 0.4, X3 0.45, Y1 0.25, Y2 0.28, Y3 0.4 |
+| 100GBASE-LR4 TX eye_mask_note | Datasheet note 1: hit ratio 5 x 10^-5. |
+| 100GBASE-LR4 RX signaling_speed_gbps_per_lane | 25.78125 ± 100 ppm |
+| 100GBASE-LR4 RX avg_receive_power_per_lane_dbm | min -10.6, max 4.5 |
+| 100GBASE-LR4 RX receive_power_oma_per_lane_dbm_max | 4.5 |
+| 100GBASE-LR4 RX channel_power_difference_db_max | 5.5 |
+| 100GBASE-LR4 RX damage_threshold_per_lane_dbm_min | 5.5 |
+| 100GBASE-LR4 RX sensitivity_oma_per_lane_dbm_max | -8.6 |
+| 100GBASE-LR4 RX stressed_sensitivity_oma_per_lane_dbm_max | -6.8 |
+| 100GBASE-LR4 RX los_assert_dbm_min | -26 |
+| 100GBASE-LR4 RX los_deassert_dbm_max | -13 |
+| 100GBASE-LR4 RX los_hysteresis_db_min | 0.5 |
+| 100GBASE-LR4 RX reflectance_db_max | -26 |
+| 100GBASE-LR4 RX vecp_per_lane_db_typ | 1.8 |
+| 100GBASE-LR4 RX j2_jitter_per_lane_ui_typ | 0.3 |
+| 100GBASE-LR4 RX j9_jitter_per_lane_ui_typ | 0.47 |
+| 100GBASE-LR4 RX sensitivity_note | Datasheet note 2: sensitivity is specified at BER 1E-12 without FEC. |
+| OTU4 4I1-9D1F TX signaling_speed_gbps_per_lane | 27.9525 ± 20 ppm |
+| OTU4 4I1-9D1F TX case_high_er_extinction_ratio_db_min | 7 |
+| OTU4 4I1-9D1F TX case_high_er_total_avg_launch_power_dbm_max | 8.9 |
+| OTU4 4I1-9D1F TX case_high_er_avg_launch_power_per_lane_dbm | min -2.5, max 2.9 |
+| OTU4 4I1-9D1F TX case_low_er_extinction_ratio_db | min 4, max 7 |
+| OTU4 4I1-9D1F TX case_low_er_total_avg_launch_power_dbm_max | 10.0 |
+| OTU4 4I1-9D1F TX case_low_er_avg_launch_power_per_lane_dbm | min -0.6, max 4.0 |
+| OTU4 4I1-9D1F TX max_channel_power_difference_db | 5 |
+| OTU4 4I1-9D1F TX eye_mask | X1 0.25, X2 0.4, X3 0.45, Y1 0.25, Y2 0.28, Y3 0.4 |
+| OTU4 4I1-9D1F TX eye_mask_note | Datasheet note 1: hit ratio 5 x 10^-5. Same mask as the Ethernet mode. |
+| OTU4 4I1-9D1F RX signaling_speed_gbps_per_lane | 27.9525 ± 20 ppm |
+| OTU4 4I1-9D1F RX case_high_er_avg_receive_power_per_lane_dbm | min -8.8, max 2.9 |
+| OTU4 4I1-9D1F RX case_low_er_avg_receive_power_per_lane_dbm | min -6.9, max 4.0 |
+| OTU4 4I1-9D1F RX channel_power_difference_db_max | 5.5 |
+| OTU4 4I1-9D1F RX damage_threshold_per_lane_dbm_min | 5.5 |
+| OTU4 4I1-9D1F RX case_high_er_equivalent_sensitivity_dbm_max | -10.3 |
+| OTU4 4I1-9D1F RX case_low_er_equivalent_sensitivity_dbm_max | -8.4 |
+| OTU4 4I1-9D1F RX los_assert_dbm_min | -26 |
+| OTU4 4I1-9D1F RX los_deassert_dbm_max | -13 |
+| OTU4 4I1-9D1F RX los_hysteresis_db_min | 0.5 |
+| OTU4 4I1-9D1F RX reflectance_db_max | -26 |
+| OTU4 4I1-9D1F RX sensitivity_note | Datasheet note 2: sensitivity is specified at BER 5E-5 with FEC. The OTU4 mode is not usable without it. Note also that these are equivalent sensitivity figures in average power, while the Ethernet mode states OMA — the two modes are not directly comparable number for number. |
+
+## Derived values (calculated, not measured)
+
+| Value | Result | Basis |
+|---|---|---|
+| oma_link_budget_ethernet_db | 7.3 | modes['100GBASE-LR4'].tx.oma_per_lane_dbm.min - modes['100GBASE-LR4'].rx.sensitivity_oma_per_lane_dbm_max = -1.3 - (-8.6) |
+| stressed_oma_link_budget_ethernet_db | 5.5 | modes['100GBASE-LR4'].tx.oma_per_lane_dbm.min - modes['100GBASE-LR4'].rx.stressed_sensitivity_oma_per_lane_dbm_max = -1.3 - (-6.8) |
+| avg_power_link_budget_otu4_db | 7.8 | Both extinction ratio cases give the same answer: -2.5 - (-10.3) for ER >= 7 dB, and -0.6 - (-8.4) for ER 4 to 7 dB. Average power, not OMA. |
+| ieee_channel_insertion_loss_db |  | IEEE 802.3 Clause 88 states the channel insertion loss allowance for 100GBASE-LR4, and ITU-T G.959.1 states it for 4I1-9D1F. Neither document is held here, so the figure is left null rather than filled from memory. |
+
+## Measured batches
+
+No measured batches published yet. Values below are datasheet limits.
+
+## Coding compatibility register
+
+Source: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. Do not carry the codings of Q28SSLOLQE010CGP across on the strength of the shared optics: coding identifies the part to the host, and these are two part numbers. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+
+| Host vendor | OEM part number | Status | Notes |
+|---|---|---|---|
+
+## Host models with matching ports
+
+Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+
+| Host vendor | Coding | Models | Ports | Tested |
+|---|---|---|---|---|
+
+## Test records
+
+-
