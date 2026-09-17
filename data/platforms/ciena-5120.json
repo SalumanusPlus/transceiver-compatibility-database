@@ -1,0 +1,13 @@
+{
+  "id": "ciena-5120",
+  "vendor": "Ciena",
+  "family": "5100 series",
+  "model": "5120",
+  "role": "Packet-optical / service aggregation switch",
+  "ports_100g": "QSFP28",
+  "firmware_tested": [
+    "SAOS (version not recorded)"
+  ],
+  "notes": "Firmware version was not captured in the source register; see test records.",
+  "last_updated": "2026-09-17"
+}

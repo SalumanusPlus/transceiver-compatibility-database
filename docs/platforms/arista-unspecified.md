@@ -1,0 +1,13 @@
+# Arista not recorded
+
+- Family: unspecified
+- Role: Data center switch / router
+- 100G ports: QSFP28
+- Firmware tested: EOS (version not recorded)
+- Notes: Placeholder platform: the 2024 field test recorded only the vendor and the coding. A new test record with model and EOS version supersedes this one when available.
+
+## Test records
+
+| Test | Module | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2024-07-19-0001](../../data/tests/2024/07/T-2024-07-19-0001.json) | Q28SSLOLQE010CGP | n/r | arista | ✅ pass | n/r | 2024-07-19 | field-report |

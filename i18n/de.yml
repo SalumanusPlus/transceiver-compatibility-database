@@ -1,0 +1,37 @@
+lang: de
+name: Deutsch
+canonical: false
+reviewed_by: null
+compat_title: "{module} Alternative für {platform} ({firmware}) - Kompatibilitätstest"
+alt_phrase: "kompatibel mit {oem_pn}"
+labels:
+  module: Modul
+  platform: Plattform
+  host_vendor: Hersteller des Hosts
+  oem_pn: OEM-Teilenummer
+  coding: Kodierung
+  status: Status
+  result: Ergebnis
+  firmware: Firmware
+  ddm: DDM
+  test: Test
+  date: Datum
+  notes: Anmerkungen
+  source: Quelle
+  datasheet: Datenblatt
+  derived: Abgeleitete Werte (berechnet, nicht gemessen)
+  measured_batches: Gemessene Chargen
+  no_measurements: Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgrenzen.
+  compatibility_matrix: Kompatibilitätsmatrix
+  coding_register: Kodierungs-Kompatibilitätsregister
+  test_records: Testprotokolle
+  original_notes: Originalanmerkungen auf Englisch
+status:
+  compatible: kompatibel
+  conditional: bedingt kompatibel
+  untested: nicht getestet
+  incompatible: inkompatibel
+result:
+  pass: bestanden
+  partial: teilweise
+  fail: fehlgeschlagen

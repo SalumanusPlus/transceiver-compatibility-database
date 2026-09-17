@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coding compatibility register for one module",
+  "type": "object",
+  "required": [
+    "module",
+    "source",
+    "records",
+    "last_updated"
+  ],
+  "properties": {
+    "module": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "type",
+        "snapshot_date"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "host_vendor",
+          "oem_pn",
+          "status",
+          "source"
+        ],
+        "properties": {
+          "host_vendor": {
+            "type": "string"
+          },
+          "oem_pn": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "compatible",
+              "conditional",
+              "untested",
+              "incompatible"
+            ]
+          },
+          "source": {
+            "enum": [
+              "vendor-register",
+              "lab-test",
+              "field-report",
+              "community"
+            ]
+          },
+          "notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+lang: pl
+name: Polski
+canonical: false
+reviewed_by: null
+compat_title: "Zamiennik {oem_pn} do {platform} ({firmware}) - test kompatybilności"
+alt_phrase: "zamiennik {oem_pn}"
+labels:
+  module: Moduł
+  platform: Platforma
+  host_vendor: Producent hosta
+  oem_pn: Numer części OEM
+  coding: Kodowanie
+  status: Status
+  result: Wynik
+  firmware: Firmware
+  ddm: DDM
+  test: Test
+  date: Data
+  notes: Uwagi
+  source: Źródło
+  datasheet: Karta katalogowa
+  derived: Wartości wyliczone (nie zmierzone)
+  measured_batches: Zmierzone partie
+  no_measurements: Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty katalogowej.
+  compatibility_matrix: Macierz kompatybilności
+  coding_register: Rejestr kompatybilności kodowań
+  test_records: Rekordy testów
+  original_notes: Oryginalne uwagi po angielsku
+status:
+  compatible: kompatybilny
+  conditional: warunkowo
+  untested: nietestowany
+  incompatible: niekompatybilny
+result:
+  pass: pass
+  partial: częściowo
+  fail: fail

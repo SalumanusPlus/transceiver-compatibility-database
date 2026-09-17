@@ -1,0 +1,37 @@
+lang: en
+name: English
+canonical: true
+reviewed_by: null
+compat_title: "{module} in {platform} ({firmware}) - third-party compatibility test"
+alt_phrase: "compatible alternative to {oem_pn}"
+labels:
+  module: Module
+  platform: Platform
+  host_vendor: Host vendor
+  oem_pn: OEM part number
+  coding: Coding
+  status: Status
+  result: Result
+  firmware: Firmware
+  ddm: DDM
+  test: Test
+  date: Date
+  notes: Notes
+  source: Source
+  datasheet: Datasheet
+  derived: Derived values (calculated, not measured)
+  measured_batches: Measured batches
+  no_measurements: No measured batches published yet. Values below are datasheet limits.
+  compatibility_matrix: Compatibility matrix
+  coding_register: Coding compatibility register
+  test_records: Test records
+  original_notes: Original notes in English
+status:
+  compatible: compatible
+  conditional: conditional
+  untested: untested
+  incompatible: incompatible
+result:
+  pass: pass
+  partial: partial
+  fail: fail

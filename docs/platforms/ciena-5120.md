@@ -1,0 +1,14 @@
+# Ciena 5120
+
+- Family: 5100 series
+- Role: Packet-optical / service aggregation switch
+- 100G ports: QSFP28
+- Firmware tested: SAOS (version not recorded)
+- Notes: Firmware version was not captured in the source register; see test records.
+
+## Test records
+
+| Test | Module | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2024-11-00-0002](../../data/tests/2024/11/T-2024-11-00-0002.json) | Q28SSLOLQE010CGP | n/r | ciena | ✅ pass | n/r | 2024-11 | field-report |
+| [T-2024-11-00-0003](../../data/tests/2024/11/T-2024-11-00-0003.json) | Q28SSLOLQE010CGP | n/r | ciena | ❌ fail | n/r | 2024-11 | field-report |

@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Interoperability test record",
+  "type": "object",
+  "required": [
+    "id",
+    "module",
+    "coding",
+    "platform",
+    "result",
+    "link_up",
+    "source",
+    "date",
+    "date_precision",
+    "superseded_by"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^T-[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{4}$"
+    },
+    "module": {
+      "type": "string"
+    },
+    "module_serial": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "coding": {
+      "type": "string"
+    },
+    "oem_pn": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "platform": {
+      "type": "string"
+    },
+    "model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "firmware": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "port": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "port_role": {
+      "enum": [
+        "data",
+        "uplink",
+        "client",
+        "line",
+        "management",
+        null
+      ]
+    },
+    "result": {
+      "enum": [
+        "pass",
+        "partial",
+        "fail"
+      ]
+    },
+    "link_up": {
+      "type": "boolean"
+    },
+    "ddm_readable": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "cli_output": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "duration_h": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "errors_after_24h": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "operator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "enum": [
+        "lab-test",
+        "field-report",
+        "community"
+      ]
+    },
+    "evidence_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "date": {
+      "type": "string"
+    },
+    "date_precision": {
+      "enum": [
+        "day",
+        "month",
+        "year"
+      ]
+    },
+    "superseded_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source": {
+            "const": "lab-test"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "module_serial",
+          "firmware",
+          "port",
+          "cli_output",
+          "operator"
+        ],
+        "properties": {
+          "module_serial": {
+            "type": "string"
+          },
+          "firmware": {
+            "type": "string"
+          },
+          "port": {
+            "type": "string"
+          },
+          "cli_output": {
+            "type": "string"
+          },
+          "operator": {
+            "type": "string"
+          },
+          "date_precision": {
+            "const": "day"
+          }
+        }
+      }
+    }
+  ]
+}

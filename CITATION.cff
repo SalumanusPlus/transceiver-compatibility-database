@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Transceiver Compatibility Database
+message: If you use this dataset, please cite it using the metadata below.
+type: dataset
+authors:
+  - family-names: Nicgorski
+    given-names: Marcin
+    affiliation: SalumanusPlus
+  - name: SalumanusPlus Engineering Team
+license: CC-BY-4.0
+repository-code: https://github.com/SalumanusPlus/transceiver-compatibility-database
+version: 0.1.0
+date-released: "2026-09-17"
+keywords:
+  - optical transceivers
+  - QSFP28
+  - 100GBASE-LR4
+  - interoperability
+  - compatibility matrix

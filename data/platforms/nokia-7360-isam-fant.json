@@ -1,0 +1,13 @@
+{
+  "id": "nokia-7360-isam-fant",
+  "vendor": "Nokia",
+  "family": "7360 ISAM FX",
+  "model": "FANT network termination card",
+  "role": "OLT / access aggregation, 100G uplink card",
+  "ports_100g": "QSFP28 (NT uplink)",
+  "firmware_tested": [
+    "not recorded"
+  ],
+  "notes": "Tested in a FANT card slot. Exact card variant and ISAM release not captured in the source register.",
+  "last_updated": "2026-09-17"
+}

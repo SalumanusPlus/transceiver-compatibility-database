@@ -1,0 +1,94 @@
+# Transceiver Compatibility Database
+
+Open dataset of optical transceiver parameters and interoperability results
+against network switches, routers and transport equipment. Maintained by the
+engineering team at SalumanusPlus (Poland, EU) for GBC Photonics transceivers.
+Data licensed CC BY 4.0, tooling MIT.
+
+[![Validate](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml/badge.svg)](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml)
+
+**Last data update:** 2026-09-17 · **Modules:** 1 · **Platforms:** 4 · **Test records:** 5 · **Coding records:** 30
+
+## What is in here
+
+- `data/modules/` – per-module parameters taken from the vendor datasheet
+  (revision and retrieval date recorded), derived values with their formula,
+  and, once published, measured per-batch values with instrument and operator
+- `data/platforms/` – host models, port types, firmware seen in tests
+- `data/compatibility/` – coding register per module: which OEM part number
+  the module can be coded as, and the vendor-declared status of that coding
+  (`compatible`, `conditional`, `untested`, `incompatible`)
+- `data/tests/` – one record per interoperability test: module × platform ×
+  firmware, result (`pass`, `partial`, `fail`), raw CLI output when captured,
+  operator, evidence reference
+- `docs/` – human-readable pages generated from the JSON above
+  (English canonical, `docs/de/`, `docs/pl/` with translated labels)
+- `schema/` – JSON Schema for every record type; CI rejects anything that
+  does not validate or that references a module, platform or test that does
+  not exist
+
+## What is NOT in here
+
+Prices, stock, delivery times, marketing claims. For those see the vendor.
+
+## Provenance levels
+
+Every record carries a `source` field. Read it before trusting the number.
+
+| source | meaning |
+|---|---|
+| datasheet | vendor datasheet limit, revision and URL recorded |
+| derived | calculated from datasheet limits, formula recorded, not measured |
+| vendor-register | vendor's internal coding/compatibility register, row id recorded |
+| field-report | result reported from a customer or lab site, evidence reference recorded, usually without full CLI capture |
+| lab-test | full record: module serial, host firmware, port, captured CLI output, 24 h error counters, named operator |
+| community | submitted through an issue by a third party, not verified by us |
+
+The first records in this repository (September 2026) are backfilled from the
+vendor register and from field reports. They lack module serials, firmware
+versions and operator names because the source register never captured them.
+They are published anyway, with those fields set to `null`, because a partial
+record with a stated provenance is more useful than no record. New records are
+expected at `lab-test` level; the schema enforces the extra fields for that
+level.
+
+## How to read a compatibility row
+
+`compatible` in `data/compatibility/` means the vendor released that coding
+and ships modules with it. It is a claim by the vendor. A `pass` in
+`data/tests/` is an observation on a specific host and firmware. Only the
+second one is evidence. `incompatible` rows are kept on purpose.
+
+## Methodology
+
+See [METHODOLOGY.md](METHODOLOGY.md). Summary: module inserted in a production
+data port, link brought up against a reference peer, `show interface
+transceiver` or equivalent captured, DDM read where accessible, optical power
+measured at the module output, 24 h error counters recorded. Failures are
+recorded, not removed. Old records are never edited; a newer record points
+back with `superseded_by`.
+
+## Languages
+
+English (`docs/`) is canonical and the fallback for every market. `docs/de/`
+and `docs/pl/` carry translated labels and headings; free-text notes stay in
+English and each page says so until a named native technical reviewer signs
+off in `i18n/<lang>.yml`.
+
+## How to cite
+
+See [CITATION.cff](CITATION.cff). Short form:
+
+SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.1.0.
+https://github.com/SalumanusPlus/transceiver-compatibility-database
+
+## Contributing
+
+Compatibility reports from users are welcome through the issue form. They are
+merged as `source: community` and kept separate from our own measurements.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+Data (`data/`, `docs/`, `i18n/`): [CC BY 4.0](LICENSE). Code (`tools/`,
+`.github/`, `schema/`): [MIT](LICENSE-CODE).

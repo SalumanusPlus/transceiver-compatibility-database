@@ -1,0 +1,281 @@
+{
+  "module": "Q28SSLOLQE010CGP",
+  "source": {
+    "type": "vendor-register",
+    "description": "GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work.",
+    "snapshot_date": "2026-07-03"
+  },
+  "records": [
+    {
+      "host_vendor": "Alcatel-Lucent",
+      "oem_pn": "QSFP-100G-LR4 (903878-90)",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39307,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QSFP-100G-LR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39222,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed by field test 2024-07-19, see T-2024-07-19-0001."
+    },
+    {
+      "host_vendor": "Aruba (HPE)",
+      "oem_pn": "JL310A",
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 60557,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host validates a serial-number based checksum. Modules are programmed to order for this host (lead time approx. 72 h). One hardware revision cannot be coded for JL310A because the checksum cannot be computed; that revision is flagged incompatible in the register (row 60558)."
+    },
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": "XCVR-Q10V31",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39288,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed by field test on Ciena 5120, see T-2024-11-00-0002."
+    },
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": "XCVR-Q10V01",
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 39289,
+      "register_snapshot": "2026-07-03",
+      "notes": "Fails on Ciena 5120 with this coding, see T-2024-11-00-0003. Use XCVR-Q10V31 coding instead."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-LR4-S",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39290,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "407-BCDH",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39291,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "407-BCDH-I",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39292,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "QSFP28-100G-LR4",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 39278,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": "ET7402-LR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39295,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": "ET7402-LR4-I",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39296,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Emerge",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61934,
+      "register_snapshot": "2026-07-03",
+      "notes": "Vendor-level coding, no OEM part number assigned."
+    },
+    {
+      "host_vendor": "Extreme",
+      "oem_pn": "10403",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39214,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Fortinet",
+      "oem_pn": "FN-TRAN-QSFP28-LR",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39218,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOLQE010CGP",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61932,
+      "register_snapshot": "2026-07-03",
+      "notes": "Native (factory) coding."
+    },
+    {
+      "host_vendor": "H3C",
+      "oem_pn": "JL275A",
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 57525,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host requires a checksum that cannot be computed for this module; link does not come up with this coding."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "QSFP28-100G-LR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39199,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02311KNU",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39203,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02311KNU-I",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39205,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02312BSS",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39206,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Infinera",
+      "oem_pn": "TOM-100G-Q-LR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39285,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed by field test on MXP200GOTN, see T-2024-04-00-0004."
+    },
+    {
+      "host_vendor": "Intel",
+      "oem_pn": "E100GQSFP28LRX",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 58665,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "QSFP-100G-LR4-D (740-073859)",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39276,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "NVIDIA / Mellanox",
+      "oem_pn": "MMA1L10-CR",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39308,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "MikroTik",
+      "oem_pn": "Q28+31DLC10D",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 39301,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": "3HE10550AA",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 39217,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": "3AL82074AA",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 57961,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": "3FE73400AA",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61195,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed by field test in a 7360 ISAM FANT card, see T-2025-00-00-0005."
+    },
+    {
+      "host_vendor": "Palo Alto Networks",
+      "oem_pn": "PAN-QSFP28-100GBASE-LR4",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 39221,
+      "register_snapshot": "2026-07-03",
+      "notes": "Register note: not confirmed to work."
+    },
+    {
+      "host_vendor": "UfiSpace",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 59985,
+      "register_snapshot": "2026-07-03",
+      "notes": "Vendor-level coding, no OEM part number assigned."
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

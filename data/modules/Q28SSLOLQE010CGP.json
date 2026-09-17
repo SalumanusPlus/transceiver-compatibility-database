@@ -1,0 +1,134 @@
+{
+  "id": "Q28SSLOLQE010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100GBASE-LR4",
+  "msa": "QSFP28 MSA (SFF-8665 / SFF-8636)",
+  "ieee": "IEEE 802.3-2012 Clause 88 (100GBASE-LR4)",
+  "description": "QSFP28 LR4 1310nm 10km LC, single rate 100GbE, single-mode, EML transmitter + PIN receiver",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "modulation": "NRZ",
+  "transmitter": "EML",
+  "receiver": "PIN",
+  "wdm": "LAN-WDM",
+  "wavelengths_nm": {
+    "lane0": {
+      "min": 1294.53,
+      "typ": 1295.56,
+      "max": 1296.59
+    },
+    "lane1": {
+      "min": 1299.02,
+      "typ": 1300.05,
+      "max": 1301.09
+    },
+    "lane2": {
+      "min": 1303.54,
+      "typ": 1304.58,
+      "max": 1305.63
+    },
+    "lane3": {
+      "min": 1308.09,
+      "typ": 1309.14,
+      "max": 1310.19
+    }
+  },
+  "fiber": "SMF G.652",
+  "reach_m": {
+    "SMF": 10000
+  },
+  "connector": "LC duplex (UPC)",
+  "electrical_interface": "4x25G NRZ, 38-pin hot-pluggable",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "datasheet": {
+    "source": "https://gbcphotonics.com/index.php?controller=attachment&id_attachment=499",
+    "revision": "v.221114.01H",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 4.0,
+    "supply_current_a_max": 1.1544,
+    "tx": {
+      "total_avg_output_power_dbm_max": 10.5,
+      "avg_launch_power_per_lane_dbm": {
+        "min": -4.3,
+        "max": 4.5
+      },
+      "oma_per_lane_dbm": {
+        "min": -1.3,
+        "max": 4.5
+      },
+      "oma_minus_tdp_per_lane_dbm_min": -2.3,
+      "tdp_db_max": 2.2,
+      "extinction_ratio_db_min": 4.0,
+      "smsr_db_min": 30,
+      "reflectance_db_max": -12,
+      "eye_mask": {
+        "X1": 0.25,
+        "X2": 0.4,
+        "X3": 0.45,
+        "Y1": 0.25,
+        "Y2": 0.28,
+        "Y3": 0.4
+      }
+    },
+    "rx": {
+      "avg_receive_power_per_lane_dbm": {
+        "min": -10.6,
+        "max": 4.5
+      },
+      "sensitivity_oma_per_lane_dbm_max": -8.6,
+      "stressed_sensitivity_oma_per_lane_dbm_max": -6.8,
+      "receive_power_oma_per_lane_dbm_max": 4.5,
+      "channel_power_difference_db_max": 5.5,
+      "damage_threshold_per_lane_dbm_min": 5.5,
+      "optical_return_loss_db_min": 26,
+      "los_assert_dbm_min": -26,
+      "los_deassert_dbm_max": -13,
+      "los_hysteresis_db_min": 0.5,
+      "vecp_db_typ": 1.8,
+      "j2_jitter_ui_typ": 0.3,
+      "j9_jitter_ui_typ": 0.47
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured.",
+    "oma_link_budget_db": {
+      "value": 7.3,
+      "formula": "oma_per_lane_dbm.min - sensitivity_oma_per_lane_dbm_max = -1.3 - (-8.6)"
+    },
+    "ieee_channel_insertion_loss_db": {
+      "value": 6.3,
+      "source": "IEEE 802.3 Clause 88, 10 km SMF at 1295-1310 nm"
+    },
+    "ieee_power_budget_db": {
+      "value": 8.5,
+      "source": "IEEE 802.3 Table 88-8 (includes 2.2 dB TDP allocation)"
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": "https://gbcphotonics.com/en/qsfp28-100g/2143-qsfp28-lr4.html",
+  "last_updated": "2026-09-17"
+}

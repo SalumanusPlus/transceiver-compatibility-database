@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/SalumanusPlus/transceiver-compatibility-database/schema/module.schema.json",
+  "title": "Transceiver module",
+  "type": "object",
+  "required": [
+    "id",
+    "vendor",
+    "form_factor",
+    "standard",
+    "lanes",
+    "connector",
+    "ddm",
+    "temperature_c",
+    "datasheet",
+    "measured_batches",
+    "last_updated"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9-]+$"
+    },
+    "vendor": {
+      "type": "string"
+    },
+    "form_factor": {
+      "enum": [
+        "SFP",
+        "SFP+",
+        "SFP28",
+        "SFP56",
+        "QSFP+",
+        "QSFP28",
+        "QSFP56",
+        "QSFP-DD",
+        "OSFP",
+        "XFP",
+        "CFP",
+        "CFP2",
+        "CFP4"
+      ]
+    },
+    "standard": {
+      "type": "string"
+    },
+    "lanes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "connector": {
+      "type": "string"
+    },
+    "ddm": {
+      "type": "boolean"
+    },
+    "temperature_c": {
+      "type": "object",
+      "required": [
+        "case_min",
+        "case_max"
+      ]
+    },
+    "datasheet": {
+      "type": "object",
+      "required": [
+        "source",
+        "revision",
+        "retrieved"
+      ]
+    },
+    "derived": {
+      "type": "object"
+    },
+    "measured_batches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "batch",
+          "date",
+          "sample_size",
+          "instrument",
+          "operator"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "sample_size": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "infinera-mxp200gotn",
+  "vendor": "Infinera",
+  "family": "MXP",
+  "model": "MXP200GOTN",
+  "role": "200G OTN muxponder (client side QSFP28)",
+  "ports_100g": "QSFP28 client",
+  "firmware_tested": [
+    "not recorded"
+  ],
+  "notes": "Client-side 100GbE port. Firmware version not captured in the source register.",
+  "last_updated": "2026-09-17"
+}

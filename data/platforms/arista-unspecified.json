@@ -1,0 +1,13 @@
+{
+  "id": "arista-unspecified",
+  "vendor": "Arista",
+  "family": "unspecified",
+  "model": "not recorded",
+  "role": "Data center switch / router",
+  "ports_100g": "QSFP28",
+  "firmware_tested": [
+    "EOS (version not recorded)"
+  ],
+  "notes": "Placeholder platform: the 2024 field test recorded only the vendor and the coding. A new test record with model and EOS version supersedes this one when available.",
+  "last_updated": "2026-09-17"
+}

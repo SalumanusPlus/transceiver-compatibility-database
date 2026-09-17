@@ -1,0 +1,67 @@
+name: Compatibility report
+description: Report a transceiver working (or not) in your switch, router or transport gear.
+title: "[compat] <module> in <host model> (<firmware>)"
+labels: ["community-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Reports are added as `source: community` records. Please paste raw CLI output; it is the part that makes the record usable.
+  - type: input
+    id: module
+    attributes:
+      label: Module part number
+      placeholder: Q28SSLOLQE010CGP
+    validations:
+      required: true
+  - type: input
+    id: coding
+    attributes:
+      label: Coding / OEM part number the module was ordered as
+      placeholder: Cisco QSFP-100G-LR4-S
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host vendor and model
+      placeholder: Cisco Catalyst 9500-32C
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Host firmware / OS version
+      placeholder: IOS-XE 17.12.3
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - pass (link up, DDM readable, no errors)
+        - partial (link up, but something is off, explain below)
+        - fail (no link or module rejected)
+    validations:
+      required: true
+  - type: textarea
+    id: cli
+    attributes:
+      label: CLI output
+      description: show interface transceiver detail / show interfaces counters errors, or the vendor equivalent
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Peer device, fibre length, any non-default configuration, how long the link was observed.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publication
+      options:
+        - label: I agree that this report is published under CC BY 4.0 with my GitHub handle as the operator.
+          required: true
