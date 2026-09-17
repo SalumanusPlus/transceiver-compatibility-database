@@ -1,0 +1,373 @@
+{
+  "id": "juniper-qsfpdd",
+  "vendor": "Juniper",
+  "register_host_vendor": "Juniper",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Juniper"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "ACX7100-32C-AC-AO",
+      "part_number": "ACX7100-32C-AC-AO",
+      "slug": "juniper-acx7100-32c-ac-ao",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/ACX7100-32C-AC-AO.yaml",
+      "yaml_hash": "9c868f548d7431d34a0e4703f095387f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "ACX7100-32C-DC-AO",
+      "part_number": "ACX7100-32C-DC-AO",
+      "slug": "juniper-acx7100-32c-dc-ao",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/ACX7100-32C-DC-AO.yaml",
+      "yaml_hash": "e382b2c14d97fc8d6d0b277bfe01b8de",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "ACX7100-48L-AC-AI",
+      "part_number": "ACX7100-48L-AC-AI",
+      "slug": "juniper-acx7100-48l-ac-ai",
+      "port_count": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/ACX7100-48L-AC-AI.yaml",
+      "yaml_hash": "36905211ef18d3d767335c5b03a5625b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "ACX7100-48L-AC-AO",
+      "part_number": "ACX7100-48L-AC-AO",
+      "slug": "juniper-acx7100-48l-ac-ao",
+      "port_count": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/ACX7100-48L-AC-AO.yaml",
+      "yaml_hash": "af12b0649c7c75aa76f9ab1f93907d32",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "ACX7100-48L-DC-AI",
+      "part_number": "ACX7100-48L-DC-AI",
+      "slug": "juniper-acx7100-48l-dc-ai",
+      "port_count": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/ACX7100-48L-DC-AI.yaml",
+      "yaml_hash": "d939023438b0e1a5c0796658b070dfee",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "ACX7100-48L-DC-AO",
+      "part_number": "ACX7100-48L-DC-AO",
+      "slug": "juniper-acx7100-48l-dc-ao",
+      "port_count": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/ACX7100-48L-DC-AO.yaml",
+      "yaml_hash": "99de9ce6e10f45375a99b057d5de5dc2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "MX301",
+      "part_number": "MX301",
+      "slug": "juniper-mx301",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/MX301.yaml",
+      "yaml_hash": "ef9608268d0691d740cdc268aa311087",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PTX10001-MR",
+      "part_number": null,
+      "slug": "juniper-ptx10001-mr",
+      "port_count": 24,
+      "datasheet_url": "https://www.juniper.net/us/en/products/routers/ptx-series/ptx10000-line-of-packet-transport-routers-datasheet.html",
+      "source_path": "device-types/Juniper/PTX10001-MR.yml",
+      "yaml_hash": "3b6e21f776d8391c37b56deece8bc4f6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-32CD-AFI",
+      "part_number": "QFX5130-32CD-AFI",
+      "slug": "juniper-qfx5130-32cd-afi",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-32CD-AFI.yaml",
+      "yaml_hash": "8f144a6dde17a669394f666a7afbff8e",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-32CD-AFO",
+      "part_number": "QFX5130-32CD-AFO",
+      "slug": "juniper-qfx5130-32cd-afo",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-32CD-AFO.yaml",
+      "yaml_hash": "776738e679eeae1aef6a4064ad2a5ea9",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-32CD-D-AFI",
+      "part_number": "QFX5130-32CD-D-AFI",
+      "slug": "juniper-qfx5130-32cd-d-afi",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-32CD-D-AFI.yaml",
+      "yaml_hash": "b42f26889dd47300b68f5a1b25214f3f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-32CD-D-AFO",
+      "part_number": "QFX5130-32CD-D-AFO",
+      "slug": "juniper-qfx5130-32cd-d-afo",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-32CD-D-AFO.yaml",
+      "yaml_hash": "454f3e13970b0324a4c549151ca60820",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48C-AFI",
+      "part_number": "QFX5130-48C-AFI",
+      "slug": "juniper-qfx5130-48c-afi",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48C-AFI.yaml",
+      "yaml_hash": "3e7e601223e5f2cc213d41f56b054284",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48C-AFO",
+      "part_number": "QFX5130-48C-AFO",
+      "slug": "juniper-qfx5130-48c-afo",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48C-AFO.yaml",
+      "yaml_hash": "e05be38c18c6c9123fabfbacbfb01772",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48C-D-AFI",
+      "part_number": "QFX5130-48C-D-AFI",
+      "slug": "juniper-qfx5130-48c-d-afi",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48C-D-AFI.yaml",
+      "yaml_hash": "630bab1487c07756753a00886ae4dbd9",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48C-D-AFO",
+      "part_number": "QFX5130-48C-D-AFO",
+      "slug": "juniper-qfx5130-48c-d-afo",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48C-D-AFO.yaml",
+      "yaml_hash": "7a00df9d96b41c5c4aad162fdf1d6c5e",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48CM-AFI",
+      "part_number": "QFX5130-48CM-AFI",
+      "slug": "juniper-qfx5130-48cm-afi",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48CM-AFI.yaml",
+      "yaml_hash": "406c2f8a7f1e6d7ba617af57ee08613b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48CM-AFO",
+      "part_number": "QFX5130-48CM-AFO",
+      "slug": "juniper-qfx5130-48cm-afo",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48CM-AFO.yaml",
+      "yaml_hash": "330b9f03394262d69adf4388d419de18",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48CM-D-AFI",
+      "part_number": "QFX5130-48CM-D-AFI",
+      "slug": "juniper-qfx5130-48cm-d-afi",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48CM-D-AFI.yaml",
+      "yaml_hash": "0f67c49811255164ea769f97f62d6b7f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130-48CM-D-AFO",
+      "part_number": "QFX5130-48CM-D-AFO",
+      "slug": "juniper-qfx5130-48cm-d-afo",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130-48CM-D-AFO.yaml",
+      "yaml_hash": "144c4c699e9adfd019000c4deb9c11d1",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130E-32CD-AFI",
+      "part_number": "QFX5130E-32CD-AFI",
+      "slug": "juniper-qfx5130e-32cd-afi",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130E-32CD-AFI.yaml",
+      "yaml_hash": "82e7f124c6f2a9fbf54b04d784bd8d12",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130E-32CD-AFO",
+      "part_number": "QFX5130E-32CD-AFO",
+      "slug": "juniper-qfx5130e-32cd-afo",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130E-32CD-AFO.yaml",
+      "yaml_hash": "ccb42be7ac26ff356949642b7384c922",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130E-32CD-D-AI",
+      "part_number": "QFX5130E-32CD-D-AI",
+      "slug": "juniper-qfx5130e-32cd-d-ai",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130E-32CD-D-AI.yaml",
+      "yaml_hash": "ea65ffb7c124369654d4dcecf0a28380",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5130E-32CD-D-AO",
+      "part_number": "QFX5130E-32CD-D-AO",
+      "slug": "juniper-qfx5130e-32cd-d-ao",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5130E-32CD-D-AO.yaml",
+      "yaml_hash": "04faf6b1d012d76b539614df7d53cb87",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5220-32CD-AFI",
+      "part_number": "QFX5220-32CD-AFI",
+      "slug": "juniper-qfx5220-32cd-afi",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5220-32CD-AFI.yaml",
+      "yaml_hash": "7441e7ddc36ee9b36c4ea1b069465ba4",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5220-32CD-AFO",
+      "part_number": "QFX5220-32CD-AFO",
+      "slug": "juniper-qfx5220-32cd-afo",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5220-32CD-AFO.yaml",
+      "yaml_hash": "ea38a745fff046f246df6e31fa2ebe97",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5220-32CD-D-AFI",
+      "part_number": "QFX5220-32CD-D-AFI",
+      "slug": "juniper-qfx5220-32cd-d-afi",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5220-32CD-D-AFI.yaml",
+      "yaml_hash": "6263107dd1cf70754000c1613141c25d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5220-32CD-D-AFO",
+      "part_number": "QFX5220-32CD-D-AFO",
+      "slug": "juniper-qfx5220-32cd-d-afo",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5220-32CD-D-AFO.yaml",
+      "yaml_hash": "8e61eb8aa1657e54c76b5fc611d0b60c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5230-64CD-AFI",
+      "part_number": "QFX5230-64CD-AFI",
+      "slug": "juniper-qfx5230-64cd-afi",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5230-64CD-AFI.yaml",
+      "yaml_hash": "02e13c48fd368a3625ea32095a67e071",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5230-64CD-AFO",
+      "part_number": "QFX5230-64CD-AFO",
+      "slug": "juniper-qfx5230-64cd-afo",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5230-64CD-AFO.yaml",
+      "yaml_hash": "22c23b431911bea6c75c3caa568dd692",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5230-64CD-D-AFI",
+      "part_number": "QFX5230-64CD-D-AFI",
+      "slug": "juniper-qfx5230-64cd-d-afi",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5230-64CD-D-AFI.yaml",
+      "yaml_hash": "c581a6f8ab56410103b29540b05943b3",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "QFX5230-64CD-D-AFO",
+      "part_number": "QFX5230-64CD-D-AFO",
+      "slug": "juniper-qfx5230-64cd-d-afo",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Juniper/QFX5230-64CD-D-AFO.yaml",
+      "yaml_hash": "004354fb728ebae72d724e483557e68d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

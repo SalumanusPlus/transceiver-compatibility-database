@@ -1,4 +1,4 @@
-# Juniper - Host-Modelle mit passenden Ports
+# Juniper - Host-Modelle mit passenden Ports (QSFP28)
 
 > Originalanmerkungen auf Englisch. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,12 +8,12 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | 740-058734 (QSFP-100GBASE-SR4) (nicht getestet), 740-061405 (JNP-QSFP-100G-SR4) (nicht getestet) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | 740-061408 (JNP-QSFP-100G-CWDM) (nicht getestet) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ bedingt kompatibel | - (bedingt kompatibel) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | JNP-QSFP-100G-SR4 (kompatibel), QSFP-100GBASE-SR4 (kompatibel) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatibel | - (kompatibel) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatibel | JNP-QSFP-100G-CWDM (740-061408) (kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | QSFP-100G-LR4-D (740-073859) (kompatibel) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nicht getestet | 740-085351 (QDD-400G-DR4) (nicht getestet) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatibel | 740-085351 (QDD-400G-DR4) (kompatibel) |
 
 ## Testprotokolle
 
@@ -21,7 +21,7 @@ No test record on this vendor's equipment yet.
 
 ## Modelle (86)
 
-| Modell | Teilenummer | QSFP28-Ports | Datenblatt | Quelle |
+| Modell | Teilenummer | Ports | Datenblatt | Quelle |
 |---|---|---|---|---|
 | ACX5448-M | - | 6 | - | [device-types/Juniper/ACX5448-M.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Juniper/ACX5448-M.yaml) |
 | ACX7024-AC | ACX7024 | 4 | [Datenblatt](https://www.juniper.net/us/en/products/routers/acx-series/acx7000-family-cloud-metro-routers/acx7000-line/acx7024-acx7024x-cloud-metro-routers-datasheet.html) | [device-types/Juniper/ACX7024-AC.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Juniper/ACX7024-AC.yaml) |

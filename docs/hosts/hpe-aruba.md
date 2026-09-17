@@ -1,4 +1,4 @@
-# HPE / Aruba - Host models with matching ports
+# HPE / Aruba - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,9 +6,9 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ untested | - (untested) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | JL309A (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | R0Z30A (untested) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ conditional | - (conditional) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ⚠️ conditional | 845966-B21 (incompatible), JL309A (conditional) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ conditional | R0Z30A (untested), ROZ30A (conditional) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ⚠️ conditional | JL310A (conditional) |
 
 ## Test records
@@ -17,7 +17,7 @@ No test record on this vendor's equipment yet.
 
 ## Models (22)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | Aruba 10000-48Y6C Back-to-Front | R8P14A | 6 | - | [device-types/HPE/Aruba-10000-48Y6C-Back-to-Front.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/HPE/Aruba-10000-48Y6C-Back-to-Front.yaml) |
 | Aruba 10000-48Y6C Front-to-Back | R8P13A | 6 | - | [device-types/HPE/Aruba-10000-48Y6C-Front-To-Back.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/HPE/Aruba-10000-48Y6C-Front-To-Back.yaml) |

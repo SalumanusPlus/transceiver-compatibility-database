@@ -2,6 +2,9 @@
   "id": "alcatel-lucent",
   "vendor": "Alcatel-Lucent",
   "register_host_vendor": "Alcatel-Lucent",
+  "form_factors": [
+    "QSFP28"
+  ],
   "source": {
     "type": "netbox-devicetype-library",
     "repository": "https://github.com/netbox-community/devicetype-library",
@@ -17,7 +20,7 @@
       "model": "OS6900-T24",
       "part_number": "904316-90",
       "slug": "alcatel-lucent-os6900-t24",
-      "qsfp28_ports": 2,
+      "port_count": 2,
       "datasheet_url": null,
       "source_path": "device-types/Alcatel-Lucent/OS6900-T24.yaml",
       "yaml_hash": "5d700a5c1f7c50cb7eb56cdb6d48a599",
@@ -28,7 +31,7 @@
       "model": "OS6900-X48C6",
       "part_number": "904094-90",
       "slug": "alcatel-lucent-os6900-x48c6",
-      "qsfp28_ports": 6,
+      "port_count": 6,
       "datasheet_url": null,
       "source_path": "device-types/Alcatel-Lucent/OS6900-X48C6.yaml",
       "yaml_hash": "4358e0eb25fdfefcd8ede96cb46de718",

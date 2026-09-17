@@ -2,11 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Host models with a matching port type, per vendor",
   "type": "object",
-  "required": ["id", "vendor", "register_host_vendor", "source", "models", "last_updated"],
+  "required": ["id", "vendor", "register_host_vendor", "form_factors", "source", "models", "last_updated"],
   "properties": {
     "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
     "vendor": {"type": "string"},
     "register_host_vendor": {"type": "string"},
+    "form_factors": {"type": "array", "minItems": 1, "items": {"type": "string"}},
     "source": {
       "type": "object",
       "required": ["type", "repository", "port_type", "imported"],
@@ -22,12 +23,12 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["model", "slug", "qsfp28_ports", "source_path", "yaml_hash", "origin"],
+        "required": ["model", "slug", "port_count", "source_path", "yaml_hash", "origin"],
         "properties": {
           "model": {"type": "string"},
           "part_number": {"type": ["string", "null"]},
           "slug": {"type": "string"},
-          "qsfp28_ports": {"type": "integer", "minimum": 1},
+          "port_count": {"type": "integer", "minimum": 1},
           "datasheet_url": {"type": ["string", "null"]},
           "source_path": {"type": ["string", "null"]},
           "yaml_hash": {"type": ["string", "null"], "pattern": "^[0-9a-f]{32}$"},

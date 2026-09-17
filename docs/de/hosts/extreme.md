@@ -1,4 +1,4 @@
-# Extreme Networks - Host-Modelle mit passenden Ports
+# Extreme Networks - Host-Modelle mit passenden Ports (QSFP28)
 
 > Originalanmerkungen auf Englisch. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,19 +8,21 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | 100G-QSFP28-SR4-I (nicht getestet) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | 100G-QSFP28-CWDM4-2KM (nicht getestet) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ bedingt kompatibel | - (bedingt kompatibel) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | 100G-QSFP28-SR4-I (kompatibel) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ⚠️ bedingt kompatibel | - (bedingt kompatibel) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatibel | 100G-QSFP28-CWDM4-2KM (kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | 10403 (kompatibel) |
 
 ## Testprotokolle
 
-No test record on this vendor's equipment yet.
+| Test | Modul | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
+|---|---|---|---|---|---|---|---|
+| [T-2023-02-00-0006](../../../data/tests/2023/02/T-2023-02-00-0006.json) | Q28SSLOCQD002CGP | EXOS 32.6.x / 32.7.x | extreme | ⚠️ teilweise | n/r | 2023-02 | field-report (reviewed) |
 
 ## Modelle (34)
 
-| Modell | Teilenummer | QSFP28-Ports | Datenblatt | Quelle |
+| Modell | Teilenummer | Ports | Datenblatt | Quelle |
 |---|---|---|---|---|
 | 4120-24MW-4Y | 4120-24MW-4Y | 2 | - | [device-types/Extreme Networks/4120-24MW-4Y.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Extreme Networks/4120-24MW-4Y.yaml) |
 | 4120-48MW-4Y | 4120-48MW-4Y | 2 | - | [device-types/Extreme Networks/4120-48MW-4Y.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Extreme Networks/4120-48MW-4Y.yaml) |

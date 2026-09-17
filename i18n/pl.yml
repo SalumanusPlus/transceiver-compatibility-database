@@ -34,7 +34,7 @@ labels:
   models: "Modele"
   model: "Model"
   part_number: "Numer części"
-  ports: "Porty QSFP28"
+  ports: "Porty"
   tested: "Testowane"
   no_tests_vendor: "No test record on this vendor's equipment yet."
 relation:

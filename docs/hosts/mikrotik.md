@@ -1,4 +1,4 @@
-# MikroTik - Host models with matching ports
+# MikroTik - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,7 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | Q28+IRDLC2D (untested) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | Q28+IRDLC2D (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ➖ untested | Q28+31DLC10D (untested) |
 
 ## Test records
@@ -15,7 +15,7 @@ No test record on this vendor's equipment yet.
 
 ## Models (6)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | CCR2216-1G-12XS-2XQ | CCR2216-1G-12XS-2XQ | 2 | - | [device-types/MikroTik/CCR2216-1G-12XS-2XQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/MikroTik/CCR2216-1G-12XS-2XQ.yaml) |
 | CRS504-4XQ-IN | CRS504-4XQ-IN | 4 | - | [device-types/MikroTik/CRS504-4XQ-IN.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/MikroTik/CRS504-4XQ-IN.yaml) |

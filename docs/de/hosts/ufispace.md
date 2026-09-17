@@ -1,4 +1,4 @@
-# UfiSpace - Host-Modelle mit passenden Ports
+# UfiSpace - Host-Modelle mit passenden Ports (QSFP28)
 
 > Originalanmerkungen auf Englisch. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,9 +8,9 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | - (kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | - (kompatibel) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatibel | - (kompatibel) |
 
 ## Testprotokolle
 
@@ -18,7 +18,7 @@ No test record on this vendor's equipment yet.
 
 ## Modelle (4)
 
-| Modell | Teilenummer | QSFP28-Ports | Datenblatt | Quelle |
+| Modell | Teilenummer | Ports | Datenblatt | Quelle |
 |---|---|---|---|---|
 | S8901-54XC | s8901-54xc | 1 | - | [device-types/UfiSpace/S8901-54XC.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/UfiSpace/S8901-54XC.yaml) |
 | S9110-32X | - | 32 | - | [device-types/UfiSpace/S9110-32X.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/UfiSpace/S9110-32X.yaml) |

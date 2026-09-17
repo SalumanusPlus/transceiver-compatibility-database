@@ -3,6 +3,23 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.8.0] - 2026-09-17
+
+### Changed
+- Coding registers of `Q28SSLOCQD002CGP`, `Q28SMM85QV010CGP`, `Q28SML85QV010CGP`, `Q28SSLOBSE010CGP` and `QDDSSMOBQE0-5CGP` rebuilt from the GBC Photonics coding register (snapshot 2026-07-03) instead of the product-page list: 101 records in total across six modules (70 compatible, 11 conditional, 12 untested, 8 incompatible), each with a register row id. Product-page rows with no register entry are kept and marked `vendor-published-list`.
+- Register notes translated to English with customer and person names removed; internal ticket references kept as evidence pointers.
+- Hosts generalized to more than one port type: field `qsfp28_ports` renamed `port_count`, new `form_factors` per file; module pages list only hosts whose port type matches the module. Schema `hosts.schema.json` updated (breaking for consumers of that field).
+
+### Added
+- `data/hosts/*-qsfpdd.json`: 9 vendor files, 110 host models with 400GBASE-X QSFP-DD ports (netbox devicetype-library), for the QSFP-DD DR4 module.
+- OEM classes rebuilt from the OEM optics catalogue plus the register: SR4 39 part numbers, CWDM4 24, SWDM4 9, LR1 15, 400G DR4 7 (137 in total with LR4), each marked equivalent or variant with the reason (single-lambda, BiDi, FR/DR reach, FR4/LR4/LR8/SR8 PMDs, industrial temperature, extended reach).
+- Six field-report test records backfilled from register notes with a date: Extreme X690 with CWDM4 (partial, EXOS 32.6/32.7 required, T-2023-02-00-0006), Huawei CE6881-48S6CQ with SWDM4 (pass, firmware recorded, T-2023-12-21-0007), Arista with SWDM4 (pass, T-2024-07-19-0008), Infinera with CWDM4 (pass, T-2024-08-00-0009), Nokia IXR/SR with CWDM4 (partial, FEC could not be enabled, T-2022-09-00-0010), Cisco Nexus 9000 with 400G DR4 (pass, T-2022-10-00-0011).
+- Platforms: `extreme-x690`, `huawei-ce6881-48s6cq`, `infinera-unspecified`, `nokia-ixr-sr`, `cisco-nexus-9000`.
+- Incompatibilities published: H3C JL274A (SR4) and H3C CWDM4 coding (checksum), Aruba/HPE 845966-B21 (SR4, checksum), Dell SR4 for one series, Cisco Nexus 9300 with dedicated CWDM4 coding (use LR4 coding), Cisco NCS 540 with LR1.
+
+### Not changed
+- No lab-test records and no measured batches. Operators of the backfilled field tests are not recorded; records are reviewed against the register by Maciej Pałka.
+
 ## [0.7.0] - 2026-09-17
 
 ### Added

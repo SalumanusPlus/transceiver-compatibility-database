@@ -2,6 +2,9 @@
   "id": "infinera",
   "vendor": "Infinera",
   "register_host_vendor": "Infinera",
+  "form_factors": [
+    "QSFP28"
+  ],
   "source": {
     "type": "netbox-devicetype-library",
     "repository": "https://github.com/netbox-community/devicetype-library",
@@ -17,7 +20,7 @@
       "model": "Cloud Xpress 2",
       "part_number": null,
       "slug": "infinera-cloud-xpress-2",
-      "qsfp28_ports": 12,
+      "port_count": 12,
       "datasheet_url": null,
       "source_path": "device-types/Infinera/Cloud-Xpress-2.yml",
       "yaml_hash": "8daa0f93dc8f1f1f925147375b42f268",

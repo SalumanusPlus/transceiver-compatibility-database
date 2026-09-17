@@ -1,24 +1,91 @@
 {
   "module": "Q28SSLOBSE010CGP",
   "source": {
-    "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested. Three of the seven entries carry a part number.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-register",
+    "description": "GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them.",
+    "snapshot_date": "2026-07-03",
+    "previous_source": "vendor-published-list read 2026-09-17 (v0.3.0-v0.4.0); superseded by the register in v0.5.0"
   },
   "records": [
     {
-      "host_vendor": "GBC Photonics",
+      "host_vendor": "Ciena",
+      "oem_pn": "160-9433-900",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61922,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-LR-S",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61042,
+      "register_snapshot": "2026-07-03",
+      "notes": "Not compatible with Cisco NCS 540."
+    },
+    {
+      "host_vendor": "Edgecore",
       "oem_pn": null,
       "status": "compatible",
       "source": "vendor-register",
-      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number, as on the SWDM4 module."
+      "register_row_id": 59916,
+      "register_snapshot": "2026-07-03",
+      "notes": null
     },
-    { "host_vendor": "Ciena", "oem_pn": "160-9433-900", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-LR-S", "status": "untested", "source": "vendor-register", "notes": "This part is already listed in data/oem-modules/100gbase-lr4-qsfp28.json as a variant of LR4 with no coding in that register. It is not an LR4 part: it is single-lambda PAM4, which is what this module is. The coding lives here." },
-    { "host_vendor": "Edgecore", "oem_pn": "ET7402-LR1", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Extreme", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Extreme part number." },
-    { "host_vendor": "Juniper", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 100G QSFP28 port with no separate Juniper part number." },
-    { "host_vendor": "NVIDIA / Mellanox", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Mellanox part number." }
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": "ET7402-LR1",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed on the vendor product page; no entry in the coding register."
+    },
+    {
+      "host_vendor": "Extreme",
+      "oem_pn": null,
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 46751,
+      "register_snapshot": "2026-07-03",
+      "notes": "Identification on the host may need a minor correction."
+    },
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOBSE010CGP",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": null,
+      "register_snapshot": "2026-07-03",
+      "notes": "Native (factory) coding."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 46513,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 57527,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "NVIDIA / Mellanox",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 60698,
+      "register_snapshot": "2026-07-03",
+      "notes": "Tested on an NVIDIA/Mellanox ConnectX-5 NIC (MCX516A-CDAT, 2 x 100G QSFP28)."
+    }
   ],
   "last_updated": "2026-09-17"
 }

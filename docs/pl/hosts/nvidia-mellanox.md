@@ -1,4 +1,4 @@
-# NVIDIA / Mellanox - Modele hostów z pasującymi portami
+# NVIDIA / Mellanox - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,8 +8,9 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | MMA1B00-C100D (nietestowany) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | MMA1B00-C100D (kompatybilny) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | MMA1L30-CM (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | MMA1L10-CR (kompatybilny) |
 
 ## Rekordy testów
@@ -18,7 +19,7 @@ No test record on this vendor's equipment yet.
 
 ## Modele (10)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | MSN2100-CB2F | MSN2100-CB2F | 16 | - | [device-types/Mellanox/MSN2100-CB2F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Mellanox/MSN2100-CB2F.yaml) |
 | MSN2700-CS2F | MSN2700-CS2F | 32 | - | [device-types/Mellanox/MSN2700-CS2F.yml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Mellanox/MSN2700-CS2F.yml) |

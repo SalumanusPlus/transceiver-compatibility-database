@@ -1,0 +1,109 @@
+{
+  "id": "ciena-qsfpdd",
+  "vendor": "Ciena",
+  "register_host_vendor": "Ciena",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Ciena"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "5131",
+      "part_number": "170-5131-900",
+      "slug": "ciena-5131",
+      "port_count": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5131.yaml",
+      "yaml_hash": "973c475c6cfcb768884834019609053a",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5166 AC QSFPDD",
+      "part_number": "170-5166-901",
+      "slug": "ciena-5166-ac-qsfpdd",
+      "port_count": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5166-ac-qsfpdd.yaml",
+      "yaml_hash": "de29bd140fe3c8fbfe7d62b7d46aa0ed",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5166 DC QSFPDD",
+      "part_number": "170-5166-900",
+      "slug": "ciena-5166-dc-qsfpdd",
+      "port_count": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5166-dc-qsfpdd.yaml",
+      "yaml_hash": "750f9961fee04d362d255fca35bbc5f7",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8112 AC",
+      "part_number": "170-8112-901",
+      "slug": "ciena-8112-ac",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8112-ac.yaml",
+      "yaml_hash": "50ae4e83f170bc12165c77e7480c8d85",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8112 DC",
+      "part_number": "170-8112-900",
+      "slug": "ciena-8112-dc",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8112-dc.yaml",
+      "yaml_hash": "cb3c7beb2899f0aee3c02867e2fe4bde",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8140",
+      "part_number": "170-8140-900",
+      "slug": "ciena-8140",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8140.yaml",
+      "yaml_hash": "3b16861a87b25c46444bc399c9131db5",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8190",
+      "part_number": "170-8190-900",
+      "slug": "ciena-8190",
+      "port_count": 36,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8190.yaml",
+      "yaml_hash": "c7e6f78afd2a7dd83106b088488fabca",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8192",
+      "part_number": "170-8192-900",
+      "slug": "ciena-8192",
+      "port_count": 36,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8192.yaml",
+      "yaml_hash": "f8825b706b0ad235fb68fb3a00eec894",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

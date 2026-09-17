@@ -1,4 +1,4 @@
-# Dell - Host models with matching ports
+# Dell - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,8 +6,8 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | QSFP28-100G-SR4 (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | QSFP-100G-CWDM4 (untested) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | - (incompatible), QSFP28-100G-SR4 (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ conditional | QSFP-100G-CWDM4 (conditional) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | 407-BCDH (compatible), 407-BCDH-I (compatible), QSFP28-100G-LR4 (untested) |
 
 ## Test records
@@ -16,7 +16,7 @@ No test record on this vendor's equipment yet.
 
 ## Models (11)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | PowerScale F710 | - | 4 | [Datasheet](https://www.delltechnologies.com/asset/en-us/products/networking/technical-support/dell_emc_networking-s5200_on_spec_sheet.pdf) | [device-types/Dell/PowerScale-F710.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Dell/PowerScale-F710.yaml) |
 | PowerSwitch N3248P-ON | N3248P-ON | 2 | [Datasheet](https://www.delltechnologies.com/asset/en-us/products/networking/technical-support/dell_emc_networking-s5200_on_spec_sheet.pdf) | [device-types/Dell/PowerSwitch-N3248P-ON.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Dell/PowerSwitch-N3248P-ON.yaml) |

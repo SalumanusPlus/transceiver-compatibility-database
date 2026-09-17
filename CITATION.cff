@@ -12,7 +12,7 @@ authors:
   - name: SalumanusPlus Engineering Team
 license: CC-BY-4.0
 repository-code: https://github.com/SalumanusPlus/transceiver-compatibility-database
-version: 0.4.1
+version: 0.8.0
 date-released: "2026-09-17"
 keywords:
   - optical transceivers

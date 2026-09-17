@@ -1,0 +1,13 @@
+{
+  "id": "cisco-nexus-9000",
+  "vendor": "Cisco",
+  "family": "Nexus 9000",
+  "model": "N9K (model not recorded)",
+  "role": "Data center switch",
+  "ports_100g": "QSFP-DD 400G",
+  "firmware_tested": [
+    "NX-OS (version not recorded)"
+  ],
+  "notes": "Exact model and NX-OS release not captured in the source register.",
+  "last_updated": "2026-09-17"
+}

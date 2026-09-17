@@ -1,0 +1,13 @@
+{
+  "id": "extreme-x690",
+  "vendor": "Extreme Networks",
+  "family": "X690",
+  "model": "X690 (also X695, X870 per register)",
+  "role": "Aggregation switch",
+  "ports_100g": "QSFP28",
+  "firmware_tested": [
+    "EXOS 32.6.x / 32.7.x (required per register)"
+  ],
+  "notes": "Exact EXOS build not captured in the source register.",
+  "last_updated": "2026-09-17"
+}

@@ -7,9 +7,39 @@
     "Q28SML85QV010CGP"
   ],
   "sources": {
-    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SML85QV010CGP, read 2026-09-17. No coding register snapshot and no test record backs this row, so coding_status is untested."
+    "oem-optics-db": "OEM transceiver catalogue compiled from vendor transceiver guides and datasheets (source tag per row: net:<vendor>-<doc>)",
+    "vendor-register": "GBC Photonics coding register, snapshot 2026-07-03",
+    "vendor-published-list": "vendor product page, read 2026-09-17"
   },
   "modules": [
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-SR1",
+      "relation": "variant",
+      "relation_note": "100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-SRBD",
+      "relation": "variant",
+      "relation_note": "100G BiDi over duplex MMF (2 wavelengths), not SWDM4",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
     {
       "vendor": "Arista",
       "part_number": "QSFP-100G-SWDM4",
@@ -18,11 +48,95 @@
       "form_factor": "QSFP28",
       "speed_g": 100.0,
       "media": "MMF",
-      "wavelength": "SWDM4 (850/880/910/940nm)",
+      "wavelength": "850nm",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-SM-SR",
+      "relation": "variant",
+      "relation_note": "100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-SR-S",
+      "relation": "variant",
+      "relation_note": "100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-SR1",
+      "relation": "variant",
+      "relation_note": "100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-SWDM4-MM850",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "QSFP-100G-SWDM4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:huawei-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Nokia",
+      "part_number": "3HE10551AA",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
+      "coding_status": "compatible",
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
     }
   ],
   "last_updated": "2026-09-17"

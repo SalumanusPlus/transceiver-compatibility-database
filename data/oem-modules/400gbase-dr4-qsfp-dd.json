@@ -7,9 +7,81 @@
     "QDDSSMOBQE0-5CGP"
   ],
   "sources": {
-    "vendor-published-list": "Compatibility list on the Salumanus product page for QDDSSMOBQE0.5CGP, read 2026-09-17. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+    "oem-optics-db": "OEM transceiver catalogue compiled from vendor transceiver guides and datasheets (source tag per row: net:<vendor>-<doc>)",
+    "vendor-register": "GBC Photonics coding register, snapshot 2026-07-03",
+    "vendor-published-list": "vendor product page, read 2026-09-17"
   },
   "modules": [
+    {
+      "vendor": "Edgecore",
+      "part_number": "ET7502-DR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": "https://www.edge-core.com/products/transceivers-switch/",
+      "source": "oem-optics-db:net:edgecore",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFPDD-400G-FR4-WDM1300",
+      "relation": "variant",
+      "relation_note": "400GBASE-FR4 (4 x 100G CWDM, duplex LC, 2 km); different PMD",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "1300nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFPDD-400G-LR4-WDM1300-DC",
+      "relation": "variant",
+      "relation_note": "400GBASE-LR4 (duplex LC, 10 km); different PMD",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "1300nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFPDD-400G-LR8-WDM1300",
+      "relation": "variant",
+      "relation_note": "400GBASE-LR8 (8 x 50G LAN-WDM); different PMD",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "1300nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFPDD-400G-SR8-MM850",
+      "relation": "variant",
+      "relation_note": "400GBASE-SR8 (MMF); different PMD",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
     {
       "vendor": "Infinera",
       "part_number": "ZXS-QDD4ZZZZ-00",
@@ -21,8 +93,8 @@
       "wavelength": "1311nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "conditional",
+      "coding_note": null
     },
     {
       "vendor": "Juniper",
@@ -35,8 +107,8 @@
       "wavelength": "1311nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     }
   ],
   "last_updated": "2026-09-17"

@@ -1,4 +1,4 @@
-# Ciena - Host models with matching ports
+# Ciena - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,8 +6,8 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ untested | 160-9433-900 (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | 160-9403-900 (untested) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | 160-9433-900 (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | 160-9403-900 (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | XCVR-Q10V31 (compatible), XCVR-Q10V01 (incompatible) |
 
 ## Test records
@@ -19,7 +19,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 ## Models (7)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | 5130 AC | 170-5130-901 | 2 | - | [device-types/Ciena/5130-ac.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Ciena/5130-ac.yaml) |
 | 5130 DC | 170-5130-900 | 2 | - | [device-types/Ciena/5130-dc.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Ciena/5130-dc.yaml) |

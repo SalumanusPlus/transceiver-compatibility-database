@@ -7,7 +7,9 @@
     "Q28SSLOCQD002CGP"
   ],
   "sources": {
-    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SSLOCQD002CGP, read 2026-09-17. No coding register snapshot and no test record backs any of these rows, so every coding_status is untested."
+    "oem-optics-db": "OEM transceiver catalogue compiled from vendor transceiver guides and datasheets (source tag per row: net:<vendor>-<doc>)",
+    "vendor-register": "GBC Photonics coding register, snapshot 2026-07-03",
+    "vendor-published-list": "vendor product page, read 2026-09-17"
   },
   "modules": [
     {
@@ -21,8 +23,8 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Arista",
@@ -32,11 +34,25 @@
       "form_factor": "QSFP28",
       "speed_g": 100.0,
       "media": "SMF",
-      "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
+      "wavelength": "CWDM",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-XCWDM4100GBASE-XCWDM4",
+      "relation": "variant",
+      "relation_note": "extended CWDM4 (10 km class); different power budget",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "CWDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Aruba (HPE)",
@@ -50,7 +66,35 @@
       "datasheet_url": null,
       "source": "vendor-published-list",
       "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_note": null
+    },
+    {
+      "vendor": "Aruba (HPE)",
+      "part_number": "ROZ30A",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
+      "coding_status": "conditional",
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+    },
+    {
+      "vendor": "Brocade",
+      "part_number": "100G-QSFP28-CWDM4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:edgeoptic",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Ciena",
@@ -63,8 +107,8 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Cisco",
@@ -74,11 +118,11 @@
       "form_factor": "QSFP28",
       "speed_g": 100.0,
       "media": "SMF",
-      "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
+      "wavelength": "CWDM",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": "conditional",
+      "coding_note": null
     },
     {
       "vendor": "Dell",
@@ -91,8 +135,22 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "conditional",
+      "coding_note": null
+    },
+    {
+      "vendor": "Edgecore",
+      "part_number": "ET7402-CWDM4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": "https://www.edge-core.com/products/transceivers-switch/",
+      "source": "oem-optics-db:net:edgecore",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Extreme",
@@ -105,8 +163,8 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Fortinet",
@@ -119,8 +177,22 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-CWDM4-SM1300-A",
+      "relation": "equivalent",
+      "relation_note": "H3C alternate-source suffix of the same part",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1300nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Huawei",
@@ -133,8 +205,22 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "QSFP-100G-CWDM4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:huawei-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Infinera",
@@ -147,22 +233,78 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Juniper",
-      "part_number": "740-061408 (JNP-QSFP-100G-CWDM)",
+      "part_number": "JNP-QSFP-100G-CWDM",
       "relation": "equivalent",
       "relation_note": null,
       "form_factor": "QSFP28",
       "speed_g": 100.0,
       "media": "SMF",
-      "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
+      "wavelength": "BiDi/WDM",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-CWDM-C",
+      "relation": "variant",
+      "relation_note": "vendor suffix (temperature/tier), confirm before substituting",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-CWDM-T2",
+      "relation": "variant",
+      "relation_note": "vendor suffix (temperature/tier), confirm before substituting",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-CWDM4-IT",
+      "relation": "variant",
+      "relation_note": "industrial temperature range version; this module is 0 to 70 C",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100GBASE-CWDM",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi/WDM",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "MikroTik",
@@ -175,8 +317,22 @@
       "wavelength": "CWDM4 (1271/1291/1311/1331nm)",
       "datasheet_url": null,
       "source": "vendor-published-list",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "NVIDIA / Mellanox",
+      "part_number": "MMA1L30-CM",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
       "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
     }
   ],
   "last_updated": "2026-09-17"

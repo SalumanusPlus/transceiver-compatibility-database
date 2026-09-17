@@ -83,8 +83,8 @@ def vendor_status(module_id, host_vendor):
     return best
 
 
-def hosts_for_vendor(host_vendor):
-    return [h for h in hosts.values() if h["register_host_vendor"] == host_vendor]
+def hosts_for_vendor(host_vendor, form_factor=None):
+    return [h for h in hosts.values() if h["register_host_vendor"] == host_vendor and (form_factor is None or form_factor in h.get("form_factors", []))]
 
 
 def tests_for_host(h):
@@ -185,12 +185,12 @@ def module_page(lang, L, m):
               f"| {lb['host_vendor']} | {lb['coding']} | {lb['models']} | {lb['ports']} | {lb['tested']} |", "|---|---|---|---|---|"]
         vendors = sorted({r["host_vendor"] for r in c["records"]})
         for v in vendors:
-            hs = hosts_for_vendor(v)
+            hs = hosts_for_vendor(v, m["form_factor"])
             if not hs:
                 continue
             st = vendor_status(m["id"], v)
             for h in hs:
-                n = len(h["models"]); ports = sum(x["qsfp28_ports"] for x in h["models"])
+                n = len(h["models"]); ports = sum(x["port_count"] for x in h["models"])
                 tested = [t for t in tests_for_host(h) if t["module"] == m["id"]]
                 tl = ", ".join(f"[{t['id']}]({up}/../{test_path(t)})" for t in sorted(tested, key=lambda t: t["date"])) or "-"
                 s.append(f"| [{esc(h['vendor'])}](../hosts/{h['id']}.md) | {SICON[st]} {L['status'].get(st, '-')} | {n} | {ports} | {tl} |")
@@ -209,7 +209,7 @@ def hosts_page(lang, L, h):
     lb = L["labels"]
     up = "../.." if lang else ".."
     src = h["source"]
-    s = [f"# {h['vendor']} - {lb['host_models']}", "", banner(L).rstrip(), "",
+    s = [f"# {h['vendor']} - {lb['host_models']} ({', '.join(h.get('form_factors', []))})", "", banner(L).rstrip(), "",
          f"{lb['source']}: [{src['type']}]({src['repository']}), port type `{src['port_type']}`, imported {src['imported']}. {esc(src.get('note', ''))}", ""]
     # coding status per module
     s += [f"## {lb['coding']}", "", f"| {lb['module']} | {lb['status']} | {lb['oem_pn']} |", "|---|---|---|"]
@@ -232,7 +232,7 @@ def hosts_page(lang, L, h):
     for x in h["models"]:
         ds = link(lb["datasheet"], x.get("datasheet_url")) if x.get("datasheet_url") else "-"
         origin = f"[{esc(x['source_path'])}]({src['repository']}/blob/master/{x['source_path']})" if x.get("source_path") else "manual entry (vendor datasheet)"
-        s.append(f"| {esc(x['model'])} | {esc(x.get('part_number') or '-')} | {x['qsfp28_ports']} | {ds} | {origin} |")
+        s.append(f"| {esc(x['model'])} | {esc(x.get('part_number') or '-')} | {x['port_count']} | {ds} | {origin} |")
     return clean(s)
 
 
@@ -258,9 +258,9 @@ def matrix_page(lang, L):
             s.append(f"| [{mid}]({up}/modules/{mid}.md) | {esc(r['host_vendor'])} | {esc(r['oem_pn'] or '-')} | {SICON[r['status']]} {st} |")
     if hosts:
         s += ["", f"## {lb['host_models']}", "", lb["host_models_note"], "",
-              f"| {lb['host_vendor']} | {lb['models']} | {lb['ports']} | {lb['test_records']} |", "|---|---|---|---|"]
+              f"| {lb['host_vendor']} | Form factor | {lb['models']} | {lb['ports']} | {lb['test_records']} |", "|---|---|---|---|---|"]
         for h in sorted(hosts.values(), key=lambda h: h["vendor"].lower()):
-            s.append(f"| [{esc(h['vendor'])}]({up}/hosts/{h['id']}.md) | {len(h['models'])} | {sum(x['qsfp28_ports'] for x in h['models'])} | {len(tests_for_host(h))} |")
+            s.append(f"| [{esc(h['vendor'])}]({up}/hosts/{h['id']}.md) | {len(h['models'])} | {sum(x['port_count'] for x in h['models'])} | {len(tests_for_host(h))} |")
     return clean(s)
 
 

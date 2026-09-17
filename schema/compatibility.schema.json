@@ -50,6 +50,7 @@
           "source": {
             "enum": [
               "vendor-register",
+              "vendor-published-list",
               "lab-test",
               "field-report",
               "community"

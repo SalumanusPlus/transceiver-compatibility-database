@@ -1,4 +1,4 @@
-# MikroTik - Modele hostów z pasującymi portami
+# MikroTik - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,7 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | Q28+IRDLC2D (nietestowany) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | Q28+IRDLC2D (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ➖ nietestowany | Q28+31DLC10D (nietestowany) |
 
 ## Rekordy testów
@@ -17,7 +17,7 @@ No test record on this vendor's equipment yet.
 
 ## Modele (6)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | CCR2216-1G-12XS-2XQ | CCR2216-1G-12XS-2XQ | 2 | - | [device-types/MikroTik/CCR2216-1G-12XS-2XQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/MikroTik/CCR2216-1G-12XS-2XQ.yaml) |
 | CRS504-4XQ-IN | CRS504-4XQ-IN | 4 | - | [device-types/MikroTik/CRS504-4XQ-IN.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/MikroTik/CRS504-4XQ-IN.yaml) |

@@ -1,4 +1,4 @@
-# Infinera - Modele hostów z pasującymi portami
+# Infinera - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,19 +8,20 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | TOM-100G-Q-SR4 (nietestowany) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | TOM-100G-Q-CWDM4 (nietestowany) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | TOM-100G-Q-SR4 (kompatybilny) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | TOM-100G-Q-CWDM4 (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | TOM-100G-Q-LR4 (kompatybilny) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nietestowany | ZXS-QDD4ZZZZ-00 (nietestowany) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ⚠️ warunkowo | ZXS-QDD4ZZZZ-00 (warunkowo) |
 
 ## Rekordy testów
 
 | Test | Moduł | Firmware | Kodowanie | Wynik | DDM | Data | Źródło |
 |---|---|---|---|---|---|---|---|
 | [T-2024-04-00-0004](../../../data/tests/2024/04/T-2024-04-00-0004.json) | Q28SSLOLQE010CGP | n/r | infinera | ✅ pass | n/r | 2024-04 | field-report (reviewed) |
+| [T-2024-08-00-0009](../../../data/tests/2024/08/T-2024-08-00-0009.json) | Q28SSLOCQD002CGP | n/r | infinera | ✅ pass | n/r | 2024-08 | field-report (reviewed) |
 
 ## Modele (1)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | Cloud Xpress 2 | - | 12 | - | [device-types/Infinera/Cloud-Xpress-2.yml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Infinera/Cloud-Xpress-2.yml) |

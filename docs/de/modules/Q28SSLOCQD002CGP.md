@@ -64,24 +64,29 @@ Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgr
 
 ## Kodierungs-Kompatibilitätsregister
 
-Quelle: Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every row is therefore status=untested — the published list establishes that coding exists, nothing more. Rows will be upgraded to compatible only against a register snapshot or a test record. Snapshot 2026-09-17.
+Quelle: GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them. Snapshot 2026-07-03.
 
 | Hersteller des Hosts | OEM-Teilenummer | Status | Anmerkungen |
 |---|---|---|---|
-| GBC Photonics | Q28SSLOCQD002CGP | ✅ kompatibel | Native coding, factory default. |
-| Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ➖ nicht getestet |  |
-| Arista | QSFP-100G-CWDM4 | ➖ nicht getestet |  |
-| Aruba (HPE) | R0Z30A | ➖ nicht getestet | The product page prints this as ROZ30A with a letter O. The Aruba part number uses a zero. |
-| Ciena | 160-9403-900 | ➖ nicht getestet |  |
-| Cisco | QSFP-100G-CWDM4-S | ➖ nicht getestet |  |
-| Dell | QSFP-100G-CWDM4 | ➖ nicht getestet |  |
-| Edgecore | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Edgecore part number. |
-| Extreme | 100G-QSFP28-CWDM4-2KM | ➖ nicht getestet |  |
-| Fortinet | FN-TRAN-QSFP28-CWDM4 | ➖ nicht getestet | Listed for FortiGate platforms. |
-| Huawei | 02311MNN | ➖ nicht getestet |  |
-| Infinera | TOM-100G-Q-CWDM4 | ➖ nicht getestet |  |
-| Juniper | 740-061408 (JNP-QSFP-100G-CWDM) | ➖ nicht getestet |  |
-| MikroTik | Q28+IRDLC2D | ➖ nicht getestet |  |
+| Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ✅ kompatibel |  |
+| Arista | QSFP-100G-CWDM4 | ✅ kompatibel |  |
+| Aruba (HPE) | R0Z30A | ➖ nicht getestet | The product page prints this as ROZ30A with a letter O. The Aruba part number uses a zero. Listed on the vendor product page; no entry in the coding register. |
+| Aruba (HPE) | ROZ30A | ⚠️ bedingt kompatibel | Host requires a checksum that cannot be computed for this module. Host validates a serial-number based checksum. Modules are programmed to order for this host (lead time approx. 72 h); confirm availability before ordering. The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Ciena | 160-9403-900 | ✅ kompatibel |  |
+| Cisco | - | ❌ inkompatibel | Confirmed incompatible in the register; no reason recorded. |
+| Cisco | QSFP-100G-CWDM4-S | ⚠️ bedingt kompatibel | Dedicated CWDM4 coding does not work on Cisco Nexus 9300; Cisco LR4 coding is recommended on that host. |
+| Dell | QSFP-100G-CWDM4 | ⚠️ bedingt kompatibel | Depending on the host, the module may identify as a type other than CWDM4. Coding built from the module EEPROM with a standard Dell LR4 identification entry; depending on the host the module may identify as a type other than CWDM4. Depending on the host, the module may identify as a type other than CWDM4. |
+| Edgecore | - | ✅ kompatibel | Tested on Edgecore AS7326-56X; compatibility confirmed. |
+| Extreme | 100G-QSFP28-CWDM4-2KM | ✅ kompatibel | Confirmed by tests at a telecom operator's lab (week 7, 2023) on Extreme X690, see T-2023-02-00-0006. The modules also work as stacking-port interfaces of a V400 stack on X690 in alternative mode (configure stacking-support stack-ports all selection native V400 alternative). On X690/X695/X870 EXOS 32.6.x or 32.7.x is required; identification is incomplete but the link works. Works on Extreme X690, X695 and X870 after upgrading EXOS to 32.6.x or 32.7.x; identification is incomplete but the link works. |
+| Fortinet | FN-TRAN-QSFP28-CWDM4 | ✅ kompatibel |  |
+| GBC Photonics | Q28SSLOCQD002CGP | ✅ kompatibel | Native (factory) coding. |
+| H3C | - | ❌ inkompatibel | Host requires a checksum that cannot be computed for this module. |
+| Huawei | 02311MNN | ✅ kompatibel | Status set on the basis of a compatibility document supplied by the customer's engineer (2022). |
+| Infinera | TOM-100G-Q-CWDM4 | ✅ kompatibel | Field test, internal ref WP/24/08/0037 (2024-08), see T-2024-08-00-0009. |
+| Juniper | JNP-QSFP-100G-CWDM (740-061408) | ✅ kompatibel | Confirmed by a report that GPH-series modules deployed at a hosting provider work. |
+| MikroTik | Q28+IRDLC2D | ✅ kompatibel |  |
+| Nokia | - | ⚠️ bedingt kompatibel | On Nokia IXR/SR routers FEC could not be enabled on the module; link without FEC only. See T-2022-09-00-0010. |
+| NVIDIA / Mellanox | MMA1L30-CM | ➖ nicht getestet |  |
 
 ## OEM-Teilenummern: 100G-CWDM4 QSFP28
 
@@ -89,39 +94,56 @@ OEM part numbers marketed for 100G CWDM4 QSFP28 (4 x 25G CWDM, 1271/1291/1311/13
 
 | Hersteller des Hosts | OEM-Teilenummer | Beziehung | Kodierung | Datenblatt | Anmerkungen |
 |---|---|---|---|---|---|
-| Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Arista | QSFP-100G-CWDM4 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Aruba (HPE) | R0Z30A | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Ciena | 160-9403-900 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Cisco | QSFP-100G-CWDM4-S | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Dell | QSFP-100G-CWDM4 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Extreme | 100G-QSFP28-CWDM4-2KM | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Fortinet | FN-TRAN-QSFP28-CWDM4 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Huawei | 02311MNN | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Infinera | TOM-100G-Q-CWDM4 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Juniper | 740-061408 (JNP-QSFP-100G-CWDM) | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| MikroTik | Q28+IRDLC2D | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | gleichwertig | ✅ kompatibel | - |  |
+| Arista | QSFP-100G-CWDM4 | gleichwertig | ✅ kompatibel | - |  |
+| Arista | QSFP-100G-XCWDM4100GBASE-XCWDM4 | Variante | · keine Kodierung im Register | - | extended CWDM4 (10 km class); different power budget; no coding for this exact part number in the register |
+| Aruba (HPE) | R0Z30A | gleichwertig | ➖ nicht getestet | - |  |
+| Aruba (HPE) | ROZ30A | gleichwertig | ⚠️ bedingt kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Brocade | 100G-QSFP28-CWDM4 | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Ciena | 160-9403-900 | gleichwertig | ✅ kompatibel | - |  |
+| Cisco | QSFP-100G-CWDM4-S | gleichwertig | ⚠️ bedingt kompatibel | - |  |
+| Dell | QSFP-100G-CWDM4 | gleichwertig | ⚠️ bedingt kompatibel | - |  |
+| Edgecore | ET7402-CWDM4 | gleichwertig | · keine Kodierung im Register | [Datenblatt](https://www.edge-core.com/products/transceivers-switch/) | no coding for this exact part number in the register |
+| Extreme | 100G-QSFP28-CWDM4-2KM | gleichwertig | ✅ kompatibel | - |  |
+| Fortinet | FN-TRAN-QSFP28-CWDM4 | gleichwertig | ✅ kompatibel | - |  |
+| H3C | QSFP-100G-CWDM4-SM1300-A | gleichwertig | · keine Kodierung im Register | [Datenblatt](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | H3C alternate-source suffix of the same part; no coding for this exact part number in the register |
+| Huawei | 02311MNN | gleichwertig | ✅ kompatibel | - |  |
+| Huawei | QSFP-100G-CWDM4 | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Infinera | TOM-100G-Q-CWDM4 | gleichwertig | ✅ kompatibel | - |  |
+| Juniper | JNP-QSFP-100G-CWDM | gleichwertig | ✅ kompatibel | - |  |
+| Juniper | QSFP-100G-CWDM-C | Variante | · keine Kodierung im Register | - | vendor suffix (temperature/tier), confirm before substituting; no coding for this exact part number in the register |
+| Juniper | QSFP-100G-CWDM-T2 | Variante | · keine Kodierung im Register | - | vendor suffix (temperature/tier), confirm before substituting; no coding for this exact part number in the register |
+| Juniper | QSFP-100G-CWDM4-IT | Variante | · keine Kodierung im Register | - | industrial temperature range version; this module is 0 to 70 C; no coding for this exact part number in the register |
+| Juniper | QSFP-100GBASE-CWDM | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| MikroTik | Q28+IRDLC2D | gleichwertig | ✅ kompatibel | - |  |
+| NVIDIA / Mellanox | MMA1L30-CM | gleichwertig | ➖ nicht getestet | - | part number known only from the coding register; OEM datasheet not yet linked |
 
 ## Host-Modelle mit passenden Ports
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Hersteller des Hosts | Kodierung | Modelle | QSFP28-Ports | Getestet |
+| Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
-| [Alcatel-Lucent](../hosts/alcatel-lucent.md) | ➖ nicht getestet | 2 | 8 | - |
-| [Arista](../hosts/arista.md) | ➖ nicht getestet | 143 | 2963 | - |
-| [HPE / Aruba](../hosts/hpe-aruba.md) | ➖ nicht getestet | 22 | 174 | - |
-| [Ciena](../hosts/ciena.md) | ➖ nicht getestet | 7 | 70 | - |
-| [Cisco](../hosts/cisco.md) | ➖ nicht getestet | 54 | 814 | - |
-| [Dell](../hosts/dell.md) | ➖ nicht getestet | 11 | 99 | - |
-| [Edgecore](../hosts/edgecore.md) | ➖ nicht getestet | 8 | 82 | - |
-| [Extreme Networks](../hosts/extreme.md) | ➖ nicht getestet | 34 | 336 | - |
-| [Fortinet](../hosts/fortinet.md) | ➖ nicht getestet | 15 | 126 | - |
-| [Huawei](../hosts/huawei.md) | ➖ nicht getestet | 20 | 192 | - |
-| [Infinera](../hosts/infinera.md) | ➖ nicht getestet | 1 | 12 | - |
-| [Juniper](../hosts/juniper.md) | ➖ nicht getestet | 86 | 1826 | - |
-| [MikroTik](../hosts/mikrotik.md) | ➖ nicht getestet | 6 | 28 | - |
+| [Alcatel-Lucent](../hosts/alcatel-lucent.md) | ✅ kompatibel | 2 | 8 | - |
+| [Arista](../hosts/arista.md) | ✅ kompatibel | 143 | 2963 | - |
+| [HPE / Aruba](../hosts/hpe-aruba.md) | ⚠️ bedingt kompatibel | 22 | 174 | - |
+| [Ciena](../hosts/ciena.md) | ✅ kompatibel | 7 | 70 | - |
+| [Cisco](../hosts/cisco.md) | ⚠️ bedingt kompatibel | 54 | 814 | - |
+| [Dell](../hosts/dell.md) | ⚠️ bedingt kompatibel | 11 | 99 | - |
+| [Edgecore](../hosts/edgecore.md) | ✅ kompatibel | 8 | 82 | - |
+| [Extreme Networks](../hosts/extreme.md) | ✅ kompatibel | 34 | 336 | [T-2023-02-00-0006](../../../data/tests/2023/02/T-2023-02-00-0006.json) |
+| [Fortinet](../hosts/fortinet.md) | ✅ kompatibel | 15 | 126 | - |
+| [Huawei](../hosts/huawei.md) | ✅ kompatibel | 20 | 192 | - |
+| [Infinera](../hosts/infinera.md) | ✅ kompatibel | 1 | 12 | [T-2024-08-00-0009](../../../data/tests/2024/08/T-2024-08-00-0009.json) |
+| [Juniper](../hosts/juniper.md) | ✅ kompatibel | 86 | 1826 | - |
+| [MikroTik](../hosts/mikrotik.md) | ✅ kompatibel | 6 | 28 | - |
+| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | ➖ nicht getestet | 10 | 248 | - |
+| [Nokia](../hosts/nokia.md) | ⚠️ bedingt kompatibel | 8 | 246 | [T-2022-09-00-0010](../../../data/tests/2022/09/T-2022-09-00-0010.json) |
 
 ## Testprotokolle
 
--
+| Test | Plattform | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
+|---|---|---|---|---|---|---|---|
+| [T-2022-09-00-0010](../../../data/tests/2022/09/T-2022-09-00-0010.json) | Nokia (model not recorded) | n/r | nokia | ⚠️ teilweise | n/r | 2022-09 | field-report (reviewed) |
+| [T-2023-02-00-0006](../../../data/tests/2023/02/T-2023-02-00-0006.json) | Extreme Networks X690 (also X695, X870 per register) | EXOS 32.6.x / 32.7.x | extreme | ⚠️ teilweise | n/r | 2023-02 | field-report (reviewed) |
+| [T-2024-08-00-0009](../../../data/tests/2024/08/T-2024-08-00-0009.json) | Infinera (model not recorded) | n/r | infinera | ✅ bestanden | n/r | 2024-08 | field-report (reviewed) |

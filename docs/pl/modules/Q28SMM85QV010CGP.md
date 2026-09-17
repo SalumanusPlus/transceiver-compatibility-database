@@ -56,29 +56,37 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Rejestr kompatybilności kodowań
 
-Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested — the published list establishes that coding exists, nothing more. Rows will be upgraded to compatible only against a register snapshot or a test record. Snapshot 2026-09-17.
+Źródło: GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them. Snapshot 2026-07-03.
 
 | Producent hosta | Numer części OEM | Status | Uwagi |
 |---|---|---|---|
-| GBC Photonics | Q28SMM85QV010CGP | ✅ kompatybilny | Native coding, factory default. The product page labels this row 'ex. Cisco&Others', meaning the generic coding accepted by hosts that do not enforce a vendor check. |
-| Arista | QSFP-100G-SR4 | ➖ nietestowany |  |
-| Aruba (HPE) | JL309A | ➖ nietestowany |  |
-| Broadcom | - | ➖ nietestowany | Listed with no Broadcom part number of its own. |
-| Brocade | 100G-QSFP28-SR4 | ➖ nietestowany |  |
-| Cisco | QSFP-100G-SR4-S | ➖ nietestowany |  |
-| Dell | QSFP28-100G-SR4 | ➖ nietestowany |  |
-| ECI | OTR100Q28-SR4 | ➖ nietestowany |  |
-| Edgecore | ET7402-SR4 | ➖ nietestowany |  |
-| Emerge | - | ➖ nietestowany | Listed with no Emerge part number of its own. |
-| Extreme | 100G-QSFP28-SR4-I | ➖ nietestowany | The -I suffix marks the industrial temperature version of the Extreme part (-40 to 85 C). This module is commercial, 0 to 70 C. Coding may well be accepted; the temperature rating of the original is not reproduced. Check the deployment environment before substituting. |
-| Huawei | 02311GBW | ➖ nietestowany |  |
-| Huawei | 02313URQ | ➖ nietestowany |  |
-| Infinera | TOM-100G-Q-SR4 | ➖ nietestowany |  |
-| Juniper | 740-058734 (QSFP-100GBASE-SR4) | ➖ nietestowany |  |
-| Juniper | 740-061405 (JNP-QSFP-100G-SR4) | ➖ nietestowany |  |
-| NVIDIA / Mellanox | MMA1B00-C100D | ➖ nietestowany |  |
-| Nokia | 1AB474800004 | ➖ nietestowany |  |
-| UfiSpace | - | ➖ nietestowany | Listed with no UfiSpace part number of its own. |
+| Arista | QSFP-100G-SR4 | ✅ kompatybilny | The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Aruba (HPE) | 845966-B21 | ❌ niekompatybilny | Host requires a checksum that cannot be computed for this module. |
+| Aruba (HPE) | JL309A | ⚠️ warunkowo | Host validates a serial-number based checksum. Modules are programmed to order for this host (lead time approx. 72 h); confirm availability before ordering. The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Broadcom | - | ✅ kompatybilny |  |
+| Brocade | 100G-QSFP28-SR4 | ✅ kompatybilny |  |
+| Cisco | QSFP-100G-SM-SR | ➖ nietestowany | The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Cisco | QSFP-100G-SR4-S | ✅ kompatybilny | The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Dell | - | ❌ niekompatybilny | Confirmed incompatible in the register; no reason recorded. |
+| Dell | QSFP28-100G-SR4 | ✅ kompatybilny | Reported working at a customer site (GPL hardware series). The register also carries an incompatible entry for another hardware or coding series of this part. |
+| ECI | OTR100Q28-SR4 | ✅ kompatybilny |  |
+| Edgecore | ET7402-SR4 | ✅ kompatybilny | Tested on Edgecore AS9716-32D with both GPL and GPH hardware series; both link up. The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Emerge | - | ✅ kompatybilny |  |
+| Extreme | 100G-QSFP28-SR4-I | ✅ kompatybilny | Works on Extreme X690, X695 and X870 after upgrading EXOS to 32.6.x or 32.7.x; identification is incomplete but the link works. The register also carries an incompatible entry for another hardware or coding series of this part. |
+| GBC Photonics | Q28SMM85QV010CGP | ✅ kompatybilny | Native (factory) coding. |
+| H3C | JL274A | ❌ niekompatybilny | Host requires a checksum that cannot be computed for this module. |
+| Huawei | 02311GBW | ✅ kompatybilny | Status set on the basis of a compatibility document supplied by the customer's engineer (2022). |
+| Huawei | 02313URQ | ✅ kompatybilny |  |
+| Infinera | TOM-100G-Q-SR4 | ✅ kompatybilny | The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Ixia | QSFP28-SR4-XCVR | ➖ nietestowany |  |
+| Juniper | JNP-QSFP-100G-SR4 | ✅ kompatybilny | Status set on the basis of a compatibility document supplied by the customer's engineer (2022). The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Juniper | QSFP-100GBASE-SR4 | ✅ kompatybilny | Status set on the basis of a compatibility document supplied by the customer's engineer (2022). The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Nokia | 1AB474800004 | ✅ kompatybilny |  |
+| NVIDIA / Mellanox | MMA1B00-C100D | ✅ kompatybilny | The register also carries an incompatible entry for another hardware or coding series of this part. |
+| Palo Alto Networks | PAN-QSFP28-100GBASE-SR4 | ➖ nietestowany |  |
+| Supermicro | TRX-100GbE-SR4-FIN | ➖ nietestowany |  |
+| UfiSpace | - | ✅ kompatybilny | Tested at a customer site: hardware series GPH23 works; earlier series GPH21 showed link flapping. |
+| ZTE | 033030600022 | ➖ nietestowany |  |
 
 ## Numery części OEM: 100GBASE-SR4 QSFP28
 
@@ -86,40 +94,63 @@ OEM part numbers marketed for 100GBASE-SR4 QSFP28 (4 x 25G parallel, 850 nm VCSE
 
 | Producent hosta | Numer części OEM | Relacja | Kodowanie | Karta katalogowa | Uwagi |
 |---|---|---|---|---|---|
-| Arista | QSFP-100G-SR4 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Aruba (HPE) | JL309A | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Brocade | 100G-QSFP28-SR4 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Cisco | QSFP-100G-SR4-S | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Dell | QSFP28-100G-SR4 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| ECI | OTR100Q28-SR4 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Edgecore | ET7402-SR4 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Extreme | 100G-QSFP28-SR4-I | wariant | ➖ nietestowany | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Huawei | 02311GBW | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Huawei | 02313URQ | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Infinera | TOM-100G-Q-SR4 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Juniper | 740-058734 (QSFP-100GBASE-SR4) | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Juniper | 740-061405 (JNP-QSFP-100G-SR4) | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| NVIDIA / Mellanox | MMA1B00-C100D | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Nokia | 1AB474800004 | odpowiednik | ➖ nietestowany | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Alcatel-Lucent Enterprise | QSFP-100G-SR4 | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.al-enterprise.com/-/media/assets/internet/documents/omniswitch-aos-release-810r1-transceivers-user-guide-rev-a-en.pdf) | no coding for this exact part number in the register |
+| Allied Telesis | AT-QSFP28-SR4 | odpowiednik | · brak kodowania w rejestrze | - | no coding for this exact part number in the register |
+| Arista | QSFP-100G-SR4 | odpowiednik | ✅ kompatybilny | - |  |
+| Arista | QSFP-100G-SR4-E | wariant | · brak kodowania w rejestrze | - | vendor suffix (extended); confirm before substituting; no coding for this exact part number in the register |
+| Arista | QSFP-100G-XSR4 | wariant | · brak kodowania w rejestrze | - | extended-reach SR4 (300 m class); different optics; no coding for this exact part number in the register |
+| Aruba (HPE) | 845966-B21 | odpowiednik | ❌ niekompatybilny | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Aruba (HPE) | JL309A | odpowiednik | ⚠️ warunkowo | - |  |
+| Brocade | 100G-QSFP28-SR4 | odpowiednik | ✅ kompatybilny | - |  |
+| Cisco | QSFP-100G-SM-SR | odpowiednik | ➖ nietestowany | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Cisco | QSFP-100G-SR4 | odpowiednik | · brak kodowania w rejestrze | - | no coding for this exact part number in the register |
+| Cisco | QSFP-100G-SR4-S | odpowiednik | ✅ kompatybilny | - |  |
+| Dell | QSFP28-100G-SR4 | odpowiednik | ✅ kompatybilny | - |  |
+| ECI | OTR100Q28-SR4 | odpowiednik | ✅ kompatybilny | - |  |
+| Edgecore | ET7402-SR4 | odpowiednik | ✅ kompatybilny | [Karta katalogowa](https://www.edge-core.com/products/transceivers-switch/) |  |
+| Extreme | 100G-QSFP28-SR4-I | wariant | ✅ kompatybilny | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C |
+| H3C | JL274A | odpowiednik | ❌ niekompatybilny | - | part number known only from the coding register; OEM datasheet not yet linked |
+| H3C | QSFP-100G-SR4-MM850 | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | no coding for this exact part number in the register |
+| H3C | QSFP-100G-SR4-MM850-A | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | H3C alternate-source suffix of the same part; no coding for this exact part number in the register |
+| H3C | QSFP-100G-SR4-MM850-B-CM | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | H3C alternate-source suffix of the same part; no coding for this exact part number in the register |
+| H3C | QSFP-100G-SR4-MM850-CM | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | H3C alternate-source suffix of the same part; no coding for this exact part number in the register |
+| H3C | QSFP-100G-SR4-MM850-H | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | H3C alternate-source suffix of the same part; no coding for this exact part number in the register |
+| H3C | QSFP-100G-eSR4-MM850 | wariant | · brak kodowania w rejestrze | [Karta katalogowa](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | extended-reach SR4 (300 m class); different optics; no coding for this exact part number in the register |
+| Huawei | 02311GBW | odpowiednik | ✅ kompatybilny | - |  |
+| Huawei | 02313URQ | odpowiednik | ✅ kompatybilny | - |  |
+| Huawei | QSFP28-100G-SR4 | odpowiednik | · brak kodowania w rejestrze | - | no coding for this exact part number in the register |
+| Infinera | TOM-100G-Q-SR4 | odpowiednik | ✅ kompatybilny | - |  |
+| Ixia | QSFP28-SR4-XCVR | odpowiednik | ➖ nietestowany | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Juniper | 740-061405 (JNP-QSFP-100G-SR4) | odpowiednik | · brak kodowania w rejestrze | - | no coding for this exact part number in the register |
+| Juniper | QSFP-100G-SR4-C | odpowiednik | · brak kodowania w rejestrze | - | no coding for this exact part number in the register |
+| Juniper | QSFP-100G-SR4-T2 | wariant | · brak kodowania w rejestrze | - | vendor temperature/tier suffix, confirm before substituting; no coding for this exact part number in the register |
+| Juniper | QSFP-100GBASE-SR4 | odpowiednik | ✅ kompatybilny | - |  |
+| Nokia | 1AB474800004 | odpowiednik | ✅ kompatybilny | - |  |
+| NVIDIA / Mellanox | MMA1B00-C100D | odpowiednik | ✅ kompatybilny | - |  |
+| Palo Alto Networks | PAN-QSFP28-100GBASE-SR4 | odpowiednik | ➖ nietestowany | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Supermicro | TRX-100GbE-SR4-FIN | odpowiednik | ➖ nietestowany | - | part number known only from the coding register; OEM datasheet not yet linked |
+| ZTE | 033030600022 | odpowiednik | ➖ nietestowany | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Zyxel | QSFP100G-SR4 | odpowiednik | · brak kodowania w rejestrze | [Karta katalogowa](https://www.zyxel.com/global/en/products/switch/fiber-transceiver-accessories-fiber-accessory/specifications) | no coding for this exact part number in the register |
 
 ## Modele hostów z pasującymi portami
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Producent hosta | Kodowanie | Modele | Porty QSFP28 | Testowane |
+| Producent hosta | Kodowanie | Modele | Porty | Testowane |
 |---|---|---|---|---|
-| [Arista](../hosts/arista.md) | ➖ nietestowany | 143 | 2963 | - |
-| [HPE / Aruba](../hosts/hpe-aruba.md) | ➖ nietestowany | 22 | 174 | - |
-| [Cisco](../hosts/cisco.md) | ➖ nietestowany | 54 | 814 | - |
-| [Dell](../hosts/dell.md) | ➖ nietestowany | 11 | 99 | - |
-| [Edgecore](../hosts/edgecore.md) | ➖ nietestowany | 8 | 82 | - |
-| [Extreme Networks](../hosts/extreme.md) | ➖ nietestowany | 34 | 336 | - |
-| [Huawei](../hosts/huawei.md) | ➖ nietestowany | 20 | 192 | - |
-| [Infinera](../hosts/infinera.md) | ➖ nietestowany | 1 | 12 | - |
-| [Juniper](../hosts/juniper.md) | ➖ nietestowany | 86 | 1826 | - |
-| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | ➖ nietestowany | 10 | 248 | - |
-| [Nokia](../hosts/nokia.md) | ➖ nietestowany | 8 | 246 | - |
-| [UfiSpace](../hosts/ufispace.md) | ➖ nietestowany | 4 | 67 | - |
+| [Arista](../hosts/arista.md) | ✅ kompatybilny | 143 | 2963 | - |
+| [HPE / Aruba](../hosts/hpe-aruba.md) | ⚠️ warunkowo | 22 | 174 | - |
+| [Cisco](../hosts/cisco.md) | ✅ kompatybilny | 54 | 814 | - |
+| [Dell](../hosts/dell.md) | ✅ kompatybilny | 11 | 99 | - |
+| [Edgecore](../hosts/edgecore.md) | ✅ kompatybilny | 8 | 82 | - |
+| [Extreme Networks](../hosts/extreme.md) | ✅ kompatybilny | 34 | 336 | - |
+| [Huawei](../hosts/huawei.md) | ✅ kompatybilny | 20 | 192 | - |
+| [Infinera](../hosts/infinera.md) | ✅ kompatybilny | 1 | 12 | - |
+| [Juniper](../hosts/juniper.md) | ✅ kompatybilny | 86 | 1826 | - |
+| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | ✅ kompatybilny | 10 | 248 | - |
+| [Nokia](../hosts/nokia.md) | ✅ kompatybilny | 8 | 246 | - |
+| [Palo Alto Networks](../hosts/palo-alto.md) | ➖ nietestowany | 19 | 86 | - |
+| [UfiSpace](../hosts/ufispace.md) | ✅ kompatybilny | 4 | 67 | - |
 
 ## Rekordy testów
 

@@ -1,4 +1,4 @@
-# Palo Alto Networks - Modele hostów z pasującymi portami
+# Palo Alto Networks - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,6 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | PAN-QSFP28-100GBASE-SR4 (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ➖ nietestowany | PAN-QSFP28-100GBASE-LR4 (nietestowany) |
 
 ## Rekordy testów
@@ -16,7 +17,7 @@ No test record on this vendor's equipment yet.
 
 ## Modele (19)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | PA-3430 | PA-3430 | 2 | - | [device-types/Palo Alto/PA-3430.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Palo Alto/PA-3430.yaml) |
 | PA-3430 | PA-3430 | 2 | - | [device-types/Palo Alto Networks/PA-3430.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Palo Alto Networks/PA-3430.yaml) |

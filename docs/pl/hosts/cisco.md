@@ -1,4 +1,4 @@
-# Cisco - Modele hostów z pasującymi portami
+# Cisco - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,20 +8,22 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nietestowany | - (nietestowany) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | QSFP-100G-SR4-S (nietestowany) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ nietestowany | QSFP-100G-LR-S (nietestowany) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | QSFP-100G-CWDM4-S (nietestowany) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | QSFP-100G-SM-SR (nietestowany), QSFP-100G-SR4-S (kompatybilny) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR-S (kompatybilny) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | - (niekompatybilny), QSFP-100G-CWDM4-S (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR4-S (kompatybilny) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 
 ## Rekordy testów
 
-No test record on this vendor's equipment yet.
+| Test | Moduł | Firmware | Kodowanie | Wynik | DDM | Data | Źródło |
+|---|---|---|---|---|---|---|---|
+| [T-2022-10-00-0011](../../../data/tests/2022/10/T-2022-10-00-0011.json) | QDDSSMOBQE0-5CGP | n/r | cisco | ✅ pass | n/r | 2022-10 | field-report (reviewed) |
 
 ## Modele (54)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | 8201-24H8FH | 8201-24H8FH | 24 | [Karta katalogowa](https://www.cisco.com/c/en/us/products/collateral/routers/8000-series-routers/8200-series-routers-ds.html) | [device-types/Cisco/8201-24H8FH.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Cisco/8201-24H8FH.yaml) |
 | ASR-9901 | ASR-9901 | 2 | [Karta katalogowa](https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-740540.html) | [device-types/Cisco/ASR-9901.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Cisco/ASR-9901.yaml) |

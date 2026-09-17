@@ -1,4 +1,4 @@
-# Huawei - Host-Modelle mit passenden Ports
+# Huawei - Host-Modelle mit passenden Ports (QSFP28)
 
 > Originalanmerkungen auf Englisch. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,18 +8,20 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | 02311GBW (nicht getestet), 02313URQ (nicht getestet) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | 02311MNN (nicht getestet) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatibel | - (kompatibel) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | 02311GBW (kompatibel), 02313URQ (kompatibel) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatibel | 02311MNN (kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | QSFP28-100G-LR4 (kompatibel), 02311KNU (kompatibel), 02311KNU-I (kompatibel), 02312BSS (kompatibel) |
 
 ## Testprotokolle
 
-No test record on this vendor's equipment yet.
+| Test | Modul | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
+|---|---|---|---|---|---|---|---|
+| [T-2023-12-21-0007](../../../data/tests/2023/12/T-2023-12-21-0007.json) | Q28SML85QV010CGP | V200R022C00SPC500 + V200R022SPH010 | huawei | ✅ bestanden | n/r | 2023-12-21 | field-report (reviewed) |
 
 ## Modelle (20)
 
-| Modell | Teilenummer | QSFP28-Ports | Datenblatt | Quelle |
+| Modell | Teilenummer | Ports | Datenblatt | Quelle |
 |---|---|---|---|---|
 | CE6820H-48S6CQ | CE6820H-48S6CQ | 6 | - | [device-types/Huawei/CE6820H-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6820H-48S6CQ.yaml) |
 | CE6863E-48S6CQ | 02354GCT | 6 | - | [device-types/Huawei/CE6863E-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6863E-48S6CQ.yaml) |

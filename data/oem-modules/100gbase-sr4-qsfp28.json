@@ -7,9 +7,39 @@
     "Q28SMM85QV010CGP"
   ],
   "sources": {
-    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SMM85QV010CGP, read 2026-09-17. No coding register snapshot and no test record backs any of these rows, so every coding_status is untested."
+    "oem-optics-db": "OEM transceiver catalogue compiled from vendor transceiver guides and datasheets (source tag per row: net:<vendor>-<doc>)",
+    "vendor-register": "GBC Photonics coding register, snapshot 2026-07-03",
+    "vendor-published-list": "vendor product page, read 2026-09-17"
   },
   "modules": [
+    {
+      "vendor": "Alcatel-Lucent Enterprise",
+      "part_number": "QSFP-100G-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.al-enterprise.com/-/media/assets/internet/documents/omniswitch-aos-release-810r1-transceivers-user-guide-rev-a-en.pdf",
+      "source": "oem-optics-db:net:ale-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Allied Telesis",
+      "part_number": "AT-QSFP28-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:edgeoptic",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
     {
       "vendor": "Arista",
       "part_number": "QSFP-100G-SR4",
@@ -20,9 +50,51 @@
       "media": "MMF",
       "wavelength": "850nm",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-SR4-E",
+      "relation": "variant",
+      "relation_note": "vendor suffix (extended); confirm before substituting",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-XSR4",
+      "relation": "variant",
+      "relation_note": "extended-reach SR4 (300 m class); different optics",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Aruba (HPE)",
+      "part_number": "845966-B21",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
+      "coding_status": "incompatible",
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
     },
     {
       "vendor": "Aruba (HPE)",
@@ -35,8 +107,8 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "conditional",
+      "coding_note": null
     },
     {
       "vendor": "Brocade",
@@ -48,9 +120,37 @@
       "media": "MMF",
       "wavelength": "850nm",
       "datasheet_url": null,
-      "source": "vendor-published-list",
+      "source": "oem-optics-db:net:edgeoptic",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-SM-SR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
       "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Cisco",
@@ -62,9 +162,9 @@
       "media": "MMF",
       "wavelength": "850nm",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Dell",
@@ -77,8 +177,8 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "ECI",
@@ -91,8 +191,8 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Edgecore",
@@ -103,10 +203,10 @@
       "speed_g": 100.0,
       "media": "MMF",
       "wavelength": "850nm",
-      "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "datasheet_url": "https://www.edge-core.com/products/transceivers-switch/",
+      "source": "oem-optics-db:net:edgecore",
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Extreme",
@@ -119,8 +219,106 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "JL274A",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
+      "coding_status": "incompatible",
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-SR4-MM850",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-SR4-MM850-A",
+      "relation": "equivalent",
+      "relation_note": "H3C alternate-source suffix of the same part",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-SR4-MM850-B-CM",
+      "relation": "equivalent",
+      "relation_note": "H3C alternate-source suffix of the same part",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-SR4-MM850-CM",
+      "relation": "equivalent",
+      "relation_note": "H3C alternate-source suffix of the same part",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-SR4-MM850-H",
+      "relation": "equivalent",
+      "relation_note": "H3C alternate-source suffix of the same part",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "H3C",
+      "part_number": "QSFP-100G-eSR4-MM850",
+      "relation": "variant",
+      "relation_note": "extended-reach SR4 (300 m class); different optics",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.h3c.com/en/d_202303/1807841_294551_0.htm",
+      "source": "oem-optics-db:net:h3c-ug",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Huawei",
@@ -133,8 +331,8 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Huawei",
@@ -147,8 +345,22 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "QSFP28-100G-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:huawei-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Infinera",
@@ -161,22 +373,22 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
-      "vendor": "Juniper",
-      "part_number": "740-058734 (QSFP-100GBASE-SR4)",
+      "vendor": "Ixia",
+      "part_number": "QSFP28-SR4-XCVR",
       "relation": "equivalent",
       "relation_note": null,
       "form_factor": "QSFP28",
       "speed_g": 100.0,
-      "media": "MMF",
-      "wavelength": "850nm",
+      "media": null,
+      "wavelength": null,
       "datasheet_url": null,
-      "source": "vendor-published-list",
+      "source": "vendor-register",
       "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
     },
     {
       "vendor": "Juniper",
@@ -189,12 +401,12 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
-      "vendor": "NVIDIA / Mellanox",
-      "part_number": "MMA1B00-C100D",
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-SR4-C",
       "relation": "equivalent",
       "relation_note": null,
       "form_factor": "QSFP28",
@@ -202,9 +414,37 @@
       "media": "MMF",
       "wavelength": "850nm",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-SR4-T2",
+      "relation": "variant",
+      "relation_note": "vendor temperature/tier suffix, confirm before substituting",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100GBASE-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Nokia",
@@ -217,8 +457,78 @@
       "wavelength": "850nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "NVIDIA / Mellanox",
+      "part_number": "MMA1B00-C100D",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Palo Alto Networks",
+      "part_number": "PAN-QSFP28-100GBASE-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
       "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+    },
+    {
+      "vendor": "Supermicro",
+      "part_number": "TRX-100GbE-SR4-FIN",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
+      "coding_status": "untested",
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+    },
+    {
+      "vendor": "ZTE",
+      "part_number": "033030600022",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": null,
+      "wavelength": null,
+      "datasheet_url": null,
+      "source": "vendor-register",
+      "coding_status": "untested",
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+    },
+    {
+      "vendor": "Zyxel",
+      "part_number": "QSFP100G-SR4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": "https://www.zyxel.com/global/en/products/switch/fiber-transceiver-accessories-fiber-accessory/specifications",
+      "source": "oem-optics-db:net:zyxel-spec",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     }
   ],
   "last_updated": "2026-09-17"

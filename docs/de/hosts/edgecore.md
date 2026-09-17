@@ -1,4 +1,4 @@
-# Edgecore - Host-Modelle mit passenden Ports
+# Edgecore - Host-Modelle mit passenden Ports (QSFP28)
 
 > Originalanmerkungen auf Englisch. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,11 +8,11 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | ET7402-SR4 (nicht getestet) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ nicht getestet | ET7402-LR1 (nicht getestet) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | ET7402-SR4 (kompatibel) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatibel | - (kompatibel), ET7402-LR1 (nicht getestet) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatibel | - (kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | ET7402-LR4 (kompatibel), ET7402-LR4-I (kompatibel) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatibel | - (kompatibel) |
 
 ## Testprotokolle
 
@@ -20,7 +20,7 @@ No test record on this vendor's equipment yet.
 
 ## Modelle (8)
 
-| Modell | Teilenummer | QSFP28-Ports | Datenblatt | Quelle |
+| Modell | Teilenummer | Ports | Datenblatt | Quelle |
 |---|---|---|---|---|
 | 5912-54X-O-AC-F | 5912-54X-O-AC-F | 6 | - | [device-types/Edgecore/5912-54X-O-AC-F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/5912-54X-O-AC-F.yaml) |
 | 5912-54XM-O-AC-F | 5912-54XM-O-AC-F | 6 | - | [device-types/Edgecore/5912-54XM-O-AC-F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/5912-54XM-O-AC-F.yaml) |

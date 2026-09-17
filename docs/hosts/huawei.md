@@ -1,4 +1,4 @@
-# Huawei - Host models with matching ports
+# Huawei - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,18 +6,20 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ untested | - (untested) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | 02311GBW (untested), 02313URQ (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | 02311MNN (untested) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ compatible | - (compatible) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | 02311GBW (compatible), 02313URQ (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | 02311MNN (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP28-100G-LR4 (compatible), 02311KNU (compatible), 02311KNU-I (compatible), 02312BSS (compatible) |
 
 ## Test records
 
-No test record on this vendor's equipment yet.
+| Test | Module | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2023-12-21-0007](../../data/tests/2023/12/T-2023-12-21-0007.json) | Q28SML85QV010CGP | V200R022C00SPC500 + V200R022SPH010 | huawei | ✅ pass | n/r | 2023-12-21 | field-report (reviewed) |
 
 ## Models (20)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | CE6820H-48S6CQ | CE6820H-48S6CQ | 6 | - | [device-types/Huawei/CE6820H-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6820H-48S6CQ.yaml) |
 | CE6863E-48S6CQ | 02354GCT | 6 | - | [device-types/Huawei/CE6863E-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6863E-48S6CQ.yaml) |

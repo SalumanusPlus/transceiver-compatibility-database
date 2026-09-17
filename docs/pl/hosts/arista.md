@@ -1,4 +1,4 @@
-# Arista - Modele hostów z pasującymi portami
+# Arista - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,9 +8,9 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nietestowany | QSFP-100G-SWDM4 (nietestowany) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | QSFP-100G-SR4 (nietestowany) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | QSFP-100G-CWDM4 (nietestowany) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatybilny | QSFP-100G-SWDM4 (kompatybilny) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | QSFP-100G-SR4 (kompatybilny) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | QSFP-100G-CWDM4 (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR4 (kompatybilny) |
 
 ## Rekordy testów
@@ -18,10 +18,11 @@
 | Test | Moduł | Firmware | Kodowanie | Wynik | DDM | Data | Źródło |
 |---|---|---|---|---|---|---|---|
 | [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) | Q28SSLOLQE010CGP | n/r | arista | ✅ pass | n/r | 2024-07-19 | field-report (reviewed) |
+| [T-2024-07-19-0008](../../../data/tests/2024/07/T-2024-07-19-0008.json) | Q28SML85QV010CGP | n/r | arista | ✅ pass | n/r | 2024-07-19 | field-report (reviewed) |
 
 ## Modele (143)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | CCS-720XP-48TXH-2C-S | CCS-720XP-48TXH-2C-S-2F | 2 | - | [device-types/Arista/CCS-720XP-48TXH-2C-S.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Arista/CCS-720XP-48TXH-2C-S.yaml) |
 | CCS-720XP-48ZC2-2F | CCS-720XP-48ZC2-2F | 2 | - | [device-types/Arista/CCS-720XP-48ZC2-2F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Arista/CCS-720XP-48ZC2-2F.yaml) |

@@ -1,4 +1,4 @@
-# Fortinet - Modele hostów z pasującymi portami
+# Fortinet - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,7 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | FN-TRAN-QSFP28-CWDM4 (nietestowany) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | FN-TRAN-QSFP28-CWDM4 (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | FN-TRAN-QSFP28-LR (kompatybilny) |
 
 ## Rekordy testów
@@ -17,7 +17,7 @@ No test record on this vendor's equipment yet.
 
 ## Modele (15)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | FortiGate 1000F | FG-1000F | 2 | - | [device-types/Fortinet/FG-1000F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Fortinet/FG-1000F.yaml) |
 | FortiGate 1001F | FG-1001F | 2 | - | [device-types/Fortinet/FG-1001F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Fortinet/FG-1001F.yaml) |

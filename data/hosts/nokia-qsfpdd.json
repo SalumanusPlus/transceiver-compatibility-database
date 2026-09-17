@@ -1,0 +1,142 @@
+{
+  "id": "nokia-qsfpdd",
+  "vendor": "Nokia",
+  "register_host_vendor": "Nokia",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Nokia"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "7220 IXR-D4 28*100GE",
+      "part_number": "3HE19309AA",
+      "slug": "nokia-7220-ixr-d4-28-100ge",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Nokia/7220-IXR-D4-28-100GE.yaml",
+      "yaml_hash": "d915e7fe8a1a80d2b88c6ae66f664dfd",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7220 IXR-D5 32*400GE",
+      "part_number": "3HE19313AA",
+      "slug": "nokia-7220-ixr-d5-32-400ge",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Nokia/7220-IXR-D5-32-400GE.yaml",
+      "yaml_hash": "40e0954188ea6914a06cf750dd404935",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7220 IXR-H3 32QSFPDD 2SFP+",
+      "part_number": "3HE16425AA",
+      "slug": "nokia-7220-ixr-h3-32qsfpdd-2sfpp",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Nokia/7220-IXR-H3-32QSFPDD-2SFPP.yaml",
+      "yaml_hash": "0e16ec3b86b3e85b3faac23c345d890c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7220 IXR-H4 64QSFPDD 2SFP+",
+      "part_number": "3HE17750AA",
+      "slug": "nokia-7220-ixr-h4-64qsfpdd-2sfpp",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Nokia/7220-IXR-H4-64QSFPDD-2SFPP.yaml",
+      "yaml_hash": "8f8b6fd64151eabe465499c3ee91c710",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1-24D 24QSFPDD-400ge",
+      "part_number": "3HE17764AA",
+      "slug": "nokia-7750-sr-1-24d-24qsfpdd-400ge",
+      "port_count": 24,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1-24D-24QSFPDD-400GE.yaml",
+      "yaml_hash": "82039ad1d8f78407e7db16552f9e2249",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1-48D (CR 2800G+)",
+      "part_number": "3HE16460AA",
+      "slug": "nokia-7750-sr-1-48d-cr-2800g-plus",
+      "port_count": 48,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1-48D-cr-2800g-plus.yaml",
+      "yaml_hash": "f4846de393143feae6ff9a8eaffe31b6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1-48D (ER 2800G+)",
+      "part_number": "3HE16460BA",
+      "slug": "nokia-7750-sr-1-48d-er-2800g-plus",
+      "port_count": 48,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1-48D-er-2800g-plus.yaml",
+      "yaml_hash": "f88448e48d9aa7c09ad265fc8defc023",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1-48D (HE 2800G+)",
+      "part_number": "3HE16460CA",
+      "slug": "nokia-7750-sr-1-48d-he-2800g-plus",
+      "port_count": 48,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1-48D-he-2800g-plus.yaml",
+      "yaml_hash": "9e1945c1a9ca4afbba137105dd287830",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1x-48D (CR 4800g)",
+      "part_number": "3HE17762AA",
+      "slug": "nokia-7750-sr-1x-48d-cr-4800g",
+      "port_count": 48,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1x-48D-cr-4800g.yaml",
+      "yaml_hash": "fa407008d67eec62ae8e095f26c03628",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1x-48D (ER 4800G)",
+      "part_number": "3HE17762BA",
+      "slug": "nokia-7750-sr-1x-48d-er-4800g",
+      "port_count": 48,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1x-48D-er-4800g.yaml",
+      "yaml_hash": "b691dd5200e3b31c7cb9742691c5bfed",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7750 SR-1x-48D (HE 4800G)",
+      "part_number": "3HE17762CA",
+      "slug": "nokia-7750-sr-1x-48d-he-4800g",
+      "port_count": 48,
+      "datasheet_url": "https://www.nokia.com/asset/164728/",
+      "source_path": "device-types/Nokia/7750-SR-1x-48D-he-4800g.yaml",
+      "yaml_hash": "72bde9f4800eb40dec2c8c9b3973a3dd",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

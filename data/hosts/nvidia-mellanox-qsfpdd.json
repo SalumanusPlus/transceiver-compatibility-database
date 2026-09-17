@@ -1,0 +1,33 @@
+{
+  "id": "nvidia-mellanox-qsfpdd",
+  "vendor": "NVIDIA / Mellanox",
+  "register_host_vendor": "NVIDIA / Mellanox",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Mellanox",
+      "Nvidia"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "SN4700",
+      "part_number": null,
+      "slug": "mellanox-sn4700",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SN4700.yml",
+      "yaml_hash": "4d129b0e87852cc6df5184c998b13d42",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

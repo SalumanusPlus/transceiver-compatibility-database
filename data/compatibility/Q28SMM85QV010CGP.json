@@ -1,36 +1,255 @@
 {
   "module": "Q28SMM85QV010CGP",
   "source": {
-    "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested — the published list establishes that coding exists, nothing more. Rows will be upgraded to compatible only against a register snapshot or a test record.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-register",
+    "description": "GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them.",
+    "snapshot_date": "2026-07-03",
+    "previous_source": "vendor-published-list read 2026-09-17 (v0.3.0-v0.4.0); superseded by the register in v0.5.0"
   },
   "records": [
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QSFP-100G-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 1617,
+      "register_snapshot": "2026-07-03",
+      "notes": "The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Aruba (HPE)",
+      "oem_pn": "845966-B21",
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 2399,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host requires a checksum that cannot be computed for this module."
+    },
+    {
+      "host_vendor": "Aruba (HPE)",
+      "oem_pn": "JL309A",
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 58682,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host validates a serial-number based checksum. Modules are programmed to order for this host (lead time approx. 72 h); confirm availability before ordering. The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Broadcom",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 60545,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Brocade",
+      "oem_pn": "100G-QSFP28-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 4156,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-SM-SR",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 4154,
+      "register_snapshot": "2026-07-03",
+      "notes": "The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-SR4-S",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 1561,
+      "register_snapshot": "2026-07-03",
+      "notes": "The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": null,
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 58301,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed incompatible in the register; no reason recorded."
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "QSFP28-100G-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 1621,
+      "register_snapshot": "2026-07-03",
+      "notes": "Reported working at a customer site (GPL hardware series). The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "ECI",
+      "oem_pn": "OTR100Q28-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 31755,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": "ET7402-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 4454,
+      "register_snapshot": "2026-07-03",
+      "notes": "Tested on Edgecore AS9716-32D with both GPL and GPH hardware series; both link up. The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Emerge",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 62016,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Extreme",
+      "oem_pn": "100G-QSFP28-SR4-I",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 2996,
+      "register_snapshot": "2026-07-03",
+      "notes": "Works on Extreme X690, X695 and X870 after upgrading EXOS to 32.6.x or 32.7.x; identification is incomplete but the link works. The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
     {
       "host_vendor": "GBC Photonics",
       "oem_pn": "Q28SMM85QV010CGP",
       "status": "compatible",
       "source": "vendor-register",
-      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others', meaning the generic coding accepted by hosts that do not enforce a vendor check."
+      "register_row_id": null,
+      "register_snapshot": "2026-07-03",
+      "notes": "Native (factory) coding."
     },
-    { "host_vendor": "Arista", "oem_pn": "QSFP-100G-SR4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Aruba (HPE)", "oem_pn": "JL309A", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Broadcom", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Broadcom part number of its own." },
-    { "host_vendor": "Brocade", "oem_pn": "100G-QSFP28-SR4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-SR4-S", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Dell", "oem_pn": "QSFP28-100G-SR4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "ECI", "oem_pn": "OTR100Q28-SR4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Edgecore", "oem_pn": "ET7402-SR4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Emerge", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Emerge part number of its own." },
-    { "host_vendor": "Extreme", "oem_pn": "100G-QSFP28-SR4-I", "status": "untested", "source": "vendor-register", "notes": "The -I suffix marks the industrial temperature version of the Extreme part (-40 to 85 C). This module is commercial, 0 to 70 C. Coding may well be accepted; the temperature rating of the original is not reproduced. Check the deployment environment before substituting." },
-    { "host_vendor": "Huawei", "oem_pn": "02311GBW", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Huawei", "oem_pn": "02313URQ", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Infinera", "oem_pn": "TOM-100G-Q-SR4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Juniper", "oem_pn": "740-058734 (QSFP-100GBASE-SR4)", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Juniper", "oem_pn": "740-061405 (JNP-QSFP-100G-SR4)", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "NVIDIA / Mellanox", "oem_pn": "MMA1B00-C100D", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Nokia", "oem_pn": "1AB474800004", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "UfiSpace", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no UfiSpace part number of its own." }
+    {
+      "host_vendor": "H3C",
+      "oem_pn": "JL274A",
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 58690,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host requires a checksum that cannot be computed for this module."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02311GBW",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 33316,
+      "register_snapshot": "2026-07-03",
+      "notes": "Status set on the basis of a compatibility document supplied by the customer's engineer (2022)."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02313URQ",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 62571,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Infinera",
+      "oem_pn": "TOM-100G-Q-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 4158,
+      "register_snapshot": "2026-07-03",
+      "notes": "The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Ixia",
+      "oem_pn": "QSFP28-SR4-XCVR",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 58686,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "JNP-QSFP-100G-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 4152,
+      "register_snapshot": "2026-07-03",
+      "notes": "Status set on the basis of a compatibility document supplied by the customer's engineer (2022). The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "QSFP-100GBASE-SR4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 1613,
+      "register_snapshot": "2026-07-03",
+      "notes": "Status set on the basis of a compatibility document supplied by the customer's engineer (2022). The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": "1AB474800004",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61939,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "NVIDIA / Mellanox",
+      "oem_pn": "MMA1B00-C100D",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 1685,
+      "register_snapshot": "2026-07-03",
+      "notes": "The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Palo Alto Networks",
+      "oem_pn": "PAN-QSFP28-100GBASE-SR4",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 1698,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Supermicro",
+      "oem_pn": "TRX-100GbE-SR4-FIN",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 60686,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "UfiSpace",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 58123,
+      "register_snapshot": "2026-07-03",
+      "notes": "Tested at a customer site: hardware series GPH23 works; earlier series GPH21 showed link flapping."
+    },
+    {
+      "host_vendor": "ZTE",
+      "oem_pn": "033030600022",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 62100,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    }
   ],
   "last_updated": "2026-09-17"
 }

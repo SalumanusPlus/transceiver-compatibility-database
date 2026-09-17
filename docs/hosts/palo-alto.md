@@ -1,4 +1,4 @@
-# Palo Alto Networks - Host models with matching ports
+# Palo Alto Networks - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,6 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | PAN-QSFP28-100GBASE-SR4 (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ➖ untested | PAN-QSFP28-100GBASE-LR4 (untested) |
 
 ## Test records
@@ -14,7 +15,7 @@ No test record on this vendor's equipment yet.
 
 ## Models (19)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | PA-3430 | PA-3430 | 2 | - | [device-types/Palo Alto/PA-3430.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Palo Alto/PA-3430.yaml) |
 | PA-3430 | PA-3430 | 2 | - | [device-types/Palo Alto Networks/PA-3430.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Palo Alto Networks/PA-3430.yaml) |

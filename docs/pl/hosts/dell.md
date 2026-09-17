@@ -1,4 +1,4 @@
-# Dell - Modele hostów z pasującymi portami
+# Dell - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,8 +8,8 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | QSFP28-100G-SR4 (nietestowany) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | QSFP-100G-CWDM4 (nietestowany) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | - (niekompatybilny), QSFP28-100G-SR4 (kompatybilny) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | QSFP-100G-CWDM4 (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 407-BCDH (kompatybilny), 407-BCDH-I (kompatybilny), QSFP28-100G-LR4 (nietestowany) |
 
 ## Rekordy testów
@@ -18,7 +18,7 @@ No test record on this vendor's equipment yet.
 
 ## Modele (11)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | PowerScale F710 | - | 4 | [Karta katalogowa](https://www.delltechnologies.com/asset/en-us/products/networking/technical-support/dell_emc_networking-s5200_on_spec_sheet.pdf) | [device-types/Dell/PowerScale-F710.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Dell/PowerScale-F710.yaml) |
 | PowerSwitch N3248P-ON | N3248P-ON | 2 | [Karta katalogowa](https://www.delltechnologies.com/asset/en-us/products/networking/technical-support/dell_emc_networking-s5200_on_spec_sheet.pdf) | [device-types/Dell/PowerSwitch-N3248P-ON.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Dell/PowerSwitch-N3248P-ON.yaml) |

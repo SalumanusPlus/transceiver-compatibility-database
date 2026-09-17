@@ -1,0 +1,36 @@
+# Nokia - Host models with matching ports (QSFP-DD)
+
+Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `400gbase-x-qsfpdd`, imported 2026-09-09. Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
+
+## Coding
+
+| Module | Status | OEM part number |
+|---|---|---|
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ compatible | 3HE10551AA (compatible) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | 1AB474800004 (compatible) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | - (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ conditional | - (conditional) |
+| [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | 3HE10550AA (compatible), 3AL82074AA (compatible), 3FE73400AA (compatible) |
+
+## Test records
+
+| Test | Module | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2022-09-00-0010](../../data/tests/2022/09/T-2022-09-00-0010.json) | Q28SSLOCQD002CGP | n/r | nokia | ⚠️ partial | n/r | 2022-09 | field-report (reviewed) |
+| [T-2025-00-00-0005](../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ pass | n/r | 2025 | field-report (reviewed) |
+
+## Models (11)
+
+| Model | Part number | Ports | Datasheet | Source |
+|---|---|---|---|---|
+| 7220 IXR-D4 28*100GE | 3HE19309AA | 8 | - | [device-types/Nokia/7220-IXR-D4-28-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D4-28-100GE.yaml) |
+| 7220 IXR-D5 32*400GE | 3HE19313AA | 32 | - | [device-types/Nokia/7220-IXR-D5-32-400GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D5-32-400GE.yaml) |
+| 7220 IXR-H3 32QSFPDD 2SFP+ | 3HE16425AA | 32 | - | [device-types/Nokia/7220-IXR-H3-32QSFPDD-2SFPP.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-H3-32QSFPDD-2SFPP.yaml) |
+| 7220 IXR-H4 64QSFPDD 2SFP+ | 3HE17750AA | 32 | - | [device-types/Nokia/7220-IXR-H4-64QSFPDD-2SFPP.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-H4-64QSFPDD-2SFPP.yaml) |
+| 7750 SR-1-24D 24QSFPDD-400ge | 3HE17764AA | 24 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1-24D-24QSFPDD-400GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1-24D-24QSFPDD-400GE.yaml) |
+| 7750 SR-1-48D (CR 2800G+) | 3HE16460AA | 48 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1-48D-cr-2800g-plus.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1-48D-cr-2800g-plus.yaml) |
+| 7750 SR-1-48D (ER 2800G+) | 3HE16460BA | 48 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1-48D-er-2800g-plus.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1-48D-er-2800g-plus.yaml) |
+| 7750 SR-1-48D (HE 2800G+) | 3HE16460CA | 48 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1-48D-he-2800g-plus.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1-48D-he-2800g-plus.yaml) |
+| 7750 SR-1x-48D (CR 4800g) | 3HE17762AA | 48 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1x-48D-cr-4800g.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1x-48D-cr-4800g.yaml) |
+| 7750 SR-1x-48D (ER 4800G) | 3HE17762BA | 48 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1x-48D-er-4800g.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1x-48D-er-4800g.yaml) |
+| 7750 SR-1x-48D (HE 4800G) | 3HE17762CA | 48 | [Datasheet](https://www.nokia.com/asset/164728/) | [device-types/Nokia/7750-SR-1x-48D-he-4800g.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7750-SR-1x-48D-he-4800g.yaml) |

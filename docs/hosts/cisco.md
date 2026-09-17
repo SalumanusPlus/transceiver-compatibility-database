@@ -1,4 +1,4 @@
-# Cisco - Host models with matching ports
+# Cisco - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,20 +6,22 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ untested | - (untested) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | QSFP-100G-SR4-S (untested) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ untested | QSFP-100G-LR-S (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | QSFP-100G-CWDM4-S (untested) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ compatible | - (compatible) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | QSFP-100G-SM-SR (untested), QSFP-100G-SR4-S (compatible) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | QSFP-100G-LR-S (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ conditional | - (incompatible), QSFP-100G-CWDM4-S (conditional) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP-100G-LR4-S (compatible) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ untested | - (untested) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ compatible | - (compatible) |
 
 ## Test records
 
-No test record on this vendor's equipment yet.
+| Test | Module | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2022-10-00-0011](../../data/tests/2022/10/T-2022-10-00-0011.json) | QDDSSMOBQE0-5CGP | n/r | cisco | ✅ pass | n/r | 2022-10 | field-report (reviewed) |
 
 ## Models (54)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | 8201-24H8FH | 8201-24H8FH | 24 | [Datasheet](https://www.cisco.com/c/en/us/products/collateral/routers/8000-series-routers/8200-series-routers-ds.html) | [device-types/Cisco/8201-24H8FH.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Cisco/8201-24H8FH.yaml) |
 | ASR-9901 | ASR-9901 | 2 | [Datasheet](https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-740540.html) | [device-types/Cisco/ASR-9901.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Cisco/ASR-9901.yaml) |

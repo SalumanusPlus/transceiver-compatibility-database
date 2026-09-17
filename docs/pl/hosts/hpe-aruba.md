@@ -1,4 +1,4 @@
-# HPE / Aruba - Modele hostów z pasującymi portami
+# HPE / Aruba - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,9 +8,9 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nietestowany | - (nietestowany) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | JL309A (nietestowany) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | R0Z30A (nietestowany) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ warunkowo | - (warunkowo) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ⚠️ warunkowo | 845966-B21 (niekompatybilny), JL309A (warunkowo) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | R0Z30A (nietestowany), ROZ30A (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ⚠️ warunkowo | JL310A (warunkowo) |
 
 ## Rekordy testów
@@ -19,7 +19,7 @@ No test record on this vendor's equipment yet.
 
 ## Modele (22)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | Aruba 10000-48Y6C Back-to-Front | R8P14A | 6 | - | [device-types/HPE/Aruba-10000-48Y6C-Back-to-Front.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/HPE/Aruba-10000-48Y6C-Back-to-Front.yaml) |
 | Aruba 10000-48Y6C Front-to-Back | R8P13A | 6 | - | [device-types/HPE/Aruba-10000-48Y6C-Front-To-Back.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/HPE/Aruba-10000-48Y6C-Front-To-Back.yaml) |

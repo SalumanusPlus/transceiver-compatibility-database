@@ -62,16 +62,16 @@ No measured batches published yet. Values below are datasheet limits.
 
 ## Coding compatibility register
 
-Source: Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested — the published list establishes that coding exists, nothing more. The list is also short: of five host entries, three carry no part number at all. Snapshot 2026-09-17.
+Source: GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them. Snapshot 2026-07-03.
 
 | Host vendor | OEM part number | Status | Notes |
 |---|---|---|---|
-| GBC Photonics | QDDSSMOBQE0.5CGP | ✅ compatible | Native coding, factory default. The product page labels this row 'ex. Cisco&Others', meaning the generic coding accepted by hosts that do not enforce a vendor check. |
-| Cisco | - | ➖ untested | Listed with no Cisco part number. Cisco's own 400G DR4 part is QDD-400G-DR4-S; whether that is what the coding targets is not stated on the list and is not assumed here. |
-| Edgecore | - | ➖ untested | Listed as a generic 400G QSFP-DD port with no separate Edgecore part number. |
-| Infinera | ZXS-QDD4ZZZZ-00 | ➖ untested |  |
-| Juniper | 740-085351 (QDD-400G-DR4) | ➖ untested |  |
-| UfiSpace | - | ➖ untested | Listed as a generic 400G QSFP-DD port with no separate UfiSpace part number. |
+| Cisco | - | ✅ compatible | Confirmed on Cisco Nexus 9000 at a system integrator, internal ref WP/22/10/0114 (2022-10), see T-2022-10-00-0011. |
+| Edgecore | - | ✅ compatible |  |
+| GBC Photonics | QDDSSMOBQE0.5CGP | ✅ compatible | Native (factory) coding. |
+| Infinera | ZXS-QDD4ZZZZ-00 | ⚠️ conditional | Coding based on an FR4 profile; may not work. |
+| Juniper | 740-085351 (QDD-400G-DR4) | ✅ compatible |  |
+| UfiSpace | - | ✅ compatible |  |
 
 ## OEM part numbers: 400GBASE-DR4 QSFP-DD
 
@@ -79,21 +79,26 @@ OEM part numbers marketed for 400GBASE-DR4 QSFP-DD (4 x 100G PAM4, 1311 nm, MPO-
 
 | Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
 |---|---|---|---|---|---|
-| Infinera | ZXS-QDD4ZZZZ-00 | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Juniper | 740-085351 (QDD-400G-DR4) | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Edgecore | ET7502-DR4 | equivalent | · no coding in register | [Datasheet](https://www.edge-core.com/products/transceivers-switch/) | no coding for this exact part number in the register |
+| H3C | QSFPDD-400G-FR4-WDM1300 | variant | · no coding in register | [Datasheet](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | 400GBASE-FR4 (4 x 100G CWDM, duplex LC, 2 km); different PMD; no coding for this exact part number in the register |
+| H3C | QSFPDD-400G-LR4-WDM1300-DC | variant | · no coding in register | [Datasheet](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | 400GBASE-LR4 (duplex LC, 10 km); different PMD; no coding for this exact part number in the register |
+| H3C | QSFPDD-400G-LR8-WDM1300 | variant | · no coding in register | [Datasheet](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | 400GBASE-LR8 (8 x 50G LAN-WDM); different PMD; no coding for this exact part number in the register |
+| H3C | QSFPDD-400G-SR8-MM850 | variant | · no coding in register | [Datasheet](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | 400GBASE-SR8 (MMF); different PMD; no coding for this exact part number in the register |
+| Infinera | ZXS-QDD4ZZZZ-00 | equivalent | ⚠️ conditional | - |  |
+| Juniper | 740-085351 (QDD-400G-DR4) | equivalent | ✅ compatible | - |  |
 
 ## Host models with matching ports
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Host vendor | Coding | Models | QSFP28 ports | Tested |
+| Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|
-| [Cisco](../hosts/cisco.md) | ➖ untested | 54 | 814 | - |
-| [Edgecore](../hosts/edgecore.md) | ➖ untested | 8 | 82 | - |
-| [Infinera](../hosts/infinera.md) | ➖ untested | 1 | 12 | - |
-| [Juniper](../hosts/juniper.md) | ➖ untested | 86 | 1826 | - |
-| [UfiSpace](../hosts/ufispace.md) | ➖ untested | 4 | 67 | - |
+| [Cisco](../hosts/cisco-qsfpdd.md) | ✅ compatible | 18 | 337 | [T-2022-10-00-0011](../../data/tests/2022/10/T-2022-10-00-0011.json) |
+| [Juniper](../hosts/juniper-qsfpdd.md) | ✅ compatible | 32 | 764 | - |
+| [UfiSpace](../hosts/ufispace-qsfpdd.md) | ✅ compatible | 1 | 2 | - |
 
 ## Test records
 
--
+| Test | Platform | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2022-10-00-0011](../../data/tests/2022/10/T-2022-10-00-0011.json) | Cisco N9K (model not recorded) | n/r | cisco | ✅ pass | n/r | 2022-10 | field-report (reviewed) |

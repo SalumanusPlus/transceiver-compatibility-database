@@ -1,0 +1,54 @@
+{
+  "id": "fortinet-qsfpdd",
+  "vendor": "Fortinet",
+  "register_host_vendor": "Fortinet",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Fortinet"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "FortiGate 3701F",
+      "part_number": "FG-3701F",
+      "slug": "fortinet-fg-3701f",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-3701F.yaml",
+      "yaml_hash": "000911ab9c266a45fd4710945c82e75b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate Module 7620F",
+      "part_number": "FPM-7620F",
+      "slug": "fortinet-fpm-7620f",
+      "port_count": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FPM-7620F.yaml",
+      "yaml_hash": "0443f67c7b204fae03d5d0e28454c8e9",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Fortinet Interface Module",
+      "part_number": "FIM-7941F",
+      "slug": "fortinet-fim-7941f",
+      "port_count": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FIM-7941F.yaml",
+      "yaml_hash": "55ff4f14a581cba8001f58f9392fb76e",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

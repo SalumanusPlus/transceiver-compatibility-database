@@ -1,0 +1,13 @@
+{
+  "id": "huawei-ce6881-48s6cq",
+  "vendor": "Huawei",
+  "family": "CloudEngine 6800",
+  "model": "CE6881-48S6CQ",
+  "role": "Data center switch",
+  "ports_100g": "QSFP28 (6 uplink)",
+  "firmware_tested": [
+    "V200R022C00SPC500 + patch V200R022SPH010"
+  ],
+  "notes": "Firmware recorded in the register note.",
+  "last_updated": "2026-09-17"
+}

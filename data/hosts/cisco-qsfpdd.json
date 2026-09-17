@@ -1,0 +1,219 @@
+{
+  "id": "cisco-qsfpdd",
+  "vendor": "Cisco",
+  "register_host_vendor": "Cisco",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Cisco"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "8201-24H8FH",
+      "part_number": "8201-24H8FH",
+      "slug": "cisco-8201-24h8fh",
+      "port_count": 8,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/routers/8000-series-routers/8200-series-routers-ds.html",
+      "source_path": "device-types/Cisco/8201-24H8FH.yaml",
+      "yaml_hash": "9d88bec6472f3e793eb750dd9d6a8afd",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8201-32FH",
+      "part_number": "8201-32FH",
+      "slug": "cisco-8201-32fh",
+      "port_count": 32,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/routers/8000-series-routers/8200-series-routers-ds.html",
+      "source_path": "device-types/Cisco/8201-32FH.yaml",
+      "yaml_hash": "dbf0fa56fec291674d7c99bcf641297b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8202-32FH-M",
+      "part_number": "8202-32FH-M",
+      "slug": "cisco-8202-32fh-m",
+      "port_count": 32,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/routers/8000-series-routers/8200-series-routers-ds.html",
+      "source_path": "device-types/Cisco/8202-32FH-M.yaml",
+      "yaml_hash": "50d96dec3a81859d69656e5b0d8460c5",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8212-48FH-M",
+      "part_number": "8212-48FH-M",
+      "slug": "cisco-8212-48fh-m",
+      "port_count": 48,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/routers/8000-series-routers/8200-series-routers-ds.html",
+      "source_path": "device-types/Cisco/8212-48FH-M.yaml",
+      "yaml_hash": "ba58146784b88de7a22321bdc2329df7",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "ASR-9902",
+      "part_number": "ASR-9902",
+      "slug": "cisco-asr-9902",
+      "port_count": 2,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-744663.html",
+      "source_path": "device-types/Cisco/ASR-9902.yaml",
+      "yaml_hash": "b0a978a837e6ae927ae881e1e1b4ace7",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Catalyst 9500 Series",
+      "part_number": null,
+      "slug": "cisco-catalyst-9500-series",
+      "port_count": 12,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-ser-data-sheet-cte-en.html",
+      "source_path": null,
+      "yaml_hash": null,
+      "imported": null,
+      "origin": "manual-entry"
+    },
+    {
+      "model": "Catalyst 9500X-28C8D",
+      "part_number": "C9500X-28C8D",
+      "slug": "cisco-c9500x-28c8d",
+      "port_count": 8,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-ser-data-sheet-cte-en.html",
+      "source_path": "device-types/Cisco/C9500X-28C8D.yaml",
+      "yaml_hash": "460f379a27dd98334e445f4d1caf0bea",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Catalyst 9500X-60L4D",
+      "part_number": null,
+      "slug": "cisco-c9500x-60l4d",
+      "port_count": 4,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-ser-data-sheet-cte-en.html",
+      "source_path": "device-types/Cisco/Catalyst-9500X-60L4D.yaml",
+      "yaml_hash": "0fdcf2944531def743e53dcc7f30a372",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Catalyst C9550-24L4CD",
+      "part_number": "C9550-24L4CD",
+      "slug": "cisco-c9550-24l4cd",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/C9550-24L4CD.yaml",
+      "yaml_hash": "5524701bd48e53e8253f51ec966293e7",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Catalyst C9550-48L4CD",
+      "part_number": "C9550-48L4CD",
+      "slug": "cisco-c9550-48l4cd",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/C9550-48L4CD.yaml",
+      "yaml_hash": "b1fc1bb9ed2ffd3abab7eebf8ef8d569",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Catalyst C9550-96L4D",
+      "part_number": "C9550-96L4D",
+      "slug": "cisco-c9550-96l4d",
+      "port_count": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/C9550-96L4D.yaml",
+      "yaml_hash": "b357a268a8c8cd84d9c667c94902b6d6",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "NCS-57B1-5DSE-SYS",
+      "part_number": "NCS-57B1-5DSE-SYS",
+      "slug": "cisco-ncs-57b1-5dse-sys",
+      "port_count": 5,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/routers/network-convergence-system-5700-series/datasheet-listing.html",
+      "source_path": "device-types/Cisco/NCS-57B1-5DSE-SYS.yaml",
+      "yaml_hash": "99d325e0480ef37c69b138f65c515092",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "NCS-57B1-6D24-SYS",
+      "part_number": "NCS-57B1-6D24-SYS",
+      "slug": "cisco-ncs-57b1-6d24-sys",
+      "port_count": 6,
+      "datasheet_url": "https://www.cisco.com/c/en/us/products/routers/network-convergence-system-5700-series/datasheet-listing.html",
+      "source_path": "device-types/Cisco/NCS-57B1-6D24-SYS.yaml",
+      "yaml_hash": "e3f59275b2dd1583b8db1ddb2e3adfb0",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Nexus 9316D-GX",
+      "part_number": "N9K-C9316D-GX",
+      "slug": "cisco-n9k-c9316d-gx",
+      "port_count": 16,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/N9K-C9316D-GX.yaml",
+      "yaml_hash": "3cf41c05f12c3e0f2394703fddee3d31",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Nexus 9332D-GX2B",
+      "part_number": "N9K-C9332D-GX2B",
+      "slug": "cisco-n9k-c9332d-gx2b",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/N9K-C9332D-GX2B.yaml",
+      "yaml_hash": "52db0d5f97cc7b54a923a326b95c9b6b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Nexus 9348D-GX2A",
+      "part_number": "N9K-C9348D-GX2A",
+      "slug": "cisco-n9k-c9348d-gx2a",
+      "port_count": 48,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/N9K-C9348D-GX2A.yaml",
+      "yaml_hash": "5765a4d0a231476d5d5e2984e9515caf",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Nexus 93600CD-GX",
+      "part_number": "N9K-C93600CD-GX",
+      "slug": "cisco-n9k-c93600cd-gx",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/N9K-C93600CD-GX.yaml",
+      "yaml_hash": "62146ca56684c388d68e9f0b76b79cae",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Nexus 9364D-GX2A",
+      "part_number": "N9K-C9364D-GX2A",
+      "slug": "cisco-n9k-c9364d-gx2a",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Cisco/N9K-C9364D-GX2A.yaml",
+      "yaml_hash": "445c08fe3d279b14edfc469d0d4f2187",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

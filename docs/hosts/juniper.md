@@ -1,4 +1,4 @@
-# Juniper - Host models with matching ports
+# Juniper - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,12 +6,12 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ untested | - (untested) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | 740-058734 (QSFP-100GBASE-SR4) (untested), 740-061405 (JNP-QSFP-100G-SR4) (untested) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ untested | - (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | 740-061408 (JNP-QSFP-100G-CWDM) (untested) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ conditional | - (conditional) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | JNP-QSFP-100G-SR4 (compatible), QSFP-100GBASE-SR4 (compatible) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | - (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | JNP-QSFP-100G-CWDM (740-061408) (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP-100G-LR4-D (740-073859) (compatible) |
-| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ untested | 740-085351 (QDD-400G-DR4) (untested) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ compatible | 740-085351 (QDD-400G-DR4) (compatible) |
 
 ## Test records
 
@@ -19,7 +19,7 @@ No test record on this vendor's equipment yet.
 
 ## Models (86)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | ACX5448-M | - | 6 | - | [device-types/Juniper/ACX5448-M.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Juniper/ACX5448-M.yaml) |
 | ACX7024-AC | ACX7024 | 4 | [Datasheet](https://www.juniper.net/us/en/products/routers/acx-series/acx7000-family-cloud-metro-routers/acx7000-line/acx7024-acx7024x-cloud-metro-routers-datasheet.html) | [device-types/Juniper/ACX7024-AC.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Juniper/ACX7024-AC.yaml) |

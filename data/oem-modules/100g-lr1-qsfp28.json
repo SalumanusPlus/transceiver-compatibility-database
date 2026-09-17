@@ -7,9 +7,53 @@
     "Q28SSLOBSE010CGP"
   ],
   "sources": {
-    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SSLOBSE010CGP, read 2026-09-17. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+    "oem-optics-db": "OEM transceiver catalogue compiled from vendor transceiver guides and datasheets (source tag per row: net:<vendor>-<doc>)",
+    "vendor-register": "GBC Photonics coding register, snapshot 2026-07-03",
+    "vendor-published-list": "vendor product page, read 2026-09-17"
   },
   "modules": [
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-DR",
+      "relation": "variant",
+      "relation_note": "100GBASE-DR single-lambda, 500 m reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-FR",
+      "relation": "variant",
+      "relation_note": "100GBASE-FR single-lambda, 2 km reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-LR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:arista-pdf",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
     {
       "vendor": "Ciena",
       "part_number": "160-9433-900",
@@ -21,8 +65,78 @@
       "wavelength": "1310nm",
       "datasheet_url": null,
       "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_status": "compatible",
+      "coding_note": null
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-DR",
+      "relation": "variant",
+      "relation_note": "100GBASE-DR single-lambda, 500 m reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-DR-S",
+      "relation": "variant",
+      "relation_note": "100GBASE-DR single-lambda, 500 m reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-FR",
+      "relation": "variant",
+      "relation_note": "100GBASE-FR single-lambda, 2 km reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-FR-S",
+      "relation": "variant",
+      "relation_note": "100GBASE-FR single-lambda, 2 km reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-LR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     },
     {
       "vendor": "Cisco",
@@ -34,9 +148,9 @@
       "media": "SMF",
       "wavelength": "1310nm",
       "datasheet_url": null,
-      "source": "vendor-published-list",
-      "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": "compatible",
+      "coding_note": null
     },
     {
       "vendor": "Edgecore",
@@ -50,7 +164,63 @@
       "datasheet_url": null,
       "source": "vendor-published-list",
       "coding_status": "untested",
-      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+      "coding_note": null
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "QSFP28-100G-DR",
+      "relation": "variant",
+      "relation_note": "100GBASE-DR single-lambda, 500 m reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:huawei-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-DR",
+      "relation": "variant",
+      "relation_note": "100GBASE-DR single-lambda, 500 m reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-FR",
+      "relation": "variant",
+      "relation_note": "100GBASE-FR single-lambda, 2 km reach; not LR (10 km)",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-LR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "no coding for this exact part number in the register"
     }
   ],
   "last_updated": "2026-09-17"

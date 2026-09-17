@@ -1,4 +1,4 @@
-# NVIDIA / Mellanox - Host models with matching ports
+# NVIDIA / Mellanox - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,8 +6,9 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | MMA1B00-C100D (untested) |
-| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ➖ untested | - (untested) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | MMA1B00-C100D (compatible) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | - (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | MMA1L30-CM (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | MMA1L10-CR (compatible) |
 
 ## Test records
@@ -16,7 +17,7 @@ No test record on this vendor's equipment yet.
 
 ## Models (10)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | MSN2100-CB2F | MSN2100-CB2F | 16 | - | [device-types/Mellanox/MSN2100-CB2F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Mellanox/MSN2100-CB2F.yaml) |
 | MSN2700-CS2F | MSN2700-CS2F | 32 | - | [device-types/Mellanox/MSN2700-CS2F.yml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Mellanox/MSN2700-CS2F.yml) |

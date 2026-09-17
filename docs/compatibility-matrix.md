@@ -4,11 +4,17 @@ Three result states: pass, partial (link works, something else does not, see not
 
 | Module | Platform | Firmware | Coding | Result | DDM | Test | Date |
 |---|---|---|---|---|---|---|---|
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Huawei CE6881-48S6CQ | V200R022C00SPC500 + V200R022SPH010 | huawei | ✅ pass | n/r | [T-2023-12-21-0007](./../data/tests/2023/12/T-2023-12-21-0007.json) | 2023-12-21 |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Arista (model not recorded) | n/r | arista | ✅ pass | n/r | [T-2024-07-19-0008](./../data/tests/2024/07/T-2024-07-19-0008.json) | 2024-07-19 |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Nokia (model not recorded) | n/r | nokia | ⚠️ partial | n/r | [T-2022-09-00-0010](./../data/tests/2022/09/T-2022-09-00-0010.json) | 2022-09 |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Extreme Networks X690 (also X695, X870 per register) | EXOS 32.6.x / 32.7.x | extreme | ⚠️ partial | n/r | [T-2023-02-00-0006](./../data/tests/2023/02/T-2023-02-00-0006.json) | 2023-02 |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Infinera (model not recorded) | n/r | infinera | ✅ pass | n/r | [T-2024-08-00-0009](./../data/tests/2024/08/T-2024-08-00-0009.json) | 2024-08 |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Infinera MXP200GOTN | n/r | infinera | ✅ pass | n/r | [T-2024-04-00-0004](./../data/tests/2024/04/T-2024-04-00-0004.json) | 2024-04 |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Arista (model not recorded) | n/r | arista | ✅ pass | n/r | [T-2024-07-19-0001](./../data/tests/2024/07/T-2024-07-19-0001.json) | 2024-07-19 |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Ciena 5120 | n/r | ciena | ✅ pass | n/r | [T-2024-11-00-0002](./../data/tests/2024/11/T-2024-11-00-0002.json) | 2024-11 |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Ciena 5120 | n/r | ciena | ❌ fail | n/r | [T-2024-11-00-0003](./../data/tests/2024/11/T-2024-11-00-0003.json) | 2024-11 |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Nokia FANT network termination card | n/r | nokia | ✅ pass | n/r | [T-2025-00-00-0005](./../data/tests/2025/T-2025-00-00-0005.json) | 2025 |
+| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Cisco N9K (model not recorded) | n/r | cisco | ✅ pass | n/r | [T-2022-10-00-0011](./../data/tests/2022/10/T-2022-10-00-0011.json) | 2022-10 |
 
 ## Coding compatibility register
 
@@ -16,54 +22,71 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Module | Host vendor | OEM part number | Status |
 |---|---|---|---|
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | GBC Photonics | - | ✅ compatible |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Arista | QSFP-100G-SWDM4 | ➖ untested |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Aruba (HPE) | - | ➖ untested |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Broadcom | - | ➖ untested |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Cisco | - | ➖ untested |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Extreme | - | ➖ untested |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Huawei | - | ➖ untested |
-| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Juniper | - | ➖ untested |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Arista | QSFP-100G-SWDM4 | ✅ compatible |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Aruba (HPE) | - | ⚠️ conditional |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Broadcom | - | ✅ compatible |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Cisco | - | ✅ compatible |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Extreme | - | ⚠️ conditional |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | GBC Photonics | Q28SML85QV010CGP | ✅ compatible |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | H3C | - | ❌ incompatible |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Huawei | - | ✅ compatible |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Juniper | - | ⚠️ conditional |
+| [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Nokia | 3HE10551AA | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Arista | QSFP-100G-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Aruba (HPE) | 845966-B21 | ❌ incompatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Aruba (HPE) | JL309A | ⚠️ conditional |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Broadcom | - | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Brocade | 100G-QSFP28-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Cisco | QSFP-100G-SM-SR | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Cisco | QSFP-100G-SR4-S | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Dell | - | ❌ incompatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Dell | QSFP28-100G-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | ECI | OTR100Q28-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Edgecore | ET7402-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Emerge | - | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Extreme | 100G-QSFP28-SR4-I | ✅ compatible |
 | [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | GBC Photonics | Q28SMM85QV010CGP | ✅ compatible |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Arista | QSFP-100G-SR4 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Aruba (HPE) | JL309A | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Broadcom | - | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Brocade | 100G-QSFP28-SR4 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Cisco | QSFP-100G-SR4-S | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Dell | QSFP28-100G-SR4 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | ECI | OTR100Q28-SR4 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Edgecore | ET7402-SR4 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Emerge | - | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Extreme | 100G-QSFP28-SR4-I | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Huawei | 02311GBW | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Huawei | 02313URQ | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Infinera | TOM-100G-Q-SR4 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Juniper | 740-058734 (QSFP-100GBASE-SR4) | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Juniper | 740-061405 (JNP-QSFP-100G-SR4) | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | NVIDIA / Mellanox | MMA1B00-C100D | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Nokia | 1AB474800004 | ➖ untested |
-| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ➖ untested |
-| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | GBC Photonics | - | ✅ compatible |
-| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ➖ untested |
-| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | H3C | JL274A | ❌ incompatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Huawei | 02311GBW | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Huawei | 02313URQ | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Infinera | TOM-100G-Q-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Ixia | QSFP28-SR4-XCVR | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Juniper | JNP-QSFP-100G-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Juniper | QSFP-100GBASE-SR4 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Nokia | 1AB474800004 | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | NVIDIA / Mellanox | MMA1B00-C100D | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Palo Alto Networks | PAN-QSFP28-100GBASE-SR4 | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Supermicro | TRX-100GbE-SR4-FIN | ➖ untested |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ✅ compatible |
+| [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | ZTE | 033030600022 | ➖ untested |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ✅ compatible |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ✅ compatible |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Edgecore | - | ✅ compatible |
 | [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Edgecore | ET7402-LR1 | ➖ untested |
-| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Extreme | - | ➖ untested |
-| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Juniper | - | ➖ untested |
-| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | NVIDIA / Mellanox | - | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | GBC Photonics | Q28SSLOCQD002CGP | ✅ compatible |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ➖ untested |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Extreme | - | ⚠️ conditional |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | GBC Photonics | Q28SSLOBSE010CGP | ✅ compatible |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Juniper | - | ✅ compatible |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Nokia | - | ✅ compatible |
+| [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | NVIDIA / Mellanox | - | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ✅ compatible |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Aruba (HPE) | R0Z30A | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Ciena | 160-9403-900 | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Cisco | QSFP-100G-CWDM4-S | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Dell | QSFP-100G-CWDM4 | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Edgecore | - | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Extreme | 100G-QSFP28-CWDM4-2KM | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Fortinet | FN-TRAN-QSFP28-CWDM4 | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Huawei | 02311MNN | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Infinera | TOM-100G-Q-CWDM4 | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Juniper | 740-061408 (JNP-QSFP-100G-CWDM) | ➖ untested |
-| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | MikroTik | Q28+IRDLC2D | ➖ untested |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Aruba (HPE) | ROZ30A | ⚠️ conditional |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Ciena | 160-9403-900 | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Cisco | - | ❌ incompatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Cisco | QSFP-100G-CWDM4-S | ⚠️ conditional |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Dell | QSFP-100G-CWDM4 | ⚠️ conditional |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Edgecore | - | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Extreme | 100G-QSFP28-CWDM4-2KM | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Fortinet | FN-TRAN-QSFP28-CWDM4 | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | GBC Photonics | Q28SSLOCQD002CGP | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | H3C | - | ❌ incompatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Huawei | 02311MNN | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Infinera | TOM-100G-Q-CWDM4 | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Juniper | JNP-QSFP-100G-CWDM (740-061408) | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | MikroTik | Q28+IRDLC2D | ✅ compatible |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Nokia | - | ⚠️ conditional |
+| [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | NVIDIA / Mellanox | MMA1L30-CM | ➖ untested |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Alcatel-Lucent | QSFP-100G-LR4 (903878-90) | ✅ compatible |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Arista | QSFP-100G-LR4 | ✅ compatible |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Aruba (HPE) | JL310A | ⚠️ conditional |
@@ -94,33 +117,42 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Nokia | 3FE73400AA | ✅ compatible |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | ➖ untested |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | UfiSpace | - | ✅ compatible |
+| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Cisco | - | ✅ compatible |
+| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Edgecore | - | ✅ compatible |
 | [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | GBC Photonics | QDDSSMOBQE0.5CGP | ✅ compatible |
-| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Cisco | - | ➖ untested |
-| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Edgecore | - | ➖ untested |
-| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Infinera | ZXS-QDD4ZZZZ-00 | ➖ untested |
-| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Juniper | 740-085351 (QDD-400G-DR4) | ➖ untested |
-| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | UfiSpace | - | ➖ untested |
+| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Infinera | ZXS-QDD4ZZZZ-00 | ⚠️ conditional |
+| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Juniper | 740-085351 (QDD-400G-DR4) | ✅ compatible |
+| [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | UfiSpace | - | ✅ compatible |
 
 ## Host models with matching ports
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Host vendor | Models | QSFP28 ports | Test records |
-|---|---|---|---|
+| Host vendor | Form factor | Models | Ports | Test records |
+|---|---|---|---|---|
 | [Alcatel-Lucent](./hosts/alcatel-lucent.md) | 2 | 8 | 0 |
-| [Arista](./hosts/arista.md) | 143 | 2963 | 1 |
+| [Arista](./hosts/arista-qsfpdd.md) | 35 | 546 | 2 |
+| [Arista](./hosts/arista.md) | 143 | 2963 | 2 |
+| [Ciena](./hosts/ciena-qsfpdd.md) | 8 | 94 | 2 |
 | [Ciena](./hosts/ciena.md) | 7 | 70 | 2 |
-| [Cisco](./hosts/cisco.md) | 54 | 814 | 0 |
+| [Cisco](./hosts/cisco-qsfpdd.md) | 18 | 337 | 1 |
+| [Cisco](./hosts/cisco.md) | 54 | 814 | 1 |
 | [Dell](./hosts/dell.md) | 11 | 99 | 0 |
 | [Edgecore](./hosts/edgecore.md) | 8 | 82 | 0 |
-| [Extreme Networks](./hosts/extreme.md) | 34 | 336 | 0 |
+| [Extreme Networks](./hosts/extreme.md) | 34 | 336 | 1 |
+| [Fortinet](./hosts/fortinet-qsfpdd.md) | 3 | 8 | 0 |
 | [Fortinet](./hosts/fortinet.md) | 15 | 126 | 0 |
 | [HPE / Aruba](./hosts/hpe-aruba.md) | 22 | 174 | 0 |
-| [Huawei](./hosts/huawei.md) | 20 | 192 | 0 |
-| [Infinera](./hosts/infinera.md) | 1 | 12 | 1 |
+| [Huawei](./hosts/huawei.md) | 20 | 192 | 1 |
+| [Infinera](./hosts/infinera.md) | 1 | 12 | 2 |
+| [Juniper](./hosts/juniper-qsfpdd.md) | 32 | 764 | 0 |
 | [Juniper](./hosts/juniper.md) | 86 | 1826 | 0 |
 | [MikroTik](./hosts/mikrotik.md) | 6 | 28 | 0 |
-| [Nokia](./hosts/nokia.md) | 8 | 246 | 1 |
+| [Nokia](./hosts/nokia-qsfpdd.md) | 11 | 416 | 2 |
+| [Nokia](./hosts/nokia.md) | 8 | 246 | 2 |
+| [NVIDIA / Mellanox](./hosts/nvidia-mellanox-qsfpdd.md) | 1 | 32 | 0 |
 | [NVIDIA / Mellanox](./hosts/nvidia-mellanox.md) | 10 | 248 | 0 |
+| [Palo Alto Networks](./hosts/palo-alto-qsfpdd.md) | 1 | 6 | 0 |
 | [Palo Alto Networks](./hosts/palo-alto.md) | 19 | 86 | 0 |
+| [UfiSpace](./hosts/ufispace-qsfpdd.md) | 1 | 2 | 0 |
 | [UfiSpace](./hosts/ufispace.md) | 4 | 67 | 0 |

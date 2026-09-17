@@ -1,31 +1,181 @@
 {
   "module": "Q28SSLOCQD002CGP",
   "source": {
-    "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every row is therefore status=untested — the published list establishes that coding exists, nothing more. Rows will be upgraded to compatible only against a register snapshot or a test record.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-register",
+    "description": "GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them.",
+    "snapshot_date": "2026-07-03",
+    "previous_source": "vendor-published-list read 2026-09-17 (v0.3.0-v0.4.0); superseded by the register in v0.5.0"
   },
   "records": [
+    {
+      "host_vendor": "Alcatel-Lucent",
+      "oem_pn": "QSFP-100G-CWDM4 (903877-90)",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 62529,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QSFP-100G-CWDM4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 58695,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Aruba (HPE)",
+      "oem_pn": "R0Z30A",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The product page prints this as ROZ30A with a letter O. The Aruba part number uses a zero. Listed on the vendor product page; no entry in the coding register."
+    },
+    {
+      "host_vendor": "Aruba (HPE)",
+      "oem_pn": "ROZ30A",
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 59925,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host requires a checksum that cannot be computed for this module. Host validates a serial-number based checksum. Modules are programmed to order for this host (lead time approx. 72 h); confirm availability before ordering. The register also carries an incompatible entry for another hardware or coding series of this part."
+    },
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": "160-9403-900",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 61924,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 60761,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed incompatible in the register; no reason recorded."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-CWDM4-S",
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 1563,
+      "register_snapshot": "2026-07-03",
+      "notes": "Dedicated CWDM4 coding does not work on Cisco Nexus 9300; Cisco LR4 coding is recommended on that host."
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "QSFP-100G-CWDM4",
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 35531,
+      "register_snapshot": "2026-07-03",
+      "notes": "Depending on the host, the module may identify as a type other than CWDM4. Coding built from the module EEPROM with a standard Dell LR4 identification entry; depending on the host the module may identify as a type other than CWDM4. Depending on the host, the module may identify as a type other than CWDM4."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 57404,
+      "register_snapshot": "2026-07-03",
+      "notes": "Tested on Edgecore AS7326-56X; compatibility confirmed."
+    },
+    {
+      "host_vendor": "Extreme",
+      "oem_pn": "100G-QSFP28-CWDM4-2KM",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 2998,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed by tests at a telecom operator's lab (week 7, 2023) on Extreme X690, see T-2023-02-00-0006. The modules also work as stacking-port interfaces of a V400 stack on X690 in alternative mode (configure stacking-support stack-ports all selection native V400 alternative). On X690/X695/X870 EXOS 32.6.x or 32.7.x is required; identification is incomplete but the link works. Works on Extreme X690, X695 and X870 after upgrading EXOS to 32.6.x or 32.7.x; identification is incomplete but the link works."
+    },
+    {
+      "host_vendor": "Fortinet",
+      "oem_pn": "FN-TRAN-QSFP28-CWDM4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 59723,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
     {
       "host_vendor": "GBC Photonics",
       "oem_pn": "Q28SSLOCQD002CGP",
       "status": "compatible",
       "source": "vendor-register",
-      "notes": "Native coding, factory default."
+      "register_row_id": null,
+      "register_snapshot": "2026-07-03",
+      "notes": "Native (factory) coding."
     },
-    { "host_vendor": "Alcatel-Lucent", "oem_pn": "QSFP-100G-CWDM4 (903877-90)", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Arista", "oem_pn": "QSFP-100G-CWDM4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Aruba (HPE)", "oem_pn": "R0Z30A", "status": "untested", "source": "vendor-register", "notes": "The product page prints this as ROZ30A with a letter O. The Aruba part number uses a zero." },
-    { "host_vendor": "Ciena", "oem_pn": "160-9403-900", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-CWDM4-S", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Dell", "oem_pn": "QSFP-100G-CWDM4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Edgecore", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number." },
-    { "host_vendor": "Extreme", "oem_pn": "100G-QSFP28-CWDM4-2KM", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Fortinet", "oem_pn": "FN-TRAN-QSFP28-CWDM4", "status": "untested", "source": "vendor-register", "notes": "Listed for FortiGate platforms." },
-    { "host_vendor": "Huawei", "oem_pn": "02311MNN", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Infinera", "oem_pn": "TOM-100G-Q-CWDM4", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "Juniper", "oem_pn": "740-061408 (JNP-QSFP-100G-CWDM)", "status": "untested", "source": "vendor-register", "notes": null },
-    { "host_vendor": "MikroTik", "oem_pn": "Q28+IRDLC2D", "status": "untested", "source": "vendor-register", "notes": null }
+    {
+      "host_vendor": "H3C",
+      "oem_pn": null,
+      "status": "incompatible",
+      "source": "vendor-register",
+      "register_row_id": 60957,
+      "register_snapshot": "2026-07-03",
+      "notes": "Host requires a checksum that cannot be computed for this module."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02311MNN",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 4066,
+      "register_snapshot": "2026-07-03",
+      "notes": "Status set on the basis of a compatibility document supplied by the customer's engineer (2022)."
+    },
+    {
+      "host_vendor": "Infinera",
+      "oem_pn": "TOM-100G-Q-CWDM4",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 60571,
+      "register_snapshot": "2026-07-03",
+      "notes": "Field test, internal ref WP/24/08/0037 (2024-08), see T-2024-08-00-0009."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "JNP-QSFP-100G-CWDM (740-061408)",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 33392,
+      "register_snapshot": "2026-07-03",
+      "notes": "Confirmed by a report that GPH-series modules deployed at a hosting provider work."
+    },
+    {
+      "host_vendor": "MikroTik",
+      "oem_pn": "Q28+IRDLC2D",
+      "status": "compatible",
+      "source": "vendor-register",
+      "register_row_id": 2686,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": null,
+      "status": "conditional",
+      "source": "vendor-register",
+      "register_row_id": 34316,
+      "register_snapshot": "2026-07-03",
+      "notes": "On Nokia IXR/SR routers FEC could not be enabled on the module; link without FEC only. See T-2022-09-00-0010."
+    },
+    {
+      "host_vendor": "NVIDIA / Mellanox",
+      "oem_pn": "MMA1L30-CM",
+      "status": "untested",
+      "source": "vendor-register",
+      "register_row_id": 58103,
+      "register_snapshot": "2026-07-03",
+      "notes": null
+    }
   ],
   "last_updated": "2026-09-17"
 }

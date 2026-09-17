@@ -60,17 +60,19 @@ Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgr
 
 ## Kodierungs-Kompatibilitätsregister
 
-Quelle: Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested. Three of the seven entries carry a part number. Snapshot 2026-09-17.
+Quelle: GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them. Snapshot 2026-07-03.
 
 | Hersteller des Hosts | OEM-Teilenummer | Status | Anmerkungen |
 |---|---|---|---|
-| GBC Photonics | - | ✅ kompatibel | Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number, as on the SWDM4 module. |
-| Ciena | 160-9433-900 | ➖ nicht getestet |  |
-| Cisco | QSFP-100G-LR-S | ➖ nicht getestet | This part is already listed in data/oem-modules/100gbase-lr4-qsfp28.json as a variant of LR4 with no coding in that register. It is not an LR4 part: it is single-lambda PAM4, which is what this module is. The coding lives here. |
-| Edgecore | ET7402-LR1 | ➖ nicht getestet |  |
-| Extreme | - | ➖ nicht getestet | Listed with no Extreme part number. |
-| Juniper | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Juniper part number. |
-| NVIDIA / Mellanox | - | ➖ nicht getestet | Listed with no Mellanox part number. |
+| Ciena | 160-9433-900 | ✅ kompatibel |  |
+| Cisco | QSFP-100G-LR-S | ✅ kompatibel | Not compatible with Cisco NCS 540. |
+| Edgecore | - | ✅ kompatibel |  |
+| Edgecore | ET7402-LR1 | ➖ nicht getestet | Listed on the vendor product page; no entry in the coding register. |
+| Extreme | - | ⚠️ bedingt kompatibel | Identification on the host may need a minor correction. |
+| GBC Photonics | Q28SSLOBSE010CGP | ✅ kompatibel | Native (factory) coding. |
+| Juniper | - | ✅ kompatibel |  |
+| Nokia | - | ✅ kompatibel |  |
+| NVIDIA / Mellanox | - | ✅ kompatibel | Tested on an NVIDIA/Mellanox ConnectX-5 NIC (MCX516A-CDAT, 2 x 100G QSFP28). |
 
 ## OEM-Teilenummern: 100G-LR1 QSFP28
 
@@ -78,22 +80,35 @@ OEM part numbers marketed for single-wavelength 100G over 10 km SMF (1310 nm, 53
 
 | Hersteller des Hosts | OEM-Teilenummer | Beziehung | Kodierung | Datenblatt | Anmerkungen |
 |---|---|---|---|---|---|
-| Ciena | 160-9433-900 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Cisco | QSFP-100G-LR-S | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
-| Edgecore | ET7402-LR1 | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Arista | QSFP-100G-DR | Variante | · keine Kodierung im Register | - | 100GBASE-DR single-lambda, 500 m reach; not LR (10 km); no coding for this exact part number in the register |
+| Arista | QSFP-100G-FR | Variante | · keine Kodierung im Register | - | 100GBASE-FR single-lambda, 2 km reach; not LR (10 km); no coding for this exact part number in the register |
+| Arista | QSFP-100G-LR | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Ciena | 160-9433-900 | gleichwertig | ✅ kompatibel | - |  |
+| Cisco | QSFP-100G-DR | Variante | · keine Kodierung im Register | - | 100GBASE-DR single-lambda, 500 m reach; not LR (10 km); no coding for this exact part number in the register |
+| Cisco | QSFP-100G-DR-S | Variante | · keine Kodierung im Register | - | 100GBASE-DR single-lambda, 500 m reach; not LR (10 km); no coding for this exact part number in the register |
+| Cisco | QSFP-100G-FR | Variante | · keine Kodierung im Register | - | 100GBASE-FR single-lambda, 2 km reach; not LR (10 km); no coding for this exact part number in the register |
+| Cisco | QSFP-100G-FR-S | Variante | · keine Kodierung im Register | - | 100GBASE-FR single-lambda, 2 km reach; not LR (10 km); no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR-S | gleichwertig | ✅ kompatibel | - |  |
+| Edgecore | ET7402-LR1 | gleichwertig | ➖ nicht getestet | - |  |
+| Huawei | QSFP28-100G-DR | Variante | · keine Kodierung im Register | - | 100GBASE-DR single-lambda, 500 m reach; not LR (10 km); no coding for this exact part number in the register |
+| Juniper | QSFP-100G-DR | Variante | · keine Kodierung im Register | - | 100GBASE-DR single-lambda, 500 m reach; not LR (10 km); no coding for this exact part number in the register |
+| Juniper | QSFP-100G-FR | Variante | · keine Kodierung im Register | - | 100GBASE-FR single-lambda, 2 km reach; not LR (10 km); no coding for this exact part number in the register |
+| Juniper | QSFP-100G-LR | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
 
 ## Host-Modelle mit passenden Ports
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Hersteller des Hosts | Kodierung | Modelle | QSFP28-Ports | Getestet |
+| Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
-| [Ciena](../hosts/ciena.md) | ➖ nicht getestet | 7 | 70 | - |
-| [Cisco](../hosts/cisco.md) | ➖ nicht getestet | 54 | 814 | - |
-| [Edgecore](../hosts/edgecore.md) | ➖ nicht getestet | 8 | 82 | - |
-| [Extreme Networks](../hosts/extreme.md) | ➖ nicht getestet | 34 | 336 | - |
-| [Juniper](../hosts/juniper.md) | ➖ nicht getestet | 86 | 1826 | - |
-| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | ➖ nicht getestet | 10 | 248 | - |
+| [Ciena](../hosts/ciena.md) | ✅ kompatibel | 7 | 70 | - |
+| [Cisco](../hosts/cisco.md) | ✅ kompatibel | 54 | 814 | - |
+| [Edgecore](../hosts/edgecore.md) | ✅ kompatibel | 8 | 82 | - |
+| [Extreme Networks](../hosts/extreme.md) | ⚠️ bedingt kompatibel | 34 | 336 | - |
+| [Juniper](../hosts/juniper.md) | ✅ kompatibel | 86 | 1826 | - |
+| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | ✅ kompatibel | 10 | 248 | - |
+| [Nokia](../hosts/nokia.md) | ✅ kompatibel | 8 | 246 | - |
 
 ## Testprotokolle
 

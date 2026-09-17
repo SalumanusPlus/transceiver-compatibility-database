@@ -1,4 +1,4 @@
-# Nokia - Modele hostów z pasującymi portami
+# Nokia - Modele hostów z pasującymi portami (QSFP28)
 
 > Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
 
@@ -8,18 +8,22 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | 1AB474800004 (nietestowany) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatybilny | 3HE10551AA (kompatybilny) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | 1AB474800004 (kompatybilny) |
+| [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | - (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 3HE10550AA (kompatybilny), 3AL82074AA (kompatybilny), 3FE73400AA (kompatybilny) |
 
 ## Rekordy testów
 
 | Test | Moduł | Firmware | Kodowanie | Wynik | DDM | Data | Źródło |
 |---|---|---|---|---|---|---|---|
+| [T-2022-09-00-0010](../../../data/tests/2022/09/T-2022-09-00-0010.json) | Q28SSLOCQD002CGP | n/r | nokia | ⚠️ częściowo | n/r | 2022-09 | field-report (reviewed) |
 | [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ pass | n/r | 2025 | field-report (reviewed) |
 
 ## Modele (8)
 
-| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+| Model | Numer części | Porty | Karta katalogowa | Źródło |
 |---|---|---|---|---|
 | 7210 SAS-Sx 10/100GE | 3HE11597AARB01 | 4 | - | [device-types/Nokia/7210-SAS-Sx-10-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7210-SAS-Sx-10-100GE.yaml) |
 | 7220 IXR-D2 25/100GE | 3HE15622AA | 8 | - | [device-types/Nokia/7220-IXR-D2-25-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D2-25-100GE.yaml) |

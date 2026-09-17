@@ -1,0 +1,13 @@
+{
+  "id": "infinera-unspecified",
+  "vendor": "Infinera",
+  "family": "unspecified",
+  "model": "not recorded",
+  "role": "Transport / muxponder client port",
+  "ports_100g": "QSFP28 client",
+  "firmware_tested": [
+    "not recorded"
+  ],
+  "notes": "Placeholder platform: the register note gives only the internal test reference.",
+  "last_updated": "2026-09-17"
+}

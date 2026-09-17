@@ -7,7 +7,7 @@ Data licensed CC BY 4.0, tooling MIT.
 
 [![Validate](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml/badge.svg)](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml)
 
-**Last data update:** 2026-09-17 · **Modules:** 3 · **Platforms:** 4 · **Test records:** 5 · **Coding records:** 63 · **OEM part numbers:** 73 · **Host models:** 450 (17 vendors)
+**Last data update:** 2026-09-17 · **Modules:** 6 · **Platforms:** 9 · **Test records:** 11 · **Coding records:** 101 · **OEM part numbers:** 137 · **Host models:** 560 (20 vendors, QSFP28 and QSFP-DD)
 
 ## What is in here
 
@@ -98,7 +98,7 @@ off in `i18n/<lang>.yml`.
 
 See [CITATION.cff](CITATION.cff). Short form:
 
-SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.4.1.
+SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.8.0.
 https://github.com/SalumanusPlus/transceiver-compatibility-database
 
 ## Contributing

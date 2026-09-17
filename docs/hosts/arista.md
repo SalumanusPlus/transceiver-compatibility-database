@@ -1,4 +1,4 @@
-# Arista - Host models with matching ports
+# Arista - Host models with matching ports (QSFP28)
 
 Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
 
@@ -6,9 +6,9 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
-| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ untested | QSFP-100G-SWDM4 (untested) |
-| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | QSFP-100G-SR4 (untested) |
-| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | QSFP-100G-CWDM4 (untested) |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ compatible | QSFP-100G-SWDM4 (compatible) |
+| [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | QSFP-100G-SR4 (compatible) |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | QSFP-100G-CWDM4 (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP-100G-LR4 (compatible) |
 
 ## Test records
@@ -16,10 +16,11 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | Test | Module | Firmware | Coding | Result | DDM | Date | Source |
 |---|---|---|---|---|---|---|---|
 | [T-2024-07-19-0001](../../data/tests/2024/07/T-2024-07-19-0001.json) | Q28SSLOLQE010CGP | n/r | arista | ✅ pass | n/r | 2024-07-19 | field-report (reviewed) |
+| [T-2024-07-19-0008](../../data/tests/2024/07/T-2024-07-19-0008.json) | Q28SML85QV010CGP | n/r | arista | ✅ pass | n/r | 2024-07-19 | field-report (reviewed) |
 
 ## Models (143)
 
-| Model | Part number | QSFP28 ports | Datasheet | Source |
+| Model | Part number | Ports | Datasheet | Source |
 |---|---|---|---|---|
 | CCS-720XP-48TXH-2C-S | CCS-720XP-48TXH-2C-S-2F | 2 | - | [device-types/Arista/CCS-720XP-48TXH-2C-S.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Arista/CCS-720XP-48TXH-2C-S.yaml) |
 | CCS-720XP-48ZC2-2F | CCS-720XP-48ZC2-2F | 2 | - | [device-types/Arista/CCS-720XP-48ZC2-2F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Arista/CCS-720XP-48ZC2-2F.yaml) |

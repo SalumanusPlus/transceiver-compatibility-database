@@ -156,7 +156,7 @@ OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, L
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Hersteller des Hosts | Kodierung | Modelle | QSFP28-Ports | Getestet |
+| Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
 | [Alcatel-Lucent](../hosts/alcatel-lucent.md) | ✅ kompatibel | 2 | 8 | - |
 | [Arista](../hosts/arista.md) | ✅ kompatibel | 143 | 2963 | [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) |

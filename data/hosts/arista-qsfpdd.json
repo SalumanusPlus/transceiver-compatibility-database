@@ -1,0 +1,406 @@
+{
+  "id": "arista-qsfpdd",
+  "vendor": "Arista",
+  "register_host_vendor": "Arista",
+  "form_factors": [
+    "QSFP-DD"
+  ],
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Arista"
+    ],
+    "port_type": "400gbase-x-qsfpdd",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 400GBASE-X QSFP-DD interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "DCS-7050CX4-24D8-F",
+      "part_number": "DCS-7050CX4-24D8-F",
+      "slug": "arista-dcs-7050cx4-24d8-f",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050CX4-24D8-F.yaml",
+      "yaml_hash": "2146dac8d8e7af3681f33ed144929bf4",
+      "imported": "2026-06-10",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050CX4-24D8-R",
+      "part_number": "DCS-7050CX4-24D8-R",
+      "slug": "arista-dcs-7050cx4-24d8-r",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050CX4-24D8-R.yaml",
+      "yaml_hash": "3caa1545feebb19b1e6c98e05744b86f",
+      "imported": "2026-06-10",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050CX4M-48D8-F",
+      "part_number": "DCS-7050CX4M-48D8-F",
+      "slug": "arista-dcs-7050cx4m-48d8-f",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050CX4M-48D8-F.yaml",
+      "yaml_hash": "a625ff1e43718f7043b0134bb1d8abbf",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050DX4-32S-F",
+      "part_number": "DCS-7050DX4-32S-F",
+      "slug": "arista-dcs-7050dx4-32s-f",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050DX4-32S-F.yaml",
+      "yaml_hash": "03dcd805f867a2c1979e4c3b015bf9b0",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050DX4-32S-R",
+      "part_number": "DCS-7050DX4-32S-R",
+      "slug": "arista-dcs-7050dx4-32s-r",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050DX4-32S-R.yaml",
+      "yaml_hash": "264e0314080b32f09bada442d6ede038",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050DX4M-32S-F",
+      "part_number": "DCS-7050DX4M-32S-F",
+      "slug": "arista-dcs-7050dx4m-32s-f",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050DX4M-32S-F.yaml",
+      "yaml_hash": "e6bf6b72b6ba450db4e8144469c18460",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050SDX4-48D8-F",
+      "part_number": "DCS-7050SDX4-48D8-F",
+      "slug": "arista-dcs-7050sdx4-48d8-f",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050SDX4-48D8-F.yaml",
+      "yaml_hash": "621b2b137810e4dc0438f1616554b77d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050SDX4-48D8-R",
+      "part_number": "DCS-7050SDX4-48D8-R",
+      "slug": "arista-dcs-7050sdx4-48d8-r",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050SDX4-48D8-R.yaml",
+      "yaml_hash": "35657df300c773c5b2cfbab76a3d0381",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050SPX4-48D8-F",
+      "part_number": "DCS-7050SPX4-48D8-F",
+      "slug": "arista-dcs-7050spx4-48d8-f",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050SPX4-48D8-F.yaml",
+      "yaml_hash": "bfcaecdf6144ac90e45335fc56909c06",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7050SPX4-48D8-R",
+      "part_number": "DCS-7050SPX4-48D8-R",
+      "slug": "arista-dcs-7050spx4-48d8-r",
+      "port_count": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7050SPX4-48D8-R.yaml",
+      "yaml_hash": "70ab87e96fdeef1824e7eefe574affea",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7060DX4-32",
+      "part_number": null,
+      "slug": "arista-dcs-7060dx4-32",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7060DX4-32.yaml",
+      "yaml_hash": "de4928648075a964fa0f43169ac4a74d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7060DX5-32-F",
+      "part_number": "DCS-7060DX5-32-F",
+      "slug": "arista-dcs-7060dx5-32-f",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7060DX5-32-F.yaml",
+      "yaml_hash": "051dca972f10d4337f87ecc74c50287c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7060DX5-32-R",
+      "part_number": "DCS-7060DX5-32-R",
+      "slug": "arista-dcs-7060dx5-32-r",
+      "port_count": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7060DX5-32-R.yaml",
+      "yaml_hash": "124ea26746134668e332ddc6292dc6cd",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7060DX5-64S-F",
+      "part_number": "DCS-7060DX5-64S-F",
+      "slug": "arista-dcs-7060dx5-64s-f",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7060DX5-64S-F.yaml",
+      "yaml_hash": "0886d35f0eeaa493b12ff06a744a6281",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7060DX5-64S-R",
+      "part_number": "DCS-7060DX5-64S-R",
+      "slug": "arista-dcs-7060dx5-64s-r",
+      "port_count": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7060DX5-64S-R.yaml",
+      "yaml_hash": "95a2402aea177e3f2b650c4e3433a02b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3-32D4-F",
+      "part_number": "DCS-7280CR3-32D4-F",
+      "slug": "arista-dcs-7280cr3-32d4-f",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3-32D4-F.yaml",
+      "yaml_hash": "91d714aad823abecc15355198f62bafa",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3-32D4-R",
+      "part_number": "DCS-7280CR3-32D4-R",
+      "slug": "arista-dcs-7280cr3-32d4-r",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3-32D4-R.yaml",
+      "yaml_hash": "dfda9cbf0b6e46724e66e460ab13d839",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3-36S-F",
+      "part_number": "DCS-7280CR3-36S-F",
+      "slug": "arista-dcs-7280cr3-36s-f",
+      "port_count": 2,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3-36S-F.yaml",
+      "yaml_hash": "096378f25116e1452eb59ee89d2d256c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3-36S-R",
+      "part_number": "DCS-7280CR3-36S-R",
+      "slug": "arista-dcs-7280cr3-36s-r",
+      "port_count": 2,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3-36S-R.yaml",
+      "yaml_hash": "60b7c099c8b7ef7fa006ab646089845a",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3A-48D6-F",
+      "part_number": "DCS-7280CR3A-48D6-F",
+      "slug": "arista-dcs-7280cr3a-48d6-f",
+      "port_count": 6,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3A-48D6-F.yaml",
+      "yaml_hash": "d758e798b690d96efe687f12771f64ed",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3A-48D6-R",
+      "part_number": "DCS-7280CR3A-48D6-R",
+      "slug": "arista-dcs-7280cr3a-48d6-r",
+      "port_count": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Arista/DCS-7280CR3A-48D6-R.yaml",
+      "yaml_hash": "3b55797809f2513adda5eedbf69f7577",
+      "imported": "2026-07-22",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3AM-24D12-F",
+      "part_number": "DCS-7280CR3AM-24D12-F",
+      "slug": "arista-dcs-7280cr3am-24d12-f",
+      "port_count": 12,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3AM-24D12-F.yaml",
+      "yaml_hash": "be8c66ec780f856a444876ca9dad1536",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-32D4-F",
+      "part_number": "DCS-7280CR3K-32D4-F",
+      "slug": "arista-dcs-7280cr3k-32d4-f",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-32D4-F.yaml",
+      "yaml_hash": "26dd758d31eb778e09f89ffbbffead0d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-32D4-R",
+      "part_number": "DCS-7280CR3K-32D4-R",
+      "slug": "arista-dcs-7280cr3k-32d4-r",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-32D4-R.yaml",
+      "yaml_hash": "668b25c301a8ded8f3aba995cc4099d6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-32D4A-F",
+      "part_number": "DCS-7280CR3K-32D4A-F",
+      "slug": "arista-dcs-7280cr3k-32d4a-f",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-32D4A-F.yaml",
+      "yaml_hash": "8637af147349963fa7cd4da65bb522a6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-32D4A-R",
+      "part_number": "DCS-7280CR3K-32D4A-R",
+      "slug": "arista-dcs-7280cr3k-32d4a-r",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-32D4A-R.yaml",
+      "yaml_hash": "9a1328b4f6e8348d3181f11b7d821c73",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-36A-F",
+      "part_number": "DCS-7280CR3K-36A-F",
+      "slug": "arista-dcs-7280cr3k-36a-f",
+      "port_count": 2,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-36A-F.yaml",
+      "yaml_hash": "cbb374d26d6153706dbe88730d97258c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-36A-R",
+      "part_number": "DCS-7280CR3K-36A-R",
+      "slug": "arista-dcs-7280cr3k-36a-r",
+      "port_count": 2,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-36A-R.yaml",
+      "yaml_hash": "df5c2d907d05f509c31058f903790edf",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-36S-F",
+      "part_number": "DCS-7280CR3K-36S-F",
+      "slug": "arista-dcs-7280cr3k-36s-f",
+      "port_count": 2,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-36S-F.yaml",
+      "yaml_hash": "df39697ef17339552419ffdaa7af9fdb",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3K-36S-R",
+      "part_number": "DCS-7280CR3K-36S-R",
+      "slug": "arista-dcs-7280cr3k-36s-r",
+      "port_count": 2,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3K-36S-R.yaml",
+      "yaml_hash": "8f54d0c3235d1f1fc687003ddf30b6e2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3MK-32D4A-S-F",
+      "part_number": "DCS-7280CR3MK-32D4A-S-F",
+      "slug": "arista-dcs-7280cr3mk-32d4a-s-f",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3MK-32D4A-S-F.yaml",
+      "yaml_hash": "8718f48786829becba5cc561e628048f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280CR3MK-32D4A-S-R",
+      "part_number": "DCS-7280CR3MK-32D4A-S-R",
+      "slug": "arista-dcs-7280cr3mk-32d4a-s-r",
+      "port_count": 4,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280CR3MK-32D4A-S-R.yaml",
+      "yaml_hash": "9dd6b257bd4f1669cef1773de325e435",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280DR3-24-F",
+      "part_number": "DCS-7280DR3-24-F",
+      "slug": "arista-dcs-7280dr3-24-f",
+      "port_count": 24,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280DR3-24-F.yaml",
+      "yaml_hash": "2d31784c856a6aba25f8e3eed3712309",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280DR3A-54-F",
+      "part_number": "DCS-7280DR3A-54-F",
+      "slug": "arista-dcs-7280dr3a-54-f",
+      "port_count": 54,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280DR3A-54-F.yaml",
+      "yaml_hash": "ef9594bd979ac55b14eaa744e08ff0c2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "DCS-7280DR3K-24-F",
+      "part_number": "DCS-7280DR3K-24-F",
+      "slug": "arista-dcs-7280dr3k-24-f",
+      "port_count": 24,
+      "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/7280R-DataSheet.pdf",
+      "source_path": "device-types/Arista/DCS-7280DR3K-24-F.yaml",
+      "yaml_hash": "c17a91c55d02944259e5e2bb5df0ad2c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

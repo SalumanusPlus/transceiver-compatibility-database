@@ -65,18 +65,20 @@ No measured batches published yet. Values below are datasheet limits.
 
 ## Coding compatibility register
 
-Source: Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested. This list is the thinnest in the dataset: of eight entries only Arista carries a part number, and the GBC Photonics row carries none either, unlike the other modules here. A row without a part number records that some coding exists for that host, and nothing about which of its optics the module is meant to stand in for. Snapshot 2026-09-17.
+Source: GBC Photonics coding/compatibility register maintained by the vendor engineering team. Status meanings: compatible = coding released and in use; conditional = works with a documented restriction; untested = coding exists, no lab or field confirmation; incompatible = confirmed not to work. Rows marked vendor-published-list come from the vendor product page and have no register row behind them. Snapshot 2026-07-03.
 
 | Host vendor | OEM part number | Status | Notes |
 |---|---|---|---|
-| GBC Photonics | - | ✅ compatible | Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number, where the other GBC modules in this dataset list their own code on this row. |
-| Arista | QSFP-100G-SWDM4 | ➖ untested |  |
-| Aruba (HPE) | - | ➖ untested | Listed with no Aruba part number. |
-| Broadcom | - | ➖ untested | Listed with no Broadcom part number. |
-| Cisco | - | ➖ untested | Listed with no Cisco part number. Cisco's own SWDM4 part is QSFP-100G-SWDM4-S; whether that is what the coding targets is not stated on the list and is not assumed here. |
-| Extreme | - | ➖ untested | Listed with no Extreme part number. |
-| Huawei | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Huawei part number. |
-| Juniper | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Juniper part number. |
+| Arista | QSFP-100G-SWDM4 | ✅ compatible | Confirmed by field test 2024-07-19 at a broadcaster site, see T-2024-07-19-0008. |
+| Aruba (HPE) | - | ⚠️ conditional | Host validates a serial-number based checksum. Modules are programmed to order for this host (lead time approx. 72 h); confirm availability before ordering. |
+| Broadcom | - | ✅ compatible |  |
+| Cisco | - | ✅ compatible | Confirmed by field test, internal ref WP/24/11/0033. |
+| Extreme | - | ⚠️ conditional | Coding derived from a related Extreme coding (part number and connector changed). On X690/X695/X870 EXOS 32.6.x or 32.7.x is required; identification is incomplete but the link works. Works on Extreme X690, X695 and X870 after upgrading EXOS to 32.6.x or 32.7.x; identification is incomplete but the link works. |
+| GBC Photonics | Q28SML85QV010CGP | ✅ compatible | Native (factory) coding. |
+| H3C | - | ❌ incompatible | Host requires a checksum that cannot be computed for this module. |
+| Huawei | - | ✅ compatible | Tested on Huawei CE6881-48S6CQ (V200R022C00SPC500, patch V200R022SPH010) at a customer site on 2023-12-21, see T-2023-12-21-0007. |
+| Juniper | - | ⚠️ conditional | Register status 'specific conditions' without a recorded note; ask before ordering this coding. |
+| Nokia | 3HE10551AA | ✅ compatible | Inventory captures from a Nokia IXR exist internally (2022-09). |
 
 ## OEM part numbers: 100G-SWDM4 QSFP28
 
@@ -84,21 +86,33 @@ OEM part numbers marketed for 100G SWDM4 QSFP28 (4 x 25G NRZ at 850/880/910/940 
 
 | Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
 |---|---|---|---|---|---|
-| Arista | QSFP-100G-SWDM4 | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Arista | QSFP-100G-SR1 | variant | · no coding in register | - | 100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4; no coding for this exact part number in the register |
+| Arista | QSFP-100G-SRBD | variant | · no coding in register | - | 100G BiDi over duplex MMF (2 wavelengths), not SWDM4; no coding for this exact part number in the register |
+| Arista | QSFP-100G-SWDM4 | equivalent | ✅ compatible | - |  |
+| Cisco | QSFP-100G-SM-SR | variant | · no coding in register | - | 100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4; no coding for this exact part number in the register |
+| Cisco | QSFP-100G-SR-S | variant | · no coding in register | - | 100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4; no coding for this exact part number in the register |
+| Cisco | QSFP-100G-SR1 | variant | · no coding in register | - | 100GBASE-SR single-lambda PAM4 over duplex MMF, not SWDM4; no coding for this exact part number in the register |
+| H3C | QSFP-100G-SWDM4-MM850 | equivalent | · no coding in register | [Datasheet](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | no coding for this exact part number in the register |
+| Huawei | QSFP-100G-SWDM4 | equivalent | · no coding in register | - | no coding for this exact part number in the register |
+| Nokia | 3HE10551AA | equivalent | ✅ compatible | - | part number known only from the coding register; OEM datasheet not yet linked |
 
 ## Host models with matching ports
 
 Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
-| Host vendor | Coding | Models | QSFP28 ports | Tested |
+| Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|
-| [Arista](../hosts/arista.md) | ➖ untested | 143 | 2963 | - |
-| [HPE / Aruba](../hosts/hpe-aruba.md) | ➖ untested | 22 | 174 | - |
-| [Cisco](../hosts/cisco.md) | ➖ untested | 54 | 814 | - |
-| [Extreme Networks](../hosts/extreme.md) | ➖ untested | 34 | 336 | - |
-| [Huawei](../hosts/huawei.md) | ➖ untested | 20 | 192 | - |
-| [Juniper](../hosts/juniper.md) | ➖ untested | 86 | 1826 | - |
+| [Arista](../hosts/arista.md) | ✅ compatible | 143 | 2963 | [T-2024-07-19-0008](../../data/tests/2024/07/T-2024-07-19-0008.json) |
+| [HPE / Aruba](../hosts/hpe-aruba.md) | ⚠️ conditional | 22 | 174 | - |
+| [Cisco](../hosts/cisco.md) | ✅ compatible | 54 | 814 | - |
+| [Extreme Networks](../hosts/extreme.md) | ⚠️ conditional | 34 | 336 | - |
+| [Huawei](../hosts/huawei.md) | ✅ compatible | 20 | 192 | [T-2023-12-21-0007](../../data/tests/2023/12/T-2023-12-21-0007.json) |
+| [Juniper](../hosts/juniper.md) | ⚠️ conditional | 86 | 1826 | - |
+| [Nokia](../hosts/nokia.md) | ✅ compatible | 8 | 246 | - |
 
 ## Test records
 
--
+| Test | Platform | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2023-12-21-0007](../../data/tests/2023/12/T-2023-12-21-0007.json) | Huawei CE6881-48S6CQ | V200R022C00SPC500 + V200R022SPH010 | huawei | ✅ pass | n/r | 2023-12-21 | field-report (reviewed) |
+| [T-2024-07-19-0008](../../data/tests/2024/07/T-2024-07-19-0008.json) | Arista (model not recorded) | n/r | arista | ✅ pass | n/r | 2024-07-19 | field-report (reviewed) |

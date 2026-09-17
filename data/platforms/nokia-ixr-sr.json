@@ -1,0 +1,13 @@
+{
+  "id": "nokia-ixr-sr",
+  "vendor": "Nokia",
+  "family": "7250 IXR / 7750 SR",
+  "model": "not recorded",
+  "role": "Service router",
+  "ports_100g": "QSFP28",
+  "firmware_tested": [
+    "SR OS (version not recorded)"
+  ],
+  "notes": "Exact chassis and SR OS release not captured in the source register.",
+  "last_updated": "2026-09-17"
+}
