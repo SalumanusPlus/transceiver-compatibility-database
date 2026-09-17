@@ -16,6 +16,12 @@ knowing.
 
 Sixteen characters, in this order:
 
+> **The field widths are not fixed.** For the fixed-channel WDM parts the bandwidth field runs three
+> characters and absorbs the transmission-method position: `Q28SSL091E025CGP` reads `091` as
+> channel 91 on the O-band grid, with no separate transmission code. The scheme says so itself —
+> its bandwidth list gives `0xx` for a channel number on the 100 GHz grid and `xxx` for one on the
+> 50 GHz or O-band grid — but the diagram draws a two-character box. Total length stays 16.
+
 | Position | Field | Values |
 |---|---|---|
 | 1-3 | Module type | `Q28` QSFP28 · `QDD` QSFP-DD 400G · `Q00` QSFP-DD 800G · `Q0D` QSFP-DD 2x100G · `Q4D` QSFP-DD 2x200G · `QSD` SFP-DD · also CFP, CFP2, CFP4, QSFP56, SFP28, SFP+, XFP |
@@ -64,6 +70,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLABWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 20 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
+| `Q28SSL071E025CGP` … `Q28SSL105E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
@@ -149,6 +156,13 @@ optics behind them are close but not the same: four of the seventeen shared figu
 four times the reach for 0.7 dB of budget. The pattern now holds across LAN-WDM (10/20 km), BiDi
 (10/20 km) and parallel O-band (500 m / 2 km). In this catalogue the distance field is where a
 transmitter and a receiver get better, not where a label changes.
+
+**A whole family can live behind one bandwidth field.** The O-band xWDM parts are eight part
+numbers differing only in their channel number, sharing every other parameter. Four of the eight
+channels sit exactly on the LAN-WDM lanes the LR4 modules use; the other four fall midway between
+them. A link needs two modules of the same channel, and a multi-channel system needs one part
+number per channel plus a passive multiplexer — none of which the part number hints at beyond the
+three digits.
 
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode

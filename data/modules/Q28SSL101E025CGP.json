@@ -1,0 +1,250 @@
+{
+  "id": "Q28SSL101E025CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G O-band xWDM",
+  "standard_note": "No MSA and no IEEE PMD covers this interface. It is a single-wavelength 100G PAM4 line on an O-band WDM grid, sold per channel, and the datasheet claims compliance only with the QSFP28 MSA and SFF-8636 for form factor and management. Nothing is claimed for the optical line.",
+  "msa": "QSFP28 MSA; SFF-8636",
+  "ieee": null,
+  "ieee_note": "The datasheet makes no IEEE claim.",
+  "description": "QSFP28 O-Band 25km LC SINGLE RATE 100GbE 101ch 1309.14nm Single Mode EML",
+  "lanes": 1,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Datasheet note 1: the optical signal carries the 103.125 Gb/s 100GE rate plus FEC code, and TDECQ and extinction ratio are specified for a 106.25 Gb/s signal. The host side is four CAUI-4 lanes at 25.78125 Gb/s, so the module contains a gearbox as well as the FEC.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "transmitter_note": "The part description says EML while the feature list names an nCP4 silicon photonics optical engine. Electro-absorption modulators can be built in silicon photonics, so the two are not necessarily in conflict, and neither is elaborated. Both are recorded without a claim either way.",
+  "receiver": null,
+  "receiver_note": "The datasheet does not name a detector.",
+  "wdm": "O-band xWDM",
+  "wdm_channel": {
+    "channel": 101,
+    "wavelength_nm": 1309.14,
+    "on_lan_wdm_grid": true,
+    "note": "Sold per channel: this part is fixed to 1309.14 nm and cannot be tuned. A WDM link needs a matched pair at the same channel, and a multi-channel system needs one part number per channel plus a passive multiplexer. The family is listed in wdm_family."
+  },
+  "wdm_family": {
+    "members": [
+      "Q28SSL071E025CGP",
+      "Q28SSL075E025CGP",
+      "Q28SSL081E025CGP",
+      "Q28SSL085E025CGP",
+      "Q28SSL091E025CGP",
+      "Q28SSL095E025CGP",
+      "Q28SSL101E025CGP",
+      "Q28SSL105E025CGP"
+    ],
+    "this_one": "Q28SSL101E025CGP",
+    "others": [
+      "Q28SSL071E025CGP",
+      "Q28SSL075E025CGP",
+      "Q28SSL081E025CGP",
+      "Q28SSL085E025CGP",
+      "Q28SSL091E025CGP",
+      "Q28SSL095E025CGP",
+      "Q28SSL105E025CGP"
+    ],
+    "note": "Eight channels in one datasheet, all sharing every parameter but the wavelength."
+  },
+  "tunable": false,
+  "fec_required": false,
+  "fec_note": "FEC is inside the module, not asked of the host — the feature list says \"PAM4 optical signal with integrated FEC\" and note 4 specifies the receiver against a post-FEC BER below 1E-15. This is the first module in this dataset whose FEC is its own: every other PAM4 part here is specified at a pre-FEC error rate and leans on the host PCS. It also means the host sees a plain 4x25.78 Gb/s CAUI-4 interface and needs no FEC configuration for this link.",
+  "wavelengths_nm": {
+    "tx": {
+      "min": 1309.04,
+      "typ": 1309.14,
+      "max": 1309.24
+    },
+    "rx": {
+      "min": 1290,
+      "max": 1325
+    }
+  },
+  "wavelengths_note": "Transmit wavelength is the channel centre with a stability of ±0.1 nm. The receiver is broadband, 1290 to 1325 nm, so it accepts any channel of the family — only the transmitter is channel-specific.",
+  "fiber": "SMF G.652",
+  "reach_m": {
+    "SMF": 25000
+  },
+  "reach_note": "Datasheet says up to 25 km over G.652. Longest single-mode reach in this dataset after the 40 km BiDi part.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25.78 Gbps CAUI-4",
+  "ddm": true,
+  "laser_safety": "Class 1 per IEC 60825-1:2014; complies with 21 CFR 1040.10",
+  "laser_safety_note": "The only datasheet in this dataset that cites the laser safety standard with its edition year and the US regulation alongside it.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_typ": 25,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85,
+    "absolute_max_case_min": -5,
+    "absolute_max_case_max": 75
+  },
+  "temperature_note": "The absolute maximum table prints the operating case temperature range as -5 to 75 with the unit V. It is degrees Celsius; the unit is a typo. Recorded as °C with the error noted.",
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "humidity_note": "Stated as non-condensing.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-o-band-25km-lc-single-rate-10-13979-100001-33361.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers all eight channels of the family. Copyright notice reads 2020 while the revision string is dated 2022-05-19.",
+    "revision": "v.220519.01A",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.47
+    },
+    "power_draw_w_typ": 4.7,
+    "power_draw_w_max": 5.5,
+    "power_note": "Stated with FEC on, which is the only mode there is — the FEC is integrated. The maximum is printed \"5.5.\" with a trailing full stop.",
+    "absolute_maximum": {
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "operating_case_temperature_c": {
+        "min": -5,
+        "max": 75
+      },
+      "supply_voltage_v": {
+        "min": 0,
+        "max": 3.6
+      },
+      "relative_humidity_pct": {
+        "min": 5,
+        "max": 85
+      },
+      "rx_damage_threshold_dbm_min": -2,
+      "esd_sensitivity_v": 500,
+      "note": "The damage threshold is -2 dBm here and -2.4 dBm in the optical table. Both are recorded; the conservative -2.4 dBm applies. This is the third GBC datasheet in this dataset to contradict itself on that one figure."
+    },
+    "tx": {
+      "center_wavelength_nm": 1309.14,
+      "center_wavelength_stability_nm": 0.1,
+      "avg_output_power_dbm": {
+        "min": 0,
+        "max": 5.6
+      },
+      "avg_output_power_note": "Datasheet note 2: specified at beginning of life with a clean fibre connector.",
+      "tdecq_db_max": 3.6,
+      "extinction_ratio_db_min": 6,
+      "extinction_ratio_note": "6 dB minimum, against 3.5 to 4 dB on every other module in this dataset.",
+      "avg_output_power_tx_off_dbm_max": -20,
+      "reflectance_db_max": -26
+    },
+    "rx": {
+      "operating_wavelength_nm": {
+        "min": 1290,
+        "max": 1325
+      },
+      "damage_threshold_dbm_min": -2.4,
+      "overload_avg_power_dbm": -3,
+      "overload_note": "Printed in the Minimum column. An overload threshold is a limit; transcribed as printed.",
+      "sensitivity_avg_power_dbm_typ": -15,
+      "sensitivity_note": "Printed in the Typical column, not Maximum — a typical sensitivity is not a guaranteed limit, and the budget derived from it is weaker evidence than the same figure on any other module here. Datasheet note 4: the overload and sensitivity are for a post-FEC BER below 1E-15 with the integrated FEC, without dispersion, at beginning of life. The symbol printed for this row is RXOMA although the quantity is average power.",
+      "reflectance_db_max": -26,
+      "los_assert_dbm_min": -18,
+      "los_deassert_dbm_max": -15,
+      "los_hysteresis_db_typ": 1
+    },
+    "electrical": {
+      "reference": "Host 4x25.78 Gbps interface complies with CAUI-4",
+      "data_rate_per_lane_gbps_typ": 25.78125,
+      "data_rate_variation_ppm": {
+        "min": -100,
+        "max": 100
+      },
+      "tx": {
+        "input_swing_differential_mv_pp_max": 900,
+        "input_swing_note": "AC coupled.",
+        "input_impedance_differential_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        }
+      },
+      "rx": {
+        "output_swing_differential_mv_pp_max": 900,
+        "output_swing_note": "AC coupled.",
+        "output_impedance_differential_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        }
+      },
+      "low_speed_signals": {
+        "lpmode_rst_modsel": {
+          "vil_v": {
+            "min": -0.3,
+            "max": 0.8
+          },
+          "vih_v": {
+            "min": 2,
+            "max": "Vcc+0.3"
+          }
+        },
+        "modprs_int": {
+          "vol_v": {
+            "min": 0,
+            "max": 0.4
+          },
+          "vol_note": "IOL = 2.0 mA.",
+          "voh_v": {
+            "min": "Vcc-0.5",
+            "max": "Vcc+0.3"
+          }
+        },
+        "scl_sda": {
+          "vil_v": {
+            "min": -0.3,
+            "max": "0.3*Vcc"
+          },
+          "vih_v": {
+            "min": "0.7*Vcc",
+            "max": "Vcc+0.5"
+          },
+          "vol_v": {
+            "min": 0,
+            "max": 0.4
+          },
+          "vol_note": "IOL max = 3.0 mA.",
+          "voh_v": {
+            "min": "Vcc-0.5",
+            "max": "Vcc+0.3"
+          }
+        },
+        "note": "The only datasheet in this dataset that specifies the low speed control signal levels."
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The sensitivity used below is printed as a typical rather than a maximum, so the budget is softer evidence than the same figure elsewhere in this dataset.",
+    "avg_power_link_budget_db": {
+      "value": 15.0,
+      "formula": "tx.avg_output_power_dbm.min - rx.sensitivity_avg_power_dbm_typ = 0 - (-15). Average power, not OMA, and against a typical sensitivity."
+    },
+    "back_to_back_attenuation_db": {
+      "value": 2.4,
+      "formula": "tx.avg_output_power_dbm.min - rx.damage_threshold_dbm_min = 0 - (-2.4). This is a warning, not a budget: the receiver damage threshold of -2.4 dBm sits BELOW this module own minimum launch power of 0 dBm. Connecting two of these modules with a short patch cord destroys the receiver. A back-to-back or short-span link needs at least 2.4 dB of attenuation to survive and at least 3.0 dB to work, rising to 8.0 and 8.6 dB against the 5.6 dBm maximum launch. Every other module in this dataset has a damage threshold between +3 and +5.5 dBm and tolerates its own output directly."
+    },
+    "channel_grid_note": "The datasheet describes a 200 GHz grid aligned to the 800 GHz LAN-WDM grid. The eight catalogue channels are 400 GHz apart, computed from the stated wavelengths — every second channel of that grid. Four of them, 71, 81, 91 and 101, fall exactly on the LAN-WDM lanes this dataset already holds for the LR4 modules (1295.56, 1300.05, 1304.58 and 1309.14 nm); the other four sit midway between them.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No MSA or standard covers this interface, so there is no document to cite for a channel allowance and nothing is filled in. The 15 dB figure above has to carry the multiplexer loss as well as the fibre."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Class 1 laser per IEC 60825-1:2014",
+    "21 CFR 1040.10"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

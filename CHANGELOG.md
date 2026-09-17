@@ -3,6 +3,35 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.18.0] - 2026-09-17
+
+### Added
+- Eight modules, `Q28SSL071E025CGP` through `Q28SSL105E025CGP` (GBC Photonics QSFP28 O-band xWDM, single wavelength PAM4, LC duplex, 25 km) from datasheet v.220519.01A. One document covers the whole family, names all eight part numbers with their channels in an ordering table, and gives one set of parameters for all of them. Seventeenth to twenty-fourth modules; the dataset now holds 24.
+- Module records may carry `wdm_channel` and `wdm_family`; `tools/build_docs.py` renders a WDM channel row.
+
+### The receiver damage threshold is below the transmitter output
+- Damage threshold **-2.4 dBm**, against a launch power of 0 to 5.6 dBm from this same module. **Two of these connected with a short patch cord destroy the receiver.** A back-to-back or short-span link needs at least 2.4 dB of attenuation to survive and 3.0 dB to work, rising to 8.0 and 8.6 dB against the maximum launch. Every other module in this dataset has a damage threshold between +3 and +5.5 dBm and tolerates its own output directly. Recorded in `derived.back_to_back_attenuation_db`, labelled a warning rather than a budget.
+
+### FEC inside the module, for the first time here
+- "PAM4 optical signal with integrated FEC", and note 4 specifies the receiver against a post-FEC BER below 1E-15. Every other PAM4 module in this dataset is specified at a pre-FEC error rate and leans on the host PCS. Here the host sees a plain 4x25.78 Gb/s CAUI-4 interface and configures no FEC at all, so `fec_required` is false — for the opposite reason to the NRZ modules, which do not need it.
+
+### Sold per channel
+- Eight part numbers differing only in the channel. Four of them — 71, 81, 91 and 101 — sit exactly on the LAN-WDM lanes the LR4 modules in this dataset use; the other four fall midway between. The catalogue channels are 400 GHz apart, computed from the stated wavelengths, where the datasheet describes a 200 GHz grid aligned to the 800 GHz LAN-WDM grid: every second channel of that grid is offered.
+- The transmitter is fixed to its channel; the receiver is broadband, 1290 to 1325 nm, so it accepts any channel of the family. A link needs a matched pair at the same channel.
+
+### The part number field widths are not fixed
+- For these parts the bandwidth field runs **three** characters and absorbs the transmission-method position: `091` is channel 91 on the O-band grid, with no separate transmission code. The scheme's own bandwidth list says so — `0xx` for a channel on the 100 GHz grid, `xxx` on the 50 GHz or O-band grid — while its diagram draws a two-character box. Total length stays 16. Recorded in the reference file, which had assumed fixed widths since release 0.9.0.
+
+### Recorded from the datasheet rather than resolved
+- Receiver sensitivity is printed in the **Typical** column, not Maximum. A typical sensitivity is not a guaranteed limit, so the 15 dB budget derived from it is softer evidence than the same figure elsewhere here. Its symbol is printed RXOMA although the quantity is average power, and receiver overload is printed in the Minimum column for what is a limit.
+- Damage threshold is -2 dBm in Absolute Maximum Ratings and -2.4 dBm in the optical table. Third GBC datasheet in this dataset to contradict itself on that one figure.
+- The absolute maximum operating case temperature range, -5 to 75, is printed with the unit **V**. It is degrees Celsius.
+- Extinction ratio minimum is 6 dB, against 3.5 to 4 dB everywhere else here.
+- Only datasheet in this dataset to specify low-speed control signal levels, and the only one to cite laser safety with an edition year and the US regulation: IEC 60825-1:2014 and 21 CFR 1040.10.
+
+### Empty coding registers, published as such
+- Eighteen registers now stand empty, of 24 modules.
+
 ## [0.17.0] - 2026-09-17
 
 ### Added

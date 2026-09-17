@@ -136,6 +136,11 @@ def module_page(lang, L, m):
         ("Transmitter / receiver",
          f"{m.get('transmitter') or 'not stated'} / {m.get('receiver') or 'not stated'}"),
     ]
+    if m.get("wdm_channel"):
+        wc = m["wdm_channel"]
+        fam = (m.get("wdm_family") or {}).get("members") or []
+        rows.append(("WDM channel", f"ch {wc.get('channel')} · {wc.get('wavelength_nm')} nm · fixed"
+                                    + (f" · 1 of {len(fam)} in the family" if fam else "")))
     if m.get("frequency_thz"):
         fr = m["frequency_thz"]
         sp = m.get("channel_spacing_ghz") or []
