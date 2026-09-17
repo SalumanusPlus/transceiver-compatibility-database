@@ -65,6 +65,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
+| `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
 | `QDDSSMOBQE0-5CGP` | 400GBASE-DR4 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 500 m |
@@ -118,6 +119,14 @@ the same `AB` and differ only in the distance field, and they are cut from diffe
 4.56 nm apart. Two A-side modules of the same family will not link to each other, and the part
 number gives no warning. Read the wavelengths off the datasheet; the scheme does not carry them
 for BiDi parts.
+
+**The LAN-WDM family now has three members that differ in two character positions.**
+`Q28SSLOLQE010CGP` is LR4 at 10 km, `Q28DSLOLQE010CGP` adds OTU4 at position 4, and
+`Q28SSLOLQE020CGP` extends to 20 km at positions 11-13. Same grid, same connector, same four EML
+lasers in all three. What the distance field changes here is not packaging but the transmitter and
+receiver: the 20 km part launches 2.3 dB harder and hears 2.0 dB deeper, and nothing else in its
+optical table moves. The scheme is a reliable guide to what a part is; it says nothing about how
+much margin it has.
 
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode

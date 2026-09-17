@@ -3,6 +3,26 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.15.0] - 2026-09-17
+
+### Added
+- Module `Q28SSLOLQE020CGP` (GBC Photonics QSFP28 100G-eLR4, LAN-WDM, EML + PIN, LC duplex, 20 km) from datasheet v.210414.01H. Fourteenth module, third member of the LAN-WDM family.
+
+### Where the extra 10 km comes from
+- Thirteen of the fifteen optical parameters this datasheet shares with `Q28SSLOLQE010CGP` are identical, down to the eye mask and the 2.2 dB TDP. Exactly two differ, and they are exactly the two that buy the distance: the transmitter launches 2.3 dB harder (OMA minimum 1.0 dBm against -1.3 dBm) and the receiver hears 2.0 dB deeper (-10.6 dBm against -8.6 dBm). Budget goes from 7.3 dB to **11.6 dB** at the same 4 W. A better transmitter and a better receiver in the same envelope, not a different design.
+- And no FEC: sensitivity is specified at BER 10^-12 with PRBS31. Worth setting against `Q28SSLOBSE010CGP`, which reaches half as far on 6.8 dB and needs host FEC to do it. Four NRZ carriers on a LAN-WDM grid are still the cheaper way to buy optical margin; the single-lambda parts buy fewer lasers instead.
+
+### No compliance claim, and that is correct
+- The datasheet cites no standard at all, where the 10 km sibling and the dual-rate part both claim IEEE 802.3ba. eLR4 is an industry designation with no MSA or IEEE document behind it, and 20 km is outside what Clause 88 covers. `ieee` is null and `standard_note` says why. The optical table is nonetheless headed "100GBASE Operation", which is recorded as printed.
+
+### Recorded from the datasheet rather than resolved
+- The transmitter table has no "Launch power in OMA minus TDP" row, which both 10 km LAN-WDM datasheets carry at -2.3 dBm. With the same 2.2 dB TDP cap and the raised OMA minimum the equivalent figure would be -1.2 dBm, but the datasheet does not state it and none is recorded.
+- A minimum link distance of 2 m is stated, as on `Q28DSLOLQE010CGP`. Most GBC datasheets here give no lower bound.
+- The minimum average receive power equals the sensitivity exactly, -10.6 dBm — consistent, unlike the 40 km BiDi module where the stated minimum sits 2 dB below the sensitivity printed beside it.
+
+### Empty coding register, published as such
+- Eight registers now stand empty. The codings of `Q28SSLOLQE010CGP` are deliberately not carried across despite the shared wavelength plan: coding identifies a part number to a host, and these are two part numbers.
+
 ## [0.14.0] - 2026-09-17
 
 ### Added

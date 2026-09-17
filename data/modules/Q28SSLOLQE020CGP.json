@@ -1,0 +1,140 @@
+{
+  "id": "Q28SSLOLQE020CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-eLR4",
+  "standard_note": "eLR4 is an industry designation for an LR4-style module reaching beyond the 10 km that IEEE 802.3 specifies for 100GBASE-LR4. There is no MSA or IEEE document behind the name, and the datasheet cites none — it heads its optical table '100GBASE Operation' and makes no compliance claim anywhere, where the 10 km sibling Q28SSLOLQE010CGP and the dual-rate Q28DSLOLQE010CGP both claim IEEE 802.3ba. The absence is consistent: a 20 km reach is outside what that clause covers.",
+  "msa": "QSFP28 MSA",
+  "ieee": null,
+  "ieee_note": "The datasheet makes no IEEE claim. See standard_note.",
+  "description": "QSFP28 eLR4 1310nm 20km LC SINGLE RATE 100GbE Single Mode EML+PIN",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "modulation": "NRZ",
+  "transmitter": "EML",
+  "receiver": "PIN",
+  "wdm": "LAN-WDM",
+  "wdm_note": "Four LAN-WDM lanes with MUX/DEMUX in the module, on one duplex pair. Same grid and same four windows as Q28SSLOLQE010CGP and Q28DSLOLQE010CGP.",
+  "fec_required": false,
+  "fec_note": "Datasheet note 2: the sensitivities are specified at a BER of 10^-12 with PRBS31. That is an error-free figure and no FEC is mentioned anywhere in the document. The extra 10 km over the LR4 sibling is bought with optics, not with coding gain.",
+  "sibling_note": "Thirteen of the fifteen optical parameters this datasheet shares with Q28SSLOLQE010CGP are identical: total and per-lane average launch power, OMA maximum, extinction ratio, SMSR, TDP, transmitter reflectance, average receive power, receive OMA, stressed sensitivity, damage threshold and vertical eye closure. Exactly two differ, and they are exactly the two that buy the distance — see derived.reach_note.",
+  "wavelengths_nm": {
+    "lane1": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
+    "lane2": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
+    "lane3": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
+    "lane4": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+  },
+  "wavelengths_note": "Datasheet states only the min and max of each lane window; typ is the LAN-WDM nominal centre, the midpoint of each window. The windows are identical to the two 10 km LAN-WDM modules in this dataset, so the wavelength plan does not change with the reach.",
+  "fiber": "SMF G.652",
+  "reach_m": { "SMF": 20000 },
+  "reach_note": "The datasheet also gives a minimum link distance of 0.002 km — 2 m. Below that the receiver is overloaded and an attenuator is needed. Only the dual-rate Q28DSLOLQE010CGP states the same lower bound; most GBC datasheets here give none.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G, 38-pin hot pluggable",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_note": "Stated as non-condensing.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-elr4-1310nm-20km-lc-single-ra-2513-100000-22991.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-04-14.",
+    "revision": "v.210414.01H",
+    "retrieved": "2026-09-17",
+    "conditions": "EOL, case 0 to +70 C, Vcc 3.135 to 3.465 V",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 4.0,
+    "supply_current_a_max": 1.1544,
+    "supply_current_note": "Stated as steady state.",
+    "link_distance_km": { "min": 0.002, "max": 20 },
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 5, "max": 85 },
+      "rx_damage_threshold_per_lane_dbm_min": 5.5
+    },
+    "tx": {
+      "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
+      "total_avg_launch_power_dbm_max": 10.5,
+      "avg_launch_power_per_lane_dbm": { "min": -4.3, "max": 4.5 },
+      "oma_per_lane_dbm": { "min": 1.0, "max": 4.5 },
+      "extinction_ratio_db_min": 4,
+      "smsr_db_min": 30,
+      "tdp_per_lane_db_max": 2.2,
+      "reflectance_db_max": -12,
+      "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 },
+      "eye_mask_note": "Datasheet note 1: hit ratio 5 x 10^-5. Identical mask to both 10 km LAN-WDM modules.",
+      "note": "This table has no 'Launch power in OMA minus TDP' row, which both 10 km LAN-WDM datasheets carry at -2.3 dBm minimum. With TDP capped at the same 2.2 dB and the OMA minimum raised to 1.0 dBm, the equivalent figure would be -1.2 dBm, but the datasheet does not state it and none is recorded here."
+    },
+    "rx": {
+      "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
+      "avg_receive_power_per_lane_dbm": { "min": -10.6, "max": 4.5 },
+      "receive_power_oma_per_lane_dbm_max": 4.5,
+      "channel_power_difference_db_max": 5.5,
+      "damage_threshold_per_lane_dbm_min": 5.5,
+      "sensitivity_oma_per_lane_dbm_max": -10.6,
+      "stressed_sensitivity_oma_per_lane_dbm_max": -6.8,
+      "los_assert_dbm_min": -26,
+      "los_deassert_dbm_max": -13,
+      "los_hysteresis_db_min": 0.5,
+      "reflectance_db_max": -26,
+      "vecp_per_lane_db_typ": 1.8,
+      "j2_jitter_per_lane_ui_typ": 0.3,
+      "j9_jitter_per_lane_ui_typ": 0.47,
+      "sensitivity_note": "Datasheet note 2: specified at a BER of 10^-12 with PRBS31, error-free and without FEC. The minimum average receive power, -10.6 dBm, equals the sensitivity exactly — the two are consistent here, unlike the 40 km BiDi module where the stated minimum sits 2 dB below the sensitivity printed beside it."
+    },
+    "electrical": {
+      "tx": {
+        "data_rate_per_lane_gbps_typ": 25.78125,
+        "differential_input_voltage_swing_mv_max": 900,
+        "differential_input_voltage_note": "At 1 MHz.",
+        "transition_time_ps_min": 10,
+        "transition_time_note": "20% to 80%",
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "eye_width_ui_min": 0.46,
+        "eye_height_mv_min": 95
+      },
+      "rx": {
+        "data_rate_per_lane_gbps_typ": 25.78125,
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "differential_output_voltage_swing_mv_pp_max": 900,
+        "common_mode_noise_rms_mv_max": 17.5,
+        "transition_time_ps_min": 12,
+        "transition_time_note": "20% to 80%",
+        "eye_width_ui_min": 0.57,
+        "eye_height_mv_min": 228
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured.",
+    "oma_link_budget_db": {
+      "value": 11.6,
+      "formula": "tx.oma_per_lane_dbm.min - rx.sensitivity_oma_per_lane_dbm_max = 1.0 - (-10.6)"
+    },
+    "stressed_oma_link_budget_db": {
+      "value": 7.8,
+      "formula": "tx.oma_per_lane_dbm.min - rx.stressed_sensitivity_oma_per_lane_dbm_max = 1.0 - (-6.8)"
+    },
+    "reach_note": "The extra 10 km over Q28SSLOLQE010CGP costs 4.3 dB of budget, 7.3 dB to 11.6 dB, and the datasheet shows exactly where it comes from. The transmitter launches 2.3 dB harder — OMA minimum 1.0 dBm against -1.3 dBm — and the receiver hears 2.0 dB deeper, -10.6 dBm against -8.6 dBm. Every other optical figure is unchanged, including TDP at 2.2 dB, extinction ratio at 4 dB and the eye mask, and the power draw stays at 4 W. This is a better transmitter and a better receiver in the same envelope, not a different design.",
+    "fec_comparison_note": "Worth setting against the single-lambda Q28SSLOBSE010CGP, which reaches half as far on 6.8 dB and needs host FEC to do it. This module reaches 20 km on 11.6 dB at BER 10^-12 with no FEC at all. Four NRZ carriers on a LAN-WDM grid remain the cheaper way to buy optical margin; the single-lambda parts buy fewer lasers instead.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No standard covers a 20 km LR4-style link, so there is no clause to cite and nothing is filled in. IEEE 802.3 Clause 88 states an allowance for 100GBASE-LR4 at 10 km only, and no copy of it is held here either."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS 2.0"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}
