@@ -6,6 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | 740-061408 (JNP-QSFP-100G-CWDM) (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP-100G-LR4-D (740-073859) (compatible) |
 
 ## Test records

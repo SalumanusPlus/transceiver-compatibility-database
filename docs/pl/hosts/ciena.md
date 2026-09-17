@@ -8,6 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | 160-9403-900 (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | XCVR-Q10V31 (kompatybilny), XCVR-Q10V01 (niekompatybilny) |
 
 ## Rekordy testów

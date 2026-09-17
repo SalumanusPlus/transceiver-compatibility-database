@@ -1,0 +1,31 @@
+{
+  "module": "Q28SSLOCQD002CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every row is therefore status=untested — the published list establishes that coding exists, nothing more. Rows will be upgraded to compatible only against a register snapshot or a test record.",
+    "snapshot_date": "2026-09-17"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOCQD002CGP",
+      "status": "compatible",
+      "source": "vendor-register",
+      "notes": "Native coding, factory default."
+    },
+    { "host_vendor": "Alcatel-Lucent", "oem_pn": "QSFP-100G-CWDM4 (903877-90)", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Arista", "oem_pn": "QSFP-100G-CWDM4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Aruba (HPE)", "oem_pn": "R0Z30A", "status": "untested", "source": "vendor-register", "notes": "The product page prints this as ROZ30A with a letter O. The Aruba part number uses a zero." },
+    { "host_vendor": "Ciena", "oem_pn": "160-9403-900", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-CWDM4-S", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Dell", "oem_pn": "QSFP-100G-CWDM4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Edgecore", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number." },
+    { "host_vendor": "Extreme", "oem_pn": "100G-QSFP28-CWDM4-2KM", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Fortinet", "oem_pn": "FN-TRAN-QSFP28-CWDM4", "status": "untested", "source": "vendor-register", "notes": "Listed for FortiGate platforms." },
+    { "host_vendor": "Huawei", "oem_pn": "02311MNN", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Infinera", "oem_pn": "TOM-100G-Q-CWDM4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Juniper", "oem_pn": "740-061408 (JNP-QSFP-100G-CWDM)", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "MikroTik", "oem_pn": "Q28+IRDLC2D", "status": "untested", "source": "vendor-register", "notes": null }
+  ],
+  "last_updated": "2026-09-17"
+}

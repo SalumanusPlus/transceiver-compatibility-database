@@ -8,6 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | 100G-QSFP28-CWDM4-2KM (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 10403 (kompatybilny) |
 
 ## Rekordy testów

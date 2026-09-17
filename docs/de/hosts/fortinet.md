@@ -8,6 +8,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | FN-TRAN-QSFP28-CWDM4 (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | FN-TRAN-QSFP28-LR (kompatibel) |
 
 ## Testprotokolle

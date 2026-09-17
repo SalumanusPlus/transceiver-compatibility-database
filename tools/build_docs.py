@@ -119,11 +119,11 @@ def module_page(lang, L, m):
     s += ["", f"{m.get('description', '')}", "",
           f"- {lb['source']}: [`data/modules/{m['id']}.json`]({up}/../data/modules/{m['id']}.json)",
           f"- {lb['datasheet']}: [{m['datasheet']['revision']}]({m['datasheet']['source']}) (retrieved {m['datasheet']['retrieved']})",
-          f"- Product page: {m.get('product_url', '')}", ""]
+          (f"- Product page: {m['product_url']}" if m.get("product_url") else ""), ""]
     s += [f"## {lb['datasheet']}", "", "| Parameter | Value |", "|---|---|"]
     rows = [
         ("Form factor / MSA", f"{m['form_factor']} / {m.get('msa', '')}"),
-        ("Standard", f"{m['standard']} ({m.get('ieee', '')})"),
+        ("Standard", f"{m['standard']} ({m['ieee']})" if m.get("ieee") else m["standard"]),
         ("Lanes x rate", f"{m['lanes']} x {m.get('lane_rate_gbps', '')} Gb/s ({m.get('modulation', '')})"),
         ("Transmitter / receiver", f"{m.get('transmitter', '')} / {m.get('receiver', '')}"),
         ("Fiber / reach", f"{m.get('fiber', '')} / {', '.join(f'{k} {v} m' for k, v in m.get('reach_m', {}).items())}"),
@@ -143,7 +143,7 @@ def module_page(lang, L, m):
     if m.get("derived"):
         s += ["", f"## {lb['derived']}", "", "| Value | Result | Basis |", "|---|---|---|"]
         for k, v in m["derived"].items():
-            if k == "note":
+            if k == "note" or not isinstance(v, dict):
                 continue
             s.append(f"| {esc(k)} | {esc(v.get('value'))} | {esc(v.get('formula') or v.get('source'))} |")
     s += ["", f"## {lb['measured_batches']}", ""]

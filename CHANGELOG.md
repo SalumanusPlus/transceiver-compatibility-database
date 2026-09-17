@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.3.0] - 2026-09-17
+
+### Added
+- Module `Q28SSLOCQD002CGP` (GBC Photonics QSFP28 100G-CWDM4, 2 km, DML/DFB + PIN) from datasheet v.200903.02. Second module in the dataset and the first that is not an IEEE 802.3 PMD: CWDM4 is an MSA, so `ieee` is null and the reason is recorded in the module file.
+- `data/compatibility/Q28SSLOCQD002CGP.json`: 13 host-vendor codings plus the native GBC coding. Source is the vendor published compatibility list, not a coding register snapshot, so every host row is `untested` — the list shows that coding exists, nothing about confirmation.
+- `data/oem-modules/100gbase-cwdm4-qsfp28.json`: 12 OEM part numbers of the 100G CWDM4 QSFP28 class. Edgecore is omitted: it appears in the register with no part number of its own.
+
+### Fixed
+- Aruba part number recorded as `R0Z30A`; the source list prints `ROZ30A` with a letter O.
+- `tools/build_docs.py` no longer fails on a `derived` entry that is not an object, and stops printing `None` for a missing `product_url` or `ieee`.
+
+### Not changed
+- No new test records, no measured batches. Both modules in the dataset remain datasheet-only.
+
+### Known conflict in the source
+- The datasheet gives the receiver damage threshold as 5.5 dBm in Absolute Maximum Ratings and 3.5 dBm in Optical Characteristics, for the same symbol. Both are recorded; the conservative figure applies until the manufacturer clarifies.
+- VECP, J2 and J4 are printed in the Minimum column where a limit would be expected. Transcribed as printed.
+
 ## [0.2.0] - 2026-09-17
 
 ### Added

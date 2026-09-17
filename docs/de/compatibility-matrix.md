@@ -18,6 +18,20 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Modul | Hersteller des Hosts | OEM-Teilenummer | Status |
 |---|---|---|---|
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | GBC Photonics | Q28SSLOCQD002CGP | ✅ kompatibel |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Aruba (HPE) | R0Z30A | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Ciena | 160-9403-900 | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Cisco | QSFP-100G-CWDM4-S | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Dell | QSFP-100G-CWDM4 | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Edgecore | - | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Extreme | 100G-QSFP28-CWDM4-2KM | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Fortinet | FN-TRAN-QSFP28-CWDM4 | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Huawei | 02311MNN | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Infinera | TOM-100G-Q-CWDM4 | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Juniper | 740-061408 (JNP-QSFP-100G-CWDM) | ➖ nicht getestet |
+| [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | MikroTik | Q28+IRDLC2D | ➖ nicht getestet |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Alcatel-Lucent | QSFP-100G-LR4 (903878-90) | ✅ kompatibel |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Arista | QSFP-100G-LR4 | ✅ kompatibel |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Aruba (HPE) | JL310A | ⚠️ bedingt kompatibel |

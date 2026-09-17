@@ -1,0 +1,182 @@
+{
+  "id": "Q28SSLOCQD002CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-CWDM4",
+  "msa": "CWDM4 MSA; QSFP28 MSA (SFF-8665 / SFF-8636)",
+  "ieee": null,
+  "ieee_note": "CWDM4 is a multi-source agreement, not an IEEE 802.3 PMD, so there is no IEEE clause to cite for the optical interface. The datasheet references IEEE 802.3bm Table 88-13 only for applied sinusoidal jitter on the electrical inputs.",
+  "description": "QSFP28 CWDM4 2km LC SINGLE RATE 100GbE Single Mode DML+PIN gen.2",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Datasheet rounds to 25.78 Gbps per lane and states 'Supports 103Gbps'. The exact 100GbE NRZ figures are recorded here.",
+  "modulation": "NRZ",
+  "transmitter": "DML (DFB)",
+  "receiver": "PIN + TIA array",
+  "wdm": "CWDM",
+  "fec_required": true,
+  "fec_note": "Datasheet lists the application as '100G CWDM4 applications with FEC'. The CWDM4 MSA link budget assumes host FEC; the sibling 100GBASE-LR4 module does not carry this condition.",
+  "wavelengths_note": "Datasheet states only the min and max of each lane window. typ is the CWDM4 MSA nominal centre, which is the exact midpoint of each stated window.",
+  "wavelengths_nm": {
+    "lane0": {
+      "min": 1264.5,
+      "typ": 1271.0,
+      "max": 1277.5
+    },
+    "lane1": {
+      "min": 1284.5,
+      "typ": 1291.0,
+      "max": 1297.5
+    },
+    "lane2": {
+      "min": 1304.5,
+      "typ": 1311.0,
+      "max": 1317.5
+    },
+    "lane3": {
+      "min": 1324.5,
+      "typ": 1331.0,
+      "max": 1337.5
+    }
+  },
+  "fiber": "SMF G.652",
+  "reach_m": {
+    "SMF": 2000
+  },
+  "connector": "LC duplex (UPC)",
+  "electrical_interface": "4x25G NRZ",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_typ": 25,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-cwdm4-2km-lc-single-rate-100g-13958-100000-22330.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice on the document reads 2020.",
+    "revision": "v.200903.02",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 3.5,
+    "absolute_maximum": {
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "rx_damage_threshold_per_lane_dbm_min": 5.5,
+      "note": "The Absolute Maximum Ratings table gives the receiver damage threshold as 5.5 dBm, while the Optical Characteristics table gives 3.5 dBm for the same symbol (Rxdmg). The datasheet contradicts itself; both figures are recorded rather than one being picked. The conservative 3.5 dBm applies until the manufacturer clarifies."
+    },
+    "tx": {
+      "total_avg_output_power_dbm_max": 8.5,
+      "avg_launch_power_per_lane_dbm": {
+        "min": -6.5,
+        "max": 2.5
+      },
+      "oma_per_lane_dbm": {
+        "min": -4.0,
+        "max": 2.5
+      },
+      "oma_minus_tdp_per_lane_dbm_min": -5.0,
+      "tdp_db_max": 3.0,
+      "extinction_ratio_db_min": 3.5,
+      "smsr_db_min": 30,
+      "optical_return_loss_tolerance_db_max": 20,
+      "reflectance_db_max": -12,
+      "eye_mask": {
+        "X1": 0.31,
+        "X2": 0.4,
+        "X3": 0.45,
+        "Y1": 0.34,
+        "Y2": 0.38,
+        "Y3": 0.4
+      }
+    },
+    "rx": {
+      "avg_receive_power_per_lane_dbm": {
+        "min": -11.5,
+        "max": 2.5
+      },
+      "receive_power_oma_per_lane_dbm_max": 2.5,
+      "sensitivity_oma_per_lane_dbm_max": -10.0,
+      "stressed_sensitivity_oma_per_lane_dbm_max": -7.3,
+      "damage_threshold_per_lane_dbm_min": 3.5,
+      "optical_return_loss_db_max": -26,
+      "vecp_db_min": 1.9,
+      "j2_jitter_ui_min": 0.33,
+      "j4_jitter_ui_min": 0.48,
+      "srs_eye_mask": {
+        "X1": 0.39,
+        "X2": 0.5,
+        "X3": 0.5,
+        "Y1": 0.39,
+        "Y2": 0.39,
+        "Y3": 0.4
+      },
+      "los_assert_dbm_min": -30,
+      "los_deassert_dbm_max": -11.5,
+      "los_hysteresis_db_min": 0.5,
+      "note": "VECP, J2 and J4 are printed in the Minimum column. For penalty and jitter figures a minimum is unusual — these are normally limits. Transcribed as printed; not silently reinterpreted."
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp_typ": 900,
+        "input_impedance_differential_pct_max": 10,
+        "eye_width_ui_typ": 0.46,
+        "eye_height_mv_typ": 95,
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        },
+        "applied_pk_pk_sinusoidal_jitter": "IEEE 802.3bm Table 88-13"
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp": {
+          "min": 200,
+          "max": 900
+        },
+        "output_impedance_differential_pct_max": 10,
+        "output_rise_fall_time_ps_min": 12,
+        "output_rise_fall_note": "20%-80%",
+        "eye_width_ui_min": 0.57,
+        "eye_height_differential_mv_min": 228,
+        "vertical_eye_closure_db_max": 5.5
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The sibling Q28SSLOLQE010CGP (100GBASE-LR4) has a 7.3 dB unstressed OMA budget over 10 km. This module has 6.0 dB over 2 km, and needs host FEC. A shorter reach does not by itself mean an easier link.",
+    "oma_link_budget_db": {
+      "value": 6.0,
+      "formula": "tx.oma_per_lane_dbm.min - rx.sensitivity_oma_per_lane_dbm_max = -4.0 - (-10.0)"
+    },
+    "stressed_oma_link_budget_db": {
+      "value": 3.3,
+      "formula": "tx.oma_per_lane_dbm.min - rx.stressed_sensitivity_oma_per_lane_dbm_max = -4.0 - (-7.3)"
+    },
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The CWDM4 MSA channel insertion loss allocation is not stated in this datasheet and no copy of the MSA document is held here. Left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS-6"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}
