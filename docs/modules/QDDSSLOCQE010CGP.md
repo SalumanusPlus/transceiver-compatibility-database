@@ -46,7 +46,7 @@ QSFP-DD LR4 1310nm 10km LC SINGLE RATE 400GbE Single Mode EML
 | TX reflectance_db_max | -26 |
 | TX transition_time_ps_max | 17 |
 | TX overshoot_undershoot_pct_max | 25 |
-| TX note | Datasheet note 1: the minimum average launch power is informative and not the principal indicator of signal strength. Note 2 defines Ceq, a coefficient from IEEE Std 802.3-2018 clause 121.8.5.3 for reference equalizer noise enhancement — but it is attached to the OMA row, which is expressed in TDECQ, and Ceq appears nowhere in the table. The note is orphaned, as on the 100G-LR1 module in this dataset. |
+| TX note | Datasheet note 1: the minimum average launch power is informative and not the principal indicator of signal strength. Note 2 defines Ceq, a coefficient from IEEE Std 802.3-2018 clause 121.8.5.3 for reference equalizer noise enhancement — but it is attached to the OMA row, which is expressed in TDECQ, and Ceq appears nowhere in the table. The note is orphaned here. Explained in release 0.17.0: the parallel-optics QDDSSMOBQE002CGP carries the same note together with the two rows it belongs to, TDECQ minus 10log10(Ceq) and SECQ minus 10log10(Ceq). The rows were dropped from this datasheet and the note was left behind — an editing loss, not a gap in the specification. The 100G-LR1 module in this dataset has a separate orphaned note of its own, unrelated to Ceq. |
 | RX signaling_speed_gbps_typ | 106.25 |
 | RX center_wavelength_lane1_nm | min 1264.5, max 1277.5 |
 | RX center_wavelength_lane2_nm | min 1284.5, max 1297.5 |

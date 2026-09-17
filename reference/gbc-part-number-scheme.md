@@ -69,6 +69,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
+| `QDDSSMOBQE002CGP` | 4x100G-FR1 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 2 km |
 | `QDDSSMOBQE0-5CGP` | 400GBASE-DR4 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 500 m |
 
 ## The tunable and coherent codes, exercised
@@ -141,6 +142,13 @@ lasers in all three. What the distance field changes here is not packaging but t
 receiver: the 20 km part launches 2.3 dB harder and hears 2.0 dB deeper, and nothing else in its
 optical table moves. The scheme is a reliable guide to what a part is; it says nothing about how
 much margin it has.
+
+**A fourth family separated by the distance field alone.** `QDDSSMOBQE0-5CGP` and
+`QDDSSMOBQE002CGP` are identical in every position but the distance, `0.5` against `002`, and the
+optics behind them are close but not the same: four of the seventeen shared figures move, buying
+four times the reach for 0.7 dB of budget. The pattern now holds across LAN-WDM (10/20 km), BiDi
+(10/20 km) and parallel O-band (500 m / 2 km). In this catalogue the distance field is where a
+transmitter and a receiver get better, not where a label changes.
 
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode

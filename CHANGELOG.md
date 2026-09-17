@@ -3,6 +3,30 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.17.0] - 2026-09-17
+
+### Added
+- Module `QDDSSMOBQE002CGP` (GBC Photonics QSFP-DD 4xFR1, four parallel 100G-FR1 lanes at 1311 nm, MPO-12, 2 km) from datasheet v.210218.01E. Sixteenth module.
+
+### Four times the reach for 0.7 dB
+- The part number differs from the 500 m `QDDSSMOBQE0-5CGP` in the distance field alone, `002` against `0.5`. Of the seventeen optical figures the two datasheets share, four move: the transmitter launches 0.6 dB harder in OMA and 0.5 dB harder in average power, the receiver hears 0.1 dB deeper unstressed and 0.6 dB deeper stressed, and it accepts 0.5 dB more OMA at the top of its range. Budget goes 3.6 dB to **4.3 dB** and stressed margin 1.1 dB to 2.3 dB, at the same 10 W. Optical return loss tolerance moves the other way, 21.4 dB down to 17.1 dB.
+- That makes a fourth family in this catalogue separated by the distance field alone, after LAN-WDM at 10 and 20 km, BiDi at 10 and 20 km, and now parallel O-band at 500 m and 2 km. In every case the field marks a better transmitter and a better receiver, not a relabelling.
+
+### A naming trap, again
+- "4xFR1" on an MPO-12 is four independent lanes on four fibres at one wavelength. **400GBASE-FR4 reaches the same 2 km over a duplex LC pair using four LAN-WDM wavelengths.** The two are not interoperable and share nothing but the reach and a syllable. Recorded in `standard_note`, the same class of trap as the 400G "LR4" that turned out to be CWDM in release 0.9.0.
+- Breakout is genuinely available here, unlike on `QDDSSLOCQE010CGP`: parallel lanes on separate fibres can be fanned out to four peers, where wavelength-multiplexed lanes on one pair cannot.
+
+### An orphan explained
+- `QDDSSLOCQE010CGP` was recorded in release 0.9.0 with an orphaned note: it defines the Ceq coefficient from IEEE Std 802.3-2018 clause 121.8.5.3, but no row in its table uses it. This datasheet carries the same note **with the two rows it belongs to** — TDECQ minus 10log10(Ceq) and SECQ minus 10log10(Ceq), both capped at 3.4 dB. The rows were dropped from that document and the note was left behind. Both records now say so; the orphan is an editing loss, not a specification gap.
+
+### Recorded from the datasheet rather than resolved
+- Receiver damage threshold is 5 dBm in Absolute Maximum Ratings and 5.5 dBm in the optical table. Half a decibel apart in one document; the conservative figure applies. The 500 m sibling carries the same contradiction with a wider gap, 5.5 against 3.5 dBm.
+- LOS hysteresis is printed with 0.5 in the Typical column and 5 in Maximum, where the sibling gives 0.5 dB as a minimum.
+- Sensitivity is printed as a formula, `Max(-4.5, SECQ - 5.9)`, and note 7 marks it informative and defined for a transmitter with SECQ up to 3.4 dB — so the 4.3 dB budget is an upper bound on what is available, not design margin.
+
+### Empty coding register, published as such
+- Ten registers now stand empty. The codings of the 500 m sibling are deliberately not carried across despite the near-identical part number.
+
 ## [0.16.0] - 2026-09-17
 
 ### Added
