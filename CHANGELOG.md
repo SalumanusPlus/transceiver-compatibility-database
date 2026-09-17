@@ -3,6 +3,30 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.9.0] - 2026-09-17
+
+### Added
+- Module `QDDSSLOCQE010CGP` (GBC Photonics QSFP-DD 400G-LR4-10, four CWDM lanes on duplex LC, EML + PIN) from datasheet v.230320.02E. Seventh module, second QSFP-DD.
+- `reference/gbc-part-number-scheme.md`: the manufacturer's part number scheme, transcribed from page 7 of the datasheet, with every module in `data/modules/` decoded against it. Reference material, not a validated record. It is a second and independent description of each module, written by the manufacturer and carried on the label, so it serves as a cross-check on the transcriptions. All seven decode without contradiction.
+
+### The name says LR4, the optics say CWDM
+- The lane windows are 1264.5-1277.5, 1284.5-1297.5, 1304.5-1317.5 and 1324.5-1337.5 nm — the CWDM grid, the same four windows as `Q28SSLOCQD002CGP`, not the LAN-WDM grid that `Q28SSLOLQE010CGP` uses. The part number scheme confirms it independently: the bandwidth field here is `OC` (CWDM) where the QSFP28 LR4 carries `OL` (LAN-WDM). At 400G the LR4 name marks the reach class and the four-lane arrangement and does not carry the wavelength grid it carries at 100G. Recorded in `standard_note`; matching a 400G "LR4" to a 100G LR4 peer on wavelength would be wrong.
+
+### Breakout claim not recorded as a capability
+- The datasheet lists "4 x 100G-LR4 applications". The four lanes are wavelength-multiplexed onto one duplex pair, so they cannot be fanned out to four peers on separate fibres the way the DR4 module's parallel lanes can — separating them needs an external WDM demultiplexer. The phrase also mislabels the lanes, since each carries one wavelength and so would not itself be LR4. `breakout.supported` is null with the reasoning written out, not true.
+
+### Recorded from the datasheet rather than resolved
+- Transmitter minimum and receiver sensitivity are both two-part specifications, flat below a 1.4 dB penalty and sloped above it (`TDECQ - 1.1`, `TECQ - 8.2`). Only the flat region yields a single budget figure, 7.1 dB; the derived block says why no single number covers the rest.
+- Note 2 on the transmitter table defines Ceq from IEEE Std 802.3-2018 clause 121.8.5.3, but is attached to an OMA row expressed in TDECQ, and Ceq appears nowhere in the table. Orphaned, as on the 100G-LR1 module.
+- The high speed electrical output table labels two rows "Differential Pk-Pk Input Voltage Tolerance" and "Differential Input Return Loss" while describing module outputs. Labels carried over from the input table above.
+- FEC: the datasheet does not state the requirement in words. It specifies sensitivity against the BER of IEEE Std 802.3cd clause 140.1.1 rather than an error-free figure. `fec_required` is true with that basis stated.
+
+### Empty coding register, published as such
+- `data/compatibility/QDDSSLOCQE010CGP.json` has no records. This module arrived with a datasheet and no compatibility list, and it is not in the register snapshot of 2026-07-03. Not even the native GBC coding is assumed, since for the other modules that row comes from their product pages. An empty register is a fact about what is known, and it is published rather than filled.
+
+### Not changed
+- No new test records, no measured batches for this module.
+
 ## [0.8.0] - 2026-09-17
 
 ### Changed

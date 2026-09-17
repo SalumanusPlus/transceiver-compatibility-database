@@ -1,0 +1,72 @@
+# GBC Photonics part number scheme
+
+Source: page 7 of the GBC Photonics QSFP-DD datasheet v.230320.02E ("Reading
+Part Number of GBCPhotonics transceiver"), the copy linked from
+`data/modules/QDDSSLOCQE010CGP.json`. The same page appears in every GBC
+datasheet this dataset draws on.
+
+This file is reference material, not a validated record. It is here because the
+scheme is a second, independent description of every module in
+`data/modules/` — written by the manufacturer, encoded in the part number the
+customer reads off the label. Where it agrees with a datasheet, a transcription
+error is unlikely. Where it disagrees, one of the two is wrong and that is worth
+knowing.
+
+## Fields
+
+Sixteen characters, in this order:
+
+| Position | Field | Values |
+|---|---|---|
+| 1-3 | Module type | `Q28` QSFP28 · `QDD` QSFP-DD 400G · `Q00` QSFP-DD 800G · `Q0D` QSFP-DD 2x100G · `Q4D` QSFP-DD 2x200G · `QSD` SFP-DD · also CFP, CFP2, CFP4, QSFP56, SFP28, SFP+, XFP |
+| 4 | Data rate | `S` single rate · `D` dual rate · `M` multi rate |
+| 5 | Medium type | `S` single-mode · `M` multimode · `U` universal (MM/SM) · `C` copper |
+| 6 | Connector type | `L` LC/UPC · `S` SC/UPC · `M` MPO/MPT · `R` RJ45 · `F` fixed · `C` CS |
+| 7-8 | Bandwidth | `85` 850 nm · `OC` CWDM (1271, 1291, 1311, 1331 nm) · `OL` LAN-WDM (1295.56, 1300.05, 1304.58, 1309.14 nm) · `OB` one wavelength in the O-band (1260-1360 nm) · `AL`/`BL` 4WDM-20 BiDi A/B side · `AB`/`BB` single lambda BiDi A/B side · `xx` CWDM single lambda · DWDM tunable codes `06`, `12`, `25`, `50`, `00` · WDM `27` 1270 nm, `33` 1330 nm |
+| 9 | Transmission method | `S` single lambda · `Q` 4 lasers · `C` CWDM · `T` tunable · `W` WDM |
+| 10 | Laser type | `V` VCSEL · `E` EML · `D` DFB/DML · `H` high power · `L` low power consumption · `0` no laser |
+| 11-13 | Distance | multimode: `007` 70 m, `010` 100 m, `015` 150 m, `030` 300 m — single-mode: `0.5` 500 m, `002` 2 km, `010` 10 km, `020` 20 km, `025` 25 km, `040` 40 km, `080` 80 km — cables: `0.5` to `030` in metres — ACO/DCO: `DLH`, `DSH`, `AMH`, `ASH` |
+| 14 | Operating case temperature | `C` commercial · `I` industrial |
+| 15-16 | Vendor | `GP` GBC Photonics · `GE` GBC Photonics Ethernet Line |
+
+The bandwidth codes beginning with the letter `O` are printed in the datasheet
+in a font where letter O and digit zero are hard to tell apart. The part numbers
+themselves use the letter, which matches the meaning: O-band.
+
+## Decoded against the dataset
+
+Every module in `data/modules/` decodes without contradiction. Checked
+2026-09-17 against the records as written.
+
+| Part number | Standard | Module | Medium | Connector | Bandwidth | Lasers | Laser | Distance |
+|---|---|---|---|---|---|---|---|---|
+| `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
+| `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
+| `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
+| `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
+| `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
+| `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
+| `QDDSSMOBQE0-5CGP` | 400GBASE-DR4 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 500 m |
+
+## What the decoding settles
+
+**`QDDSSLOCQE010CGP` is named LR4 and is not LAN-WDM.** Its bandwidth field is
+`OC`, CWDM, where the QSFP28 LR4 part carries `OL`, LAN-WDM. The datasheet's own
+lane windows agree — 1264.5-1277.5, 1284.5-1297.5, 1304.5-1317.5 and
+1324.5-1337.5 nm are the CWDM grid, the same four windows as the CWDM4 module in
+this dataset. At 400G the name marks the reach class and the four-lane
+arrangement; it does not carry the wavelength grid it carries at 100G. Anyone
+matching a 400G "LR4" against a 100G LR4 peer on wavelength will be wrong.
+
+**`Q28SML85QV010CGP` and `Q28SMM85QV010CGP` differ in one character.** `L` versus
+`M` in position 6: duplex LC against MPO, SWDM4 against SR4. Two modules, both
+100G multimode at 850 nm, one character apart in the ordering code, and they do
+not interoperate. Worth knowing when reading a purchase order.
+
+**`QDDSSMOBQE0-5CGP` carries `OB`, one wavelength in the O-band, with `Q`, four
+lasers.** Four transmitters on the same wavelength is what parallel optics means,
+and the scheme expresses it exactly. The record's `wdm: null` is consistent.
+
+The distance field is read against the medium field: `010` is 100 m on multimode
+and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode
+parts all carry `010` and mean different things by it.
