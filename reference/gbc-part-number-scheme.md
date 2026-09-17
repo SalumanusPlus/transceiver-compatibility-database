@@ -55,6 +55,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 
 | Part number | Standard | Module | Medium | Connector | Bandwidth | Lasers | Laser | Distance |
 |---|---|---|---|---|---|---|---|---|
+| `QDDSSL75TEDSHCGP` | 400ZR | QSFP-DD | single-mode | LC/UPC | **DWDM tunable 75 GHz** | tunable | EML* | DCO short haul |
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SSLBBWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 20 km |
@@ -69,6 +70,19 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
 | `QDDSSMOBQE0-5CGP` | 400GBASE-DR4 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 500 m |
+
+## The tunable and coherent codes, exercised
+
+`QDDSSL75TEDSHCGP` is the first part here to use three groups of codes that had never appeared in
+the dataset: the DWDM tunable bandwidth values (`06`/`12`/`25`/`50`/`75`/`00`), `T` for tunable in
+the transmission method, and the ACO/DCO distance codes (`DLH`/`DSH`/`AMH`/`ASH`) in place of a
+length. All three decode cleanly and agree with the datasheet: 75 GHz spacing, tunable, DCO short
+haul. The scheme holds outside the direct-detect families it was first checked against.
+
+Two limits show up at the same time. The bandwidth field records **one** spacing, `75`, for a
+module the datasheet says supports both 75 and 100 GHz. And the laser field says `E`, EML, for a
+coherent transmitter that cannot be an EML — see the module record. The asterisk in the table
+below marks that second point.
 
 ## What the decoding settles
 

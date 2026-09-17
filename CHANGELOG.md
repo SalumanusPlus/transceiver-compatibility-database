@@ -3,6 +3,29 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.16.0] - 2026-09-17
+
+### Added
+- Module `QDDSSL75TEDSHCGP` (GBC Photonics QSFP-DD 400ZR, coherent DP-16QAM, DWDM tunable, DCO short haul) from datasheet v.210713.01H. Fifteenth module and the first coherent one: first tunable, first DWDM, first C-band, first specified by OSNR rather than by a bit error rate.
+- Module records may carry `frequency_thz`, `channel_spacing_ghz` and `tunable`; `tools/build_docs.py` renders a Tuning row for them. The Lanes x rate row now falls back to baud rate and then to aggregate rate when no per-lane bit rate is given, instead of printing an empty figure.
+
+### The loss budget is the wrong measure here, and the number says so
+- Every other record in this dataset leads with a link budget in dB of optical loss. For this module that figure is **2.0 dB** — transmit power minimum -10 dBm against an input sensitivity of -12 dBm. Two decibels is less than a pair of connectors and a short patch, and it is not a defect: the datasheet gives the target reach as 80 km on an "Amplified Link - Noise limited". Reach is bought with amplifiers and spent on OSNR, not bought with launch power and spent on fibre loss. The record says this explicitly so the 2 dB is not read against the 11.6 dB of the eLR4 or the 18.5 dB of the 40 km BiDi part, which would be comparing two different physics.
+- The figure that does set reach is stated directly: OSNR tolerance 26 dB in 0.1 nm. Also recorded: 2400 ps/nm of chromatic dispersion tolerance, 10 ps of PMD, 3.5 dB of PDL, 50 rad/ms of state-of-polarisation change. Converting the CD figure to a fibre length needs a dispersion coefficient the datasheet does not give, so no distance is derived from it.
+
+### The laser field says EML, and it cannot be
+- The part description and the part number both call the transmitter an EML. A 400ZR transmitter produces a dual-polarisation 16QAM constellation, which needs a tunable laser driving an I-Q modulator; an electro-absorption modulated laser modulates intensity only. The datasheet's own optical table settles it by specifying mean I-Q amplitude imbalance and the power difference between X and Y polarisations, neither of which exists in an EML link. Recorded as printed and flagged, not corrected.
+
+### 16.5 W
+- Against 10 W for the 400G direct-detect modules here and 2.5 to 4.5 W for the 100G parts. Coherent DSP, a tunable laser and an I-Q modulator are what the difference pays for, and a host cage and its thermal design have to be checked against the figure before the module is ordered. Supply voltage is also tighter than anything else here, 3.2 to 3.4 V against the usual 3.135 to 3.465 V.
+
+### The part number scheme holds outside direct-detect
+- This part is the first to exercise the DWDM tunable bandwidth codes, `T` for tunable transmission, and the ACO/DCO distance codes in place of a length. All three decode cleanly and agree with the datasheet. Two limits surface with them: the bandwidth field records one spacing, `75`, for a module that supports both 75 and 100 GHz, and the laser field carries the EML claim discussed above.
+- Derived from the stated 191.3 to 196.1 THz range: 65 channels at 75 GHz spacing, 49 at 100 GHz. The datasheet gives the range and the spacings but no channel count.
+
+### Empty coding register, published as such
+- Nine registers now stand empty. Host support matters more than usual for this one: beyond accepting the coding, a host has to provision channel frequency, grid spacing and transmit power, and supply 16.5 W with the cooling for it.
+
 ## [0.15.0] - 2026-09-17
 
 ### Added

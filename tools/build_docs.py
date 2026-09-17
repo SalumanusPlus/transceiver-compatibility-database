@@ -128,10 +128,20 @@ def module_page(lang, L, m):
     rows = [
         ("Form factor / MSA", f"{m['form_factor']} / {m.get('msa', '')}"),
         ("Standard", f"{m['standard']} ({m['ieee']})" if m.get("ieee") else m["standard"]),
-        ("Lanes x rate", f"{m['lanes']} x {m.get('lane_rate_gbps', '')} Gb/s ({m.get('modulation', '')})"),
+        ("Lanes x rate",
+         (f"{m['lanes']} x {m['lane_rate_gbps']} Gb/s" if m.get("lane_rate_gbps")
+          else f"{m['lanes']} x {m['lane_baud_gbd']} GBd" if m.get("lane_baud_gbd")
+          else f"{m['lanes']} x {m['aggregate_rate_gbps']} Gb/s" if m.get("aggregate_rate_gbps")
+          else f"{m['lanes']} lane(s)") + f" ({m.get('modulation', '')})"),
         ("Transmitter / receiver",
          f"{m.get('transmitter') or 'not stated'} / {m.get('receiver') or 'not stated'}"),
     ]
+    if m.get("frequency_thz"):
+        fr = m["frequency_thz"]
+        sp = m.get("channel_spacing_ghz") or []
+        rows.append(("Tuning", f"{fr.get('min')}-{fr.get('max')} THz"
+                               + (", " + " / ".join(f"{x} GHz" for x in sp) + " spacing" if sp else "")
+                               + (" (ITU-T grid)" if m.get("wdm") == "DWDM" else "")))
     if m.get("product_page_conflict"):
         c = m["product_page_conflict"]
         rows.append(("Product page conflict",

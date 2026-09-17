@@ -1,0 +1,212 @@
+{
+  "id": "QDDSSL75TEDSHCGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP-DD",
+  "standard": "400ZR",
+  "msa": "OIF 400ZR Version 01.0, 10 March 2020; QSFP-DD MSA; 400G-AUI-8 C2M electrical per CEI-56G-VSR-PAM4 of OIF-CEI-04.0",
+  "msa_note": "The only datasheet in this dataset that cites its governing specification with both a version and a date.",
+  "ieee": null,
+  "ieee_note": "400ZR is an OIF implementation agreement, not an IEEE 802.3 PMD. The datasheet supports 400GBASE-R as the client side but makes no IEEE claim for the line interface.",
+  "description": "QSFP-DD Coherent DWDM ZR 75/100GHz DCO Short Haul LC SINGLE RATE 400GbE Single Mode EML",
+  "line_interface": "coherent",
+  "line_interface_note": "First coherent module in this dataset, and the first whose reach is set by noise rather than by loss. Every other module here is intensity-modulated direct-detect, where a link budget in dB of optical loss says most of what matters. That number is close to meaningless here — see derived.",
+  "lanes": 1,
+  "electrical_lanes": 8,
+  "aggregate_rate_gbps": 425.0,
+  "rate_note": "One coherent optical carrier at 425 Gb/s. The datasheet gives no optical baud rate and no optical lane count beyond the single carrier, so none is recorded. The 26.5625 GBd figure in this record is the electrical side — eight lanes of 400G-AUI-8 C2M — and is kept under electrical_lane_baud_gbd so it cannot be read as an optical symbol rate.",
+  "modulation": "16QAM",
+  "modulation_note": "Datasheet says '400G 16QAM Modulation'. The optical table specifies mean I-Q amplitude imbalance and the power difference between X and Y polarisations, which places it as dual-polarisation 16QAM.",
+  "transmitter": "EML (as stated)",
+  "transmitter_note": "The part description and the laser field of the part number both say EML. That does not fit the rest of the document. A coherent 400ZR transmitter produces a dual-polarisation 16QAM constellation, which requires a tunable laser driving an I-Q modulator; an electro-absorption modulated laser modulates intensity only and cannot generate an I-Q constellation at all. The datasheet's own optical table confirms the coherent architecture by specifying I-Q amplitude imbalance and X/Y polarisation power difference, neither of which exists in an EML link. Recorded as printed and flagged, not corrected.",
+  "receiver": "coherent, with local oscillator",
+  "receiver_note": "The datasheet does not name a detector. It specifies a frequency offset acquisition range between the received signal and the local oscillator, which is a coherent receiver property.",
+  "tunable": true,
+  "frequency_thz": {
+    "min": 191.3,
+    "typ": 193.7,
+    "max": 196.1
+  },
+  "channel_spacing_ghz": [
+    75,
+    100
+  ],
+  "grid_note": "ITU-T grid per G.694.1 Section 6. The part number's bandwidth field is 75, which the scheme reads as 75 GHz tunable, while the module supports both 75 and 100 GHz spacing — the part number records only one of the two.",
+  "wdm": "DWDM",
+  "fiber": "SMF G.652",
+  "fiber_note": "Datasheet states G.652 and qualifies it: 'Specified for link budgeting purposes only.'",
+  "reach_m": {
+    "SMF": 80000
+  },
+  "reach_note": "Stated as a minimum target reach of 80 km on an amplified link, noise limited. This is not a loss-limited distance and it is not comparable with the reach figures of the direct-detect modules in this dataset. The part number's distance field reads DSH, DCO short haul, which the scheme glosses as 120 km.",
+  "connector": "LC duplex",
+  "electrical_interface": "400G-AUI-8 C2M, 8 x CEI-56G-VSR-PAM4, 76-pin hot pluggable",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 15,
+    "max": 85
+  },
+  "dimensions_mm": {
+    "width": 18.4,
+    "length": 93.4,
+    "height": 8.5
+  },
+  "fec_required": null,
+  "fec_note": "The datasheet never mentions FEC. It characterises the receiver by OSNR tolerance rather than by a bit error rate, which is how a coherent line interface is specified, and the OIF 400ZR agreement it claims defines the line coding. No copy of that agreement is held here, so nothing is asserted about where the FEC sits or what gain it provides. Left null rather than guessed either way.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-coherent-dwdm-zr-75100ghz-dc-13684-100001-33181.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-07-13.",
+    "revision": "v.210713.01H",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": {
+      "min": 3.2,
+      "typ": 3.3,
+      "max": 3.4
+    },
+    "supply_voltage_note": "3.2 to 3.4 V, tighter than the 3.135 to 3.465 V every direct-detect module in this dataset allows.",
+    "power_draw_w_max": 16.5,
+    "supply_current_a_max": 5.2,
+    "power_note": "16.5 W and 5.2 A. By a wide margin the largest draw here — the 400G direct-detect modules take 10 W and the 100G parts 2.5 to 4.5 W. A host cage and its thermal design have to be checked against this figure before the module is ordered.",
+    "absolute_maximum": {
+      "supply_voltage_v": {
+        "min": -0.3,
+        "max": 3.6
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 15,
+        "max": 85
+      },
+      "rx_damage_threshold_dbm_min": 3
+    },
+    "channel": {
+      "frequency_thz": {
+        "min": 191.3,
+        "typ": 193.7,
+        "max": 196.1
+      },
+      "channel_spacing_ghz": [
+        75,
+        100
+      ],
+      "grid": "ITU-T G.694.1 Section 6",
+      "fiber_type": "G.652",
+      "target_reach_km_min": 80,
+      "target_reach_note": "Amplified link, noise limited."
+    },
+    "tx": {
+      "frequency_range_thz": {
+        "min": 191.3,
+        "max": 196.1
+      },
+      "laser_frequency_stability_ghz": {
+        "min": -1.8,
+        "max": 1.8
+      },
+      "laser_frequency_stability_note": "Offset from the channel frequency set point. The receiver local oscillator holds the same accuracy.",
+      "output_power_dbm": {
+        "min": -10,
+        "max": -6
+      },
+      "output_power_note": "Measured at the optical connector.",
+      "output_power_tx_disabled_dbm_max": -20,
+      "output_power_during_wavelength_switching_dbm_max": -20,
+      "reflectance_db_max": -20,
+      "mean_iq_amplitude_imbalance_db_max": 1,
+      "polarization_dependent_power_db_max": 1.5,
+      "polarization_note": "Power difference between the X and Y polarisations."
+    },
+    "rx": {
+      "frequency_offset_to_lo_ghz": {
+        "min": -3.6,
+        "max": 3.6
+      },
+      "frequency_offset_note": "Acquisition range.",
+      "input_power_range_dbm": {
+        "min": -12,
+        "max": 0
+      },
+      "input_sensitivity_dbm_min": -12,
+      "osnr_tolerance_db_0_1nm_max": 26,
+      "osnr_note": "Referenced to an optical bandwidth of 0.1 nm at 193.7 THz, or 12.5 GHz.",
+      "optical_return_loss_db_min": 20,
+      "cd_tolerance_ps_nm_min": 2400,
+      "optical_path_power_penalty_db_max": 0.5,
+      "optical_path_power_penalty_note": "OSNR penalty from -35 dB interferometric crosstalk together with 2400 ps/nm of chromatic dispersion.",
+      "pmd_tolerance_ps_min": 10,
+      "pmd_note": "With under 0.5 dB OSNR penalty. 10 ps of PMD corresponds to at most 30 ps of DGD and 500 ps^2 of second-order PMD.",
+      "pdl_tolerance_db_min": 3.5,
+      "pdl_note": "With under 1.3 dB OSNR penalty, when the change in principal state of polarisation is at most 1 rad/ms.",
+      "sop_change_tolerance_rad_ms_min": 50,
+      "sop_note": "With under 0.5 dB OSNR penalty, measured against a reference with 10 ps PMD, 2.5 dB PDL and SOP change under 1 rad/ms.",
+      "input_power_transient_tolerance_db": 2,
+      "transient_note": "Plus or minus 2 dB, with under 0.5 dB OSNR penalty, received power between -12 and 0 dBm, rise and fall defined 20 to 80 % over 50 us or slower."
+    },
+    "electrical": {
+      "reference": "400GAUI-8, per CEI-56G-VSR-PAM4 of OIF-CEI-04.0",
+      "tx": {
+        "signaling_rate_gbd_per_lane_typ": 26.5625,
+        "modulation": "PAM4",
+        "differential_voltage_pk_pk_mv_max": 880,
+        "common_mode_voltage_v": {
+          "min": -0.3,
+          "max": 2.8
+        },
+        "common_mode_noise_rms_mv_max": 17.5,
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "transition_time_ps_min": 12,
+        "transition_time_note": "20% to 80%",
+        "eye_width_ui_min_1e6": 0.2,
+        "eye_height_mv_min_1e6": 32,
+        "eye_linearity_min": 0.85
+      },
+      "rx": {
+        "signaling_rate_gbd_per_lane_typ": 26.5625,
+        "modulation": "PAM4",
+        "differential_voltage_pk_pk_mv_max": 900,
+        "transition_time_ps_min": 9.5,
+        "near_end_eye_width_ui_min_1e6": 0.265,
+        "near_end_eye_height_mv_min_1e6": 70,
+        "far_end_eye_width_ui_min_1e6": 0.2,
+        "far_end_eye_height_mv_min_1e6": 30,
+        "near_end_eye_linearity_min": 0.85
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The link budget in dB of optical loss, which is the figure every other record in this dataset leads with, is the wrong measure for this module and the first entry below says why.",
+    "passive_loss_budget_db": {
+      "value": 2.0,
+      "formula": "tx.output_power_dbm.min - rx.input_sensitivity_dbm_min = -10 - (-12). Two decibels. That is less than a pair of connectors and a short patch, and it is the point: this module is not meant to drive a passive span. The datasheet says so in its own words, giving the target reach as 80 km on an 'Amplified Link - Noise limited'. Reach here is bought with amplifiers and spent on OSNR, not bought with launch power and spent on fibre loss. Comparing this 2 dB with the 11.6 dB of the eLR4 or the 18.5 dB of the BiDi 40 km part would be comparing two different physics."
+    },
+    "osnr_tolerance_db": {
+      "value": 26,
+      "source": "Stated directly: the receiver tolerates an OSNR down to 26 dB in 0.1 nm. This is the figure that sets reach on an amplified line, in place of a loss budget."
+    },
+    "channel_count": {
+      "value": 65,
+      "formula": "Arithmetic on the stated frequency range at the tighter spacing: (196.1 - 191.3) THz / 75 GHz + 1 = 65 channels, assuming both endpoints usable. At 100 GHz the same arithmetic gives 49. The datasheet states the range and the two spacings but not a channel count."
+    },
+    "cd_tolerance_note": "2400 ps/nm of chromatic dispersion is tolerated. Converting that to a length of uncompensated fibre needs the dispersion coefficient of the span, which this datasheet does not give, so no distance is derived from it here.",
+    "power_comparison_note": "16.5 W against 10 W for the 400G direct-detect modules in this dataset and 4.5 W for the 100G parts. Coherent DSP, a tunable laser and an I-Q modulator are what the difference pays for."
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS 2.0"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17",
+  "electrical_lane_baud_gbd": 26.5625
+}
