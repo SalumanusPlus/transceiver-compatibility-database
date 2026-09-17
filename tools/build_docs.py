@@ -132,6 +132,12 @@ def module_page(lang, L, m):
         ("Transmitter / receiver",
          f"{m.get('transmitter') or 'not stated'} / {m.get('receiver') or 'not stated'}"),
     ]
+    if m.get("product_page_conflict"):
+        c = m["product_page_conflict"]
+        rows.append(("Product page conflict",
+                     f"{c.get('field','?')} — page says {c.get('product_page_says','?')}, "
+                     f"datasheet says {c.get('datasheet_says','?')}; "
+                     f"the {c.get('resolution','datasheet')} is followed"))
     if m.get("bidi"):
         bd = m["bidi"]
         rows.append(("BiDi", f"side {bd.get('side','?')} · TX {bd.get('tx_nm','?')} nm · "

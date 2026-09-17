@@ -3,6 +3,34 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.12.0] - 2026-09-17
+
+### Added
+- Module `Q28SSLABWE020CGP` (GBC Photonics QSFP28 100G-LR1-20, BiDi A-side, EML + PIN, simplex LC, 20 km) from datasheet v.240426.02L. Tenth module, second BiDi.
+- Module records may carry a `product_page_conflict` block; `tools/build_docs.py` renders it as a row naming both claims and which one the record follows.
+- `reference/gbc-part-number-scheme.md`: tenth module decoded, and the limit of the `AB` code recorded — see below.
+
+### The product page states the wrong transmit wavelength
+- The Salumanus title for this code reads "BiDi TX: 1290nm". The datasheet says 1271 nm twice: in the part description, and as the typical of a transmit window running 1264.5 to 1277.5 nm. **1290 nm is outside that window**, so the two are not describing the same transmitter. The datasheet is followed and the conflict is recorded in the module file rather than silently resolved. The hosted PDF file name also carries 1290nm, so the error is upstream of the page copy.
+- This is the most consequential product-page error in the dataset so far. A BiDi module bought on the wrong wavelength pair does not link at all, and the part number carries no wavelength, so there is no second chance to notice before it is in a cage.
+
+### `AB` says which side, not which pair
+- `Q28SSLABWE020CGP` and `Q28SSLABWE040CGP` carry the same `AB` code and differ only in the distance field, yet they are cut from different grids: this one uses CWDM 1271/1331 nm, 60 nm apart, the 40 km part uses LAN-WDM 1309.14/1304.58 nm, 4.56 nm apart. Two A-side modules of the same family do not link to each other and the part number gives no warning. Recorded in the reference file: read BiDi wavelengths off the datasheet, the scheme does not carry them.
+- Both pairs are cut from grids this dataset already holds. 1271 and 1331 nm are exactly `Q28SSLOCQD002CGP`'s lane0 and lane3 centres, as 1309.14 and 1304.58 nm were `Q28SSLOLQE010CGP`'s lane3 and lane2.
+
+### Recorded from the datasheet rather than resolved
+- Extinction ratio is printed in dB here, correctly. The later 40 km datasheet v.240802.01L prints the same quantity as dBm, so that unit error was introduced in the newer revision rather than inherited.
+- Receiver overload is printed in the Typical column; an overload threshold is a limit. Reach is printed in Typical too, where the 40 km datasheet uses Maximum.
+- Absolute maximum supply voltage has a lower limit of 0 V where every other GBC document here says -0.5 V, and the data input voltage is printed "-0,3" with a decimal comma in a document that uses points elsewhere.
+- Supply current and power dissipation sit under a heading "Transmitter Parameter" which the table then repeats for the transmitter's own rows. The transmitter table heading is spelled "Transmiter".
+- The same Fibre Channel reference as the 40 km part backs the reach figure: "FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC".
+
+### Budget
+- 10.4 dB OMA over 20 km with a PIN, against 18.5 dB over 40 km with an APD on the sibling. Doubling the reach costs 8.1 dB and the detector that supplies it; both draw 4.5 W.
+
+### Empty coding register, published as such
+- Four registers now stand empty: this module, `Q28SSLABWE040CGP`, `QDDSSLOCQE010CGP` and `Q28DSLOLQE010CGP`.
+
 ## [0.11.0] - 2026-09-17
 
 ### Added

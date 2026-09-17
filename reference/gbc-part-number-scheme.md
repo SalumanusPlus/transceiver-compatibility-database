@@ -57,6 +57,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 |---|---|---|---|---|---|---|---|---|
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
+| `Q28SSLABWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 20 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
@@ -95,6 +96,13 @@ here — it is the difference between a module that will carry OTU4 and one that
 `Q28SSLBBWE040CGP` for the other end. A BiDi link needs one of each: the A-side transmits on
 1309.14 nm and listens on 1304.58 nm, so two A-sides facing each other pass nothing. Neither the
 product title nor the datasheet body says which side the part is. Only position 7-8 does.
+
+**But `AB` does not say which wavelength pair.** `Q28SSLABWE020CGP` and `Q28SSLABWE040CGP` carry
+the same `AB` and differ only in the distance field, and they are cut from different grids: the
+20 km part works on CWDM 1271/1331 nm, 60 nm apart, the 40 km part on LAN-WDM 1309.14/1304.58 nm,
+4.56 nm apart. Two A-side modules of the same family will not link to each other, and the part
+number gives no warning. Read the wavelengths off the datasheet; the scheme does not carry them
+for BiDi parts.
 
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode
