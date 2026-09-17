@@ -1,0 +1,151 @@
+{
+  "id": "Q28SML85QV010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-SWDM4",
+  "msa": "QSFP28 form factor; CAUI-4 electrical interface",
+  "msa_note": "SWDM4 is a multi-source agreement of the SWDM Alliance. The datasheet calls the module SWDM4 but cites no MSA document or revision for the optical interface, and names no management specification beyond 'I2C management interface'. Nothing is filled in for either.",
+  "ieee": null,
+  "ieee_note": "SWDM4 is not an IEEE 802.3 PMD — 100G Ethernet over duplex multimode fibre on four wavelengths has no IEEE clause. The datasheet's only IEEE reference is to 802.3bm Section 83E.3.4.1, for the electrical module stress input test.",
+  "description": "QSFP28 SWDM4 850nm 100m LC SINGLE RATE 100GbE Multi Mode VCSEL+PIN",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.1,
+  "rate_note": "Datasheet gives 25.78125 Gb/s ±100 ppm per lane and 103.10 Gb/s for all wavelengths combined.",
+  "modulation": "NRZ",
+  "transmitter": "VCSEL array",
+  "transmitter_note": "Datasheet note 1: the transmitter is four lasers and a 4:1 optical multiplexer.",
+  "receiver": "PIN photodetector array",
+  "receiver_note": "Datasheet note 4: the receiver is a 1:4 optical de-multiplexer and four photodetectors.",
+  "wdm": "SWDM",
+  "wdm_note": "Four wavelengths multiplexed onto one duplex multimode pair. This is what separates SWDM4 from SR4: the same 100G runs over two fibres and an LC connector instead of eight fibres and an MPO, so existing duplex MMF cabling can be reused.",
+  "fec_required": true,
+  "fec_note": "Datasheet page 4, note 3: 'Requires RS-FEC on the host to support maximum distance.' The bit error rate is specified as 5 x 10^-5, which is a pre-FEC figure, and both receiver sensitivity rows are qualified the same way. The reach figures below are therefore host-FEC figures.",
+  "wavelengths_nm": {
+    "lane1": 850,
+    "lane2": 880,
+    "lane3": 910,
+    "lane4": 940
+  },
+  "wavelengths_note": "Four distinct lane centre wavelengths. The product page lists the transmit wavelength as '850 nm' and the transmission method as '850nm', which is the first lane only. The datasheet's own feature bullet says '4x25Gb/s 850mm VCSEL-based transmitter' — both a unit typo for nm and the same single-wavelength simplification. The optical characteristics table is unambiguous and is what is recorded here.",
+  "fiber": "MMF (OM3, OM4, OM5)",
+  "reach_m": { "OM3": 75, "OM4": 100, "OM5": 150 },
+  "reach_note": "Datasheet page 4. The product page and the part description give only the 100 m OM4 figure. OM5 wideband MMF reaches 150 m and is the fibre grade SWDM was designed around, so omitting it understates the module; OM3 reaches only 75 m, so quoting 100 m against OM3 overstates it. All three are recorded. Datasheet note 3: the distances are specified at 103.1 Gb/s and require RS-FEC on the host.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G CAUI-4",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 15, "max": 85 },
+  "humidity_note": "The lower limit is 15 %, not the 5 % used by the other GBC modules in this dataset.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-swdm4-850nm-100m-lc-single-ra-13928-100001-33352.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice on the document reads 2020 while the revision string is dated 2022-08-09.",
+    "revision": "v.220809.02F",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 3.5,
+    "supply_current_a_max": 1.5,
+    "power_note": "Datasheet note 1 on the electrical table: the maximum total power is specified across the full temperature and voltage range.",
+    "link": {
+      "aggregate_bit_rate_gbps_typ": 103.1,
+      "ber_max": 5e-05,
+      "ber_note": "Tested with a 2^31-1 PRBS at 25.78125 Gb/s. This is a pre-FEC figure.",
+      "insertion_loss_db_max": 1.8,
+      "insertion_loss_note": "Datasheet note 2: the 850 nm channel can tolerate 1.9 dB."
+    },
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 15, "max": 85 }
+    },
+    "tx": {
+      "lane_wavelengths_nm": { "lane1": 850, "lane2": 880, "lane3": 910, "lane4": 940 },
+      "rms_spectral_width_nm": { "lane1": 0.59, "lane2": 0.59, "lane3": 0.59, "lane4": 0.59 },
+      "oma_min_at_max_tdec_dbm": { "lane1": -3.0, "lane2": -3.0, "lane3": -3.0, "lane4": -2.9 },
+      "tdec_om3_db": { "lane1": 3.3, "lane2": 3.5, "lane3": 3.7, "lane4": 4.2 },
+      "oma_minus_tdec_dbm": { "lane1": -6.3, "lane2": -6.5, "lane3": -6.7, "lane4": -7.1 },
+      "oma_min_dbm": { "lane1": -5.5, "lane2": -5.5, "lane3": -5.5, "lane4": -5.5 },
+      "rin_db_hz_max": -130,
+      "rin_note": "Datasheet note 2: informative, the link is controlled by TDEC.",
+      "extinction_ratio_db_min": 2,
+      "optical_return_loss_tolerance_db": 12,
+      "avg_launch_power_off_transmitter_dbm": -30,
+      "eye_mask": { "X1": 0.3, "X2": 0.38, "X3": 0.45, "Y1": 0.35, "Y2": 0.41, "Y3": 0.5 },
+      "eye_mask_note": "Datasheet note 3: hit ratio 1.5 x 10^-3 hits/sample.",
+      "note": "TDEC rises with wavelength, from 3.3 dB on the 850 nm lane to 4.2 dB on the 940 nm lane, so the four lanes are not interchangeable in a budget calculation."
+    },
+    "rx": {
+      "lane_wavelengths_nm": { "lane1": 850, "lane2": 880, "lane3": 910, "lane4": 940 },
+      "damage_threshold_dbm": { "lane1": 3.8, "lane2": 3.8, "lane3": 3.8, "lane4": 3.8 },
+      "avg_receive_power_min_dbm": { "lane1": -9.5, "lane2": -9.4, "lane3": -9.4, "lane4": -9.4 },
+      "avg_receive_power_max_dbm": { "lane1": 3.4, "lane2": 3.4, "lane3": 3.4, "lane4": 3.4 },
+      "reflectance_db_max": -12,
+      "stressed_sensitivity_oma_dbm": { "lane1": -5.2, "lane2": -5.2, "lane3": -5.2, "lane4": -5.2 },
+      "back_to_back_sensitivity_oma_dbm": { "lane1": -8.2, "lane2": -8.4, "lane3": -8.6, "lane4": -8.8 },
+      "stressed_conditions": {
+        "stressed_eye_closure_db": { "lane1": 3.3, "lane2": 3.5, "lane3": 3.7, "lane4": 4.2 },
+        "j2_jitter_ui": 0.39,
+        "j4_jitter_ui": 0.53,
+        "eye_mask": { "X1": 0.28, "X2": 0.5, "X3": 0.5, "Y1": 0.33, "Y2": 0.33, "Y3": 0.4 },
+        "eye_mask_note": "Datasheet note 7: hit ratio 5 x 10^-5 hits/sample."
+      },
+      "los_assert_dbm_min": -30,
+      "los_deassert_dbm_max": -11,
+      "los_hysteresis_db": 0.5,
+      "los_note": "Datasheet note 8: DC values.",
+      "note": "Datasheet note 5: the stressed sensitivity assumes 5 x 10^-5 BER, pre-FEC. Note 6: the back-to-back sensitivity is informative and assumes the same pre-FEC BER, so it is not a design limit. The datasheet heads this block 'Transmitter'; note 4 makes clear it describes the receiver.",
+      "table_heading_error": "The second optical block is headed 'Transmitter' in the datasheet. It is the receiver."
+    },
+    "electrical": {
+      "tx": {
+        "signaling_rate_gbps": "25.78125 ± 100 ppm",
+        "differential_pk_pk_input_voltage_tolerance_mv_max": 900,
+        "single_ended_voltage_tolerance_v": { "min": -0.35, "max": 3.3 },
+        "module_stress_input_test": "Per Section 83E.3.4.1, IEEE 802.3bm"
+      },
+      "rx": {
+        "signaling_rate_gbps": "25.78125 ± 100 ppm",
+        "differential_output_swing_ranges_mv_pp": [
+          { "range": 1, "min": 100, "max": 400 },
+          { "range": 2, "min": 300, "max": 600 },
+          { "range": 3, "min": 400, "typ": 600, "max": 800 },
+          { "range": 4, "min": 600, "max": 1200 }
+        ],
+        "differential_output_swing_note": "Datasheet note 2: the output voltage is settable in four discrete ranges over I2C and the default is 'Range 2 (400 - 800 mV)'. The four rows are printed without range numbers, and 400-800 mV is the third row, not the second. The numbering in the note and the order of the rows do not agree; the rows are recorded in printed order and numbered here by position, so range numbers in this record should not be sent to a host without checking against the module.",
+        "eye_width_ui_min": 0.57,
+        "eye_height_differential_mv_min": 228,
+        "vertical_eye_closure_db_min": 5.5,
+        "vertical_eye_closure_note": "Printed in the Minimum column. For an eye-closure figure a limit would be expected. Transcribed as printed.",
+        "transition_time_ps_min": 12,
+        "transition_time_note": "20% to 80%"
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. Unlike the other modules in this dataset, the channel insertion loss allowance does not have to be taken from a standard document — the datasheet states it directly, 1.8 dB, with 1.9 dB tolerated on the 850 nm lane.",
+    "stressed_oma_budget_at_max_tdec_db": {
+      "value": 2.2,
+      "formula": "tx.oma_min_at_max_tdec_dbm - rx.stressed_sensitivity_oma_dbm = -3.0 - (-5.2) on lanes 1 to 3; the 940 nm lane gives 2.3 dB from -2.9"
+    },
+    "margin_after_stated_insertion_loss_db": {
+      "value": 0.4,
+      "formula": "stressed_oma_budget_at_max_tdec_db - datasheet.link.insertion_loss_db_max = 2.2 - 1.8. On the 850 nm lane the datasheet allows 1.9 dB of loss, leaving 0.3 dB. This is the tightest link in the dataset: under half a decibel between a compliant module and a failing one, before ageing, dirt on a connector or a splice."
+    },
+    "floor_budget_note": "The table also carries a TxOMA minimum of -5.5 dBm on every lane, which is below the stressed receiver sensitivity of -5.2 dBm. That row is the floor permitted when TDEC is well under its maximum; it is not to be subtracted from the stressed sensitivity as if it were the operating launch power. It is recorded because it is in the datasheet, not because it is a budget."
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS-6"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

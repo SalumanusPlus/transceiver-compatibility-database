@@ -1,0 +1,25 @@
+{
+  "module": "Q28SML85QV010CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested. This list is the thinnest in the dataset: of eight entries only Arista carries a part number, and the GBC Photonics row carries none either, unlike the other modules here. A row without a part number records that some coding exists for that host, and nothing about which of its optics the module is meant to stand in for.",
+    "snapshot_date": "2026-09-17"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-register",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number, where the other GBC modules in this dataset list their own code on this row."
+    },
+    { "host_vendor": "Arista", "oem_pn": "QSFP-100G-SWDM4", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Aruba (HPE)", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Aruba part number." },
+    { "host_vendor": "Broadcom", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Broadcom part number." },
+    { "host_vendor": "Cisco", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Cisco part number. Cisco's own SWDM4 part is QSFP-100G-SWDM4-S; whether that is what the coding targets is not stated on the list and is not assumed here." },
+    { "host_vendor": "Extreme", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Extreme part number." },
+    { "host_vendor": "Huawei", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number." },
+    { "host_vendor": "Juniper", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 100G QSFP28 port with no separate Juniper part number." }
+  ],
+  "last_updated": "2026-09-17"
+}

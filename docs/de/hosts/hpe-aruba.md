@@ -8,6 +8,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nicht getestet | JL309A (nicht getestet) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | R0Z30A (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ⚠️ bedingt kompatibel | JL310A (bedingt kompatibel) |

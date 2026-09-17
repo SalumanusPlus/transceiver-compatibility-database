@@ -18,6 +18,14 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Modul | Hersteller des Hosts | OEM-Teilenummer | Status |
 |---|---|---|---|
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | GBC Photonics | - | ✅ kompatibel |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Arista | QSFP-100G-SWDM4 | ➖ nicht getestet |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Aruba (HPE) | - | ➖ nicht getestet |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Broadcom | - | ➖ nicht getestet |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Cisco | - | ➖ nicht getestet |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Extreme | - | ➖ nicht getestet |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Huawei | - | ➖ nicht getestet |
+| [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Juniper | - | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | GBC Photonics | Q28SMM85QV010CGP | ✅ kompatibel |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Arista | QSFP-100G-SR4 | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Aruba (HPE) | JL309A | ➖ nicht getestet |

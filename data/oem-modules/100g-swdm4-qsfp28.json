@@ -1,0 +1,29 @@
+{
+  "id": "100g-swdm4-qsfp28",
+  "standard": "100G-SWDM4",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers marketed for 100G SWDM4 QSFP28 (4 x 25G NRZ at 850/880/910/940 nm, duplex LC, 75 m OM3 / 100 m OM4 / 150 m OM5, host RS-FEC required for maximum distance). SWDM4 is an MSA of the SWDM Alliance, not an IEEE 802.3 PMD, so relation=equivalent here means the same SWDM4 optical interface and reach. Only one row: the published compatibility list for this module names a part number for Arista alone. Aruba, Broadcom, Cisco, Extreme, Huawei and Juniper appear in the coding register with no part number and so have no row here. This is not a survey of the SWDM4 market. Note that SWDM4 and SR4 are both 100G multimode at 850 nm and are easily confused: SR4 is parallel optics on eight fibres and an MPO, SWDM4 is four wavelengths on one duplex pair and an LC. They do not interoperate.",
+  "gbc_modules": [
+    "Q28SML85QV010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SML85QV010CGP, read 2026-09-17. No coding register snapshot and no test record backs this row, so coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-SWDM4",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "SWDM4 (850/880/910/940nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

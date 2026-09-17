@@ -3,6 +3,27 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.6.0] - 2026-09-17
+
+### Added
+- Module `Q28SML85QV010CGP` (GBC Photonics QSFP28 100G-SWDM4, VCSEL + PIN, duplex LC) from datasheet v.220809.02F. Second module that is an MSA rather than an IEEE PMD, and the first with per-lane optical figures that differ between lanes.
+- `data/compatibility/Q28SML85QV010CGP.json`: 7 host-vendor codings plus the native GBC coding, all host rows `untested`.
+- `data/oem-modules/100g-swdm4-qsfp28.json`: 1 OEM part number. Aruba, Broadcom, Cisco, Extreme, Huawei and Juniper are in the register with no part number of their own, and so is the GBC row itself.
+
+### Recorded from the datasheet rather than resolved
+- The module runs four wavelengths — 850, 880, 910 and 940 nm — not one. The product page gives "850 nm" for both transmit wavelength and transmission method, and the datasheet's own feature bullet says "4x25Gb/s 850mm VCSEL-based transmitter", with a unit typo and the same simplification. The optical table is unambiguous and is what the record carries.
+- Reach is 75 m on OM3, 100 m on OM4 and **150 m on OM5**. Only the OM4 figure reaches the product page. OM5 is the fibre grade SWDM was designed around, so leaving it out understates the module; OM3 at 100 m overstates it.
+- Per-lane figures are not interchangeable: TDEC rises from 3.3 dB at 850 nm to 4.2 dB at 940 nm, and back-to-back sensitivity falls from -8.2 to -8.8 dBm across the same lanes.
+- The second optical block is headed "Transmitter" in the datasheet. Note 4 makes clear it is the receiver. Recorded as printed with the error flagged.
+- The four receiver output swing ranges are printed without numbers, and note 2 calls 400-800 mV "Range 2" while it is the third row printed. The rows are kept in printed order; the record warns that range numbers should not be sent to a host on its authority.
+- Vertical eye closure is printed in the Minimum column, as on two earlier modules.
+
+### Tightest link in the dataset
+- The datasheet states its own channel insertion loss allowance, 1.8 dB, so for once the budget does not depend on a standard document nobody here holds. Stressed OMA budget at maximum TDEC is 2.2 dB, leaving **0.4 dB of margin** — 0.3 dB on the 850 nm lane, where 1.9 dB of loss is allowed. The record also carries the -5.5 dBm TxOMA floor row with a note that it is not to be subtracted from the stressed sensitivity as if it were an operating launch power.
+
+### Not changed
+- No new test records, no measured batches. All five modules in the dataset remain datasheet-only.
+
 ## [0.5.0] - 2026-09-17
 
 ### Added
