@@ -11,6 +11,7 @@
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | 740-058734 (QSFP-100GBASE-SR4) (nietestowany), 740-061405 (JNP-QSFP-100G-SR4) (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | 740-061408 (JNP-QSFP-100G-CWDM) (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR4-D (740-073859) (kompatybilny) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nietestowany | 740-085351 (QDD-400G-DR4) (nietestowany) |
 
 ## Rekordy testów
 

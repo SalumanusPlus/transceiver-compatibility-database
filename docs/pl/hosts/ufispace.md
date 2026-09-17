@@ -10,6 +10,7 @@
 |---|---|---|
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nietestowany | - (nietestowany) |
 
 ## Rekordy testów
 

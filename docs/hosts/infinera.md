@@ -9,6 +9,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | TOM-100G-Q-SR4 (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ untested | TOM-100G-Q-CWDM4 (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | TOM-100G-Q-LR4 (compatible) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ untested | ZXS-QDD4ZZZZ-00 (untested) |
 
 ## Test records
 

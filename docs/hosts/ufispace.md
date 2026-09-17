@@ -8,6 +8,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 |---|---|---|
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | - (compatible) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ untested | - (untested) |
 
 ## Test records
 

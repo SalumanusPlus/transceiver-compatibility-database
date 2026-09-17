@@ -1,0 +1,43 @@
+{
+  "id": "400gbase-dr4-qsfp-dd",
+  "standard": "400GBASE-DR4",
+  "form_factor": "QSFP-DD",
+  "description": "OEM part numbers marketed for 400GBASE-DR4 QSFP-DD (4 x 100G PAM4, 1311 nm, MPO-12, 500 m SMF) and their nearest variants. relation=equivalent means the same IEEE PMD and reach; relation=variant means a different PMD, reach or temperature range and is listed to prevent wrong substitutions. Only two entries: Cisco, Edgecore and UfiSpace appear in the coding register for this module with no part number of their own and so have no row here. This list is thin compared with the 100G classes and should not be read as a survey of the 400G DR4 market.",
+  "gbc_modules": [
+    "QDDSSMOBQE0-5CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for QDDSSMOBQE0.5CGP, read 2026-09-17. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Infinera",
+      "part_number": "ZXS-QDD4ZZZZ-00",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "1311nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-085351 (QDD-400G-DR4)",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "1311nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

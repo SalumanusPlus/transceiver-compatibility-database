@@ -11,6 +11,7 @@
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ➖ nietestowany | TOM-100G-Q-SR4 (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | TOM-100G-Q-CWDM4 (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | TOM-100G-Q-LR4 (kompatybilny) |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ➖ nietestowany | ZXS-QDD4ZZZZ-00 (nietestowany) |
 
 ## Rekordy testów
 

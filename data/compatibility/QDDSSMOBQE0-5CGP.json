@@ -1,0 +1,23 @@
+{
+  "module": "QDDSSMOBQE0-5CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-17. This is NOT the GBC Photonics coding register snapshot used for Q28SSLOLQE010CGP: there are no register row ids behind these rows, and no lab or field confirmation is held for any of them. Every host row is therefore status=untested — the published list establishes that coding exists, nothing more. The list is also short: of five host entries, three carry no part number at all.",
+    "snapshot_date": "2026-09-17"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "QDDSSMOBQE0.5CGP",
+      "status": "compatible",
+      "source": "vendor-register",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others', meaning the generic coding accepted by hosts that do not enforce a vendor check."
+    },
+    { "host_vendor": "Cisco", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed with no Cisco part number. Cisco's own 400G DR4 part is QDD-400G-DR4-S; whether that is what the coding targets is not stated on the list and is not assumed here." },
+    { "host_vendor": "Edgecore", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 400G QSFP-DD port with no separate Edgecore part number." },
+    { "host_vendor": "Infinera", "oem_pn": "ZXS-QDD4ZZZZ-00", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "Juniper", "oem_pn": "740-085351 (QDD-400G-DR4)", "status": "untested", "source": "vendor-register", "notes": null },
+    { "host_vendor": "UfiSpace", "oem_pn": null, "status": "untested", "source": "vendor-register", "notes": "Listed as a generic 400G QSFP-DD port with no separate UfiSpace part number." }
+  ],
+  "last_updated": "2026-09-17"
+}

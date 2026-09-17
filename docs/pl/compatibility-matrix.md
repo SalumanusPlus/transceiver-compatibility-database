@@ -81,6 +81,12 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Nokia | 3FE73400AA | ✅ kompatybilny |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | ➖ nietestowany |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | UfiSpace | - | ✅ kompatybilny |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | GBC Photonics | QDDSSMOBQE0.5CGP | ✅ kompatybilny |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Cisco | - | ➖ nietestowany |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Edgecore | - | ➖ nietestowany |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Infinera | ZXS-QDD4ZZZZ-00 | ➖ nietestowany |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Juniper | 740-085351 (QDD-400G-DR4) | ➖ nietestowany |
+| [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | UfiSpace | - | ➖ nietestowany |
 
 ## Modele hostów z pasującymi portami
 

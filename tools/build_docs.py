@@ -130,6 +130,10 @@ def module_page(lang, L, m):
         ("Standard", f"{m['standard']} ({m['ieee']})" if m.get("ieee") else m["standard"]),
         ("Lanes x rate", f"{m['lanes']} x {m.get('lane_rate_gbps', '')} Gb/s ({m.get('modulation', '')})"),
         ("Transmitter / receiver", f"{m.get('transmitter', '')} / {m.get('receiver', '')}"),
+    ]
+    if m.get("breakout", {}).get("modes"):
+        rows.append(("Operating modes", " or ".join(m["breakout"]["modes"])))
+    rows += [
         ("Fiber / reach", f"{m.get('fiber', '')} / {', '.join(f'{k} {v} m' for k, v in m.get('reach_m', {}).items())}"),
         ("Connector", m["connector"]),
         ("DDM", "yes" if m["ddm"] else "no"),

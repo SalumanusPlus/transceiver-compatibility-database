@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.5.0] - 2026-09-17
+
+### Added
+- Module `QDDSSMOBQE0-5CGP` (GBC Photonics QSFP-DD 400GBASE-DR4, EML + PIN, MPO-12) from datasheet v.210907.02E. First QSFP-DD, first PAM4 and first 400G entry in the dataset.
+- `data/compatibility/QDDSSMOBQE0-5CGP.json`: 5 host-vendor codings plus the native GBC coding, all host rows `untested`.
+- `data/oem-modules/400gbase-dr4-qsfp-dd.json`: 2 OEM part numbers. Cisco, Edgecore and UfiSpace are in the register with no part number of their own and so have no row.
+- Module records gained a `breakout` block. `tools/build_docs.py` renders it as an "Operating modes" row for modules that have one; modules without the field are unaffected. No schema change was needed — `module.schema.json` pins only a core set of fields and leaves the descriptive ones to the data, as it already does for `modulation` and `transmitter`.
+
+### Record id differs from the part number
+- The manufacturer part number is `QDDSSMOBQE0.5CGP`, with a dot. `module.schema.json` restricts ids to `^[A-Z0-9-]+$` and the validator requires the file name to match the id, so the record id is `QDDSSMOBQE0-5CGP` and the literal part number is kept in a new `part_number` field. The coding register still shows the dotted form to host operators.
+
+### Recorded from the datasheet rather than resolved
+- The datasheet names the module three ways: part description "SINGLE RATE 400GbE", feature list "Single-Mode 4x100G 500m", applications "4 x 100G-DR applications". These are operating modes of one device, not a contradiction, and the `breakout` block says so rather than picking one.
+- Four of the datasheet's own notes mark figures as informative rather than design limits: minimum average launch power, minimum average receive power, and the unstressed receiver sensitivity — the last defined for a transmitter with SECQ of 0.9 dB, which this module does not promise. The derived block repeats the caveat so the 3.6 dB budget is not read as margin.
+
+### Not changed
+- No new test records, no measured batches. All four modules in the dataset remain datasheet-only.
+
 ## [0.4.1] - 2026-09-17
 
 ### Added
