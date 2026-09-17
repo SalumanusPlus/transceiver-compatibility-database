@@ -132,6 +132,10 @@ def module_page(lang, L, m):
         ("Transmitter / receiver",
          f"{m.get('transmitter') or 'not stated'} / {m.get('receiver') or 'not stated'}"),
     ]
+    if m.get("bidi"):
+        bd = m["bidi"]
+        rows.append(("BiDi", f"side {bd.get('side','?')} · TX {bd.get('tx_nm','?')} nm · "
+                             f"RX {bd.get('rx_nm','?')} nm · pairs with {bd.get('counterpart_part_number','?')}"))
     if m.get("rates"):
         rows.append(("Rates", " · ".join(
             f"{x['name']} {x.get('aggregate_gbps','')} Gb/s"

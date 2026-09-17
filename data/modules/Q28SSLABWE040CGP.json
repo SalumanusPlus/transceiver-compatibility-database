@@ -1,0 +1,139 @@
+{
+  "id": "Q28SSLABWE040CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-ER1-40",
+  "msa": "100G-ER1-40 MSA; SFF-8679 hardware; SFF-8636 management; SFF-8661",
+  "msa_note": "The datasheet names four specifications and a revision for none of them.",
+  "ieee": null,
+  "ieee_note": "100G-ER1-40 is a 100G Lambda MSA specification, not an IEEE 802.3 PMD. The datasheet's only IEEE reference is in a footnote on reach, alongside a Fibre Channel document — see datasheet.link.reach_basis_note.",
+  "description": "QSFP28 BiDi TX: 1309nm 40km LC SINGLE RATE 100GbE Single Mode EML+APD",
+  "lanes": 1,
+  "lane_baud_gbd": 53.125,
+  "lane_rate_gbps": 106.25,
+  "aggregate_rate_gbps": 100.0,
+  "rate_note": "One wavelength each way at 53.125 GBd PAM4, so a 106.25 Gb/s line rate carrying 100 Gb/s of payload plus FEC overhead. Datasheet states the baud rate and its tolerance, ±100 ppm, and no bit rate.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "receiver": "APD",
+  "receiver_note": "First avalanche photodiode in this dataset; every other module here uses a PIN. The APD is what buys the 18.5 dB budget that 40 km needs.",
+  "wdm": "BiDi",
+  "bidi": {
+    "side": "A",
+    "tx_nm": 1309.14,
+    "rx_nm": 1304.58,
+    "counterpart_part_number": "Q28SSLBBWE040CGP",
+    "counterpart_note": "Derived from the manufacturer's part number scheme, not confirmed against a catalogue: positions 7-8 of this part are AB, which the scheme reads as Single Lambda BiDi A-Side, and BB is the B-Side. Substituting gives Q28SSLBBWE040CGP. Verify with the manufacturer before ordering.",
+    "note": "A BiDi link needs one module of each side. Two A-side modules facing each other will not pass traffic: both would transmit on 1309.14 nm and listen on 1304.58 nm. This is the single most consequential fact about ordering this part and it appears in neither the product title nor the datasheet body — only in the part number."
+  },
+  "wavelengths_nm": {
+    "tx": { "min": 1308.61, "typ": 1309.14, "max": 1309.66 },
+    "rx": { "min": 1304.06, "typ": 1304.58, "max": 1305.1 }
+  },
+  "wavelengths_note": "The two wavelengths are lanes 3 and 2 of the LAN-WDM grid used by the LR4 modules in this dataset — 1309.14 nm and 1304.58 nm are exactly Q28SSLOLQE010CGP's lane3 and lane2 centres. The BiDi pair is cut from a grid the dataset already holds, which makes the values checkable against another record rather than only against this datasheet.",
+  "fiber": "SMF 9/125 um",
+  "reach_m": { "SMF": 40000 },
+  "reach_note": "Longest reach in this dataset, four times the 10 km parts.",
+  "connector": "LC simplex",
+  "connector_note": "The datasheet and the product title say only 'LC'. A BiDi module transmits and receives on different wavelengths over one fibre, so the connector is a simplex LC, and the mechanical drawing shows a single ferrule. Recorded as simplex with the datasheet's silence noted: someone ordering duplex patch cords for this module has bought one cord too many and will connect it wrongly.",
+  "electrical_interface": "4x25G",
+  "ddm": true,
+  "laser_safety": "Class 1",
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 15, "max": 85 },
+  "fec_required": true,
+  "fec_note": "Datasheet note 2 on the reach row: 'Distances are based on FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC.' The bit error rate is specified as 2.4E-4, a pre-FEC figure, and the receiver sensitivities are measured against it.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-q28sslabwe040cgp-qsfp28-bidi-tx-1309nm-40km-lc-sing-14300-100001-33433.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2024-08-02 — the newest document in this dataset.",
+    "revision": "v.240802.01L",
+    "retrieved": "2026-09-17",
+    "supply_voltage_v": { "min": 3.13, "typ": 3.3, "max": 3.47 },
+    "supply_voltage_note": "3.13 to 3.47 V. Every other GBC datasheet in this dataset gives 3.135 to 3.465 V. The difference is rounding, not a different part, but it is recorded as printed.",
+    "power_draw_w_max": 4.5,
+    "supply_current_a_max": 1.435,
+    "power_note": "Printed as 4500 mW and 1435 mA. Both sit in a table headed 'Transmitter Parameter', although supply current and power dissipation are module-level figures and not transmitter ones.",
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 15, "max": 85 },
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 }
+    },
+    "link": {
+      "baud_rate_gbd": "53.125 ± 100 ppm",
+      "ber_max": 0.00024,
+      "ber_note": "Tested with a PRBS31Q pattern at 53.125 GBd. Pre-FEC figure.",
+      "supported_link_length_km_max": 40,
+      "reach_basis_note": "Datasheet note 2: 'Distances are based on FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC.' FC-PI-6 is a Fibre Channel physical interface document, an unexpected reference for a 100G Ethernet part. Recorded as printed; neither document is held here."
+    },
+    "tx": {
+      "launch_power_avg_dbm": { "min": 1.7, "max": 7.1 },
+      "launch_power_oma_dbm_min_tdecq_lt_1_4": 4.7,
+      "launch_power_oma_dbm_min_tdecq_1_4_to_max": "3.3 + TDECQ",
+      "launch_power_oma_dbm_max": 7.9,
+      "oma_note": "Two-part minimum, flat at 4.7 dBm while TDECQ stays under 1.4 dB and sloped as 3.3 plus TDECQ above it, up to the 3.9 dB TDECQ limit.",
+      "extinction_ratio_db_min": 5,
+      "extinction_ratio_unit_note": "The table prints the unit for extinction ratio as dBm. Extinction ratio is a ratio and its unit is dB. Transcribed here as dB with the error noted.",
+      "center_wavelength_nm": { "min": 1308.61, "typ": 1309.14, "max": 1309.66 },
+      "tdecq_db_max": 3.9,
+      "rin_15_oma_db_hz_max": -136,
+      "optical_return_loss_tolerance_db_max": 15,
+      "power_at_tx_disable_dbm_max": -15,
+      "note": "Datasheet note 1: Class 1 laser safety per FDA/CDRH and EN (IEC) 60825."
+    },
+    "rx": {
+      "center_wavelength_nm": { "min": 1304.06, "typ": 1304.58, "max": 1305.1 },
+      "receive_power_avg_dbm": { "min": -16.0, "max": -3.4 },
+      "sensitivity_oma_dbm_max_tecq_lt_1_4": -13.8,
+      "sensitivity_oma_dbm_max_tecq_1_4_to_3_9": "-15.2 + TECQ",
+      "sensitivity_avg_dbm_max_tecq_lt_1_4": -14.0,
+      "sensitivity_avg_dbm_max_tecq_1_4_to_3_9": "-15.4 + TECQ",
+      "reflectance_db_max": -26,
+      "los_assert_dbm_min": -24,
+      "los_deassert_dbm_max": -16,
+      "los_hysteresis_db_min": 0.5,
+      "note": "Sensitivities mirror the transmitter: flat below a 1.4 dB penalty, sloped above it, in both OMA and average power. Remark 1: measured with a PRBS31Q pattern at 53.125 GBd, BER < 2.4E-4. The stated minimum receive power, -16.0 dBm, sits 2 dB below the stated average-power sensitivity of -14.0 dBm; the datasheet does not reconcile the two and the lower figure should not be read as a guaranteed operating point."
+    },
+    "electrical": {
+      "tx": {
+        "input_differential_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "differential_input_swing_mv_pp": { "min": 180, "max": 900 }
+      },
+      "rx": {
+        "output_differential_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "differential_output_swing_mv_pp": { "min": 300, "max": 900 }
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. Valid in the flat region, where TDECQ and TECQ are both below 1.4 dB; above that both the launch minimum and the sensitivity move with their own penalty term.",
+    "oma_link_budget_db": {
+      "value": 18.5,
+      "formula": "tx.launch_power_oma_dbm_min_tdecq_lt_1_4 - rx.sensitivity_oma_dbm_max_tecq_lt_1_4 = 4.7 - (-13.8)"
+    },
+    "avg_power_link_budget_db": {
+      "value": 15.7,
+      "formula": "tx.launch_power_avg_dbm.min - rx.sensitivity_avg_dbm_max_tecq_lt_1_4 = 1.7 - (-14.0)"
+    },
+    "comparison_note": "By a wide margin the largest budget in this dataset: 18.5 dB against 7.3 dB for the 10 km LR4 and 6.8 dB for the 10 km single-lambda LR1. Four times the distance needs more than four times the budget, and the APD receiver rather than a PIN is what supplies it. The cost is elsewhere — an APD needs a bias supply and is the reason this module draws 4.5 W to move the same 100 Gb/s that the LR4 moves on 4.0 W.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The 100G-ER1-40 MSA specification states the channel insertion loss allowance. No copy is held here, so the figure is left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Class 1 laser safety per FDA/CDRH and EN (IEC) 60825 (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-17"
+}

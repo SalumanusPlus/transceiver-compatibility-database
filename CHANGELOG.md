@@ -3,6 +3,33 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.11.0] - 2026-09-17
+
+### Added
+- Module `Q28SSLABWE040CGP` (GBC Photonics QSFP28 100G-ER1-40, BiDi A-side, EML + APD, simplex LC) from datasheet v.240802.01L. Ninth module, and the first with an APD receiver, the first BiDi, the first single-fibre part and the longest reach in the dataset at 40 km.
+- Module records may carry a `bidi` block; `tools/build_docs.py` renders side, both wavelengths and the counterpart part number as one row. Records without it are untouched.
+- `reference/gbc-part-number-scheme.md`: ninth module decoded, a paragraph on BiDi sides, and a note that revision v.240802.01L sharpens two laser codes (`H` is EML high power, `L` is DFB/DML low power) and reads `W` as WDM (BiDi). Later revisions are the better authority where pages overlap.
+
+### The side of a BiDi module is written in one place only
+- A BiDi link needs one A-side and one B-side. This part is the A-side: it transmits on 1309.14 nm and listens on 1304.58 nm, so two of them facing each other pass no traffic. Neither the product title nor the datasheet body says which side it is — only positions 7-8 of the part number, `AB`. The scheme's `BB` implies `Q28SSLBBWE040CGP` for the other end, recorded as derived from the scheme and not confirmed against a catalogue.
+- The two wavelengths are lanes 3 and 2 of the LAN-WDM grid already in this dataset: 1309.14 and 1304.58 nm are exactly `Q28SSLOLQE010CGP`'s lane3 and lane2 centres. The BiDi pair is cut from a grid another record already holds, so the values check against something other than their own datasheet.
+
+### Connector recorded as simplex, which the datasheet does not say
+- Datasheet and product title say only "LC". BiDi means one fibre by definition and the mechanical drawing shows a single ferrule, so the connector is a simplex LC. Recorded as such with the silence noted: duplex patch cords ordered for this module are one cord too many and will be connected wrongly.
+
+### An APD, and what it costs
+- 18.5 dB OMA budget against 7.3 dB for the 10 km LR4 and 6.8 dB for the 10 km LR1. Four times the distance needs more than four times the budget and the avalanche photodiode is what supplies it. The cost shows up in the power line: 4.5 W to move the same 100 Gb/s the LR4 moves on 4.0 W.
+
+### Recorded from the datasheet rather than resolved
+- The extinction ratio row prints its unit as dBm. Extinction ratio is a ratio and its unit is dB. Transcribed as dB with the error noted.
+- The reach footnote bases distances on "FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC". FC-PI-6 is a Fibre Channel physical interface document, an unexpected reference for a 100G Ethernet part.
+- Minimum receive power is stated as -16.0 dBm while average-power sensitivity is -14.0 dBm. The datasheet does not reconcile the two; the lower figure is not a guaranteed operating point.
+- Supply voltage is 3.13 to 3.47 V where every other GBC datasheet here says 3.135 to 3.465 V. Rounding, recorded as printed.
+- Supply current and power dissipation sit in a table headed "Transmitter Parameter" although both are module-level figures.
+
+### Empty coding register, published as such
+- No compatibility list arrived and the module is absent from the 2026-07-03 snapshot. Three registers now stand empty: this module, `QDDSSLOCQE010CGP` and `Q28DSLOLQE010CGP`.
+
 ## [0.10.0] - 2026-09-17
 
 ### Added

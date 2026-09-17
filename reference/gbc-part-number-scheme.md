@@ -35,6 +35,11 @@ themselves use the letter, which matches the meaning: O-band.
 
 ## The legend is not identical in every datasheet
 
+The QSFP28 datasheet v.240802.01L sharpens two laser codes that the other pages leave vague:
+`H` is EML high power, not just "high power", and `L` is DFB/DML low power, not "low power
+consumption". It also reads `W` as WDM (BiDi) where the QSFP-DD page says only WDM. Later
+revisions are the better authority on a code both pages carry.
+
 This file is built from the QSFP-DD datasheet v.230320.02E. The QSFP28 datasheet
 v.201029.02H carries the same page with a narrower legend: its data rate entry omits the
 400GbE/200GbE pairing, and its distance list omits `007` (70 m), `0.5` (500 m) and `020`
@@ -52,6 +57,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 |---|---|---|---|---|---|---|---|---|
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
+| `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
@@ -83,6 +89,12 @@ difference between `Q28SSLOLQE010CGP` and `Q28DSLOLQE010CGP`: same QSFP28, same 
 duplex LC, same LAN-WDM grid, same four EML lasers, same 10 km, same commercial temperature.
 The `D` adds OTU4 alongside 100GbE. A transposed character in an order is not a cosmetic error
 here — it is the difference between a module that will carry OTU4 and one that will not.
+
+**The bandwidth field is the only place a BiDi side is written down.** `Q28SSLABWE040CGP` carries
+`AB`, single lambda BiDi A-side; the scheme's `BB` is the B-side, which implies
+`Q28SSLBBWE040CGP` for the other end. A BiDi link needs one of each: the A-side transmits on
+1309.14 nm and listens on 1304.58 nm, so two A-sides facing each other pass nothing. Neither the
+product title nor the datasheet body says which side the part is. Only position 7-8 does.
 
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode
