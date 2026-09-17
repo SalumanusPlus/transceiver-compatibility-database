@@ -57,6 +57,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 |---|---|---|---|---|---|---|---|---|
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
+| `Q28SSLBBWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 20 km |
 | `Q28SSLABWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 20 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
@@ -90,6 +91,12 @@ difference between `Q28SSLOLQE010CGP` and `Q28DSLOLQE010CGP`: same QSFP28, same 
 duplex LC, same LAN-WDM grid, same four EML lasers, same 10 km, same commercial temperature.
 The `D` adds OTU4 alongside 100GbE. A transposed character in an order is not a cosmetic error
 here — it is the difference between a module that will carry OTU4 and one that will not.
+
+The A/B substitution has been tested once and held. `Q28SSLBBWE020CGP` was predicted from
+`Q28SSLABWE020CGP` by swapping `AB` for `BB`, before its datasheet was in hand; the datasheet then
+arrived and matched, wavelengths mirrored exactly. `tools/validate.py` now checks that mirror
+whenever both sides of a pair are in `data/modules/`, so a one-nanometre slip in a transcription
+fails the build instead of failing in a cage.
 
 **The bandwidth field is the only place a BiDi side is written down.** `Q28SSLABWE040CGP` carries
 `AB`, single lambda BiDi A-side; the scheme's `BB` is the B-side, which implies

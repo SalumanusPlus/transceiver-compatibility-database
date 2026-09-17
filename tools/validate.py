@@ -48,6 +48,23 @@ for p in files("data/modules/*.json"):
         problems.append(f"{rel(p)}: id {m.get('id')!r} does not match file name")
     modules[m.get("id")] = m
 
+# BiDi pairs: when both sides are held, they must mirror. A transcription slip in one
+# wavelength is otherwise invisible — the module simply never links in the field.
+for mid, m in modules.items():
+    bd = m.get("bidi") or {}
+    other = modules.get(bd.get("counterpart_part_number"))
+    if not bd or other is None:
+        continue
+    obd = other.get("bidi") or {}
+    if bd.get("tx_nm") != obd.get("rx_nm") or bd.get("rx_nm") != obd.get("tx_nm"):
+        problems.append(f"module {mid}: BiDi wavelengths do not mirror {other.get('id')} "
+                        f"({bd.get('tx_nm')}/{bd.get('rx_nm')} vs {obd.get('tx_nm')}/{obd.get('rx_nm')})")
+    if bd.get("side") == obd.get("side"):
+        problems.append(f"module {mid}: BiDi counterpart {other.get('id')} is the same side {bd.get('side')!r}")
+    if obd.get("counterpart_part_number") != mid:
+        problems.append(f"module {mid}: BiDi counterpart {other.get('id')} points back at "
+                        f"{obd.get('counterpart_part_number')!r}")
+
 v = schema("platform.schema.json")
 for p in files("data/platforms/*.json"):
     h = load(p)

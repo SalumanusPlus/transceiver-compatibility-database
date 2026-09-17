@@ -3,6 +3,25 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.13.0] - 2026-09-17
+
+### Added
+- Module `Q28SSLBBWE020CGP` (GBC Photonics QSFP28 100G-LR1-20, BiDi **B-side**, EML + PIN, simplex LC, 20 km) from datasheet v.240426.02L. Eleventh module, and the first complete BiDi pair in the dataset.
+- `tools/validate.py` now checks BiDi pairs: when both sides are in `data/modules/`, their wavelengths must mirror, their sides must differ and their counterpart pointers must agree. Verified against a deliberate one-nanometre error, which the check catches.
+
+### The predicted part number was right
+- `Q28SSLBBWE020CGP` was derived in release 0.12.0 from the manufacturer's part number scheme by substituting `BB` for `AB`, before any B-side datasheet was in hand. The datasheet has now arrived and matches: this module transmits 1331 nm and receives 1271 nm, exactly the reverse of the A-side, on the same revision v.240426.02L. The A-side record's `counterpart_note` is updated from derived to confirmed. The 40 km pair's counterpart remains a derivation — no B-side datasheet for it yet.
+
+### The same product-page error on both halves of the pair
+- A-side page says 1290 nm against a datasheet 1271 nm. B-side page says 1310 nm against a datasheet 1331 nm. Both page figures fall outside the transmit window their own datasheet states.
+- The two page figures are not random: 1290 and 1310 nm sit on CWDM lanes 2 and 3, while the datasheets use lanes 1 and 4. The pair on the pages is a plausible-looking CWDM pair and the wrong one, which is why the error survives a casual read. **Two modules ordered on the page figures would not link to each other or to anything else.**
+
+### Recorded from the datasheet rather than resolved
+- The receive power, overload and damage threshold rows are printed with an empty unit column here, where the A-side datasheet supplies dBm for the same three rows. Values are identical; the unit is carried over with a note.
+
+### Empty coding register, published as such
+- Five registers now stand empty: both 20 km BiDi parts, `Q28SSLABWE040CGP`, `QDDSSLOCQE010CGP` and `Q28DSLOLQE010CGP`.
+
 ## [0.12.0] - 2026-09-17
 
 ### Added

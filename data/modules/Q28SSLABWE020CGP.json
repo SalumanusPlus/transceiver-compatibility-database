@@ -22,7 +22,7 @@
     "tx_nm": 1271.0,
     "rx_nm": 1331.0,
     "counterpart_part_number": "Q28SSLBBWE020CGP",
-    "counterpart_note": "Derived from the manufacturer's part number scheme, not confirmed against a catalogue: positions 7-8 read AB, single lambda BiDi A-side, and BB is the B-side. Verify with the manufacturer before ordering.",
+    "counterpart_note": "Confirmed, not derived: the B-side datasheet is held here too and the wavelengths mirror exactly. The part number was predicted from the manufacturer scheme before that datasheet arrived, by substituting BB for AB, and the prediction was right.",
     "note": "A BiDi link needs one module of each side. Two A-side modules facing each other will not pass traffic. Note also that this part and the 40 km Q28SSLABWE040CGP carry the same AB code and are not interchangeable: they work on different wavelength pairs. The AB code says which side a module is, not which pair it belongs to."
   },
   "product_page_conflict": {
@@ -33,12 +33,22 @@
     "note": "The Salumanus product title for this code reads 'BiDi TX: 1290nm'. The datasheet states 1271 nm twice — in the part description and as the typical of a transmit window of 1264.5 to 1277.5 nm. 1290 nm falls outside that window entirely, so the two cannot both be describing this transmitter. The datasheet is followed. This is the most consequential product-page error found in this dataset so far: a BiDi module bought on the wrong wavelength pair does not link at all, and the buyer has no second chance to notice, because the part number does not carry the wavelength either."
   },
   "wavelengths_nm": {
-    "tx": { "min": 1264.5, "typ": 1271.0, "max": 1277.5 },
-    "rx": { "min": 1324.5, "typ": 1331.0, "max": 1337.5 }
+    "tx": {
+      "min": 1264.5,
+      "typ": 1271.0,
+      "max": 1277.5
+    },
+    "rx": {
+      "min": 1324.5,
+      "typ": 1331.0,
+      "max": 1337.5
+    }
   },
   "wavelengths_note": "The pair is lanes 1 and 4 of the CWDM grid this dataset already holds for Q28SSLOCQD002CGP — 1271 nm and 1331 nm are exactly its lane0 and lane3 centres. The two BiDi modules here are cut from different grids: this one takes the outer two CWDM lanes, 60 nm apart, while the 40 km part takes two adjacent LAN-WDM lanes 4.56 nm apart.",
   "fiber": "SMF 9/125 um",
-  "reach_m": { "SMF": 20000 },
+  "reach_m": {
+    "SMF": 20000
+  },
   "connector": "LC simplex",
   "connector_note": "The datasheet and the product title say only 'LC'. A BiDi module transmits and receives on different wavelengths over one fibre, so the connector is a simplex LC. Recorded as simplex with the datasheet's silence noted.",
   "electrical_interface": "4x25G",
@@ -51,7 +61,10 @@
     "storage_min": -40,
     "storage_max": 85
   },
-  "humidity_pct": { "min": 15, "max": 85 },
+  "humidity_pct": {
+    "min": 15,
+    "max": 85
+  },
   "fec_required": true,
   "fec_note": "Datasheet note 2 on the reach row: 'Distances are based on FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC.' The bit error rate is specified as 2.4E-4, a pre-FEC figure, and the receiver sensitivity is measured against it.",
   "datasheet": {
@@ -59,18 +72,37 @@
     "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. The hosted file name says 1290nm; the document inside says 1271 nm. Copyright notice reads 2020 while the revision string is dated 2024-04-26.",
     "revision": "v.240426.02L",
     "retrieved": "2026-09-17",
-    "supply_voltage_v": { "min": 3.13, "typ": 3.3, "max": 3.47 },
+    "supply_voltage_v": {
+      "min": 3.13,
+      "typ": 3.3,
+      "max": 3.47
+    },
     "power_draw_w_max": 4.5,
     "supply_current_a_max": 1.437,
     "power_note": "Printed as 4500 mW and 1437 mA, both under a heading 'Transmitter Parameter' although they are module-level figures. The electrical table then repeats that same heading for the transmitter's own rows.",
     "absolute_maximum": {
-      "storage_temperature_c": { "min": -40, "max": 85 },
-      "relative_humidity_pct": { "min": 15, "max": 85 },
-      "supply_voltage_v": { "min": 0, "max": 3.6 },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 15,
+        "max": 85
+      },
+      "supply_voltage_v": {
+        "min": 0,
+        "max": 3.6
+      },
       "supply_voltage_note": "Lower limit 0 V. The 40 km BiDi datasheet and the rest of the GBC documents here give -0.5 V.",
-      "data_input_voltage_v": { "min": -0.3, "max": 3.6 },
+      "data_input_voltage_v": {
+        "min": -0.3,
+        "max": 3.6
+      },
       "data_input_voltage_note": "Printed as '-0,3' with a decimal comma, in a document that uses decimal points everywhere else.",
-      "control_input_voltage_v": { "min": -0.3, "max": 4 }
+      "control_input_voltage_v": {
+        "min": -0.3,
+        "max": 4
+      }
     },
     "link": {
       "baud_rate_gbd": "53.125 ± 100 ppm",
@@ -81,14 +113,21 @@
       "reach_basis_note": "Datasheet note 2: 'Distances are based on FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC.' FC-PI-6 is a Fibre Channel physical interface document, an unexpected reference for a 100G Ethernet part. The same footnote appears on the 40 km BiDi datasheet."
     },
     "tx": {
-      "launch_power_avg_dbm": { "min": -0.2, "max": 6.6 },
+      "launch_power_avg_dbm": {
+        "min": -0.2,
+        "max": 6.6
+      },
       "launch_power_oma_dbm_min_tdecq_lt_1_4": 2.8,
       "launch_power_oma_dbm_min_tdecq_1_4_to_max": "1.4 + TDECQ",
       "launch_power_oma_dbm_max": 6.8,
       "oma_note": "Two-part minimum, flat at 2.8 dBm while TDECQ stays under 1.4 dB and sloped as 1.4 plus TDECQ above it.",
       "extinction_ratio_db_min": 3.5,
       "extinction_ratio_unit_note": "Printed as dB here, correctly. The later 40 km datasheet, v.240802.01L, prints the same quantity as dBm — the unit error was introduced in the newer revision, not inherited from this one.",
-      "center_wavelength_nm": { "min": 1264.5, "typ": 1271.0, "max": 1277.5 },
+      "center_wavelength_nm": {
+        "min": 1264.5,
+        "typ": 1271.0,
+        "max": 1277.5
+      },
       "tdecq_db_max": 3.6,
       "tecq_db_max": 3.4,
       "rin_17_1_oma_db_hz_max": -136,
@@ -97,7 +136,11 @@
       "note": "Datasheet note 1: Class 1 laser safety per FDA/CDRH and EN (IEC) 60825. The table heading is printed 'Transmiter'."
     },
     "rx": {
-      "center_wavelength_nm": { "min": 1324.5, "typ": 1331.0, "max": 1337.5 },
+      "center_wavelength_nm": {
+        "min": 1324.5,
+        "typ": 1331.0,
+        "max": 1337.5
+      },
       "sensitivity_oma_dbm_max_tecq_lt_1_4": -7.6,
       "sensitivity_oma_dbm_max_tecq_1_4_to_3_6": "-9 + TECQ",
       "receive_power_oma_dbm_max": 6.8,
@@ -113,12 +156,26 @@
     },
     "electrical": {
       "tx": {
-        "input_differential_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
-        "differential_input_swing_mv_pp": { "min": 180, "max": 900 }
+        "input_differential_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "differential_input_swing_mv_pp": {
+          "min": 180,
+          "max": 900
+        }
       },
       "rx": {
-        "output_differential_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
-        "differential_output_swing_mv_pp": { "min": 300, "max": 900 }
+        "output_differential_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "differential_output_swing_mv_pp": {
+          "min": 300,
+          "max": 900
+        }
       }
     }
   },
