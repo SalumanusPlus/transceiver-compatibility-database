@@ -1,0 +1,38 @@
+# Huawei - Host models with matching ports
+
+Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
+
+## Coding
+
+| Module | Status | OEM part number |
+|---|---|---|
+| [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP28-100G-LR4 (compatible), 02311KNU (compatible), 02311KNU-I (compatible), 02312BSS (compatible) |
+
+## Test records
+
+No test record on this vendor's equipment yet.
+
+## Models (20)
+
+| Model | Part number | QSFP28 ports | Datasheet | Source |
+|---|---|---|---|---|
+| CE6820H-48S6CQ | CE6820H-48S6CQ | 6 | - | [device-types/Huawei/CE6820H-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6820H-48S6CQ.yaml) |
+| CE6863E-48S6CQ | 02354GCT | 6 | - | [device-types/Huawei/CE6863E-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6863E-48S6CQ.yaml) |
+| CE6865-48S8CQ-EI | 02351RFC | 8 | - | [device-types/Huawei/CE6865-48S8CQ-EI.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6865-48S8CQ-EI.yaml) |
+| CE6870-48S6CQ-EI | - | 6 | - | [device-types/Huawei/CE6870-48S6CQ-EI.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6870-48S6CQ-EI.yaml) |
+| CE6881-48S6CQ | 02352QGF | 6 | - | [device-types/Huawei/CE6881-48S6CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6881-48S6CQ.yaml) |
+| CE6885-48YS8CQ | - | 8 | - | [device-types/Huawei/CE6885-48YS8CQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE6885-48YS8CQ.yaml) |
+| CE8850-64CQ-EI | CE8850-64CQ-EI | 64 | - | [device-types/Huawei/CE8850-64CQ-EI.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE8850-64CQ-EI.yaml) |
+| CE8855-32CQ4BQ | 02355KUD | 32 | - | [device-types/Huawei/CE8855-32CQ4BQ.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CE8855-32CQ4BQ.yaml) |
+| CloudEngine S5732-H48UM4Y2CZ-V2 | 02354VBU | 2 | - | [device-types/Huawei/CloudEngine-S5732-H48UM4Y2CZ-V2.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/CloudEngine-S5732-H48UM4Y2CZ-V2.yaml) |
+| D5V6-256G-NVMe-Ctrl | 03050MRN | 2 | - | [device-types/Huawei/D5V6-256G-NVMe-Ctrl.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/D5V6-256G-NVMe-Ctrl.yaml) |
+| D5V6-512G-NVMe-Ctrl | 02355GVC | 2 | - | [device-types/Huawei/D5V6-512G-NVMe-Ctrl.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/D5V6-512G-NVMe-Ctrl.yaml) |
+| NE8000 F1A-8H20Q | 02353AES | 8 | - | [device-types/Huawei/NE8000-F1A-8H20Q.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/NE8000-F1A-8H20Q.yaml) |
+| S5732-H24UM2CC | S5732-H24UM2CC | 2 | - | [device-types/Huawei/S5732-H24UM2CC.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S5732-H24UM2CC.yaml) |
+| S6730-H24X4Y4C | S6730-H24X4Y4C | 4 | - | [device-types/Huawei/S6730-H24X4Y4C.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6730-H24X4Y4C.yaml) |
+| S6730-H24X6C | S6730-H24X6C | 6 | - | [device-types/Huawei/S6730-H24X6C.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6730-H24X6C.yaml) |
+| S6730-H28X6CZ-TV2 | 02354VCS | 6 | - | [device-types/Huawei/S6730-H28X6CZ-TV2.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6730-H28X6CZ-TV2.yaml) |
+| S6730-H28Y4C | S6730-H28Y4C | 4 | - | [device-types/Huawei/S6730-H28Y4C.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6730-H28Y4C.yaml) |
+| S6730-H48X6C | S6730-H48X6C | 6 | - | [device-types/Huawei/S6730-H48X6C.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6730-H48X6C.yaml) |
+| S6730-H48Y6C-V2 | 02354NGU | 6 | - | [device-types/Huawei/S6730-H48Y6C-V2.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6730-H48Y6C-V2.yaml) |
+| S6750-H48Y8C | 02355UEL | 8 | - | [device-types/Huawei/S6750-H48Y8C.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Huawei/S6750-H48Y8C.yaml) |

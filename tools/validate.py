@@ -107,9 +107,58 @@ for m in modules:
     if not os.path.exists(os.path.join(ROOT, "data", "compatibility", m + ".json")):
         problems.append(f"module {m}: no data/compatibility/{m}.json")
 
+# register lookup: (module, host_vendor, oem_pn upper) -> status; and set of host vendors
+reg_status, reg_vendors = {}, set()
+for p in files("data/compatibility/*.json"):
+    c = load(p)
+    for r in c.get("records", []):
+        reg_vendors.add(r.get("host_vendor"))
+        if r.get("oem_pn"):
+            key = r["oem_pn"].split(" (")[0].upper()
+            reg_status[(c["module"], r["host_vendor"], key)] = r["status"]
+            reg_status[(c["module"], r["host_vendor"], r["oem_pn"].upper())] = r["status"]
+
+v = schema("hosts.schema.json")
+for p in files("data/hosts/*.json"):
+    h = load(p)
+    check(v, p, h)
+    if h.get("id") != os.path.basename(p)[:-5]:
+        problems.append(f"{rel(p)}: id {h.get('id')!r} does not match file name")
+    if h.get("register_host_vendor") not in reg_vendors:
+        problems.append(f"{rel(p)}: register_host_vendor {h.get('register_host_vendor')!r} has no record in any coding register")
+    slugs = [x.get("slug") for x in h.get("models", [])]
+    if len(slugs) != len(set(slugs)):
+        problems.append(f"{rel(p)}: duplicate model slugs")
+
+v = schema("oem-modules.schema.json")
+for p in files("data/oem-modules/*.json"):
+    o = load(p)
+    check(v, p, o)
+    if o.get("id") != os.path.basename(p)[:-5]:
+        problems.append(f"{rel(p)}: id {o.get('id')!r} does not match file name")
+    for gm in o.get("gbc_modules", []):
+        if gm not in modules:
+            problems.append(f"{rel(p)}: unknown gbc module {gm!r}")
+    seen = set()
+    for i, r in enumerate(o.get("modules", [])):
+        key = (r.get("vendor"), r.get("part_number"))
+        if key in seen:
+            problems.append(f"{rel(p)}: modules[{i}]: duplicate {key}")
+        seen.add(key)
+        # coding_status must agree with the register of every listed GBC module
+        for gm in o.get("gbc_modules", []):
+            st = reg_status.get((gm, r.get("vendor"), (r.get("part_number") or "").upper()))
+            if st is not None and st != r.get("coding_status"):
+                problems.append(f"{rel(p)}: modules[{i}]: coding_status {r.get('coding_status')!r} differs from register {st!r}")
+            if st is None and r.get("coding_status") is not None:
+                problems.append(f"{rel(p)}: modules[{i}]: coding_status set but {key} is not in the register of {gm}")
+
 if problems:
     print("\n".join(problems), file=sys.stderr)
     print(f"\n{len(problems)} problem(s)", file=sys.stderr)
     sys.exit(1)
 
-print(f"OK: {len(modules)} module(s), {len(platforms)} platform(s), {len(tests)} test record(s)")
+n_hosts = sum(len(load(p)["models"]) for p in files("data/hosts/*.json"))
+n_oem = sum(len(load(p)["modules"]) for p in files("data/oem-modules/*.json"))
+print(f"OK: {len(modules)} module(s), {len(platforms)} platform(s), {len(tests)} test record(s), "
+      f"{len(files('data/hosts/*.json'))} host vendor file(s) / {n_hosts} models, {n_oem} OEM part number(s)")

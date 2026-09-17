@@ -1,0 +1,183 @@
+{
+  "id": "fortinet",
+  "vendor": "Fortinet",
+  "register_host_vendor": "Fortinet",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Fortinet"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "FortiGate 1000F",
+      "part_number": "FG-1000F",
+      "slug": "fortinet-fg-1000f",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-1000F.yaml",
+      "yaml_hash": "14cdaf85ab02182dfa1705ed6f851909",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 1001F",
+      "part_number": "FG-1001F",
+      "slug": "fortinet-fg-1001f",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-1001F.yaml",
+      "yaml_hash": "19baf0598ef71e57e8d974b12dbf9c0b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 1800F",
+      "part_number": "FG-1800F",
+      "slug": "fortinet-fg-1800f",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-1800F.yaml",
+      "yaml_hash": "66fbacc1a4ea01988ba43fcffd101b4c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 1801F",
+      "part_number": "FG-1801F",
+      "slug": "fortinet-fg-1801f",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-1801F.yaml",
+      "yaml_hash": "9ceca29fcf72eb615b610931d034a705",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 2600F",
+      "part_number": "FG-2600F",
+      "slug": "fortinet-fg-2600f",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-2600F.yaml",
+      "yaml_hash": "cc7edd22621d64d4c84810e332708ccd",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 3001F",
+      "part_number": "FG-3001F",
+      "slug": "fortinet-fg-3001f",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-3001F.yaml",
+      "yaml_hash": "53577be879e6460622fa389b3408ffc6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 3300E",
+      "part_number": "FG-3300E",
+      "slug": "fortinet-fg-3300e",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-3300E.yaml",
+      "yaml_hash": "e8118d3bd31abd95c4a277ac241e1517",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 3301E",
+      "part_number": "FG-3301E",
+      "slug": "fortinet-fg-3301e",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-3301E.yaml",
+      "yaml_hash": "7a89ddc52160b242e7c492d27b4b8e92",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiGate 3400E",
+      "part_number": "FG-3400E",
+      "slug": "fortinet-fg-3400e",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FG-3400E.yaml",
+      "yaml_hash": "73e18e50d9696a7487451d891d4bd82c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiSwitch 1024E",
+      "part_number": "FS-1024E",
+      "slug": "fortinet-fs-1024e",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FS-1024E.yaml",
+      "yaml_hash": "ef77b5f34c10ebc43ab96dbd39d07807",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiSwitch 1048E",
+      "part_number": "FS-1048E",
+      "slug": "fortinet-fs-1048e",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FS-1048E.yaml",
+      "yaml_hash": "0ec263e0c82874cb2ff711c4938a434b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiSwitch 3032E",
+      "part_number": "FS-3032E",
+      "slug": "fortinet-fs-3032e",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FS-3032E.yaml",
+      "yaml_hash": "05f66bb09f635001a9f2c7000efde311",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiSwitch 3032G",
+      "part_number": "FS-3032G",
+      "slug": "fortinet-fs-3032g",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FS-3032G.yaml",
+      "yaml_hash": "edb0df00cfa993e6c64e1613f0e5e9c0",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "FortiSwitch T1024E",
+      "part_number": "FS-T1024E",
+      "slug": "fortinet-fs-t1024e",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FS-T1024E.yaml",
+      "yaml_hash": "3646d9857f55f2afff76dc345641d043",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "Fortinet Interface Module",
+      "part_number": "FIM-7941F",
+      "slug": "fortinet-fim-7941f",
+      "qsfp28_ports": 20,
+      "datasheet_url": null,
+      "source_path": "device-types/Fortinet/FIM-7941F.yaml",
+      "yaml_hash": "55ff4f14a581cba8001f58f9392fb76e",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

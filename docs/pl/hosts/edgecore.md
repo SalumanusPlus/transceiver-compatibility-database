@@ -1,0 +1,28 @@
+# Edgecore - Modele hostów z pasującymi portami
+
+> Oryginalne uwagi po angielsku. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).
+
+Źródło: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
+
+## Kodowanie
+
+| Moduł | Status | Numer części OEM |
+|---|---|---|
+| [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | ET7402-LR4 (kompatybilny), ET7402-LR4-I (kompatybilny) |
+
+## Rekordy testów
+
+No test record on this vendor's equipment yet.
+
+## Modele (8)
+
+| Model | Numer części | Porty QSFP28 | Karta katalogowa | Źródło |
+|---|---|---|---|---|
+| 5912-54X-O-AC-F | 5912-54X-O-AC-F | 6 | - | [device-types/Edgecore/5912-54X-O-AC-F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/5912-54X-O-AC-F.yaml) |
+| 5912-54XM-O-AC-F | 5912-54XM-O-AC-F | 6 | - | [device-types/Edgecore/5912-54XM-O-AC-F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/5912-54XM-O-AC-F.yaml) |
+| 7726-32X-O | FP3ZZ7632xxxx | 32 | - | [device-types/Edgecore/7726-32X-O.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/7726-32X-O.yaml) |
+| AS5916-54XL | AS5916-54XL | 6 | - | [device-types/Edgecore/AS5916-54XL.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/AS5916-54XL.yaml) |
+| AS7326-56X-O-48V-B | FP4ZZ7656013A | 8 | - | [device-types/Edgecore/AS7326-56X-O-48V-B.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/AS7326-56X-O-48V-B.yaml) |
+| AS7326-56X-O-48V-F | FP4ZZ7656011A | 8 | - | [device-types/Edgecore/AS7326-56X-O-48V-F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/AS7326-56X-O-48V-F.yaml) |
+| AS7326-56X-O-AC-B | FP4ZZ7656xxxx | 8 | - | [device-types/Edgecore/AS7326-56X-O-AC-B.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/AS7326-56X-O-AC-B.yaml) |
+| AS7326-56X-O-AC-F | FP4ZZ7656xxxx | 8 | - | [device-types/Edgecore/AS7326-56X-O-AC-F.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Edgecore/AS7326-56X-O-AC-F.yaml) |

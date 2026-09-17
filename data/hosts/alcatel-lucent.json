@@ -1,0 +1,40 @@
+{
+  "id": "alcatel-lucent",
+  "vendor": "Alcatel-Lucent",
+  "register_host_vendor": "Alcatel-Lucent",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Alcatel-Lucent"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "OS6900-T24",
+      "part_number": "904316-90",
+      "slug": "alcatel-lucent-os6900-t24",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Alcatel-Lucent/OS6900-T24.yaml",
+      "yaml_hash": "5d700a5c1f7c50cb7eb56cdb6d48a599",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "OS6900-X48C6",
+      "part_number": "904094-90",
+      "slug": "alcatel-lucent-os6900-x48c6",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Alcatel-Lucent/OS6900-X48C6.yaml",
+      "yaml_hash": "4358e0eb25fdfefcd8ede96cb46de718",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

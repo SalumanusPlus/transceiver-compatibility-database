@@ -1,0 +1,62 @@
+{
+  "id": "ufispace",
+  "vendor": "UfiSpace",
+  "register_host_vendor": "UfiSpace",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "UfiSpace"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "S8901-54XC",
+      "part_number": "s8901-54xc",
+      "slug": "ufispace-s8901-54xc",
+      "qsfp28_ports": 1,
+      "datasheet_url": null,
+      "source_path": "device-types/UfiSpace/S8901-54XC.yaml",
+      "yaml_hash": "aeefdfe6ef468fb8bbb293c95a9dee7a",
+      "imported": "2026-07-22",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S9110-32X",
+      "part_number": null,
+      "slug": "ufispace-s9110-32x",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/UfiSpace/S9110-32X.yaml",
+      "yaml_hash": "697f5b2d9c5ab9dca94486e024df8a49",
+      "imported": "2026-07-22",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S9510-28DC",
+      "part_number": null,
+      "slug": "ufispace-s9510-28dc",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/UfiSpace/S9510-28DC.yaml",
+      "yaml_hash": "ff6e57e1bf09fddde19c7d686336ef05",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S9600-32X",
+      "part_number": "S9600-32X",
+      "slug": "ufispace-s9600-32x",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/UfiSpace/S9600-32X.yaml",
+      "yaml_hash": "63548bedf23b9e9b79d8c42afc887cf2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

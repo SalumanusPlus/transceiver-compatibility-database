@@ -98,6 +98,83 @@ Quelle: GBC Photonics coding/compatibility register maintained by the vendor eng
 | Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | ➖ nicht getestet | Register note: not confirmed to work. |
 | UfiSpace | - | ✅ kompatibel | Vendor-level coding, no OEM part number assigned. |
 
+## OEM-Teilenummern: 100GBASE-LR4 QSFP28
+
+OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, LC duplex) and their nearest variants. relation=equivalent means the same IEEE PMD and reach; relation=variant means a different PMD, reach or temperature range and is listed to prevent wrong substitutions.
+
+| Hersteller des Hosts | OEM-Teilenummer | Beziehung | Kodierung | Datenblatt | Anmerkungen |
+|---|---|---|---|---|---|
+| Alcatel-Lucent | QSFP-100G-LR4 (903878-90) | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Allied Telesis | AT-QSFP28-LR4 | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Arista | QSFP-100G-LR | Variante | · keine Kodierung im Register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
+| Arista | QSFP-100G-LR4 | gleichwertig | ✅ kompatibel | - |  |
+| Arista | QSFP-100G-LRL4 | Variante | · keine Kodierung im Register | - | LR4 lite (2 km class), lower power budget; no coding for this exact part number in the register |
+| Arista | QSFP-100G-PLR4 | Variante | · keine Kodierung im Register | - | 100GBASE-PSM4/PLR4 style parallel SMF (MPO), different optics; no coding for this exact part number in the register |
+| Arista | QSFP-100G-PLRL4 | Variante | · keine Kodierung im Register | - | 100GBASE-PSM4/PLR4 style parallel SMF (MPO), different optics; no coding for this exact part number in the register |
+| Aruba (HPE) | JL310A | gleichwertig | ⚠️ bedingt kompatibel | [Datenblatt](https://web.archive.org/web/20260311112401/https://arubanetworking.hpe.com/techdocs/Switches/xcvrs/PDF/AOS-S%20and%20AOS-CX%20Transceiver%20Guide.pdf) |  |
+| Brocade | 100G-QSFP28-LR4 | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Brocade | 100G-QSFP28-LR4L | Variante | · keine Kodierung im Register | - | LR4 lite (2 km class), lower power budget; no coding for this exact part number in the register |
+| Ciena | XCVR-Q10V01 | gleichwertig | ❌ inkompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Ciena | XCVR-Q10V31 | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Cisco | QSFP-100G-LR | Variante | · keine Kodierung im Register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR-S | Variante | · keine Kodierung im Register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR4 | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR4-I | Variante | · keine Kodierung im Register | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C; no coding for this exact part number in the register |
+| Cisco | QSFP-100G-LR4-S | gleichwertig | ✅ kompatibel | - |  |
+| Dell | 407-BCDH | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Dell | 407-BCDH-I | Variante | ✅ kompatibel | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C; part number known only from the coding register; OEM datasheet not yet linked |
+| Dell | QSFP28-100G-LR4 | gleichwertig | ➖ nicht getestet | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Edgecore | ET7402-LR4 | gleichwertig | ✅ kompatibel | [Datenblatt](https://www.edge-core.com/products/transceivers-switch/) |  |
+| Edgecore | ET7402-LR4-I | Variante | ✅ kompatibel | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C; part number known only from the coding register; OEM datasheet not yet linked |
+| Extreme | 10403 | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Fortinet | FN-TRAN-QSFP28-LR | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| H3C | JL275A | gleichwertig | ❌ inkompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| H3C | QSFP-100G-LR4-WDM1300 | gleichwertig | · keine Kodierung im Register | [Datenblatt](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | no coding for this exact part number in the register |
+| H3C | QSFP-100G-LR4-WDM1300-A | gleichwertig | · keine Kodierung im Register | [Datenblatt](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | no coding for this exact part number in the register |
+| H3C | QSFP-100G-LR4L-WDM1300 | Variante | · keine Kodierung im Register | [Datenblatt](https://www.h3c.com/en/d_202303/1807841_294551_0.htm) | LR4 lite (2 km class), lower power budget; no coding for this exact part number in the register |
+| Huawei | 02311KNU | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Huawei | 02311KNU-I | Variante | ✅ kompatibel | - | industrial temperature range version (-40 to 85 C); this module is 0 to 70 C; part number known only from the coding register; OEM datasheet not yet linked |
+| Huawei | 02312BSS | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Huawei | QSFP28-100G-LR4 | gleichwertig | ✅ kompatibel | - |  |
+| Infinera | TOM-100G-Q-LR4 | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Intel | E100GQSFP28LRX | gleichwertig | ➖ nicht getestet | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Juniper | QSFP-100G-LR | Variante | · keine Kodierung im Register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
+| Juniper | QSFP-100G-LR4-C | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| Juniper | QSFP-100G-LR4-D (740-073859) | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Juniper | QSFP-100G-LR4-T2 | Variante | · keine Kodierung im Register | - | vendor temperature/tier suffix, confirm before substituting; no coding for this exact part number in the register |
+| Juniper | QSFP-100GBASE-LR4 | gleichwertig | · keine Kodierung im Register | - | no coding for this exact part number in the register |
+| MikroTik | Q28+31DLC10D | gleichwertig | ➖ nicht getestet | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Nokia | 3AL82074AA | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Nokia | 3FE73400AA | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Nokia | 3HE10550AA | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| NVIDIA / Mellanox | MMA1L10-CR | gleichwertig | ✅ kompatibel | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | gleichwertig | ➖ nicht getestet | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Zyxel | QSFP100G-LR4 | gleichwertig | · keine Kodierung im Register | [Datenblatt](https://www.zyxel.com/global/en/products/switch/fiber-transceiver-accessories-fiber-accessory/specifications) | no coding for this exact part number in the register |
+
+## Host-Modelle mit passenden Ports
+
+Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+
+| Hersteller des Hosts | Kodierung | Modelle | QSFP28-Ports | Getestet |
+|---|---|---|---|---|
+| [Alcatel-Lucent](../hosts/alcatel-lucent.md) | ✅ kompatibel | 2 | 8 | - |
+| [Arista](../hosts/arista.md) | ✅ kompatibel | 143 | 2963 | [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) |
+| [HPE / Aruba](../hosts/hpe-aruba.md) | ⚠️ bedingt kompatibel | 22 | 174 | - |
+| [Ciena](../hosts/ciena.md) | ✅ kompatibel | 7 | 70 | [T-2024-11-00-0002](../../../data/tests/2024/11/T-2024-11-00-0002.json), [T-2024-11-00-0003](../../../data/tests/2024/11/T-2024-11-00-0003.json) |
+| [Cisco](../hosts/cisco.md) | ✅ kompatibel | 54 | 814 | - |
+| [Dell](../hosts/dell.md) | ✅ kompatibel | 11 | 99 | - |
+| [Edgecore](../hosts/edgecore.md) | ✅ kompatibel | 8 | 82 | - |
+| [Extreme Networks](../hosts/extreme.md) | ✅ kompatibel | 34 | 336 | - |
+| [Fortinet](../hosts/fortinet.md) | ✅ kompatibel | 15 | 126 | - |
+| [Huawei](../hosts/huawei.md) | ✅ kompatibel | 20 | 192 | - |
+| [Infinera](../hosts/infinera.md) | ✅ kompatibel | 1 | 12 | [T-2024-04-00-0004](../../../data/tests/2024/04/T-2024-04-00-0004.json) |
+| [Juniper](../hosts/juniper.md) | ✅ kompatibel | 86 | 1826 | - |
+| [MikroTik](../hosts/mikrotik.md) | ➖ nicht getestet | 6 | 28 | - |
+| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | ✅ kompatibel | 10 | 248 | - |
+| [Nokia](../hosts/nokia.md) | ✅ kompatibel | 8 | 246 | [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) |
+| [Palo Alto Networks](../hosts/palo-alto.md) | ➖ nicht getestet | 19 | 86 | - |
+| [UfiSpace](../hosts/ufispace.md) | ✅ kompatibel | 4 | 67 | - |
+
 ## Testprotokolle
 
 | Test | Plattform | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |

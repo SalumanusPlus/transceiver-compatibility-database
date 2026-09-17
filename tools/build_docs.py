@@ -15,7 +15,8 @@ import yaml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
 ICON = {"pass": "✅", "partial": "⚠️", "fail": "❌"}
-SICON = {"compatible": "✅", "conditional": "⚠️", "untested": "➖", "incompatible": "❌"}
+SICON = {"compatible": "✅", "conditional": "⚠️", "untested": "➖", "incompatible": "❌", None: "·"}
+RANK = {"compatible": 3, "conditional": 2, "untested": 1, "incompatible": 0}
 
 
 def load(path):
@@ -42,10 +43,16 @@ def fmt_range(d):
     return ", ".join(f"{k} {d[k]}" for k in keys)
 
 
+def link(text, url):
+    return f"[{esc(text)}]({url})" if url else esc(text)
+
+
 modules = {m["id"]: m for m in map(load, files("data/modules/*.json"))}
 platforms = {p["id"]: p for p in map(load, files("data/platforms/*.json"))}
 tests = {t["id"]: t for t in map(load, files("data/tests/**/*.json"))}
 compat = {c["module"]: c for c in map(load, files("data/compatibility/*.json"))}
+hosts = {h["id"]: h for h in map(load, files("data/hosts/*.json"))}
+oem = {o["id"]: o for o in map(load, files("data/oem-modules/*.json"))}
 langs = {}
 for p in files("i18n/*.yml"):
     with open(p, encoding="utf-8") as f:
@@ -65,6 +72,44 @@ def banner(L):
     if who:
         return f"> {L['labels']['original_notes']}. Reviewed: {who['by']}, {who['date']}.\n\n"
     return f"> {L['labels']['original_notes']}. Labels translated, notes and free text kept in English (no native technical reviewer signed off yet).\n\n"
+
+
+def vendor_status(module_id, host_vendor):
+    """Best register status of a host vendor for a module, or None."""
+    best = None
+    for r in compat.get(module_id, {}).get("records", []):
+        if r["host_vendor"] == host_vendor and (best is None or RANK[r["status"]] > RANK[best]):
+            best = r["status"]
+    return best
+
+
+def hosts_for_vendor(host_vendor):
+    return [h for h in hosts.values() if h["register_host_vendor"] == host_vendor]
+
+
+def tests_for_host(h):
+    names = {n.lower() for n in h["source"].get("manufacturers", [])} | {h["vendor"].lower()}
+    return [t for t in tests.values() if platforms[t["platform"]]["vendor"].lower() in names]
+
+
+def test_path(t):
+    for p in files("data/tests/**/*.json"):
+        if os.path.basename(p)[:-5] == t["id"]:
+            return rel(p)
+    raise KeyError(t["id"])
+
+
+def test_row(L, t, up, second="platform"):
+    p = platforms[t["platform"]]
+    pl = f"{p['vendor']} {p['model']}" if p["model"] != "not recorded" else f"{p['vendor']} (model not recorded)"
+    col2 = esc(pl) if second == "platform" else t["module"]
+    ddm = {True: "yes", False: "no", None: "n/r"}[t.get("ddm_readable")]
+    res = L["result"].get(t["result"], t["result"])
+    return f"| [{t['id']}]({up}/../{test_path(t)}) | {col2} | {esc(t.get('firmware') or 'n/r')} | {esc(t['coding'])} | {ICON[t['result']]} {res} | {ddm} | {t['date']} | {t['source']} |"
+
+
+def clean(s):
+    return "\n".join(s).replace("\n\n\n\n", "\n\n").replace("\n\n\n", "\n\n")
 
 
 def module_page(lang, L, m):
@@ -90,11 +135,9 @@ def module_page(lang, L, m):
     ]
     for k, v in m.get("wavelengths_nm", {}).items():
         rows.append((f"Wavelength {k}", fmt_range(v) + " nm"))
-    tx = m["datasheet"].get("tx", {})
-    rx = m["datasheet"].get("rx", {})
-    for k, v in tx.items():
+    for k, v in m["datasheet"].get("tx", {}).items():
         rows.append((f"TX {k}", fmt_range(v)))
-    for k, v in rx.items():
+    for k, v in m["datasheet"].get("rx", {}).items():
         rows.append((f"RX {k}", fmt_range(v)))
     s += [f"| {esc(k)} | {esc(v)} |" for k, v in rows]
     if m.get("derived"):
@@ -117,6 +160,31 @@ def module_page(lang, L, m):
         for r in c["records"]:
             st = L["status"].get(r["status"], r["status"])
             s.append(f"| {esc(r['host_vendor'])} | {esc(r['oem_pn'] or '-')} | {SICON[r['status']]} {st} | {esc(r.get('notes') or '')} |")
+    # OEM part numbers of the same class
+    for o in oem.values():
+        if m["id"] not in o["gbc_modules"]:
+            continue
+        s += ["", f"## {lb['oem_modules']}: {o['standard']} {o['form_factor']}", "", esc(o["description"]), "",
+              f"| {lb['host_vendor']} | {lb['oem_pn']} | {lb['relation']} | {lb['coding']} | {lb['datasheet']} | {lb['notes']} |", "|---|---|---|---|---|---|"]
+        for r in o["modules"]:
+            cs = L["status"].get(r["coding_status"], "-") if r["coding_status"] else lb["no_coding"]
+            note = "; ".join(x for x in (r.get("relation_note"), r.get("coding_note")) if x)
+            s.append(f"| {esc(r['vendor'])} | {esc(r['part_number'])} | {L['relation'][r['relation']]} | {SICON[r['coding_status']]} {cs} | {link(lb['datasheet'], r.get('datasheet_url')) if r.get('datasheet_url') else '-'} | {esc(note)} |")
+    # host models per vendor
+    if c and hosts:
+        s += ["", f"## {lb['host_models']}", "", lb["host_models_note"], "",
+              f"| {lb['host_vendor']} | {lb['coding']} | {lb['models']} | {lb['ports']} | {lb['tested']} |", "|---|---|---|---|---|"]
+        vendors = sorted({r["host_vendor"] for r in c["records"]})
+        for v in vendors:
+            hs = hosts_for_vendor(v)
+            if not hs:
+                continue
+            st = vendor_status(m["id"], v)
+            for h in hs:
+                n = len(h["models"]); ports = sum(x["qsfp28_ports"] for x in h["models"])
+                tested = [t for t in tests_for_host(h) if t["module"] == m["id"]]
+                tl = ", ".join(f"[{t['id']}]({up}/../{test_path(t)})" for t in sorted(tested, key=lambda t: t["date"])) or "-"
+                s.append(f"| [{esc(h['vendor'])}](../hosts/{h['id']}.md) | {SICON[st]} {L['status'].get(st, '-')} | {n} | {ports} | {tl} |")
     mt = [t for t in tests.values() if t["module"] == m["id"]]
     s += ["", f"## {lb['test_records']}", ""]
     if mt:
@@ -125,24 +193,38 @@ def module_page(lang, L, m):
             s.append(test_row(L, t, up))
     else:
         s.append("-")
-    return "\n".join(s).replace("\n\n\n\n", "\n\n").replace("\n\n\n", "\n\n")
+    return clean(s)
 
 
-def test_row(L, t, up, second="platform"):
-    p = platforms[t["platform"]]
-    pl = f"{p['vendor']} {p['model']}" if p["model"] != "not recorded" else f"{p['vendor']} (model not recorded)"
-    col2 = esc(pl) if second == "platform" else t["module"]
-    ddm = {True: "yes", False: "no", None: "n/r"}[t.get("ddm_readable")]
-    res = L["result"].get(t["result"], t["result"])
-    link = f"[{t['id']}]({up}/../{test_path(t)})"
-    return f"| {link} | {col2} | {esc(t.get('firmware') or 'n/r')} | {esc(t['coding'])} | {ICON[t['result']]} {res} | {ddm} | {t['date']} | {t['source']} |"
-
-
-def test_path(t):
-    for p in files("data/tests/**/*.json"):
-        if os.path.basename(p)[:-5] == t["id"]:
-            return rel(p)
-    raise KeyError(t["id"])
+def hosts_page(lang, L, h):
+    lb = L["labels"]
+    up = "../.." if lang else ".."
+    src = h["source"]
+    s = [f"# {h['vendor']} - {lb['host_models']}", "", banner(L).rstrip(), "",
+         f"{lb['source']}: [{src['type']}]({src['repository']}), port type `{src['port_type']}`, imported {src['imported']}. {esc(src.get('note', ''))}", ""]
+    # coding status per module
+    s += [f"## {lb['coding']}", "", f"| {lb['module']} | {lb['status']} | {lb['oem_pn']} |", "|---|---|---|"]
+    for mid, c in sorted(compat.items()):
+        recs = [r for r in c["records"] if r["host_vendor"] == h["register_host_vendor"]]
+        if recs:
+            best = vendor_status(mid, h["register_host_vendor"])
+            pns = ", ".join(esc(r["oem_pn"] or "-") + f" ({L['status'].get(r['status'], r['status'])})" for r in recs)
+            s.append(f"| [{mid}](../modules/{mid}.md) | {SICON[best]} {L['status'].get(best, '-')} | {pns} |")
+    th = tests_for_host(h)
+    s += ["", f"## {lb['test_records']}", ""]
+    if th:
+        s += [f"| {lb['test']} | {lb['module']} | {lb['firmware']} | {lb['coding']} | {lb['result']} | {lb['ddm']} | {lb['date']} | {lb['source']} |", "|---|---|---|---|---|---|---|---|"]
+        for t in sorted(th, key=lambda t: t["date"]):
+            s.append(test_row(L, t, up, second="module"))
+    else:
+        s.append(lb["no_tests_vendor"])
+    s += ["", f"## {lb['models']} ({len(h['models'])})", "",
+          f"| {lb['model']} | {lb['part_number']} | {lb['ports']} | {lb['datasheet']} | {lb['source']} |", "|---|---|---|---|---|"]
+    for x in h["models"]:
+        ds = link(lb["datasheet"], x.get("datasheet_url")) if x.get("datasheet_url") else "-"
+        origin = f"[{esc(x['source_path'])}]({src['repository']}/blob/master/{x['source_path']})" if x.get("source_path") else "manual entry (vendor datasheet)"
+        s.append(f"| {esc(x['model'])} | {esc(x.get('part_number') or '-')} | {x['qsfp28_ports']} | {ds} | {origin} |")
+    return clean(s)
 
 
 def matrix_page(lang, L):
@@ -165,7 +247,12 @@ def matrix_page(lang, L):
         for r in c["records"]:
             st = L["status"].get(r["status"], r["status"])
             s.append(f"| [{mid}]({up}/modules/{mid}.md) | {esc(r['host_vendor'])} | {esc(r['oem_pn'] or '-')} | {SICON[r['status']]} {st} |")
-    return "\n".join(s).replace("\n\n\n\n", "\n\n").replace("\n\n\n", "\n\n")
+    if hosts:
+        s += ["", f"## {lb['host_models']}", "", lb["host_models_note"], "",
+              f"| {lb['host_vendor']} | {lb['models']} | {lb['ports']} | {lb['test_records']} |", "|---|---|---|---|"]
+        for h in sorted(hosts.values(), key=lambda h: h["vendor"].lower()):
+            s.append(f"| [{esc(h['vendor'])}]({up}/hosts/{h['id']}.md) | {len(h['models'])} | {sum(x['qsfp28_ports'] for x in h['models'])} | {len(tests_for_host(h))} |")
+    return clean(s)
 
 
 def platform_page(lang, L, p):
@@ -178,7 +265,7 @@ def platform_page(lang, L, p):
          f"| {lb['test']} | {lb['module']} | {lb['firmware']} | {lb['coding']} | {lb['result']} | {lb['ddm']} | {lb['date']} | {lb['source']} |", "|---|---|---|---|---|---|---|---|"]
     for t in sorted((t for t in tests.values() if t["platform"] == p["id"]), key=lambda t: t["date"]):
         s.append(test_row(L, t, up, second="module"))
-    return "\n".join(s).replace("\n\n\n\n", "\n\n").replace("\n\n\n", "\n\n")
+    return clean(s)
 
 
 for lang, L in langs.items():
@@ -187,6 +274,8 @@ for lang, L in langs.items():
         emit(base, "modules", m["id"] + ".md", text=module_page(base, L, m))
     for p in platforms.values():
         emit(base, "platforms", p["id"] + ".md", text=platform_page(base, L, p))
+    for h in hosts.values():
+        emit(base, "hosts", h["id"] + ".md", text=hosts_page(base, L, h))
     emit(base, "compatibility-matrix.md", text=matrix_page(base, L))
 
 # index of languages

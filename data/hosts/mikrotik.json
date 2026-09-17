@@ -1,0 +1,84 @@
+{
+  "id": "mikrotik",
+  "vendor": "MikroTik",
+  "register_host_vendor": "MikroTik",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "MikroTik"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "CCR2216-1G-12XS-2XQ",
+      "part_number": "CCR2216-1G-12XS-2XQ",
+      "slug": "mikrotik-ccr2216-1g-12xs-2xq",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/MikroTik/CCR2216-1G-12XS-2XQ.yaml",
+      "yaml_hash": "0f892558fb4780b0b86d832e4a98a6bb",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CRS504-4XQ-IN",
+      "part_number": "CRS504-4XQ-IN",
+      "slug": "mikrotik-crs504-4xq-in",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/MikroTik/CRS504-4XQ-IN.yaml",
+      "yaml_hash": "f4dd494885f90ad945c61be48a9251f4",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CRS510-8XS-2XQ-IN",
+      "part_number": "CRS510-8XS-2XQ-IN",
+      "slug": "mikrotik-crs510-8xs-2xq-in",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/MikroTik/CRS510-8XS-2XQ-IN.yaml",
+      "yaml_hash": "769c631a7c4d0f0985025136f6b6642b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CRS518-16XS-2XQ",
+      "part_number": "CRS518-16XS-2XQ",
+      "slug": "mikrotik-crs518-16xs-2xq",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/MikroTik/CRS518-16XS-2XQ.yaml",
+      "yaml_hash": "159df422eb61403fb67a3fc58679a8bc",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CRS520-4XS-16XQ",
+      "part_number": "CRS520-4XS-16XQ",
+      "slug": "mikrotik-crs520-4xs-16xq",
+      "qsfp28_ports": 16,
+      "datasheet_url": null,
+      "source_path": "device-types/MikroTik/CRS520-4XS-16XQ.yaml",
+      "yaml_hash": "528cf7ab4376bba8583b4533ccef8bb9",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "RDS2216-2XG-4S+4XS-2XQ",
+      "part_number": "RDS2216-2XG-4S+4XS-2XQ",
+      "slug": "mikrotik-rds2216-2xg-4s-plus-4xs-2xq",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/MikroTik/RDS2216-2XG-4S-Plus-4XS-2XQ.yaml",
+      "yaml_hash": "4b17c853cc332ef51be4d26c7bbe1502",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

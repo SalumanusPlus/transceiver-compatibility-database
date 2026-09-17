@@ -1,0 +1,238 @@
+{
+  "id": "huawei",
+  "vendor": "Huawei",
+  "register_host_vendor": "Huawei",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Huawei"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "CE6820H-48S6CQ",
+      "part_number": "CE6820H-48S6CQ",
+      "slug": "huawei-ce6820h-48s6cq",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE6820H-48S6CQ.yaml",
+      "yaml_hash": "cd772a8d1ff50666377b433cf8e21f09",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE6863E-48S6CQ",
+      "part_number": "02354GCT",
+      "slug": "huawei-ce6863e-48s6cq",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE6863E-48S6CQ.yaml",
+      "yaml_hash": "cd2ff2eaec368c25df0bfefb52523ce1",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE6865-48S8CQ-EI",
+      "part_number": "02351RFC",
+      "slug": "huawei-ce6865-48s8cq-ei",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE6865-48S8CQ-EI.yaml",
+      "yaml_hash": "1734127f6c982741ccb4f81895c91aeb",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE6870-48S6CQ-EI",
+      "part_number": null,
+      "slug": "huawei-ce6870-48s6cq-ei",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE6870-48S6CQ-EI.yaml",
+      "yaml_hash": "38c7660556c70385f23d75d90a2ee54f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE6881-48S6CQ",
+      "part_number": "02352QGF",
+      "slug": "huawei-ce6881-48s6cq",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE6881-48S6CQ.yaml",
+      "yaml_hash": "9cb23ed7cfc5e7ba4cdfab269832ee96",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE6885-48YS8CQ",
+      "part_number": null,
+      "slug": "huawei-ce6885-48ys8cq",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE6885-48YS8CQ.yaml",
+      "yaml_hash": "396d512bf4a42279ec09d62dd1ad0749",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE8850-64CQ-EI",
+      "part_number": "CE8850-64CQ-EI",
+      "slug": "huawei-ce8850-64cq-ei",
+      "qsfp28_ports": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE8850-64CQ-EI.yaml",
+      "yaml_hash": "02d2e0caee263c7d8c36cbbc715be3fd",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CE8855-32CQ4BQ",
+      "part_number": "02355KUD",
+      "slug": "huawei-ce8855-32cq4bq",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CE8855-32CQ4BQ.yaml",
+      "yaml_hash": "3e67c10fd0d4ee624c3d7fabf043cd38",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "CloudEngine S5732-H48UM4Y2CZ-V2",
+      "part_number": "02354VBU",
+      "slug": "huawei-cloudengine-s5732-h48um4y2cz-v2",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/CloudEngine-S5732-H48UM4Y2CZ-V2.yaml",
+      "yaml_hash": "8c77b2ce95ff57a7271d7c72d4329d84",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "D5V6-256G-NVMe-Ctrl",
+      "part_number": "03050MRN",
+      "slug": "huawei-d5v6-256g-nvme-ctrl",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/D5V6-256G-NVMe-Ctrl.yaml",
+      "yaml_hash": "677179c6bfba29516970c657110d6f3c",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "D5V6-512G-NVMe-Ctrl",
+      "part_number": "02355GVC",
+      "slug": "huawei-d5v6-512g-nvme-ctrl",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/D5V6-512G-NVMe-Ctrl.yaml",
+      "yaml_hash": "9b20ef47ff9086c7242f2992b4687f6b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "NE8000 F1A-8H20Q",
+      "part_number": "02353AES",
+      "slug": "huawei-ne8000-f1a-8h20q",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/NE8000-F1A-8H20Q.yaml",
+      "yaml_hash": "58bd191a80a681a7b72b5a76619beab5",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S5732-H24UM2CC",
+      "part_number": "S5732-H24UM2CC",
+      "slug": "huawei-s5732-h24um2cc",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S5732-H24UM2CC.yaml",
+      "yaml_hash": "626278b42fdfbf398db923bb14048d2f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6730-H24X4Y4C",
+      "part_number": "S6730-H24X4Y4C",
+      "slug": "huawei-s6730-h24x4y4c",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6730-H24X4Y4C.yaml",
+      "yaml_hash": "e871d609c4bdacd0d4a885d5d93dde41",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6730-H24X6C",
+      "part_number": "S6730-H24X6C",
+      "slug": "huawei-s6730-h24x6c",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6730-H24X6C.yaml",
+      "yaml_hash": "22c7fb342dff0fec683e1da9cf4451fb",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6730-H28X6CZ-TV2",
+      "part_number": "02354VCS",
+      "slug": "huawei-s6730-h28x6cz-tv2",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6730-H28X6CZ-TV2.yaml",
+      "yaml_hash": "da8e3429b5637f3f6665986d32ca3f2a",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6730-H28Y4C",
+      "part_number": "S6730-H28Y4C",
+      "slug": "huawei-s6730-h28y4c",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6730-H28Y4C.yaml",
+      "yaml_hash": "7fad9e3c8038c85399078cba699de889",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6730-H48X6C",
+      "part_number": "S6730-H48X6C",
+      "slug": "huawei-s6730-h48x6c",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6730-H48X6C.yaml",
+      "yaml_hash": "2e05d3dba05bc66c1c8152e1c4a3e29d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6730-H48Y6C-V2",
+      "part_number": "02354NGU",
+      "slug": "huawei-s6730-h48y6c-v2",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6730-H48Y6C-V2.yaml",
+      "yaml_hash": "cfc81e65dfe9187ea2f9a795bdfc6663",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "S6750-H48Y8C",
+      "part_number": "02355UEL",
+      "slug": "huawei-s6750-h48y8c",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Huawei/S6750-H48Y8C.yaml",
+      "yaml_hash": "e592c0d368c5bb87335fb831567b1c45",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

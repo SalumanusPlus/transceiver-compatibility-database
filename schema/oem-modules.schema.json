@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OEM part numbers for one transceiver class",
+  "type": "object",
+  "required": ["id", "standard", "form_factor", "gbc_modules", "sources", "modules", "last_updated"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "standard": {"type": "string"},
+    "form_factor": {"type": "string"},
+    "gbc_modules": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "sources": {"type": "object"},
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["vendor", "part_number", "relation", "source", "coding_status"],
+        "properties": {
+          "vendor": {"type": "string"},
+          "part_number": {"type": "string"},
+          "relation": {"enum": ["equivalent", "variant"]},
+          "relation_note": {"type": ["string", "null"]},
+          "form_factor": {"type": ["string", "null"]},
+          "speed_g": {"type": ["number", "null"]},
+          "media": {"type": ["string", "null"]},
+          "wavelength": {"type": ["string", "null"]},
+          "datasheet_url": {"type": ["string", "null"]},
+          "source": {"type": "string"},
+          "coding_status": {"enum": ["compatible", "conditional", "untested", "incompatible", null]},
+          "coding_note": {"type": ["string", "null"]}
+        },
+        "allOf": [
+          {"if": {"properties": {"relation": {"const": "variant"}}},
+           "then": {"properties": {"relation_note": {"type": "string"}}}}
+        ]
+      }
+    },
+    "last_updated": {"type": "string", "format": "date"}
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "nvidia-mellanox",
+  "vendor": "NVIDIA / Mellanox",
+  "register_host_vendor": "NVIDIA / Mellanox",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Mellanox",
+      "Nvidia"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "MSN2100-CB2F",
+      "part_number": "MSN2100-CB2F",
+      "slug": "mellanox-msn2100-cb2f",
+      "qsfp28_ports": 16,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/MSN2100-CB2F.yaml",
+      "yaml_hash": "af8dd57483415df02d71b2d55ce14832",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "MSN2700-CS2F",
+      "part_number": "MSN2700-CS2F",
+      "slug": "mellanox-msn2700-cs2f",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/MSN2700-CS2F.yml",
+      "yaml_hash": "352c23afe9a7062ad29dbe529ba550e2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SB7800",
+      "part_number": null,
+      "slug": "mellanox-sb7800",
+      "qsfp28_ports": 36,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SB7800.yml",
+      "yaml_hash": "02f41d3f3c20a31db2bcf56aa4292787",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN2010",
+      "part_number": null,
+      "slug": "mellanox-sn2010",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SN2010.yml",
+      "yaml_hash": "9d9b824db95845bdeae843271f1dfc95",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN2100",
+      "part_number": null,
+      "slug": "mellanox-sn2100",
+      "qsfp28_ports": 16,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SN2100.yaml",
+      "yaml_hash": "2f1a6606f2e80957e06c1c7d1952aea4",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN2201",
+      "part_number": null,
+      "slug": "nvidia-sn2201",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Nvidia/SN2201.yaml",
+      "yaml_hash": "2b31eae5fb0b2e3fed2e092ea5bf8bc4",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN2700",
+      "part_number": null,
+      "slug": "mellanox-sn2700",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SN2700.yml",
+      "yaml_hash": "c0fcfacf24b171c6aa496515ca1d080d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN3420",
+      "part_number": null,
+      "slug": "nvidia-sn3420",
+      "qsfp28_ports": 12,
+      "datasheet_url": null,
+      "source_path": "device-types/Nvidia/SN3420.yml",
+      "yaml_hash": "132c4323c6f604fde09286fef454e20b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN3700C",
+      "part_number": null,
+      "slug": "mellanox-sn3700c",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SN3700C.yml",
+      "yaml_hash": "34367a8b1d11d6ab02c4b9c96eff5dc9",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "SN4600C",
+      "part_number": null,
+      "slug": "mellanox-sn4600c",
+      "qsfp28_ports": 64,
+      "datasheet_url": null,
+      "source_path": "device-types/Mellanox/SN4600C.yml",
+      "yaml_hash": "2e19df8572be9fe5337ff927c0a2892b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

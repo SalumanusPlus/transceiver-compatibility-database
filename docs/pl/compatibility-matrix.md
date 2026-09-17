@@ -48,3 +48,27 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Nokia | 3FE73400AA | ✅ kompatybilny |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | ➖ nietestowany |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | UfiSpace | - | ✅ kompatybilny |
+
+## Modele hostów z pasującymi portami
+
+Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+
+| Producent hosta | Modele | Porty QSFP28 | Rekordy testów |
+|---|---|---|---|
+| [Alcatel-Lucent](../hosts/alcatel-lucent.md) | 2 | 8 | 0 |
+| [Arista](../hosts/arista.md) | 143 | 2963 | 1 |
+| [Ciena](../hosts/ciena.md) | 7 | 70 | 2 |
+| [Cisco](../hosts/cisco.md) | 54 | 814 | 0 |
+| [Dell](../hosts/dell.md) | 11 | 99 | 0 |
+| [Edgecore](../hosts/edgecore.md) | 8 | 82 | 0 |
+| [Extreme Networks](../hosts/extreme.md) | 34 | 336 | 0 |
+| [Fortinet](../hosts/fortinet.md) | 15 | 126 | 0 |
+| [HPE / Aruba](../hosts/hpe-aruba.md) | 22 | 174 | 0 |
+| [Huawei](../hosts/huawei.md) | 20 | 192 | 0 |
+| [Infinera](../hosts/infinera.md) | 1 | 12 | 1 |
+| [Juniper](../hosts/juniper.md) | 86 | 1826 | 0 |
+| [MikroTik](../hosts/mikrotik.md) | 6 | 28 | 0 |
+| [Nokia](../hosts/nokia.md) | 8 | 246 | 1 |
+| [NVIDIA / Mellanox](../hosts/nvidia-mellanox.md) | 10 | 248 | 0 |
+| [Palo Alto Networks](../hosts/palo-alto.md) | 19 | 86 | 0 |
+| [UfiSpace](../hosts/ufispace.md) | 4 | 67 | 0 |

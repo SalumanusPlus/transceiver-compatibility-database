@@ -1,0 +1,106 @@
+{
+  "id": "edgecore",
+  "vendor": "Edgecore",
+  "register_host_vendor": "Edgecore",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Edgecore"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "5912-54X-O-AC-F",
+      "part_number": "5912-54X-O-AC-F",
+      "slug": "edgecore-5912-54x-o-ac-f",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/5912-54X-O-AC-F.yaml",
+      "yaml_hash": "297e8c32d433ee96d4e324029b575b65",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5912-54XM-O-AC-F",
+      "part_number": "5912-54XM-O-AC-F",
+      "slug": "edgecore-5912-54xm-o-ac-f",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/5912-54XM-O-AC-F.yaml",
+      "yaml_hash": "fa386e528050eee877fc9598192778d2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7726-32X-O",
+      "part_number": "FP3ZZ7632xxxx",
+      "slug": "edgecore-7726-32x-o",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/7726-32X-O.yaml",
+      "yaml_hash": "dc856152587fb1a7f5f955977eb35ea6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "AS5916-54XL",
+      "part_number": "AS5916-54XL",
+      "slug": "edgecore-as5916-54xl",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/AS5916-54XL.yaml",
+      "yaml_hash": "baf071ce0f56c729baa7afe70094a92c",
+      "imported": "2026-06-10",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "AS7326-56X-O-48V-B",
+      "part_number": "FP4ZZ7656013A",
+      "slug": "edgecore-as7326-56x-o-48v-b",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/AS7326-56X-O-48V-B.yaml",
+      "yaml_hash": "d4289011578b123b549b8b9d8dae4114",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "AS7326-56X-O-48V-F",
+      "part_number": "FP4ZZ7656011A",
+      "slug": "edgecore-as7326-56x-o-48v-f",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/AS7326-56X-O-48V-F.yaml",
+      "yaml_hash": "87e67c5f168262144bdbc708cc771d52",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "AS7326-56X-O-AC-B",
+      "part_number": "FP4ZZ7656xxxx",
+      "slug": "edgecore-as7326-56x-o-ac-b",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/AS7326-56X-O-AC-B.yaml",
+      "yaml_hash": "1a925b2791d792f265185061037a6e5f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "AS7326-56X-O-AC-F",
+      "part_number": "FP4ZZ7656xxxx",
+      "slug": "edgecore-as7326-56x-o-ac-f",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Edgecore/AS7326-56X-O-AC-F.yaml",
+      "yaml_hash": "77d3e2bd3525d2d9b4fe0ed21a278c42",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

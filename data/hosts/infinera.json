@@ -1,0 +1,29 @@
+{
+  "id": "infinera",
+  "vendor": "Infinera",
+  "register_host_vendor": "Infinera",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Infinera"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "Cloud Xpress 2",
+      "part_number": null,
+      "slug": "infinera-cloud-xpress-2",
+      "qsfp28_ports": 12,
+      "datasheet_url": null,
+      "source_path": "device-types/Infinera/Cloud-Xpress-2.yml",
+      "yaml_hash": "8daa0f93dc8f1f1f925147375b42f268",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

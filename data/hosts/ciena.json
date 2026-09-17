@@ -1,0 +1,95 @@
+{
+  "id": "ciena",
+  "vendor": "Ciena",
+  "register_host_vendor": "Ciena",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Ciena"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "5130 AC",
+      "part_number": "170-5130-901",
+      "slug": "ciena-5130-ac",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5130-ac.yaml",
+      "yaml_hash": "39cfe478d29954dafcd1569fc35506a4",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5130 DC",
+      "part_number": "170-5130-900",
+      "slug": "ciena-5130-dc",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5130-dc.yaml",
+      "yaml_hash": "f56782f2f33b4b6ff11d3bcf9637a4d1",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5162",
+      "part_number": "170-5162-900",
+      "slug": "ciena-5162",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5162.yaml",
+      "yaml_hash": "c92f64a1f7a1fb0f2b74bec83e8e94a3",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5170",
+      "part_number": "170-5170-900",
+      "slug": "ciena-5170",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/5170.yaml",
+      "yaml_hash": "da59272ccebf9509c32fc04ca90f4281",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8110",
+      "part_number": "170-8110-900",
+      "slug": "ciena-8110",
+      "qsfp28_ports": 22,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8110.yaml",
+      "yaml_hash": "c45eebfa894207faee7285d03eba19d3",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8114",
+      "part_number": "170-8114-900",
+      "slug": "ciena-8114",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8114.yaml",
+      "yaml_hash": "e92774b3aa9f755bc43553b340ecb276",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "8180",
+      "part_number": "192-8180-900",
+      "slug": "ciena-8180",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Ciena/8180.yaml",
+      "yaml_hash": "5785a1ad74938a0d644008691a7e55ca",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

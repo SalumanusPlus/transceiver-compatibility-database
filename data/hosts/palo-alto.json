@@ -1,0 +1,228 @@
+{
+  "id": "palo-alto",
+  "vendor": "Palo Alto Networks",
+  "register_host_vendor": "Palo Alto Networks",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Palo Alto Networks",
+      "Palo Alto"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "PA-3430",
+      "part_number": "PA-3430",
+      "slug": "palo-alto-pa-3430",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-3430.yaml",
+      "yaml_hash": "94cb0fe636e82ffa90f20cce0d5ccb86",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-3430",
+      "part_number": "PA-3430",
+      "slug": "palo-alto-networks-pa-3430",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-3430.yaml",
+      "yaml_hash": "205720cb6de4751c83fcb5049e8304ac",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-3440",
+      "part_number": "PA-3440",
+      "slug": "palo-alto-pa-3440",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-3440.yaml",
+      "yaml_hash": "3f20f819a55de28b77850ede5a51bee6",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-3440",
+      "part_number": "PA-3440",
+      "slug": "palo-alto-networks-pa-3440",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-3440.yaml",
+      "yaml_hash": "186f4f150e5230411df4b35e1aaf8956",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5250",
+      "part_number": "PA-5250",
+      "slug": "palo-alto-pa-5250",
+      "qsfp28_ports": 5,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5250.yaml",
+      "yaml_hash": "e09149319c1bfe23494b59ba29d59420",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5250",
+      "part_number": "PA-5250",
+      "slug": "palo-alto-networks-pa-5250",
+      "qsfp28_ports": 5,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5250.yaml",
+      "yaml_hash": "ac1b6373207b2c05ab614d8db3befd4c",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5260",
+      "part_number": "PA-5260",
+      "slug": "palo-alto-pa-5260",
+      "qsfp28_ports": 5,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5260.yaml",
+      "yaml_hash": "ee56231de76b8ddd2de73c54bfa5d572",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5260",
+      "part_number": "PA-5260",
+      "slug": "palo-alto-networks-pa-5260",
+      "qsfp28_ports": 5,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5260.yaml",
+      "yaml_hash": "d674b4f469f29f6314d3dbda1c4fd13b",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5280",
+      "part_number": "PA-5280",
+      "slug": "palo-alto-pa-5280",
+      "qsfp28_ports": 5,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5280.yaml",
+      "yaml_hash": "9ee449bea23577446faad7e7768df25b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5280",
+      "part_number": "PA-5280",
+      "slug": "palo-alto-networks-pa-5280",
+      "qsfp28_ports": 5,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5280.yaml",
+      "yaml_hash": "4510e37c08e2ba15a5e19e93fa3fab61",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5410",
+      "part_number": "PA-5410",
+      "slug": "palo-alto-pa-5410",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5410.yaml",
+      "yaml_hash": "f7c5666403ef96bf726883da4a29094f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5410",
+      "part_number": "PA-5410",
+      "slug": "palo-alto-networks-pa-5410",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5410.yaml",
+      "yaml_hash": "b727b4f7901571f103895a9b13a68670",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5420",
+      "part_number": "PA-5420",
+      "slug": "palo-alto-pa-5420",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5420.yaml",
+      "yaml_hash": "4a6aa1f7175c9819742d39620b381fdf",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5420",
+      "part_number": "PA-5420",
+      "slug": "palo-alto-networks-pa-5420",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5420.yaml",
+      "yaml_hash": "3eceac388a2a51839b8d016566fac3ec",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5430",
+      "part_number": "PA-5430",
+      "slug": "palo-alto-pa-5430",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5430.yaml",
+      "yaml_hash": "c8221940992032eadbc4c5fb4e6a52fc",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5430",
+      "part_number": "PA-5430",
+      "slug": "palo-alto-networks-pa-5430",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5430.yaml",
+      "yaml_hash": "4968be33ae0f8a849d52f580280fbc99",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5440",
+      "part_number": "PA-5440",
+      "slug": "palo-alto-pa-5440",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto/PA-5440.yaml",
+      "yaml_hash": "00b5a012abaa7851b382ef7fbd60ac5f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5440",
+      "part_number": "PA-5440",
+      "slug": "palo-alto-networks-pa-5440",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5440.yaml",
+      "yaml_hash": "b9a9b4d79c7d67f26cdfbce6dfe4883c",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "PA-5540",
+      "part_number": "PAN-PA-5540-AC",
+      "slug": "palo-alto-networks-pa-5540",
+      "qsfp28_ports": 16,
+      "datasheet_url": null,
+      "source_path": "device-types/Palo Alto Networks/PA-5540.yaml",
+      "yaml_hash": "a5395c29e30be8312ef80dbc5ff9a8d7",
+      "imported": "2026-09-09",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

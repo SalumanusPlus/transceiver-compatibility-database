@@ -26,6 +26,20 @@ labels:
   coding_register: Coding compatibility register
   test_records: Test records
   original_notes: Original notes in English
+  oem_modules: "OEM part numbers"
+  relation: "Relation"
+  no_coding: "no coding in register"
+  host_models: "Host models with matching ports"
+  host_models_note: "Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records."
+  models: "Models"
+  model: "Model"
+  part_number: "Part number"
+  ports: "QSFP28 ports"
+  tested: "Tested"
+  no_tests_vendor: "No test record on this vendor's equipment yet."
+relation:
+  equivalent: equivalent
+  variant: variant
 status:
   compatible: compatible
   conditional: conditional

@@ -7,7 +7,7 @@ Data licensed CC BY 4.0, tooling MIT.
 
 [![Validate](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml/badge.svg)](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml)
 
-**Last data update:** 2026-09-17 · **Modules:** 1 · **Platforms:** 4 · **Test records:** 5 · **Coding records:** 30
+**Last data update:** 2026-09-17 · **Modules:** 1 · **Platforms:** 4 · **Test records:** 5 · **Coding records:** 30 · **OEM part numbers:** 46 · **Host models:** 450 (17 vendors)
 
 ## What is in here
 
@@ -21,6 +21,17 @@ Data licensed CC BY 4.0, tooling MIT.
 - `data/tests/` – one record per interoperability test: module × platform ×
   firmware, result (`pass`, `partial`, `fail`), raw CLI output when captured,
   operator, evidence reference
+- `data/oem-modules/` – OEM part numbers of the same transceiver class
+  (e.g. every vendor's 100GBASE-LR4 QSFP28), each marked `equivalent` or
+  `variant` (lite reach, industrial temperature, single-lambda LR, parallel
+  PLR4) so that a wrong substitution is visible, and cross-referenced to the
+  coding register
+- `data/hosts/` – per vendor, the switch/router/transport models whose
+  device-type definition in the
+  [netbox devicetype-library](https://github.com/netbox-community/devicetype-library)
+  lists 100GBASE-X QSFP28 ports (model, part number, port count, YAML path
+  and hash). A model listed there means "port type matches and a coding for
+  this vendor exists", nothing more; tested models are in `data/tests/`
 - `docs/` – human-readable pages generated from the JSON above
   (English canonical, `docs/de/`, `docs/pl/` with translated labels)
 - `schema/` – JSON Schema for every record type; CI rejects anything that
@@ -43,6 +54,8 @@ Every record carries a `source` field. Read it before trusting the number.
 | field-report | result reported from a customer or lab site, evidence reference recorded, usually without full CLI capture |
 | lab-test | full record: module serial, host firmware, port, captured CLI output, 24 h error counters, named operator |
 | community | submitted through an issue by a third party, not verified by us |
+| oem-optics-db | OEM part number and its parameters taken from that vendor's transceiver guide or datasheet (document tag recorded per row) |
+| netbox-devicetype-library | host model and port list as published in the community device-type library (file path and hash recorded per model) |
 
 The first records in this repository (September 2026) are backfilled from the
 vendor register and from field reports. They lack module serials, firmware
@@ -79,7 +92,7 @@ off in `i18n/<lang>.yml`.
 
 See [CITATION.cff](CITATION.cff). Short form:
 
-SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.1.0.
+SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.2.0.
 https://github.com/SalumanusPlus/transceiver-compatibility-database
 
 ## Contributing

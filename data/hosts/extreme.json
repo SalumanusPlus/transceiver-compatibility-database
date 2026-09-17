@@ -1,0 +1,392 @@
+{
+  "id": "extreme",
+  "vendor": "Extreme Networks",
+  "register_host_vendor": "Extreme",
+  "source": {
+    "type": "netbox-devicetype-library",
+    "repository": "https://github.com/netbox-community/devicetype-library",
+    "manufacturers": [
+      "Extreme Networks"
+    ],
+    "port_type": "100gbase-x-qsfp28",
+    "imported": "2026-09-09",
+    "note": "Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result."
+  },
+  "models": [
+    {
+      "model": "4120-24MW-4Y",
+      "part_number": "4120-24MW-4Y",
+      "slug": "extreme-networks-4120-24mw-4y",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/4120-24MW-4Y.yaml",
+      "yaml_hash": "ecafd04cb75f74cc9373ad0389e30ffa",
+      "imported": "2026-05-04",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "4120-48MW-4Y",
+      "part_number": "4120-48MW-4Y",
+      "slug": "extreme-networks-4120-48mw-4y",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/4120-48MW-4Y.yaml",
+      "yaml_hash": "b221b1507d2d6549c29e6480181df222",
+      "imported": "2026-05-04",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5120-44X-4Y-2C",
+      "part_number": "5120-44X-4Y-2C",
+      "slug": "extreme-networks-5120-44x-4y-2c",
+      "qsfp28_ports": 2,
+      "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/04cd95f661514931bddab64b59817f7e?v=543eaf2b",
+      "source_path": "device-types/Extreme Networks/5120-44X-4Y-2C.yaml",
+      "yaml_hash": "9d3e487a010265d1659ceecfc564c4c1",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-12MW-36W",
+      "part_number": "5520-12MW-36W",
+      "slug": "extreme-networks-5520-12mw-36w",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-12MW-36W.yaml",
+      "yaml_hash": "82a48b6281673c0ff8cf9aadb4b4cacb",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-24T",
+      "part_number": "5520-24T",
+      "slug": "extreme-networks-5520-24t",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-24T.yaml",
+      "yaml_hash": "a4b40156350a97c5c23ffcde14a99113",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-24W",
+      "part_number": "5520-24W",
+      "slug": "extreme-networks-5520-24w",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-24W.yaml",
+      "yaml_hash": "8d6a590bc8ad52d6bcdb67c400c4b58f",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-24X",
+      "part_number": "5520-24S",
+      "slug": "extreme-networks-5520-24x",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-24X.yaml",
+      "yaml_hash": "99562f45a838bd0db8c55c9bca5ec904",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-48SE",
+      "part_number": "5520-48SE",
+      "slug": "extreme-networks-5520-48se",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-48SE.yaml",
+      "yaml_hash": "001deb9948d4ae7a9caa33b57393fb99",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-48T",
+      "part_number": "5520-48T",
+      "slug": "extreme-networks-5520-48t",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-48T.yaml",
+      "yaml_hash": "6f7ff3e44f33054a6d8523c5f20227c2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5520-48W",
+      "part_number": "5520-48W",
+      "slug": "extreme-networks-5520-48w",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5520-48W.yaml",
+      "yaml_hash": "6da8791c124daa0e660e9983365f661d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5720-24MW",
+      "part_number": "5720-24MW",
+      "slug": "extreme-networks-5720-24mw",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5720-24MW.yaml",
+      "yaml_hash": "bf782357d50df85fe64148df47f262e2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5720-24MXW",
+      "part_number": "5720-24MXW",
+      "slug": "extreme-networks-5720-24mxw",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5720-24MXW.yaml",
+      "yaml_hash": "770aaf563066f9f8593a254e4444226b",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5720-48MW",
+      "part_number": "5720-48MW",
+      "slug": "extreme-networks-5720-48mw",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5720-48MW.yaml",
+      "yaml_hash": "46fa620dfdc8867423d095f18bb313f7",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "5720-48MXW",
+      "part_number": "5720-48MXW",
+      "slug": "extreme-networks-5720-48mxw",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/5720-48MXW.yaml",
+      "yaml_hash": "83e130128072aa80c29868cb85ca32c5",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7520-48XT-6C",
+      "part_number": "7520-48XT-6C",
+      "slug": "extreme-networks-7520-48xt-6c",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/7520-48XT-6C.yaml",
+      "yaml_hash": "2bed3102054506e7a66aa6a04a6d8112",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7520-48Y-8C",
+      "part_number": "7520-48Y-8C",
+      "slug": "extreme-networks-7520-48y-8c",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/7520-48Y-8C.yaml",
+      "yaml_hash": "dbde430274b9b5afaa4ddc957f259301",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7520-48Y-8C-FabricEngine",
+      "part_number": "7520-48Y-8C-FabricEngine",
+      "slug": "extreme-networks-7520-48y-8c-fabricengine",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/7520-48Y-8C-FabricEngine.yaml",
+      "yaml_hash": "5d586e5c41b98d70b66f8b0f9c55fdc7",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7520-48YE-8CE",
+      "part_number": "7520-48YE-8CE",
+      "slug": "extreme-networks-7520-48ye-8ce",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/7520-48YE-8CE.yaml",
+      "yaml_hash": "a5c6c540637a2c2adbf78bf2c3a84df1",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "7720-32C-FabricEngine",
+      "part_number": "7720-32C-FabricEngine",
+      "slug": "extreme-networks-7720-32c-fabricengine",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/7720-32C-FabricEngine.yaml",
+      "yaml_hash": "2e8e4c96fc49aa2c85c89e61e1f84be7",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9140-48V",
+      "part_number": "BR-SLX-9140-48V",
+      "slug": "extreme-networks-br-slx-9140-48v",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9140-48V.yaml",
+      "yaml_hash": "9c3a9e3a4c53f17d5002d102fa358ee5",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9150-48XT",
+      "part_number": "BR-SLX-9150-48XT",
+      "slug": "extreme-networks-br-slx-9150-48xt",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9150-48XT.yaml",
+      "yaml_hash": "c3f8f73d1a9e20a0a96929bf11269636",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9150-48Y",
+      "part_number": "BR-SLX-9150-48Y",
+      "slug": "extreme-networks-br-slx-9150-48y",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9150-48Y.yaml",
+      "yaml_hash": "64bffb8697dcdfb6aed9d83685494dc2",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9240-32C",
+      "part_number": "BR-SLX-9240-32C",
+      "slug": "extreme-networks-br-slx-9240-32c",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9240-32C.yaml",
+      "yaml_hash": "5bb3f068b41d5453cea262db50742489",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9250-32C",
+      "part_number": "BR-SLX-9250-32C",
+      "slug": "extreme-networks-br-slx-9250-32c",
+      "qsfp28_ports": 32,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9250-32C.yaml",
+      "yaml_hash": "f06948ec2266ea9cc2a054d67da651f5",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9540-48S",
+      "part_number": "BR-SLX-9540-48S",
+      "slug": "extreme-networks-br-slx-9540-48s",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9540-48S.yaml",
+      "yaml_hash": "6c5c995adef26611c30499568e42418d",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9640-24S-12C",
+      "part_number": "BR-SLX-9640-24S-12C",
+      "slug": "extreme-networks-br-slx-9640-24s-12c",
+      "qsfp28_ports": 12,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9640-24S-12C.yaml",
+      "yaml_hash": "f29e262dda6efcd78a61c6cfb025051a",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9740-40C",
+      "part_number": "BR-SLX-9740-40C",
+      "slug": "extreme-networks-br-slx-9740-40c",
+      "qsfp28_ports": 40,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9740-40C.yaml",
+      "yaml_hash": "8c96ce5ad0a887a3cf134b7d0706c50e",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "BR-SLX-9740-80C",
+      "part_number": "BR-SLX-9740-80C",
+      "slug": "extreme-networks-br-slx-9740-80c",
+      "qsfp28_ports": 80,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/BR-SLX-9740-80C.yaml",
+      "yaml_hash": "ec236b96b38c112fe3be055d6131b129",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "VSP-7400-48Y-8C",
+      "part_number": "VSP-7400-48Y-8C",
+      "slug": "extreme-networks-vsp-7400-48y-8c",
+      "qsfp28_ports": 6,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/VSP-7400-48Y-8C.yaml",
+      "yaml_hash": "5ba7459e952c71ccc6edd032cd61f098",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "X590-24t-1q-2c",
+      "part_number": "16791",
+      "slug": "extreme-networks-x590-24t-1q-2c",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/X590-24t-1q-2c.yaml",
+      "yaml_hash": "db82228046d168877e85c37ce9012705",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "X590-24x-1q-2c",
+      "part_number": "16790",
+      "slug": "extreme-networks-x590-24x-1q-2c",
+      "qsfp28_ports": 2,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/X590-24x-1q-2c.yaml",
+      "yaml_hash": "82db9fcdab0a4010aed40c78947ef380",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "X690-48t-2q-4c",
+      "part_number": "17360",
+      "slug": "extreme-networks-x690-48t-2q-4c",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/X690-48t-2q-4c.yaml",
+      "yaml_hash": "2573b995d9fa627ff5eb83f24ed942b8",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "X690-48x-2q-4c",
+      "part_number": "17350",
+      "slug": "extreme-networks-x690-48x-2q-4c",
+      "qsfp28_ports": 4,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/X690-48x-2q-4c.yaml",
+      "yaml_hash": "472544db6c8b387a1f3690dcea06e019",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    },
+    {
+      "model": "X695-48Y-8C",
+      "part_number": "X695-48Y-8C",
+      "slug": "extreme-networks-x695-48y-8c",
+      "qsfp28_ports": 8,
+      "datasheet_url": null,
+      "source_path": "device-types/Extreme Networks/X695-48Y-8C.yaml",
+      "yaml_hash": "b1e67b5be6ca3455b2632b96ec6e3a55",
+      "imported": "2026-04-17",
+      "origin": "netbox-devicetype-library"
+    }
+  ],
+  "last_updated": "2026-09-17"
+}

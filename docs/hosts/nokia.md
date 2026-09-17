@@ -1,0 +1,28 @@
+# Nokia - Host models with matching ports
+
+Source: [netbox-devicetype-library](https://github.com/netbox-community/devicetype-library), port type `100gbase-x-qsfp28`, imported 2026-09-09. Models whose device-type definition lists at least one 100GBASE-X QSFP28 interface. Community-maintained library; port counts and part numbers are as published there. Rows with origin=manual-entry were added from the vendor datasheet (a product family, port count summed across the family) and have no YAML reference. Presence here is not a test result.
+
+## Coding
+
+| Module | Status | OEM part number |
+|---|---|---|
+| [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | 3HE10550AA (compatible), 3AL82074AA (compatible), 3FE73400AA (compatible) |
+
+## Test records
+
+| Test | Module | Firmware | Coding | Result | DDM | Date | Source |
+|---|---|---|---|---|---|---|---|
+| [T-2025-00-00-0005](../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ pass | n/r | 2025 | field-report |
+
+## Models (8)
+
+| Model | Part number | QSFP28 ports | Datasheet | Source |
+|---|---|---|---|---|
+| 7210 SAS-Sx 10/100GE | 3HE11597AARB01 | 4 | - | [device-types/Nokia/7210-SAS-Sx-10-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7210-SAS-Sx-10-100GE.yaml) |
+| 7220 IXR-D2 25/100GE | 3HE15622AA | 8 | - | [device-types/Nokia/7220-IXR-D2-25-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D2-25-100GE.yaml) |
+| 7220 IXR-D2L 25/100GE | 3HE17645AA | 8 | - | [device-types/Nokia/7220-IXR-D2L-25-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D2L-25-100GE.yaml) |
+| 7220 IXR-D3 32*100GE | 3HE15623AA | 32 | - | [device-types/Nokia/7220-IXR-D3-32-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D3-32-100GE.yaml) |
+| 7220 IXR-D3L 32*100GE | 3HE17646AA | 32 | - | [device-types/Nokia/7220-IXR-D3L-32-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D3L-32-100GE.yaml) |
+| 7220 IXR-D4 28*100GE | 3HE19309AA | 28 | - | [device-types/Nokia/7220-IXR-D4-28-100GE.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-D4-28-100GE.yaml) |
+| 7220 IXR-H2 128QSFP28 | 3HE16421AA | 128 | - | [device-types/Nokia/7220-IXR-H2-128QSFP28.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7220-IXR-H2-128QSFP28.yaml) |
+| 7250 IXR-s | 3HE13343AA | 6 | - | [device-types/Nokia/7250-IXR-s.yaml](https://github.com/netbox-community/devicetype-library/blob/master/device-types/Nokia/7250-IXR-s.yaml) |
