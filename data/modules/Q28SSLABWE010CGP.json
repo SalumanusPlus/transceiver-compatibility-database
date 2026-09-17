@@ -68,7 +68,7 @@
   "fec_note": "The feature list says \"Up to 10km over SMF with FEC\" and datasheet note 5 specifies the receiver sensitivity at 2.4 x 10^-4 BER, a pre-FEC figure.",
   "datasheet": {
     "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-bidi-tx-1270nm-10km-lc-single-14023-100000-33395.pdf",
-    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers both sides of the pair. Copyright notice reads 2020 while the revision string is dated 2022-10-06.",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers both sides of the pair. Salumanus hosts it twice, once under each product page — the two files are byte-identical (SHA-256 9a931230fa5ad447..., checked 2026-09-17) and differ only in the wavelength written into the file name. Each record cites the copy linked from its own product page. Copyright notice reads 2020 while the revision string is dated 2022-10-06.",
     "revision": "v.221006.01E",
     "retrieved": "2026-09-17",
     "supply_voltage_v": {
