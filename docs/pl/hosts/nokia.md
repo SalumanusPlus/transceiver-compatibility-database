@@ -15,7 +15,7 @@
 
 | Test | Moduł | Firmware | Kodowanie | Wynik | DDM | Data | Źródło |
 |---|---|---|---|---|---|---|---|
-| [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ pass | n/r | 2025 | field-report |
+| [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ pass | n/r | 2025 | field-report (reviewed) |
 
 ## Modele (8)
 

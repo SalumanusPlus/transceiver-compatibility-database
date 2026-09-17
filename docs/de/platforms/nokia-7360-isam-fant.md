@@ -12,4 +12,4 @@
 
 | Test | Modul | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
 |---|---|---|---|---|---|---|---|
-| [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ bestanden | n/r | 2025 | field-report |
+| [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Q28SSLOLQE010CGP | n/r | nokia | ✅ bestanden | n/r | 2025 | field-report (reviewed) |

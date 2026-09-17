@@ -12,4 +12,4 @@
 
 | Test | Modul | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
 |---|---|---|---|---|---|---|---|
-| [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) | Q28SSLOLQE010CGP | n/r | arista | ✅ bestanden | n/r | 2024-07-19 | field-report |
+| [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) | Q28SSLOLQE010CGP | n/r | arista | ✅ bestanden | n/r | 2024-07-19 | field-report (reviewed) |

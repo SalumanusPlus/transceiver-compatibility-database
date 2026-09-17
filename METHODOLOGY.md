@@ -27,6 +27,10 @@ order, so that a reader can reproduce the setup:
    "allow unsupported transceiver" setting unless documented in `notes`.
 5. Capture `show interface transceiver detail` (or the vendor equivalent)
    and `show interface counters errors` into `data/tests/<year>/<month>/<id>.txt`.
+   The expected layout is shown in
+   [examples/show-interface-transceiver-detail.example.txt](examples/show-interface-transceiver-detail.example.txt).
+   That file is a hand-written, simulated example of the format. It is not a
+   capture from equipment and is not attached to any test record.
 6. Read DDM values from the host and compare with the power meter reading at
    the module output. Record both.
 7. Leave the link up for 24 h. Capture error counters again.

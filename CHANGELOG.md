@@ -3,6 +3,12 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.4.1] - 2026-09-17
+
+### Added
+- Engineering review attribution: `reviewed_by` on the module record and coding register, `verified_by` on the five backfilled test records (Maciej Pałka, engineer, SalumanusPlus). `operator` stays `null` where the register did not record it.
+- `examples/show-interface-transceiver-detail.example.txt`: hand-written, simulated example of the CLI capture layout expected with a `lab-test` record. Banner states it is not from equipment; no record references it.
+
 ## [0.4.0] - 2026-09-17
 
 ### Added

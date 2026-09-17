@@ -12,4 +12,4 @@
 
 | Test | Modul | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
 |---|---|---|---|---|---|---|---|
-| [T-2024-04-00-0004](../../../data/tests/2024/04/T-2024-04-00-0004.json) | Q28SSLOLQE010CGP | n/r | infinera | ✅ bestanden | n/r | 2024-04 | field-report |
+| [T-2024-04-00-0004](../../../data/tests/2024/04/T-2024-04-00-0004.json) | Q28SSLOLQE010CGP | n/r | infinera | ✅ bestanden | n/r | 2024-04 | field-report (reviewed) |

@@ -12,5 +12,5 @@
 
 | Test | Moduł | Firmware | Kodowanie | Wynik | DDM | Data | Źródło |
 |---|---|---|---|---|---|---|---|
-| [T-2024-11-00-0002](../../../data/tests/2024/11/T-2024-11-00-0002.json) | Q28SSLOLQE010CGP | n/r | ciena | ✅ pass | n/r | 2024-11 | field-report |
-| [T-2024-11-00-0003](../../../data/tests/2024/11/T-2024-11-00-0003.json) | Q28SSLOLQE010CGP | n/r | ciena | ❌ fail | n/r | 2024-11 | field-report |
+| [T-2024-11-00-0002](../../../data/tests/2024/11/T-2024-11-00-0002.json) | Q28SSLOLQE010CGP | n/r | ciena | ✅ pass | n/r | 2024-11 | field-report (reviewed) |
+| [T-2024-11-00-0003](../../../data/tests/2024/11/T-2024-11-00-0003.json) | Q28SSLOLQE010CGP | n/r | ciena | ❌ fail | n/r | 2024-11 | field-report (reviewed) |

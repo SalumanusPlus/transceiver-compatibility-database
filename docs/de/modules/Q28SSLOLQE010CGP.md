@@ -7,6 +7,7 @@ QSFP28 LR4 1310nm 10km LC, single rate 100GbE, single-mode, EML transmitter + PI
 - Quelle: [`data/modules/Q28SSLOLQE010CGP.json`](../../../data/modules/Q28SSLOLQE010CGP.json)
 - Datenblatt: [v.221114.01H](https://gbcphotonics.com/index.php?controller=attachment&id_attachment=499) (retrieved 2026-09-17)
 - Product page: https://gbcphotonics.com/en/qsfp28-100g/2143-qsfp28-lr4.html
+- Reviewed by: Maciej Pałka (engineer, SalumanusPlus), 2026-09-17, scope: datasheet transcription and coding register
 
 ## Datenblatt
 
@@ -179,8 +180,8 @@ Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox device
 
 | Test | Plattform | Firmware | Kodierung | Ergebnis | DDM | Datum | Quelle |
 |---|---|---|---|---|---|---|---|
-| [T-2024-04-00-0004](../../../data/tests/2024/04/T-2024-04-00-0004.json) | Infinera MXP200GOTN | n/r | infinera | ✅ bestanden | n/r | 2024-04 | field-report |
-| [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) | Arista (model not recorded) | n/r | arista | ✅ bestanden | n/r | 2024-07-19 | field-report |
-| [T-2024-11-00-0002](../../../data/tests/2024/11/T-2024-11-00-0002.json) | Ciena 5120 | n/r | ciena | ✅ bestanden | n/r | 2024-11 | field-report |
-| [T-2024-11-00-0003](../../../data/tests/2024/11/T-2024-11-00-0003.json) | Ciena 5120 | n/r | ciena | ❌ fehlgeschlagen | n/r | 2024-11 | field-report |
-| [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Nokia FANT network termination card | n/r | nokia | ✅ bestanden | n/r | 2025 | field-report |
+| [T-2024-04-00-0004](../../../data/tests/2024/04/T-2024-04-00-0004.json) | Infinera MXP200GOTN | n/r | infinera | ✅ bestanden | n/r | 2024-04 | field-report (reviewed) |
+| [T-2024-07-19-0001](../../../data/tests/2024/07/T-2024-07-19-0001.json) | Arista (model not recorded) | n/r | arista | ✅ bestanden | n/r | 2024-07-19 | field-report (reviewed) |
+| [T-2024-11-00-0002](../../../data/tests/2024/11/T-2024-11-00-0002.json) | Ciena 5120 | n/r | ciena | ✅ bestanden | n/r | 2024-11 | field-report (reviewed) |
+| [T-2024-11-00-0003](../../../data/tests/2024/11/T-2024-11-00-0003.json) | Ciena 5120 | n/r | ciena | ❌ fehlgeschlagen | n/r | 2024-11 | field-report (reviewed) |
+| [T-2025-00-00-0005](../../../data/tests/2025/T-2025-00-00-0005.json) | Nokia FANT network termination card | n/r | nokia | ✅ bestanden | n/r | 2025 | field-report (reviewed) |

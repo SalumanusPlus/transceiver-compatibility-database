@@ -105,7 +105,8 @@ def test_row(L, t, up, second="platform"):
     col2 = esc(pl) if second == "platform" else t["module"]
     ddm = {True: "yes", False: "no", None: "n/r"}[t.get("ddm_readable")]
     res = L["result"].get(t["result"], t["result"])
-    return f"| [{t['id']}]({up}/../{test_path(t)}) | {col2} | {esc(t.get('firmware') or 'n/r')} | {esc(t['coding'])} | {ICON[t['result']]} {res} | {ddm} | {t['date']} | {t['source']} |"
+    vb = " (reviewed)" if t.get("verified_by") else ""
+    return f"| [{t['id']}]({up}/../{test_path(t)}) | {col2} | {esc(t.get('firmware') or 'n/r')} | {esc(t['coding'])} | {ICON[t['result']]} {res} | {ddm} | {t['date']} | {t['source']}{vb} |"
 
 
 def clean(s):
@@ -119,7 +120,10 @@ def module_page(lang, L, m):
     s += ["", f"{m.get('description', '')}", "",
           f"- {lb['source']}: [`data/modules/{m['id']}.json`]({up}/../data/modules/{m['id']}.json)",
           f"- {lb['datasheet']}: [{m['datasheet']['revision']}]({m['datasheet']['source']}) (retrieved {m['datasheet']['retrieved']})",
-          (f"- Product page: {m['product_url']}" if m.get("product_url") else ""), ""]
+          (f"- Product page: {m['product_url']}" if m.get("product_url") else "")]
+    for rv in m.get("reviewed_by", []):
+        s.append(f"- Reviewed by: {esc(rv.get('by'))} ({esc(rv.get('role'))}), {rv.get('date')}, scope: {esc(rv.get('scope'))}")
+    s.append("")
     s += [f"## {lb['datasheet']}", "", "| Parameter | Value |", "|---|---|"]
     rows = [
         ("Form factor / MSA", f"{m['form_factor']} / {m.get('msa', '')}"),

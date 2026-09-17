@@ -1,0 +1,102 @@
+################################################################################
+# SIMULATED EXAMPLE - NOT A CAPTURE FROM REAL EQUIPMENT
+#
+# This file shows the expected FORMAT of the CLI capture that accompanies a
+# lab-test record (field "cli_output" in data/tests/). The values below were
+# written by hand to fall inside the datasheet limits of Q28SSLOLQE010CGP and
+# to look like Cisco IOS-XE output. They were not read from any switch.
+# Do not cite these numbers. Real captures live next to their test record and
+# never carry this banner.
+#
+# Prepared by: Maciej Pałka, engineer, SalumanusPlus, 2026-09-17
+################################################################################
+
+switch# show version | include Cisco IOS XE
+Cisco IOS XE Software, Version 17.12.3
+
+switch# show interface HundredGigE1/0/25 transceiver
+IDPROM for transceiver HundredGigE1/0/25:
+  Description                     = QSFP28 optics (type 100GBASE-LR4)
+  Transceiver Type:               = 100GBASE-LR4
+  Product Identifier (PID)        = QSFP-100G-LR4-S
+  Vendor Revision                 = 01
+  Serial Number (SN)              = GPH2609A0xxxx        <- simulated
+  Vendor Name                     = CISCO-GBC
+  Vendor OUI (IEEE company ID)    = 00.00.0C (12)
+  CLEI code                       = SIMULATED0
+  Cisco part number               = 10-3146-01
+  Device State                    = Enabled.
+  Date code (yy/mm/dd)            = 26/09/01
+  Connector type                  = LC.
+  Encoding                        = 8B10B
+                                    4b5b
+                                    NRZ
+                                    Manchester
+  Nominal bitrate per channel     = 25GE (25500 Mbits/s)
+  Minimum bit rate as % of nominal bit rate = not specified
+  Maximum bit rate as % of nominal bit rate = not specified
+
+switch# show interface HundredGigE1/0/25 transceiver detail
+Transceiver monitoring is enabled for all interfaces.
+
+ITU Channel not available (Wavelength not available),
+Transceiver is internally calibrated.
+mA: milliamperes, dBm: decibels (milliwatts), NA or N/A: not applicable.
+++ : high alarm, +  : high warning, -  : low warning, -- : low alarm.
+A2D readouts (if they differ), are reported in parentheses.
+The threshold values are calibrated.
+
+                              High Alarm  High Warn  Low Warn   Low Alarm
+           Temperature        Threshold   Threshold  Threshold  Threshold
+Port       (Celsius)          (Celsius)   (Celsius)  (Celsius)  (Celsius)
+---------  -----------------  ----------  ---------  ---------  ---------
+Hu1/0/25     38.6                 75.0       70.0        0.0       -5.0
+
+                              High Alarm  High Warn  Low Warn   Low Alarm
+           Voltage            Threshold   Threshold  Threshold  Threshold
+Port       (Volts)            (Volts)     (Volts)    (Volts)    (Volts)
+---------  -----------------  ----------  ---------  ---------  ---------
+Hu1/0/25     3.28                 3.63       3.46       3.13       2.97
+
+                              High Alarm  High Warn  Low Warn   Low Alarm
+           Current            Threshold   Threshold  Threshold  Threshold
+Port  Lane (milliamperes)     (mA)        (mA)       (mA)       (mA)
+----- ---- -----------------  ----------  ---------  ---------  ---------
+Hu1/0/25  0   41.2               100.0       90.0       10.0        5.0
+Hu1/0/25  1   40.7               100.0       90.0       10.0        5.0
+Hu1/0/25  2   42.0               100.0       90.0       10.0        5.0
+Hu1/0/25  3   41.5               100.0       90.0       10.0        5.0
+
+           Optical            High Alarm  High Warn  Low Warn   Low Alarm
+           Transmit Power     Threshold   Threshold  Threshold  Threshold
+Port  Lane (dBm)              (dBm)       (dBm)      (dBm)      (dBm)
+----- ---- -----------------  ----------  ---------  ---------  ---------
+Hu1/0/25  0    1.4                 5.5        4.5       -4.3       -6.3
+Hu1/0/25  1    1.1                 5.5        4.5       -4.3       -6.3
+Hu1/0/25  2    1.6                 5.5        4.5       -4.3       -6.3
+Hu1/0/25  3    1.3                 5.5        4.5       -4.3       -6.3
+
+           Optical            High Alarm  High Warn  Low Warn   Low Alarm
+           Receive Power      Threshold   Threshold  Threshold  Threshold
+Port  Lane (dBm)              (dBm)       (dBm)      (dBm)      (dBm)
+----- ---- -----------------  ----------  ---------  ---------  ---------
+Hu1/0/25  0   -2.9                 5.5        4.5      -10.6      -12.6
+Hu1/0/25  1   -3.2                 5.5        4.5      -10.6      -12.6
+Hu1/0/25  2   -2.7                 5.5        4.5      -10.6      -12.6
+Hu1/0/25  3   -3.0                 5.5        4.5      -10.6      -12.6
+
+switch# show interface HundredGigE1/0/25 | include line protocol|input errors|CRC|output errors
+HundredGigE1/0/25 is up, line protocol is up (connected)
+     0 input errors, 0 CRC, 0 frame, 0 overrun, 0 ignored
+     0 output errors, 0 collisions, 2 interface resets
+
+switch# show interfaces HundredGigE1/0/25 counters errors
+Port          Align-Err     FCS-Err    Xmit-Err     Rcv-Err  UnderSize  OutDiscards
+Hu1/0/25              0           0           0           0          0            0
+
+Port        Single-Col  Multi-Col   Late-Col  Excess-Col  Carri-Sen      Runts     Giants
+Hu1/0/25             0          0          0           0          0          0          0
+
+# End of simulated example. A real record additionally needs: the same two
+# commands captured again after 24 h, the peer device and its transceiver,
+# fibre length, and the operator's name in the JSON record.

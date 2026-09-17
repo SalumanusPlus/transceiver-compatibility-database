@@ -6,10 +6,13 @@ authors:
   - family-names: Nicgorski
     given-names: Marcin
     affiliation: SalumanusPlus
+  - family-names: Pałka
+    given-names: Maciej
+    affiliation: SalumanusPlus
   - name: SalumanusPlus Engineering Team
 license: CC-BY-4.0
 repository-code: https://github.com/SalumanusPlus/transceiver-compatibility-database
-version: 0.2.0
+version: 0.4.1
 date-released: "2026-09-17"
 keywords:
   - optical transceivers

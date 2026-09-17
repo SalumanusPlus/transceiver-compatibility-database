@@ -7,7 +7,7 @@ Data licensed CC BY 4.0, tooling MIT.
 
 [![Validate](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml/badge.svg)](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml)
 
-**Last data update:** 2026-09-17 · **Modules:** 1 · **Platforms:** 4 · **Test records:** 5 · **Coding records:** 30 · **OEM part numbers:** 46 · **Host models:** 450 (17 vendors)
+**Last data update:** 2026-09-17 · **Modules:** 3 · **Platforms:** 4 · **Test records:** 5 · **Coding records:** 63 · **OEM part numbers:** 73 · **Host models:** 450 (17 vendors)
 
 ## What is in here
 
@@ -61,9 +61,15 @@ The first records in this repository (September 2026) are backfilled from the
 vendor register and from field reports. They lack module serials, firmware
 versions and operator names because the source register never captured them.
 They are published anyway, with those fields set to `null`, because a partial
-record with a stated provenance is more useful than no record. New records are
-expected at `lab-test` level; the schema enforces the extra fields for that
-level.
+record with a stated provenance is more useful than no record. Each of them
+was reviewed against the register by Maciej Pałka, engineer at SalumanusPlus
+(`verified_by` field); the same review covers the datasheet transcription in
+`data/modules/` and the coding register. New records are expected at
+`lab-test` level; the schema enforces the extra fields for that level.
+
+`examples/` holds a simulated CLI capture that shows the expected layout of
+a `lab-test` attachment. It is hand-written, carries a banner saying so, and
+is not referenced by any record.
 
 ## How to read a compatibility row
 
@@ -92,7 +98,7 @@ off in `i18n/<lang>.yml`.
 
 See [CITATION.cff](CITATION.cff). Short form:
 
-SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.2.0.
+SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.4.1.
 https://github.com/SalumanusPlus/transceiver-compatibility-database
 
 ## Contributing

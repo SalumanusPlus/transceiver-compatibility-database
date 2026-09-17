@@ -130,5 +130,13 @@
     "programmable": true
   },
   "product_url": "https://gbcphotonics.com/en/qsfp28-100g/2143-qsfp28-lr4.html",
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "reviewed_by": [
+    {
+      "by": "Maciej Pałka",
+      "role": "engineer, SalumanusPlus",
+      "date": "2026-09-17",
+      "scope": "datasheet transcription and coding register"
+    }
+  ]
 }
