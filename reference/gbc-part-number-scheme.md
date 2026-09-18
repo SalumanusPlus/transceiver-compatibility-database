@@ -75,6 +75,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
+| `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `QDDSSLOCQE002CGP` | 400G-FR4 | QSFP-DD | single-mode | LC/UPC | CWDM | 4 | EML | 2 km |
@@ -113,6 +114,12 @@ number twice and the two copies differ at position 10 and nowhere else — `...Q
 code field, `...QE080...` in the key features line. Whoever wrote that page hesitated between the
 DFB/DML code and the EML code in exactly the field that has no entry for this module. A part number
 copied from that line is a different sixteen-character code; order against the product code.
+
+It happened again on a different page. `Q28SSLOLQE040CGP` is printed as `...QD040...` — `D`,
+DFB/DML — in the GBC row of its own compatibility list, against `E`, EML, in its product code and in
+a datasheet that says EML+APD. Two independent pages, two different wrong letters, one field.
+Position 10 is where these part numbers get written wrong. A number copied from anywhere but the
+product code should be checked against the datasheet before it reaches an order form.
 
 ## Where the names confuse, the part numbers do not
 
