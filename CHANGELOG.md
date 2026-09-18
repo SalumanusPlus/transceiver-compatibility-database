@@ -3,6 +3,21 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.30.0] - 2026-09-18
+
+### A twelve-fibre module described as Duplex, on both parallel-optics pages
+- The page for `QDDSSMOBQE002CGP`, read 2026-09-18, gives module type and transmission type as "Duplex". A duplex link is two fibres; this module puts four lanes on four fibre pairs of an MPO-12, and **the same page says MPO one row further down**, so it contradicts itself.
+- The page for the 500 m sibling `QDDSSMOBQE0-5CGP`, read 2026-09-17, says the same. Both records now carry the conflict.
+- This is the mirror image of the BiDi fault: there, single-fibre modules were called Duplex; here, twelve-fibre modules are. The cabling consequence is worse in this direction — someone ordering duplex LC cords against this row has bought the wrong connector type, not merely one cord too many.
+- The transmit wavelength on both pages, 1310 nm against a table typical of 1311 nm, is rounding inside the stated window and is recorded as **not** an error, so the two do not get fixed together.
+
+### Compatibility section read and empty, which is not the same as an empty list
+- The page's compatibility heading appeared with no entries under it. Whether the vendor advertises no coding for this part or the reading was simply incomplete is not established, so the register stays empty and its type stays `none-supplied` rather than `vendor-published-list`.
+- Worth resolving: the 500 m sibling has six codings from the register snapshot, and two parts one character apart in the distance field having entirely different coding coverage would itself be a finding.
+
+### Still empty
+- Ten registers, of 25 modules — unchanged, because this one could not honestly be filled.
+
 ## [0.29.0] - 2026-09-18
 
 ### Added

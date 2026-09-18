@@ -13,6 +13,7 @@ QSFP-DD 4xFR1 1310nm 2km MPO SINGLE RATE 4x100GbE Single Mode EML
 | Standard | 4x100G-FR1 |
 | Lanes x rate | 4 x 106.25 Gb/s (PAM4) |
 | Transmitter / receiver | EML / PIN + TIA array |
+| Product page conflict | module and transmission type — page says Duplex, datasheet says parallel optics on an MPO-12; four lanes on separate fibres; the datasheet is followed |
 | Operating modes | 1 x 400G aggregate or 4 x 100G-FR |
 | Fiber / reach | SMF / SMF 2000 m |
 | Connector | MPO-12 |
@@ -66,7 +67,7 @@ No measured batches published yet. Values below are datasheet limits.
 
 ## Coding compatibility register
 
-Source: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The codings of QDDSSMOBQE0-5CGP are deliberately not carried across despite the near-identical part number: coding identifies a part number to a host, and these are two part numbers. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Source: No coding data is held for this module. The product page was read on 2026-09-18 and its compatibility section appeared with no entries under it. That is not the same as a published empty list: whether the vendor advertises no coding for this part, or the reading was simply incomplete, is not established here, so the register stays empty and its type stays none-supplied rather than vendor-published-list. Worth resolving, because the 500 m sibling QDDSSMOBQE0-5CGP does have six codings from the 2026-07-03 register snapshot, and two parts one distance-field character apart having entirely different coding coverage would itself be a finding. Snapshot 2026-09-17.
 
 | Host vendor | OEM part number | Status | Notes |
 |---|---|---|---|

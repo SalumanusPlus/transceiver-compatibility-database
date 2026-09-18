@@ -19,6 +19,16 @@
   "receiver": "PIN + TIA array",
   "wdm": null,
   "wdm_note": "Parallel optics, not WDM. Four lanes all at 1311 nm on separate fibres of one MPO-12.",
+  "product_page_conflict": [
+    {
+      "field": "module and transmission type",
+      "product_page_says": "Duplex",
+      "datasheet_says": "parallel optics on an MPO-12; four lanes on separate fibres",
+      "resolution": "datasheet",
+      "note": "A duplex link is two fibres. This module puts four lanes on four fibre pairs of an MPO-12 and the same page says so one row further down, where the connector reads MPO — so the page contradicts itself. The error matters for cabling: someone ordering duplex LC patch cords against this row has bought the wrong thing entirely, not merely one cord too many. This is the mirror of the fault on the BiDi pages, which called single-fibre modules Duplex; here a twelve-fibre module is called Duplex. Read on 2026-09-18."
+    }
+  ],
+  "product_page_wavelength_note": "The page gives the transmit wavelength as 1310 nm against an optical table typical of 1311 nm. Both sit in the same stated window, 1304.5 to 1317.5 nm. Rounding, not an error.",
   "breakout": {
     "supported": true,
     "modes": [

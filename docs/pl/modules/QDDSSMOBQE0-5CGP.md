@@ -15,6 +15,7 @@ QSFP-DD DR4 1310nm 500m MPO SINGLE RATE 400GbE Single Mode EML
 | Standard | 400GBASE-DR4 (IEEE 802.3bs Clause 124 (400GBASE-DR4)) |
 | Lanes x rate | 4 x 106.25 Gb/s (PAM4) |
 | Transmitter / receiver | EML / PIN + TIA array |
+| Product page conflict | module and transmission type — page says Duplex, datasheet says parallel optics on an MPO-12; four lanes on separate fibres; the datasheet is followed |
 | Operating modes | 1 x 400GBASE-DR4 or 4 x 100G-DR |
 | Fiber / reach | SMF / SMF 500 m |
 | Connector | MPO-12 |
