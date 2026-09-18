@@ -24,6 +24,7 @@
 | [Q28SSLABWE010CGP](../modules/Q28SSLABWE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSLALWE080CGP](../modules/Q28SSLALWE080CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLBBWE010CGP](../modules/Q28SSLBBWE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | ➖ nietestowany | - (nietestowany) |

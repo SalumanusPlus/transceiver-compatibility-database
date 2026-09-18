@@ -1,0 +1,319 @@
+{
+  "id": "Q28SSLALWE080CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-ZR4 BiDi (LWDM4)",
+  "standard_note": "No IEEE PMD covers this interface. ZR4 is an industry name for the 80 km class above ER4, and this is its bidirectional single-fibre form: four LAN-WDM wavelengths in each direction on one fibre, eight in all. The front page writes \"100GBASE-ZR4\" and the feature list \"Compliant to 100GBASE-ZR4 Ethernet Links\", neither of which is an IEEE designation.",
+  "msa": "QSFP28 MSA; SFF-8636; SFF-8679",
+  "msa_note": "The feature list names all three, which no other GBC datasheet in this dataset does.",
+  "ieee": null,
+  "ieee_note": "No IEEE PMD claim for the optical line. The electrical section cites \"CAUI-4 (IEEE 802.3cbm)\" — **802.3cbm is not an IEEE amendment**; CAUI-4 is specified in IEEE 802.3bm, which several other GBC sheets in this dataset cite correctly. Recorded as a typo, not asserted as a different standard.",
+  "description": "100GBASE-ZR4 BiDi QSFP28 Transceiver LWDM4 80km Single LC SMF Side A",
+  "sibling_note": "**This module is one half of a matched pair and cannot work facing its own kind.** Q28SSLBLWE080CGP is the other half; both are named on the same datasheet and on the same ordering table. A link needs one Side A and one Side B. This is also the first pair in this dataset to use the `AL`/`BL` bandwidth codes — see part_number_note.",
+  "part_number_note": "Positions 7-8 read `AL`, which the GBC legend defines as \"4WDM-20 BiDi A-Side\". **The `-20` in that legend entry is not this module's reach**: the distance field reads `080` and the part is an 80 km module. So the bandwidth code carries the multi-wavelength BiDi side and nothing reliable about distance, and the distance field governs — the same kind of half-used code as the `L` power class on the single-rate ZR4 pair. This is the first use of `AL`/`BL` in this dataset; the four existing BiDi pairs all use `AB`/`BB`, single-lambda BiDi, one wavelength each way. Position 9 reads `W`, WDM (BiDi), correctly.",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Four lanes at 25.78125 Gb/s NRZ. The feature list states the 103.125 Gb/s aggregate twice, in two consecutive bullets.",
+  "modulation": "NRZ",
+  "transmitter": "EML",
+  "receiver": "PIN",
+  "optical_amplifier": "SOA",
+  "optical_amplifier_note": "Feature list: \"LAN WDM EML laser and PIN receiver with SOA\". The amplifier is what supports a -26 dBm average-power sensitivity and an 80 km reach on a single fibre. Same arrangement as the three duplex ZR4 modules here.",
+  "wdm": "LAN-WDM (LWDM4), bidirectional",
+  "wdm_note": "**Eight wavelengths on one fibre, four each way.** This side transmits on 1273.55, 1277.89, 1282.26, 1286.66 nm and receives on 1295.56, 1300.05, 1304.58, 1309.14 nm; the counterpart does the reverse. That is a different arrangement from the four existing BiDi pairs in this dataset, which carry one wavelength each way, and from the three duplex ZR4 modules, which carry four wavelengths one way on each of two fibres.",
+  "bidi": {
+    "side": "A",
+    "tx_nm": [
+      1273.55,
+      1277.89,
+      1282.26,
+      1286.66
+    ],
+    "rx_nm": [
+      1295.56,
+      1300.05,
+      1304.58,
+      1309.14
+    ],
+    "counterpart_part_number": "Q28SSLBLWE080CGP",
+    "lanes_per_direction": 4,
+    "side_assignment_note": "**Which side transmits on which group is inferred, not stated.** The datasheet covers both part numbers with one pair of optical tables and lists both wavelength groups in each: the transmit table gives the 1273-1287 nm group first and then the 1295-1309 nm group, and the receive table gives them in the opposite order. This record reads that row order as Side A transmitting low and receiving high, and Side B the reverse. Nothing on the document says so. **The consequence is limited**: the pairing rule is unaffected, because a link needs one A and one B either way, and the two halves mirror whichever assignment is right. It matters only for planning that depends on direction — an OADM, a directional filter, a one-way amplifier. Confirm with GBC before designing around a specific direction.",
+    "note": "A BiDi link needs one module of each side. Two modules of the same side facing each other will not pass traffic: both would transmit on the same four wavelengths and listen on the other four. As with every BiDi part in this dataset, that fact appears nowhere in the product title and only in the part number and the ordering table."
+  },
+  "fec_required": true,
+  "fec_note": "**The datasheet never uses the word FEC and the requirement has to be read off the sensitivity note.** Note 1 specifies the receiver at a BER of 5E-5 or better, which is a pre-FEC reference and the RS-FEC threshold this class of module is graded against; an error-free figure would read 1E-12. So host FEC is required. The duplex ZR4 modules in this dataset at least name it — one states \"100G 80km applications with FEC on host side\" in its applications list and another gives the same 5E-5 BER explicitly \"with FEC\". This sheet does neither.",
+  "wavelengths_nm": {
+    "tx": [
+      {
+        "min": 1272.55,
+        "typ": 1273.55,
+        "max": 1274.54
+      },
+      {
+        "min": 1276.89,
+        "typ": 1277.89,
+        "max": 1278.89
+      },
+      {
+        "min": 1281.25,
+        "typ": 1282.26,
+        "max": 1283.27
+      },
+      {
+        "min": 1285.65,
+        "typ": 1286.66,
+        "max": 1287.68
+      }
+    ],
+    "rx": [
+      {
+        "min": 1294.53,
+        "typ": 1295.56,
+        "max": 1296.59
+      },
+      {
+        "min": 1299.02,
+        "typ": 1300.05,
+        "max": 1301.09
+      },
+      {
+        "min": 1303.54,
+        "typ": 1304.58,
+        "max": 1305.63
+      },
+      {
+        "min": 1308.09,
+        "typ": 1309.14,
+        "max": 1310.09
+      }
+    ]
+  },
+  "wavelengths_note": "Both groups are the standard eight-lane LAN-WDM grid, the same one the 400GBASE-ER8 module in this dataset uses. **Two figures on this sheet disagree with that grid by one digit and both look like typos.** The upper group's L3 window is printed 1308.09 / 1309.14 / **1310.09** nm, which is asymmetric about the centre by 1.05 nm below and 0.95 nm above where every other lane on this sheet is symmetric to within 0.01 nm; the symmetric value is 1310.19 nm, which is what the ER8 sheet prints. And the lower group's L0 typical is printed **1273.55** nm where the ER8 sheet and the standard grid give 1273.54 nm. Recorded as printed on both counts, with the corrected readings named here.",
+  "fiber": "SMF",
+  "fiber_note": "Single-mode only. The feature list says \"Up to 80km transmission on SMF\" and the part description says SMF. **The product page claims \"Singlemode / Multimode\"** — see product_page_conflict; that is wrong and it matters.",
+  "reach_m": {
+    "SMF": 80000
+  },
+  "reach_note": "Up to 80 km on one fibre, stated in the feature list and in the recommended operating conditions table.",
+  "connector": "LC simplex",
+  "connector_note": "Feature list: \"QSFP28 MSA package with simplex LC connector\". One fibre, one ferrule. Here the product page's \"Typ transmisji: Simplex\" row is **correct** — which is worth saying, because the same row is wrong on seven other pages in this dataset, six of them overstating a parallel module as Duplex and one understating a duplex BiDi as Simplex.",
+  "electrical_interface": "4x25.78 Gbps CAUI-4",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "max": 85
+  },
+  "humidity_note": "The absolute maximum table gives a maximum of 85 % and **no minimum at all** — the Min. cell is empty. Every other GBC sheet in this dataset states a floor, between 0 and 15 %. Labelled \"Operating Relative Humidity\" inside the absolute maximum table, the same placement problem as on two other sheets here.",
+  "product_page_conflict": [
+    {
+      "field": "transmission medium",
+      "product_page_says": "Medium transmisyjne: Singlemode / Multimode",
+      "datasheet_says": "SMF, up to 80 km",
+      "resolution": "datasheet",
+      "note": "**This is the most dangerous product page error recorded in this dataset so far.** The page offers the module as single-mode *or* multimode. It is single-mode only: an 80 km LAN-WDM link with an SOA, and its four wavelengths sit between 1273 and 1309 nm where multimode fibre is neither graded nor specified. A buyer reading that row and putting this module on an OM3 or OM4 plant gets no link and no obvious reason why. Every other page in this dataset states one medium."
+    },
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "Długość fali TX: Lan-WDM nm",
+      "datasheet_says": "four lanes at 1273.55, 1277.89, 1282.26, 1286.66 nm",
+      "resolution": "datasheet",
+      "note": "A grid name where a figure belongs — the same defect as on all ten O-band xWDM pages. The page's transmission-method row does say \"4x LAN-WDM\", which states the lane count if not the wavelengths."
+    },
+    {
+      "field": "operating temperature",
+      "product_page_says": "row absent",
+      "datasheet_says": "0 to +70 °C",
+      "resolution": "datasheet",
+      "note": "The page has no operating temperature row, as on the BiDi multimode module added in release 0.59.0. Here the range is the ordinary commercial one, so nothing is lost — but the row is missing on two pages now."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-q28sslalwe080cgp-100gbase-zr4-bidi-qsfp28-transceiv-14315-100000-33463.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers both sides of the pair and names both part numbers on its front page and in its ordering table. Supplied twice on 2026-09-18, as the base file and a `-2` copy; the two are the same document. Copyright 2020, revision 2021-07-02. Eight pages, including a full pin table.",
+    "revision": "v.210702.01D",
+    "retrieved": "2026-09-18",
+    "covers_both_sides": true,
+    "defects": [
+      "**The feature list claims \"Supports 100GBASE-ER1-80 BIDI\".** ER1 is a single-wavelength designation and this module carries four wavelengths per direction, as its own optical table shows. The two cannot both describe this part. The 40 km single-lambda BiDi pair in this dataset is the one properly called ER1-40; nothing here supports an ER1 claim.",
+      "The upper group's L3 wavelength window is printed 1308.09 / 1309.14 / **1310.09** nm. It is the only asymmetric window on the sheet; the symmetric and standard value is 1310.19 nm. Recorded as printed.",
+      "The lower group's L0 typical is printed **1273.55** nm where the standard eight-lane LAN-WDM grid and the ER8 sheet in this dataset give 1273.54 nm. Recorded as printed.",
+      "The electrical section cites CAUI-4 as \"IEEE **802.3cbm**\". No such amendment exists; CAUI-4 is in IEEE 802.3bm.",
+      "The absolute maximum table gives a relative humidity maximum and **no minimum**.",
+      "**The pin table contradicts the pin diagram printed above it on the same page.** Pin 37 is listed as `Tx3n` in the table and as `Tx1n` in the diagram; `Tx3n` already appears at pin 34, so the table names it twice and never names Tx1n. Pins 3, 6, 34 and 37 are also described as \"Data output\" on transmitter pins that are inputs.",
+      "The feature list states the 103.125 Gbps signal rate twice, in two consecutive bullets."
+    ],
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 5.5,
+    "supply_current_ma_max": 1585,
+    "current_note": "1585 mA at the 3.465 V maximum is 5.49 W, matching the stated 5.5 W maximum. Third GBC sheet here whose current and power agree at the limits.",
+    "absolute_maximum": {
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "supply_voltage_v": {
+        "min": 0,
+        "max": 3.6
+      },
+      "operating_relative_humidity_pct": {
+        "max": 85
+      },
+      "note": "No damage threshold row anywhere on this document — not in this table and not in the optical table. Every other 80 km module in this dataset states one. The overload figure of -7 dBm is the only receiver input limit given, and an overload is not a damage threshold. See derived.back_to_back_warning."
+    },
+    "tx": {
+      "lane_center_wavelengths_nm": [
+        {
+          "min": 1272.55,
+          "typ": 1273.55,
+          "max": 1274.54
+        },
+        {
+          "min": 1276.89,
+          "typ": 1277.89,
+          "max": 1278.89
+        },
+        {
+          "min": 1281.25,
+          "typ": 1282.26,
+          "max": 1283.27
+        },
+        {
+          "min": 1285.65,
+          "typ": 1286.66,
+          "max": 1287.68
+        }
+      ],
+      "signaling_rate_gbps_per_lane": 25.78125,
+      "smsr_db_min": 30,
+      "total_launch_power_dbm_min": 8.0,
+      "avg_launch_power_per_lane_dbm": {
+        "min": 2.0,
+        "max": 6.0
+      },
+      "extinction_ratio_db_min": 6.0,
+      "launch_power_difference_between_lanes_oma_db_max": 3.6,
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "reflectance_db_max": -12,
+      "rin20_oma_db_hz_max": -130,
+      "optical_return_loss_tolerance_db_max": 20,
+      "eye_mask": {
+        "X1": 0.25,
+        "X2": 0.4,
+        "X3": 0.45,
+        "Y1": 0.25,
+        "Y2": 0.28,
+        "Y3": 0.4
+      }
+    },
+    "rx": {
+      "lane_center_wavelengths_nm": [
+        {
+          "min": 1294.53,
+          "typ": 1295.56,
+          "max": 1296.59
+        },
+        {
+          "min": 1299.02,
+          "typ": 1300.05,
+          "max": 1301.09
+        },
+        {
+          "min": 1303.54,
+          "typ": 1304.58,
+          "max": 1305.63
+        },
+        {
+          "min": 1308.09,
+          "typ": 1309.14,
+          "max": 1310.09
+        }
+      ],
+      "signaling_rate_gbps_per_lane": 25.78125,
+      "avg_receive_power_per_lane_dbm": {
+        "min": -30,
+        "max": -7
+      },
+      "input_saturation_power_per_lane_dbm_max": -7,
+      "reflectance_db_max": -26,
+      "sensitivity_avg_per_lane_dbm_max": -26,
+      "sensitivity_note": "Note 1: measured at 25.78125 Gb/s with **ER = 8.2 dB**, a BER of 5E-5 or better and a PRBS 2^31-1 NRZ pattern. **The test transmitter is better than this module's own specification allows.** The transmitter table sets an extinction ratio minimum of 6.0 dB; the sensitivity is measured against 8.2 dB. A compliant transmitter at 6.0 dB ER will not deliver the same sensitivity, so the -26 dBm figure is an upper bound on what is available and not a worst-case pairing. The budget below inherits that caveat.",
+      "los_assert_dbm_min": -40,
+      "los_deassert_dbm_max": -27,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "reference": "High-speed signal compliant to CAUI-4; low-speed signal compliant to SFF-8679.",
+      "tx": {
+        "input_differential_impedance_ohm_typ": 100,
+        "differential_termination_mismatch_pct_max": 10,
+        "differential_data_input_amplitude_mv_pp": {
+          "min": 180,
+          "max": 1000
+        },
+        "lpmode_reset_modsel_vil_v": {
+          "min": -0.3,
+          "max": 0.8
+        },
+        "lpmode_reset_modsel_vih_v": {
+          "min": 2,
+          "max": "Vcc+0.3"
+        },
+        "note": "**This sheet states the impedance and the termination mismatch as two separate rows with correct units** — 100 ohms typical and 10 % maximum. It is the clearest instance in this dataset, and together with the dual-rate ZR4 and the BiDi multimode sheets it confirms the reading applied to Q28SSLOLQD010CGP and Q28DSLOLQE025CGP, where one row carries the impedance label and the mismatch value."
+      },
+      "rx": {
+        "differential_data_output_amplitude_mv_pp": {
+          "min": 350,
+          "max": 900
+        },
+        "differential_termination_mismatch_pct_max": 10,
+        "transition_time_ps_min": 9.5,
+        "transition_time_note": "20 % to 80 %.",
+        "modprs_int_vol_v": {
+          "min": 0,
+          "max": 0.4
+        },
+        "modprs_int_voh_v": {
+          "min": "Vcc-0.5",
+          "max": "Vcc+0.3"
+        }
+      }
+    },
+    "pin_layout_note": "The document prints a full 38-pin table and diagram. See defects — the two disagree at pin 37."
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The budget is in average power, as the datasheet states both ends that way; it is not comparable lane-for-lane with the OMA budgets of most other modules here.",
+    "avg_power_link_budget_db": {
+      "value": 28.0,
+      "formula": "tx.avg_launch_power_per_lane_dbm.min - rx.sensitivity_avg_per_lane_dbm_max = 2.0 - (-26). Second largest budget in this dataset, after the three duplex ZR4 modules at 30.0 dB. **Read it with the sensitivity caveat**: the -26 dBm is measured with an 8.2 dB extinction ratio where this module's own transmitter minimum is 6.0 dB."
+    },
+    "reach_sanity_note": "Using the 0.32 to 0.40 dB/km that G.652 shows at 1310 nm — a textbook range, not a datasheet figure — 80 km of fibre is 26 to 32 dB. A 28.0 dB budget sits inside that at the better end and is short at the worse end, and it has to carry the wavelength multiplexer and demultiplexer in both directions as well, which a single-fibre BiDi needs at each end. This is a tighter proposition than the duplex ZR4 modules' 30.0 dB, and the 2 dB difference is roughly what putting both directions on one fibre costs.",
+    "back_to_back_warning": "**No damage threshold is published anywhere on this document**, so the safe short-link attenuation cannot be stated. What is known: maximum average launch is +6.0 dBm per lane and the receiver's specified input ceiling — its overload, not a damage limit — is -7 dBm. A direct connection therefore applies **13 dB more than the receiver is specified to accept**, and whether it survives is not answered by this datasheet. The three duplex ZR4 modules here publish a +6.5 dBm damage threshold and this one publishes none. Treat it as at least as hazardous as those and attenuate by at least 13 dB.",
+    "comparison_note": "Four 80 km modules now sit in this dataset. Three are duplex ZR4 — two fibres, four wavelengths one way on each — with a 30.0 dB budget. This pair puts all eight wavelengths on one fibre for a 28.0 dB budget. **The trade is one fibre against 2 dB and a matched pair**: this part halves the fibre count on an 80 km span, which is usually the expensive part, at the cost of some margin and of having to order and stock two different part numbers that must be kept the right way round.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No IEEE PMD covers this interface, so there is no clause to cite for a channel allowance."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "EU Directive 2015/863/EU"
+  ],
+  "compliance_note": "The front page says RoHS Compliant and the feature list cites EU Directive 2015/863/EU by number — the only GBC sheet in this dataset to name the directive rather than a RoHS generation. No laser safety standard is cited and there is no laser safety section, which for a module launching up to 8 dBm total with an SOA is a gap worth querying.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

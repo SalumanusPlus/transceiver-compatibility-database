@@ -1,0 +1,32 @@
+{
+  "module": "Q28SSLALWE080CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Three entries, of which only the native GBC row carries a part number and it carries this module's own — the A-side code, correctly. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so both host rows are status=untested. **No page was supplied for the B-side counterpart Q28SSLBLWE080CGP**, so its register is empty and typed none-supplied; nothing here should be read across to it, and a buyer needs coding for both halves, not one.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLALWE080CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The row carries the A-side part number and gets position 10 right — worth checking on a BiDi page, because the 40 km BiDi pair in this dataset has a page whose GBC row prints a different letter there from its own product code."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number. Cisco has no catalogue part for a four-wavelength single-fibre BiDi at 80 km as far as this dataset knows, so a generic entry is what one would expect."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

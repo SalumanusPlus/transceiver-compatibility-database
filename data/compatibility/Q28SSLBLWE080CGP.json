@@ -1,0 +1,10 @@
+{
+  "module": "Q28SSLBLWE080CGP",
+  "source": {
+    "type": "none-supplied",
+    "description": "No coding data is held for this module. Its datasheet is held — one document covers both sides of the pair — but no product page was supplied for the B side, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The A-side page carries three rows: a native GBC row with the A-side part number, and Cisco and Huawei as generic 100G QSFP28 ports. **None of that is read across.** A BiDi link needs one module of each side, so a buyer ordering this link needs coding confirmed for both halves and has it published for neither more than one. Worth asking for the B-side page. The precedent is the 40 km BiDi pair in this dataset, where both sides' pages exist and their Juniper part numbers turned out to be consecutive catalogue numbers with opposite suffixes — so the two halves are not always coded identically and the B-side list cannot be assumed to mirror the A-side one.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [],
+  "last_updated": "2026-09-18"
+}

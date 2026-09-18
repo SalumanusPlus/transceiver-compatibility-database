@@ -24,6 +24,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLABWE010CGP](../modules/Q28SSLABWE010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [Q28SSLALWE080CGP](../modules/Q28SSLALWE080CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLBBWE010CGP](../modules/Q28SSLBBWE010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | ➖ nicht getestet | - (nicht getestet) |

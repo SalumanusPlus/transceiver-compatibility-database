@@ -92,6 +92,8 @@ without qualification; it no longer can.
 | `Q28SSLABWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 20 km |
 | `Q28SSLBBWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 40 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
+| `Q28SSLALWE080CGP` | 100G-ZR4 BiDi | QSFP28 | single-mode | LC/UPC | **4WDM BiDi A-side** | 4 | EML | 80 km |
+| `Q28SSLBLWE080CGP` | 100G-ZR4 BiDi | QSFP28 | single-mode | LC/UPC | **4WDM BiDi B-side** | 4 | EML | 80 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28DSLOLQE025CGP` | 100GBASE-eLR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | **25 km** |
 | `Q28SSL071E025CGP` … `Q28SSL105E025CGP`, incl. `Q28SSL083E025CGP` and `Q28SSL093E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
@@ -285,6 +287,23 @@ no document held here says. So position 9 can be wrong for the module and it can
 character the legend never explains. Decode the form factor, medium,
 connector, bandwidth, distance and temperature with confidence. Check positions 9 and 10 against
 the datasheet every time.
+
+## A second pair of BiDi side codes, and a reach baked into a code that is not the reach
+
+The bandwidth field carries four BiDi side codes: `AB`/`BB` for single-lambda BiDi and `AL`/`BL` for
+4WDM BiDi. Until 2026-09-18 only the first pair had been seen — the four single-lambda BiDi pairs in
+this dataset all read `AB` or `BB`, one wavelength each way.
+
+`Q28SSLALWE080CGP` and `Q28SSLBLWE080CGP` are the first to use `AL` and `BL`. They put **four**
+LAN-WDM wavelengths each way on one fibre, eight in all, which is what those codes are for.
+
+**But the legend spells the entry "4WDM-20 BiDi A-Side", and these are 80 km modules.** The `-20` is
+part of the legend text, not part of what the code asserts about the part: the distance field reads
+`080` and governs. So `AL`/`BL` say *four wavelengths, this side of a BiDi pair* and nothing
+trustworthy about reach — a code used for part of its printed meaning, like the `L` power class on
+the single-rate ZR4 pair. Read the distance field for distance, every time.
+
+Position 9 on both parts reads `W`, WDM (BiDi), correctly.
 
 ## The vendor field is not decoration
 
