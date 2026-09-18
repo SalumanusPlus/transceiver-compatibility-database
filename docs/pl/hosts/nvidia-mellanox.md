@@ -10,6 +10,7 @@
 |---|---|---|
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | MMA1B00-C100D (kompatybilny) |
 | [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSLOBSE002CGP](../modules/Q28SSLOBSE002CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nietestowany | MMA1L30-CM (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | MMA1L10-CR (kompatybilny) |

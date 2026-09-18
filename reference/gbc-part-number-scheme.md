@@ -87,6 +87,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28SSL071E025CGP` … `Q28SSL105E025CGP`, incl. `Q28SSL083E025CGP` and `Q28SSL093E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
 | `Q28SSLOBSE0-5CGP` | 100GBASE-DR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **500 m** |
+| `Q28SSLOBSE002CGP` | 100G-FR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **2 km** |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSMOBQD002CGP` | 100G PSM | QSFP28 | single-mode | **MPO/MPT** | O-band, 1 λ | 4 | DFB/DML | 2 km |
@@ -243,14 +244,19 @@ four times the reach for 0.7 dB of budget. The pattern now holds across LAN-WDM 
 (10/20 km) and parallel O-band (500 m / 2 km). In this catalogue the distance field is where a
 transmitter and a receiver get better, not where a label changes.
 
-**A fifth such family, and the first where the claim cannot be checked.** `Q28SSLOBSE0-5CGP` and
-`Q28SSLOBSE010CGP` differ only in the distance field, `0.5` against `010`, and they are the
-single-lambda O-band QSFP28 pair — 500 m against 10 km. Here the reading above cannot be tested:
-the 500 m datasheet carries no optical table at all, so there is no launch power, no sensitivity
-and no budget to set against the 10 km part's. The distance field still says what the part is; what
-it costs in optics is unknowable from the documents in hand. It is also the one place where the two
-parts disagree about their own standard — the 10 km sheet claims the 100G Lambda MSA and no IEEE
-clause, the 500 m sheet claims IEEE 802.3cd and no MSA, for what the scheme encodes identically.
+**A fifth such family, and the first with three members.** `Q28SSLOBSE0-5CGP`, `Q28SSLOBSE002CGP`
+and `Q28SSLOBSE010CGP` differ only in the distance field — `0.5`, `002`, `010` — and they are the
+single-lambda O-band QSFP28 parts at 500 m, 2 km and 10 km. The reading above is confirmed at the
+two ends that have optical tables: unstressed OMA budgets of 4.3 dB at 2 km and 6.8 dB at 10 km,
+2.5 dB of budget bought for five times the reach. It cannot be tested at 500 m, because that
+datasheet carries no optical table at all — the series has a hole exactly where the shortest reach
+is, and it is a documentation hole rather than a product one.
+
+The three also disagree about their own pedigree, for what the scheme encodes identically. The 2 km
+and 10 km sheets claim the 100G Lambda MSA (100G-FR and 100G-LR) and no IEEE clause; the 500 m sheet
+claims IEEE 802.3cd and no MSA. Three parts, one field apart, citing two different bodies between
+them — and GBC's own descriptions write DR1, FR1 and LR1, where neither the MSA nor the OEM part
+numbers carry a digit.
 
 **A whole family can live behind one bandwidth field.** The O-band xWDM parts are eight part
 numbers differing only in their channel number, sharing every other parameter. Four of the eight

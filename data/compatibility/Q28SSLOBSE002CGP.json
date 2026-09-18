@@ -1,0 +1,53 @@
+{
+  "module": "Q28SSLOBSE002CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so every host row is status=untested. Six entries, one of which carries a real OEM part number — Arista QSFP-100G-FR. Worth comparing with the two siblings: the 10 km part Q28SSLOBSE010CGP is covered by the register and its rows are graded from it, so it is better evidenced than this; the 500 m part Q28SSLOBSE0-5CGP has a published list like this one, with seven entries including Edgecore and two real part numbers. This list has no Edgecore row where the 500 m list does, and no Ciena row where the 10 km register does. The three lists are not the same and none of them should be read across to another.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOBSE002CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. This row carries the module's own part number."
+    },
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QSFP-100G-FR",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Arista part number, not a generic port description. The same part number appears in the OEM class file for the 10 km LR1 module as a variant explicitly marked 'not LR' — this is the module it actually corresponds to."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number, although Cisco does sell QSFP-100G-FR and QSFP-100G-FR-S for this interface."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Juniper part number, although Juniper does sell QSFP-100G-FR for this interface."
+    },
+    {
+      "host_vendor": "NVIDIA / Mellanox",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The page writes MELLANOX with no bracketed port description, where the other N/A rows carry one — the same shape as on the 500 m sibling's page. Recorded under the dataset's canonical vendor name."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

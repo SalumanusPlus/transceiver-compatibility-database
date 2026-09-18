@@ -1,0 +1,183 @@
+{
+  "id": "Q28SSLOBSE002CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-FR",
+  "msa": "100G Lambda MSA, 100G-FR specification; QSFP28 MSA",
+  "msa_note": "The datasheet claims the 100G Lambda MSA 100G-FR specification and names no revision of it. Three names are in circulation for this interface: the MSA calls it 100G-FR, IEEE 802.3cu Clause 140 calls it 100GBASE-FR1, and GBC's own product description writes FR1. They refer to the same 2 km single-wavelength PAM4 link.",
+  "ieee": null,
+  "ieee_note": "The datasheet claims the 100G Lambda MSA and makes no IEEE 802.3 claim, exactly as its 10 km sibling does. IEEE 802.3cu Clause 140 specifies 100GBASE-FR1 for the same application; whether this module also meets that clause is not stated and is not assumed here. Note that the 500 m sibling Q28SSLOBSE0-5CGP does the opposite — claims IEEE 802.3cd and no MSA. Three parts that differ only in the distance field cite two different bodies between them.",
+  "description": "QSFP28 SINGLE LAMBDA FR1 1310 nm 2km LC SINGLE RATE 100GbE Single Mode EML",
+  "lanes": 1,
+  "lane_baud_gbd": 53.125,
+  "lane_rate_gbps": 106.25,
+  "aggregate_rate_gbps": 100.0,
+  "rate_note": "One optical lane at 53.125 GBd PAM4, two bits per symbol, so a 106.25 Gb/s line rate carrying 100 Gb/s of payload plus FEC overhead. The datasheet states the signalling speed and the modulation format in the optical table, which its 500 m sibling does not.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "receiver": null,
+  "receiver_note": "Neither the datasheet nor the product page states the detector type, and the product page has no receiver row at all. This is the third module in this dataset with that gap and all three are the single-lambda O-band siblings — 500 m, 2 km and 10 km. A PIN detector is the ordinary choice for a 2 km 1310 nm link, but ordinary is not stated, so the field is left null. Worth asking the manufacturer about the family as a whole.",
+  "wdm": null,
+  "wdm_note": "Single wavelength. One 1310 nm carrier at 53.125 GBd PAM4 replaces the four 25G NRZ carriers a CWDM4 module would use over the same 2 km, which is why this part needs host FEC where CWDM4 leans on it differently and LR4 does not need it at all.",
+  "fec_required": true,
+  "fec_note": "The feature list says \"Up to 2km over SMF with FEC\". Receiver sensitivity is specified at 2.4 x 10^-4 BER (note 5), which is a pre-FEC figure and the KP4 FEC threshold. Both say the same thing: the 2 km reach is a host-FEC figure. Identical wording and identical BER reference to the 10 km sibling.",
+  "wavelengths_nm": {
+    "lane1": {
+      "min": 1304.5,
+      "typ": 1310,
+      "max": 1317.5
+    }
+  },
+  "wavelengths_note": "The same 1304.5 to 1317.5 nm window as the 10 km sibling, and the same 1310 nm nominal. The 4x100G-FR1 breakout module in this dataset, QDDSSMOBQE002CGP, gives the same window with a 1311 nm nominal instead of 1310 — a 1 nm difference in the typical column only, well inside a window both share. See interoperability_note.",
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says only \"Up to 2km over SMF\" and names no fibre grade.",
+  "reach_m": {
+    "SMF": 2000
+  },
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G",
+  "electrical_interface_note": "The feature list says \"4x25G electrical interface\", which for a single-lambda optical output means a gearbox inside the module. The electrical table annotates its eye figures \"@TP4, all 3 PAM4 eyes, 1E-5\" and gives 0.57 UI of eye width and 228 mV of differential eye height — the identical pairing the 10 km sibling carries. Two sheets, not one, so this is GBC's house figure rather than a one-off slip on one document. It is still worth doubting, and the same table supplies the reason: receiver differential output amplitude is capped at 900 mVpp, and three PAM4 eyes inside a 900 mVpp envelope leave about 300 mV of nominal level spacing, so a guaranteed 228 mV opening on every one of the three eyes allows roughly 72 mV for all noise, jitter and ISI combined. That is close to the arithmetic ceiling the page sets for itself. Recorded as printed and unresolved; this dataset cannot settle which figure is wrong, only that the pair sits awkwardly together.",
+  "interoperability_note": "This is the module the 4x100G-FR1 breakout in this dataset breaks out to. QDDSSMOBQE002CGP is a QSFP-DD carrying four independent 100G-FR lanes on an MPO, and per lane its optics match this part closely: the same transmit OMAouter window of -0.2 to 4.2 dBm, the same -1.6 and -1.5 dBm OMAouter-minus-TDECQ limits, the same 3.4 dB TDECQ ceiling, the same 30 dB SMSR and 3.5 dB extinction ratio minimums, the same 17.1 dB optical return loss tolerance, the same 5.5 dBm damage threshold and the same 4.7 dBm receive OMAouter maximum. A 400G QSFP-DD at one end and four of these at the other is a link the two datasheets support. Two practical conditions. The fibre plant differs — an MPO to four LC duplex breakout harness is required, the QSFP-DD end being parallel and this end duplex. And the sensitivities are not directly comparable: the breakout publishes a stressed OMAouter sensitivity of -2.5 dBm, this part an unstressed -4.5 dBm at 2.4E-4 BER with no stressed figure, so the pair should be budgeted on the stressed number. Note also that the breakout has no published coding list at all — see its register — so its end cannot be ordered coded for a named host on published information.",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "humidity_note": "Printed in the recommended operating conditions table, so this is an operating range — unlike the PSM module here, whose only humidity figure is a storage limit.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-single-lambda-fr1-1310nm-2km-2523-100000-22982-2.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 and the revision string is dated 2020-12-23, the only GBC document in this dataset where the two agree. Five pages, including the part-number legend.",
+    "revision": "v.201223.01E",
+    "retrieved": "2026-09-18",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 4.0,
+    "absolute_maximum": {
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "rx_damage_threshold_dbm_min": 5.5
+    },
+    "tx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "modulation_format": "PAM4",
+      "center_wavelength_nm": {
+        "min": 1304.5,
+        "typ": 1310,
+        "max": 1317.5
+      },
+      "smsr_db_min": 30,
+      "extinction_ratio_db_min": 3.5,
+      "oma_dbm": {
+        "min": -0.2,
+        "max": 4.2
+      },
+      "avg_launch_power_dbm": {
+        "min": -2.4,
+        "max": 4
+      },
+      "oma_outer_minus_tdecq_dbm_min_er_ge_4_5": -1.6,
+      "oma_outer_minus_tdecq_dbm_min_er_lt_4_5": -1.5,
+      "oma_outer_minus_tdecq_note": "Two limits, selected by the transmitter's extinction ratio: -1.6 dBm when ER is 4.5 dB or better (note 2), -1.5 dBm when it is below (note 3). The datasheet's own ER minimum is 3.5 dB, so a compliant module can fall in either case.",
+      "tdecq_db_max": 3.4,
+      "optical_return_loss_tolerance_db_max": 17.1,
+      "note": "Datasheet note 1: the minimum average launch power is informative and not the principal indicator of signal strength — a transmitter below it cannot be compliant, but being above it does not make one compliant. Note 4 reads \"Transmitter reflectance is defined looking into the transmitter\" and is attached to the optical return loss tolerance row, with no transmitter reflectance row in the table. The same orphaned note as on the 10 km sibling, in the same place. This sheet gives no transmit-off power and no reflectance row, both of which the 10 km sheet carries."
+    },
+    "rx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_nm": {
+        "min": 1304.5,
+        "typ": 1310,
+        "max": 1317.5
+      },
+      "damage_threshold_dbm_min": 5.5,
+      "receive_power_oma_outer_dbm_max": 4.7,
+      "avg_receive_power_dbm": {
+        "min": -6.4,
+        "max": 4.5
+      },
+      "sensitivity_oma_outer_dbm_max": -4.5,
+      "reflectance_db_max": -26,
+      "los_assert_dbm_min": -30,
+      "los_deassert_dbm_max": -15,
+      "los_hysteresis_db_min": 0.5,
+      "note": "Datasheet note 5: sensitivity is specified at 2.4 x 10^-4 BER, pre-FEC. No stressed receiver sensitivity is given, as on the 10 km sibling, so no stressed budget can be derived. The 4x100G-FR1 breakout in this dataset does publish one, at -2.5 dBm OMAouter."
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp_min": 900,
+        "differential_input_swing_note": "Printed in the Minimum column. The 10 km sibling prints the same 900 mVpp figure in the Typical column. A 900 mVpp minimum required host swing would be demanding; recorded as printed, with the disagreement between the two sheets noted rather than resolved.",
+        "differential_input_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "stressed_eye_width_ui_min": 0.57,
+        "stressed_eye_note": "Annotated \"@TP4, all 3 PAM4 eyes, 1E-5\". See electrical_interface_note.",
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        }
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp_max": 900,
+        "differential_output_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "output_rise_fall_time_ps_min": 9.5,
+        "output_rise_fall_note": "20% to 80%",
+        "eye_width_ui_min": 0.57,
+        "eye_height_differential_mv_min": 228,
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        },
+        "note": "Datasheet note 1 on this table: Vcm is generated by the host and the specification includes ground offset effects."
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The datasheet gives no stressed receiver sensitivity and no channel insertion loss allowance, so only the unstressed budget can be formed here.",
+    "oma_link_budget_db": {
+      "value": 4.3,
+      "formula": "tx.oma_dbm.min - rx.sensitivity_oma_outer_dbm_max = -0.2 - (-4.5)"
+    },
+    "tdecq_adjusted_budget_db": {
+      "value": 2.9,
+      "formula": "tx.oma_outer_minus_tdecq_dbm_min_er_ge_4_5 - rx.sensitivity_oma_outer_dbm_max = -1.6 - (-4.5). For a transmitter with ER below 4.5 dB the figure is 3.0 dB, from -1.5."
+    },
+    "back_to_back_note": "Maximum average launch is +4 dBm and the receiver damage threshold is +5.5 dBm, so two of these on a short patch cord will not damage each other. Average receive power is specified up to +4.5 dBm, above the +4 dBm maximum launch, so a short link is within specification as well as safe — which the O-band xWDM family in this dataset is not.",
+    "family_note": "Three single-lambda O-band QSFP28 parts here differ only in the distance field: Q28SSLOBSE0-5CGP at 500 m, this one at 2 km, Q28SSLOBSE010CGP at 10 km. Unstressed OMA budgets run 4.3 dB at 2 km and 6.8 dB at 10 km, and the 500 m part publishes no optical table at all so its budget is unknown. The progression from 2 km to 10 km is 2.5 dB of budget for five times the reach, which is what a longer-reach transmitter and a deeper receiver buy. The gap in the middle of that series is a documentation gap, not a product one.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The 100G Lambda MSA 100G-FR specification states the channel insertion loss allowance. No copy of the MSA document is held here, so the figure is left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS"
+  ],
+  "compliance_note": "This sheet cites no laser safety standard and no safety certification, where the 500 m sibling names TUV / UL / FDA and the O-band xWDM family names IEC 60825-1:2014 with 21 CFR 1040.10. Absence on the page, not an absence of certification — but it cannot be quoted from here.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

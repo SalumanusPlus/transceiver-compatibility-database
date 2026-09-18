@@ -1,0 +1,72 @@
+{
+  "id": "100g-fr1-qsfp28",
+  "standard": "100G-FR",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers marketed for single-wavelength 100G over 2 km SMF (1310 nm, 53.125 GBd PAM4, LC duplex, host FEC required). Three names for one interface: the 100G Lambda MSA calls it 100G-FR, IEEE 802.3cu Clause 140 calls it 100GBASE-FR1, and GBC Photonics writes FR1 in the product description — none of the vendors below writes a digit. relation=equivalent means the same single-wavelength 2 km link. Only the Arista row carries a coding_status: it is the only vendor the published list names with a part number, and it is untested. The others are part numbers for the same interface with no coding recorded against this module, so coding_status is null rather than guessed. Do not confuse these with the neighbouring reach classes, which are separate part numbers on the same wavelength and modulation: 100GBASE-DR at 500 m is data/oem-modules/100g-dr1-qsfp28.json and 100G-LR1 at 10 km is data/oem-modules/100g-lr1-qsfp28.json. All three GBC parts behind those classes differ only in the distance field of the part number.",
+  "gbc_modules": [
+    "Q28SSLOBSE002CGP"
+  ],
+  "sources": {
+    "oem-optics-db": "OEM transceiver catalogue compiled from vendor transceiver guides and datasheets (source tag per row: net:<vendor>-<doc>)",
+    "vendor-published-list": "Salumanus product page for Q28SSLOBSE002CGP, read 2026-09-18"
+  },
+  "modules": [
+    {
+      "vendor": "Arista",
+      "part_number": "QSFP-100G-FR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list with this part number. No register row, no lab or field confirmation."
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-FR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "The published list carries Cisco as a generic 100G QSFP28 port with no part number, so no coding is recorded against this one."
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-FR-S",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:cisco-wayback",
+      "coding_status": null,
+      "coding_note": "The published list carries Cisco as a generic 100G QSFP28 port with no part number, so no coding is recorded against this one."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "QSFP-100G-FR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "1310nm",
+      "datasheet_url": null,
+      "source": "oem-optics-db:net:juniper-reseller",
+      "coding_status": null,
+      "coding_note": "The published list carries Juniper as a generic 100G QSFP28 port with no part number, so no coding is recorded against this one."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

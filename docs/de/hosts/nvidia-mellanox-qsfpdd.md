@@ -10,6 +10,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 |---|---|---|
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | MMA1B00-C100D (kompatibel) |
 | [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [Q28SSLOBSE002CGP](../modules/Q28SSLOBSE002CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatibel | - (kompatibel) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ➖ nicht getestet | MMA1L30-CM (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | MMA1L10-CR (kompatibel) |

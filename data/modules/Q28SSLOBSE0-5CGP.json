@@ -84,7 +84,7 @@
       "value": null,
       "source": "No OMA figures on the datasheet."
     },
-    "comparison_note": "The 10 km sibling Q28SSLOBSE010CGP is the same interface at twenty times the reach and carries a full optical table with a 6.8 dB unstressed OMA budget. A buyer comparing the two on paper can compare the 10 km part against a standard and cannot do the same for this one."
+    "comparison_note": "Three single-lambda O-band QSFP28 parts here differ only in the distance field: this one at 500 m, Q28SSLOBSE002CGP at 2 km, Q28SSLOBSE010CGP at 10 km. The other two carry full optical tables and unstressed OMA budgets of 4.3 and 6.8 dB. This part carries none, so the series has a hole exactly where the shortest reach is. A buyer can compare the 2 km and 10 km parts against a standard on paper and cannot do the same for this one. The gap is in the document, not the product."
   },
   "measured_batches": [],
   "compliance": [

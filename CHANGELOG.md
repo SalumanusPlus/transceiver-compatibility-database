@@ -3,6 +3,37 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.49.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSLOBSE002CGP`** — QSFP28 single-lambda 100G-FR, 1310 nm, 2 km over SMF, LC duplex, host FEC required. Thirty-fourth module.
+- Its register: 6 rows, all host rows `untested`, one with a real part number (Arista `QSFP-100G-FR`).
+- OEM class `100g-fr1-qsfp28` with 4 part numbers, only the Arista row carrying a coding status.
+
+### The single-lambda trio is complete, and the middle one is the best documented
+- Three QSFP28 parts here now differ **only in the distance field**: `Q28SSLOBSE0-5CGP` (`0.5`, 500 m), this one (`002`, 2 km), `Q28SSLOBSE010CGP` (`010`, 10 km).
+- Unstressed OMA budgets: **4.3 dB at 2 km, 6.8 dB at 10 km** — 2.5 dB of budget bought for five times the reach. The 500 m part publishes no optical table at all, so the series has a hole exactly at the shortest reach. That hole is in the document, not the product.
+- The three disagree about their own pedigree for what the part number encodes identically: 2 km and 10 km claim the 100G Lambda MSA and no IEEE clause; 500 m claims IEEE 802.3cd and no MSA. And GBC writes DR1, FR1, LR1 where neither the MSA nor any OEM part number carries a digit.
+
+### It pairs with the 4x100G-FR1 breakout, and the datasheets say so
+- `QDDSSMOBQE002CGP` is a QSFP-DD carrying four independent 100G-FR lanes. Per lane its optics match this part across **nine figures**: transmit OMAouter window, both OMAouter-minus-TDECQ limits, TDECQ ceiling, SMSR, extinction ratio, optical return loss tolerance, damage threshold and receive OMAouter maximum. A 400G QSFP-DD at one end and four of these at the other is a link both documents support.
+- Two conditions recorded on both records. An **MPO to four LC duplex breakout harness** is required — one end parallel, the other duplex. And the sensitivities are not comparable: the breakout publishes a **stressed** OMAouter sensitivity of -2.5 dBm, this part an **unstressed** -4.5 dBm with no stressed figure, so budget the pair on the stressed number.
+- One commercial asymmetry worth knowing before quoting: the breakout has **no published coding list at all** (settled in 0.37.0) while this part has six rows. The two ends of that link are not equally orderable against a named host.
+
+### The PAM4 eye figures: two sheets now, so it is house style
+- Release 0.30.0 flagged the 10 km sheet's electrical table for pairing a "@TP4, all 3 PAM4 eyes" annotation with 0.57 UI and 228 mV — figures this dataset holds as NRZ values elsewhere — and called one of the two carried over from another document. **This sheet carries the identical pairing.** Two documents, so it is GBC's house figure rather than a one-off slip.
+- The same table still supplies a reason to doubt it, using only its own numbers: receiver differential output amplitude is capped at **900 mVpp**, and three PAM4 eyes inside that envelope leave roughly **300 mV** of nominal level spacing, so a guaranteed **228 mV** opening on every eye allows about **72 mV** for all noise, jitter and ISI combined. Close to the arithmetic ceiling the page sets for itself. Recorded as printed and unresolved on both records — this dataset can show the pair sits awkwardly, not which half is wrong.
+
+### Smaller findings
+- The transmitter differential input swing of 900 mVpp is printed in the **Minimum** column here and in the **Typical** column on the 10 km sheet. Recorded as printed on each, with the disagreement noted rather than resolved.
+- Note 4 is orphaned in the same place as on the 10 km sheet: it defines transmitter reflectance and is attached to the optical return loss row, with no reflectance row in the table.
+- This sheet cites **no laser safety standard and no safety certification**, where the 500 m sibling names TUV / UL / FDA and the O-band xWDM family names IEC 60825-1:2014. Recorded as absence on the page, not absence of certification — but it cannot be quoted from here.
+- The only GBC document in this dataset whose copyright year and revision date agree: both 2020.
+
+### Cross-references
+- `100g-lr1-qsfp28` and `100g-dr1-qsfp28` descriptions now point at the FR class and at each other; the `QSFP-100G-FR` rows in the LR1 class, marked variant "not LR", have the class they belong to.
+- `reference/gbc-part-number-scheme.md`: decode row added, and the distance-field family paragraph rewritten around three members instead of two.
+
 ## [0.48.0] - 2026-09-18
 
 ### Added
