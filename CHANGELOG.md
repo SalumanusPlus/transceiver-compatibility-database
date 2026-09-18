@@ -3,6 +3,48 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.58.0] - 2026-09-18
+
+### Added
+- **New module `Q28DSLOLQE080CGP`** — QSFP28 100G-ZR4 **dual rate 100GbE / OTU4 4I1-9D1F**, four LAN-WDM lanes, LC duplex, 80 km, EML + PIN with an SOA. Forty-third module.
+- Its register: **1 row** — Nokia `1AB474800044`, the narrowest published list here that names a part number at all.
+
+### Three ZR4 modules now make a matrix, and neither field describes the optics
+- Position 4 carries the rate (`S` single, `D` dual) and position 10 the power class (`E` 5.5 W, `L` 4.5 W). Three of the four cells are filled; a dual-rate low-power part would read `Q28DSLOLQL080CGP` and none is held here.
+- **All three give the same 30.0 dB budget from identical optical figures.** Position 4 buys OTU4 framing, position 10 buys a watt. On the published prices the rate field costs about half again as much: 1227.20 USD single rate against 1848.00 USD dual.
+- A reader who decodes these part numbers expecting the letters to say something about the light finds nothing — and a reader who ignores them orders the wrong product. Recorded as a table in the reference file.
+
+### Their three published lists share nothing
+- This module names **Nokia alone**. `Q28SSLOLQE080CGP` names seven vendors and no Nokia part number. `Q28SSLOLQL080CGP` names two rows and no host part number at all.
+- **Not one host part number is shared between the three**, for three modules whose optics are specified identically. Recorded on the register and in the OEM class, which now states that `gbc_modules` holds only the single-rate 5.5 W part because coding is evidenced for that one alone.
+
+### One optical table for both framings, unlike the other dual-rate part
+- This sheet gives **one** optical table listing both signalling rates in the same rows. The dual-rate eLR4 `Q28DSLOLQE025CGP` gives **two**, and they disagree — 4 dB extinction ratio in Ethernet against 7 dB in OTU4.
+- Here one extinction ratio minimum of 6 dB covers both. **This document asserts the optics are identical in the two framings and the eLR4's does not**, which is the more useful statement: a budget computed once holds in both modes.
+
+### It settles an inference carried on two other records
+- `Q28SSLOLQD010CGP` and `Q28DSLOLQE025CGP` both label an electrical row "Input Impedance (Differential)" and give it a maximum of **10 %**. Those records say an impedance is not a percentage and infer the quantity is the **differential termination resistance mismatch**.
+- **This sheet prints it under that exact name**, at the same 10 %, on both transmitter and receiver sides. The inference no longer rests on reasoning — a GBC document states it. Both records updated.
+
+### And it states the FEC basis its single-rate sibling only asserted
+- A footnote reads "Sensitivity is specified at **BER@5E-5 with FEC**" — a pre-FEC reference and a specified measurement condition. `Q28SSLOLQE080CGP` claims host FEC in one applications line and gives no BER at all. Same conclusion, better evidence.
+
+### The best of the three ZR4 sheets
+- It carries the eye mask margin, the receive OMA row and the 31 GHz electrical cutoff the single-rate sheet omits, names **G.652** in its link distance row, puts the damage threshold in its absolute maximum table where the single-rate sheet has no such row, and its supply current of 1.5873 A at 3.465 V is **5.50 W** — matching the stated maximum exactly. Second GBC sheet here where current and power agree at the limits.
+- Fifth GBC datasheet that does not contradict itself on the damage threshold.
+
+### Still carried over
+- Transmit wavelength rows leave the typical column empty, so **neither ZR4 sheet ever states the four nominals**.
+- The receiver table labels its wavelength rows "**Transmit** wavelengths".
+- Inter-lane launch power difference printed in **dBm** where a ratio belongs in dB.
+- No digital diagnostics in the feature list — the two ZR4 sheets are the only GBC QSFP28 documents here that omit it. `ddm` recorded true on the MSA claim alone.
+- Relative humidity minimum **5 %** against the single-rate sheet's 15 % — the one absolute-maximum figure the two disagree on.
+- "RoHS 2" — a fifth different RoHS phrasing across GBC sheets.
+- Sixth NRZ instance of 0.57 UI and 228 mV with no PAM4 annotation.
+
+### Two of these will destroy each other on a patch cord
+- +6.5 dBm launch against a +6.5 dBm damage threshold, **no margin**, and 13.5 dB of attenuation needed to stay inside the -7 dBm maximum receive power. Identical to both single-rate siblings; all three are long-haul transmitters.
+
 ## [0.57.0] - 2026-09-18
 
 ### Added

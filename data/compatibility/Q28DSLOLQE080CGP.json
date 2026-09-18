@@ -1,0 +1,18 @@
+{
+  "module": "Q28DSLOLQE080CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. **One entry: Nokia, with a real Nokia part number, and no native GBC Photonics row.** Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row id, no lab or field confirmation, so the row is status=untested. The three ZR4 modules in this dataset have three disjoint published lists — this one names Nokia alone, the single-rate Q28SSLOLQE080CGP names seven vendors and no Nokia part number, and the low-power Q28SSLOLQL080CGP names two rows and no host part number at all. **Not one host part number is shared between them**, which for three modules with identical optics is worth knowing before assuming any coding carries across. None of them should be read across to another.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": "1AB474800044",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Nokia part number and the only entry on the page. It appears nowhere else in this dataset — the LR4 register carries three other Nokia numbers (3HE10550AA, 3AL82074AA, 3FE73400AA) and none of them is this. A dual-rate 80 km part carrying OTU4 and coded for one transport vendor is a coherent product story, and it is the narrowest published list of any module here that names a part number at all."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

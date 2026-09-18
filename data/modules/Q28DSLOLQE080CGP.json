@@ -1,0 +1,188 @@
+{
+  "id": "Q28DSLOLQE080CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-ZR4 / OTU4 4I1-9D1F",
+  "standard_note": "No IEEE PMD covers a four-lane LAN-WDM interface at 80 km; ZR4 is an industry name for the class above ER4. The applications list writes \"100GBASE-ZR4\", which is not an IEEE designation. The OTU4 side names a real ITU-T application code, 4I1-9D1F.",
+  "msa": "QSFP28 MSA",
+  "ieee": null,
+  "ieee_note": "The feature list claims the QSFP28 MSA and makes no IEEE claim for the optical line.",
+  "otn": "OTU4 4I1-9D1F",
+  "otn_note": "ITU-T G.959.1 application code, named in the applications list. Unlike the dual-rate eLR4 in this dataset, this sheet gives the OTU4 mode no optical table of its own — see modes_note.",
+  "description": "QSFP28 ZR4 1310nm 80km LC DUAL RATE 100GbE/OTU4 Single Mode EML+PIN SOA",
+  "sibling_note": "**Three ZR4 modules at 80 km now sit in this dataset and two part-number positions separate them.** Position 4 is the rate field: `S` single rate on Q28SSLOLQE080CGP and Q28SSLOLQL080CGP, `D` dual rate here. Position 10 is the power class: `E` at 5.5 W on this part and on Q28SSLOLQE080CGP, `L` at 4.5 W on Q28SSLOLQL080CGP. That makes a two-by-two matrix with three cells filled; a dual-rate low-power part, which would read `Q28DSLOLQL080CGP`, has not been seen here and may or may not exist. **This part differs from Q28SSLOLQE080CGP in position 4 alone.** Every optical figure the two sheets share is identical, including the 30.0 dB average-power budget — what the rate field buys is OTU4 framing, and on the published prices roughly half again as much money.",
+  "dual_rate": true,
+  "rates": [
+    { "name": "100G-ZR4", "aggregate_gbps": 103.125, "lane_gbps": 25.78125, "tolerance": "±100 ppm", "fec": true },
+    { "name": "OTU4 4I1-9D1F", "aggregate_gbps": 111.81, "lane_gbps": 27.9525, "tolerance": "±20 ppm", "fec": true }
+  ],
+  "rate_note": "The feature list states both aggregates directly — 103.125 and 111.81 Gb/s — and the electrical interface as \"4 x 25G & 4 x 28G\". The tolerance tightens from ±100 ppm on Ethernet to ±20 ppm on OTU4, as on the two other dual-rate parts here.",
+  "modes_note": "**This sheet gives one optical table covering both rates**, listing the two signalling speeds in the same rows, where the dual-rate eLR4 Q28DSLOLQE025CGP gives two separate tables. The difference is not cosmetic. The eLR4's two tables disagree — it demands an extinction ratio of 4 dB in Ethernet framing and 7 dB in OTU4 — while this sheet states one extinction ratio minimum of 6 dB and applies it to both. So this document asserts that the optics are identical in the two framings and the eLR4's does not. Taken at face value that is the more useful statement, because it means a link budget computed once holds in both modes.",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "lane_rate_gbps_otu4": 27.9525,
+  "aggregate_rate_gbps": 103.125,
+  "aggregate_rate_gbps_otu4": 111.81,
+  "modulation": "NRZ",
+  "modulation_note": "From the Salumanus product page. The datasheet does not name it; an eye mask and no TDECQ is the NRZ arrangement.",
+  "transmitter": "EML",
+  "receiver": "PIN",
+  "receiver_note": "The part description says EML+PIN SOA; the product page writes the receiver as PIN+SOA.",
+  "optical_amplifier": "SOA",
+  "optical_amplifier_note": "A semiconductor optical amplifier inside the module, named in the part description. It is what makes a -28 dBm average-power sensitivity possible and why this module reaches 80 km without external line equipment, unlike the C-band DWDM part in this dataset. Same arrangement as both single-rate ZR4 siblings.",
+  "wdm": "LAN-WDM",
+  "wdm_note": "Four LAN-WDM lanes multiplexed onto one duplex pair — \"4 LAN-WDM lanes MUX/DEMUX design\" in the feature list.",
+  "fec_required": true,
+  "fec_note": "**This sheet states the basis where the single-rate sibling only asserted it.** A footnote reads \"Sensitivity is specified at BER@5E-5 with FEC\", which is a pre-FEC reference and the RS-FEC threshold this class of module is graded against. Q28SSLOLQE080CGP claims host FEC in its applications list and gives no BER at all, so its FEC requirement rests on one sentence and this one rests on a specified measurement condition. Same conclusion, better evidence.",
+  "wavelengths_nm": {
+    "lane0": { "min": 1294.53, "max": 1296.59 },
+    "lane1": { "min": 1299.02, "max": 1301.09 },
+    "lane2": { "min": 1303.54, "max": 1305.63 },
+    "lane3": { "min": 1308.09, "max": 1310.19 }
+  },
+  "wavelengths_note": "Minimum and maximum only, with the typical column empty — the same omission as on the single-rate sibling's sheet, and unlike every other LAN-WDM sheet in this dataset, which prints 1295.56, 1300.05, 1304.58 and 1309.14 nm as the nominals. The windows are the standard ones and the nominals are their midpoints, but neither ZR4 document states them.",
+  "fiber": "SMF G.652",
+  "fiber_note": "The operating environments table names G.652 explicitly in its link distance row, which the single-rate sibling's sheet does not.",
+  "reach_m": { "SMF": 80000 },
+  "reach_note": "Up to 80 km on G.652, stated in the feature list and again in the operating environments table. The 30.0 dB budget supports it without external line equipment — see derived.reach_sanity_note.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G / 4x28G",
+  "electrical_interface_note": "Hot-pluggable 38-pin interface, which is the QSFP28 pin count. The feature list writes the two rates as \"4 x 25G & 4 x 28G\".",
+  "ddm": true,
+  "ddm_note": "Not named in the feature list, as on the single-rate ZR4 sibling and unlike every other GBC QSFP28 sheet here. Recorded true on the QSFP28 MSA claim alone, which is weaker evidence than elsewhere in this dataset.",
+  "temperature_c": { "case_min": 0, "case_max": 70, "storage_min": -40, "storage_max": 85 },
+  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_note": "Non-condensing, printed in the absolute maximum table so a storage limit. The minimum is 5 % here against the single-rate sibling's 15 %, which is the one absolute-maximum figure the two ZR4 sheets disagree on.",
+  "product_page_conflict": [
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "Długość fali TX: 1310 nm",
+      "datasheet_says": "four LAN-WDM lanes spanning 1294.53 to 1310.19 nm",
+      "resolution": "datasheet",
+      "note": "1310 nm is a band label. The page's transmission-method row says \"4x LAN-WDM\", which at least states that the module is multiplexed and how many lanes — the same treatment as the single-rate ZR4 page."
+    },
+    {
+      "field": "module type and transmission type",
+      "product_page_says": "Typ modułu: Duplex; Typ transmisji: Duplex",
+      "datasheet_says": "LC duplex connector, four LAN-WDM lanes multiplexed",
+      "resolution": "partly correct",
+      "note": "Duplex is right — a two-fibre LC link. It is still not a transmission method, and it contradicts the transmission-method row two lines below which correctly says 4x LAN-WDM."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-zr4-1310nm-80km-lc-dual-rate-14274-100000-33410.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2023-06-23 — between the single-rate ZR4's v.220916.03H and the low-power variant's v.240128.01H. The three ZR4 sheets were revised nine and seven months apart.",
+    "revision": "v.230623.01H",
+    "retrieved": "2026-09-18",
+    "quality_note": "This is the most complete of the three ZR4 sheets. It carries the eye mask margin, the receive OMA row and the 31 GHz electrical cutoff that the single-rate sheet omits, it names G.652 in the link distance row, it states the pre-FEC BER, and it labels the differential termination resistance mismatch correctly — see defects_resolved_elsewhere.",
+    "defects": [
+      "The transmit wavelength rows give a minimum and a maximum and leave the typical column empty, so this sheet never states the four nominals. Same omission as the single-rate ZR4 sheet.",
+      "The receiver optical table labels its wavelength rows \"**Transmit** wavelengths\". Same copied label as the single-rate ZR4 sheet; the windows are identical either way.",
+      "The inter-lane launch power difference is printed in **dBm**. A difference between two powers is a ratio and belongs in dB. Same defect as the single-rate sheet.",
+      "The receiver's differential termination resistance mismatch carries the note \"AT 1 MHz\" in capitals where the transmitter's equivalent row says \"At 1 MHz\". Cosmetic.",
+      "The feature list does not mention digital diagnostic monitoring, which every GBC QSFP28 sheet here except the two ZR4 ones does."
+    ],
+    "defects_resolved_elsewhere": "**This sheet settles a reading recorded on two other records.** Q28SSLOLQD010CGP and Q28DSLOLQE025CGP both label an electrical row \"Input Impedance (Differential)\", symbol Zin or Zout, and give it a maximum of 10 %. Those records say an impedance is not a percentage and infer that the quantity is the differential termination resistance mismatch. This sheet prints that quantity under its correct name — \"Differential termination resistance mismatch\", 10 % maximum, on both the transmitter and receiver sides — so the inference is now confirmed against a GBC document rather than resting on reasoning alone.",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 5.5,
+    "supply_current_a_max": 1.5873,
+    "current_note": "Steady state. 1.5873 A at the 3.465 V maximum is 5.50 W, matching the stated power maximum exactly — the second GBC sheet in this dataset whose current and power agree at the limits, after the ER8. The figure is evidently derived from the power rather than measured, given the four decimal places.",
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 5, "max": 85 },
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "damage_threshold_per_lane_dbm_min": 6.5,
+      "note": "6.5 dBm here and 6.5 dBm in the optical table. Fifth GBC datasheet in this dataset that does not contradict itself on the damage threshold. The single-rate ZR4 sheet has no damage threshold row in its absolute maximum table at all."
+    },
+    "operating_environments": {
+      "case_temperature_c": { "min": 0, "max": 70 },
+      "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+      "link_distance_km_max": 80,
+      "link_distance_fiber": "G.652",
+      "note": "The section is headed \"Operating Environments\" where every other GBC sheet here says \"Recommended Operating Conditions\"."
+    },
+    "tx": {
+      "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm (Ethernet) / 27.9525 ± 20 ppm (OTU4)",
+      "lane_wavelength_windows_nm": {
+        "lane0": { "min": 1294.53, "max": 1296.59 },
+        "lane1": { "min": 1299.02, "max": 1301.09 },
+        "lane2": { "min": 1303.54, "max": 1305.63 },
+        "lane3": { "min": 1308.09, "max": 1310.19 }
+      },
+      "smsr_db_min": 30,
+      "total_avg_launch_power_dbm": { "min": 8.0, "max": 12.5 },
+      "avg_launch_power_per_lane_dbm": { "min": 2.0, "max": 6.5 },
+      "launch_power_difference_between_lanes_db_max": 3,
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "extinction_ratio_db_min": 6,
+      "extinction_ratio_note": "One value for both framings. The dual-rate eLR4 in this dataset demands 4 dB in Ethernet and 7 dB in OTU4; this sheet makes no such distinction.",
+      "optical_return_loss_tolerance_db_max": 20,
+      "reflectance_db_max": -12,
+      "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 },
+      "eye_mask_margin_pct": 5
+    },
+    "rx": {
+      "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm (Ethernet) / 27.9525 ± 20 ppm (OTU4)",
+      "lane_wavelength_windows_nm": "identical to the transmit table, though labelled Transmit wavelengths",
+      "avg_receive_power_per_lane_dbm": { "min": -28, "max": -7 },
+      "receive_power_oma_per_lane_dbm_max": -7,
+      "reflectance_db_max": -26,
+      "sensitivity_avg_per_lane_dbm_max": -28,
+      "sensitivity_note": "Footnote: specified at a BER of 5E-5 with FEC. Average power, and the only sensitivity this sheet states — there is no stressed figure.",
+      "electrical_upper_cutoff_frequency_ghz_3db": 31,
+      "damage_threshold_per_lane_dbm_min": 6.5,
+      "los_assert_dbm_min": -40,
+      "los_deassert_dbm_max": -29,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "tx": {
+        "data_rate_gbps_per_lane": "25.78125 / 27.9525",
+        "differential_voltage_pk_pk_mv_max": 900,
+        "differential_voltage_note": "At 1 MHz.",
+        "common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "transition_time_ps_min": 10,
+        "transition_time_note": "20 % to 80 %.",
+        "differential_termination_mismatch_pct_max": 10,
+        "eye_width_ui_min": 0.46,
+        "eye_height_mv_min": 95,
+        "eye_symbols": "EW15 / EH15"
+      },
+      "rx": {
+        "data_rate_gbps_per_lane": "25.78125 / 27.9525",
+        "differential_termination_mismatch_pct_max": 10,
+        "differential_output_voltage_swing_mv_max": 900,
+        "common_mode_noise_rms_mv_max": 17.5,
+        "transition_time_ps_min": 12,
+        "transition_time_note": "20 % to 80 %.",
+        "eye_width_ui_min": 0.57,
+        "eye_height_mv_min": 228,
+        "eye_symbols": "EW15 / EH15"
+      },
+      "note": "0.57 UI and 228 mV again on an NRZ module with no PAM4 annotation — the sixth instance in this dataset. Confirms the reading settled in release 0.55.0 once more."
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The budget is in average power, as the datasheet states both ends that way; it is not comparable lane-for-lane with the OMA budgets of the other LAN-WDM modules here. One table covers both framings, so one budget covers both.",
+    "avg_power_link_budget_db": {
+      "value": 30.0,
+      "formula": "tx.avg_launch_power_per_lane_dbm.min - rx.sensitivity_avg_per_lane_dbm_max = 2.0 - (-28). Identical to both single-rate ZR4 siblings', from identical figures, and valid in Ethernet and OTU4 framing alike because this sheet specifies one optical table for both."
+    },
+    "reach_sanity_note": "Using the 0.32 to 0.40 dB/km that G.652 shows at 1310 nm — a textbook range, not a datasheet figure — 80 km of fibre is 26 to 32 dB against a 30.0 dB budget. Tight at the worse end, which is what an 80 km part with an SOA in front of the receiver should look like. Chromatic dispersion on G.652 is near zero at 1310 nm, which is why this module needs none of the compensation the C-band DWDM 80 km part in this dataset requires.",
+    "back_to_back_warning": "**Two of these on a short patch cord will destroy each other.** Maximum average launch is +6.5 dBm per lane and the receiver damage threshold is +6.5 dBm per lane — exactly equal, no margin at all. The specified maximum average receive power is -7 dBm, 13.5 dB below the maximum launch, so a short link needs **at least 13.5 dB** of attenuation to stay in specification. Identical to both single-rate ZR4 siblings; treat all three as long-haul transmitters.",
+    "family_note": "All three ZR4 modules here give the same 30.0 dB budget from identical optical figures. What the part number distinguishes is not optics: position 4 buys OTU4 framing and position 10 buys a watt of power. On the published Salumanus prices the single-rate 5.5 W part is 1227.20 USD and this dual-rate one is 1848.00 USD, so the rate field costs about half again as much for optics that are specified identically.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No IEEE PMD covers this interface, so there is no clause to cite for a channel allowance."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [ "RoHS 2" ],
+  "compliance_note": "The feature list says RoHS 2 — a fifth different RoHS phrasing across GBC sheets, after RoHS, RoHS-6, RoHS 6/6 and RoHS 2.0. No laser safety standard is cited and there is no laser safety section, which for a module launching up to +12.5 dBm total is a gap worth querying.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

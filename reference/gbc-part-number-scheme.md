@@ -101,6 +101,7 @@ without qualification; it no longer can.
 | `Q28SSLOCQD002CG**E**` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSMOBQD002CGP` | 100G PSM | QSFP28 | single-mode | **MPO/MPT** | O-band, 1 λ | 4 | DFB/DML | 2 km |
 | `Q28SSL0xxE080CGP` | 100G DWDM 100 GHz | QSFP28 | single-mode | LC/UPC | **100 GHz channel no.** | 1 | EML | 80 km |
+| `Q28**D**SLOLQE080CGP` | 100G-ZR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 80 km, 5.5 W, dual rate |
 | `Q28SSLOLQE080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 80 km, 5.5 W |
 | `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L — power class, not laser** | 80 km, 4.5 W |
 | `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
@@ -144,6 +145,21 @@ field is not written wrongly here; it is written with half its meaning.
 
 That leaves **one** genuine laser-field mismatch in this dataset, `QDDSSL75TEDSHCGP`, whose `E`
 claims an EML for a coherent transmitter that cannot be one.
+
+**The ZR4 parts make a matrix, and it shows what these two fields are for.** Three of them are held
+here and two positions separate them: position 4 carries the rate — `S` single, `D` dual rate with
+OTU4 — and position 10 carries the power class.
+
+| | `S` single rate | `D` dual rate 100GbE/OTU4 |
+|---|---|---|
+| `E` — 5.5 W | `Q28SSLOLQE080CGP` | `Q28DSLOLQE080CGP` |
+| `L` — 4.5 W | `Q28SSLOLQL080CGP` | not seen — would read `Q28DSLOLQL080CGP` |
+
+All three give the same 30.0 dB budget from identical optical figures. **Neither field describes the
+optics at all here.** Position 4 buys OTU4 framing and position 10 buys a watt, and the published
+prices move accordingly — 1227.20 USD for single rate at 5.5 W against 1848.00 USD for dual rate.
+A reader who decodes these part numbers expecting the letters to say something about the light will
+find nothing, and a reader who ignores them orders the wrong product.
 
 **The correction makes the page defect worse, not better.** The product page for
 `Q28SSLOLQL080CGP` prints the part number twice and the two copies differ at position 10 and nowhere

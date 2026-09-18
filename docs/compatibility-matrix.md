@@ -37,6 +37,7 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28DSLOLQE010CGP](./modules/Q28DSLOLQE010CGP.md) | PacketLight | - | ➖ untested |
 | [Q28DSLOLQE025CGP](./modules/Q28DSLOLQE025CGP.md) | Juniper | 740-061409 (JNP-QSFP-100G-LR4) | ➖ untested |
 | [Q28DSLOLQE025CGP](./modules/Q28DSLOLQE025CGP.md) | PacketLight | - | ➖ untested |
+| [Q28DSLOLQE080CGP](./modules/Q28DSLOLQE080CGP.md) | Nokia | 1AB474800044 | ➖ untested |
 | [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Arista | QSFP-100G-SWDM4 | ✅ compatible |
 | [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Aruba (HPE) | - | ⚠️ conditional |
 | [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Broadcom | - | ✅ compatible |

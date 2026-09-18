@@ -25,15 +25,33 @@
   "fec_required": false,
   "fec_note": "No FEC requirement. 100GBASE-LR4 is four 25G NRZ carriers and the datasheet specifies the receiver with a TDP allocation and a stressed sensitivity rather than a pre-FEC BER. This is one of the arguments for LR4 over the single-lambda 100G parts in this dataset, which all lean on host FEC to reach the same 10 km.",
   "wavelengths_nm": {
-    "lane0": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
-    "lane1": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
-    "lane2": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
-    "lane3": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+    "lane0": {
+      "min": 1294.53,
+      "typ": 1295.56,
+      "max": 1296.59
+    },
+    "lane1": {
+      "min": 1299.02,
+      "typ": 1300.05,
+      "max": 1301.09
+    },
+    "lane2": {
+      "min": 1303.54,
+      "typ": 1304.58,
+      "max": 1305.63
+    },
+    "lane3": {
+      "min": 1308.09,
+      "typ": 1309.14,
+      "max": 1310.19
+    }
   },
   "wavelengths_note": "The datasheet prints the four lanes twice, once for transmit and once for receive, and they are identical. Recorded once. The product page reduces all four to \"1310 nm\" in its wavelength row but — unusually for this vendor — gets it right in the transmission-method row, which reads \"Lan-WDM [1295.56, 1300.05, 1304.58, 1309.14 nm]\". See product_page_conflict.",
   "fiber": "SMF",
   "fiber_note": "Datasheet says only \"Up to 10km over SMF\" and names no fibre grade.",
-  "reach_m": { "SMF": 10000 },
+  "reach_m": {
+    "SMF": 10000
+  },
   "connector": "LC duplex",
   "electrical_interface": "4x25G NRZ retimed",
   "electrical_interface_note": "The feature list says \"4*25G retimed electrical interface\" and names Adaptive CTLE, neither of which the EML sibling's record holds. Retiming means the module recovers and regenerates the clock rather than passing the host signal through, which is what allows a relaxed host eye.",
@@ -45,7 +63,10 @@
     "storage_min": -40,
     "storage_max": 85
   },
-  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
   "humidity_note": "Printed in the absolute maximum table, so this is a storage limit.",
   "product_page_conflict": [
     {
@@ -69,31 +90,69 @@
     "revision": "v.200903.01",
     "retrieved": "2026-09-18",
     "defects": [
-      "The electrical table labels two rows \"Input Impedance (Differential)\" and \"Output Impedance (Differential)\" with symbols Zin and Zout, and gives each a maximum of **10 %**. An impedance is not a percentage. The quantity specified is almost certainly the differential termination resistance **mismatch**, which the SR8 and ER8 sheets in this dataset state correctly at the same 10 % maximum. Recorded as printed, with the reading noted.",
+      "The electrical table labels two rows \"Input Impedance (Differential)\" and \"Output Impedance (Differential)\" with symbols Zin and Zout, and gives each a maximum of **10 %**. An impedance is not a percentage. The quantity specified is almost certainly the differential termination resistance **mismatch**, which the SR8 and ER8 sheets in this dataset state correctly at the same 10 % maximum. Recorded as printed, with the reading noted. **Confirmed in release 0.58.0.** The dual-rate ZR4 sheet Q28DSLOLQE080CGP prints this quantity under its correct name, \"Differential termination resistance mismatch\", at the same 10 % maximum and on both transmitter and receiver sides. The reading recorded here no longer rests on reasoning alone — a GBC document states it plainly.",
       "\"Power dissipation < 3.5W\" in the feature list against a table maximum of 3.5 W. A maximum of 3.5 W permits exactly 3.5 W, which \"< 3.5W\" does not. The fourth GBC sheet here with that mismatch.",
       "Optical return loss is printed as a maximum of -26 dB in the receiver table while the EML sibling's record holds the same magnitude as a minimum of 26 dB. Same figure, opposite convention between two sheets for the same interface."
     ],
-    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
     "power_draw_w_max": 3.5,
     "absolute_maximum": {
-      "storage_temperature_c": { "min": -40, "max": 85 },
-      "relative_humidity_pct": { "min": 5, "max": 85 },
-      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 5,
+        "max": 85
+      },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
       "rx_damage_threshold_per_lane_dbm_min": 5.5,
       "note": "5.5 dBm here and 5.5 dBm in the optical table. Fourth GBC datasheet in this dataset that does not contradict itself on the damage threshold."
     },
     "tx": {
       "signaling_speed_gbps_per_lane_typ": 25.78,
-      "data_rate_variation_ppm": { "min": -100, "max": 100 },
+      "data_rate_variation_ppm": {
+        "min": -100,
+        "max": 100
+      },
       "lane_center_wavelengths_nm": {
-        "lane0": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
-        "lane1": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
-        "lane2": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
-        "lane3": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+        "lane0": {
+          "min": 1294.53,
+          "typ": 1295.56,
+          "max": 1296.59
+        },
+        "lane1": {
+          "min": 1299.02,
+          "typ": 1300.05,
+          "max": 1301.09
+        },
+        "lane2": {
+          "min": 1303.54,
+          "typ": 1304.58,
+          "max": 1305.63
+        },
+        "lane3": {
+          "min": 1308.09,
+          "typ": 1309.14,
+          "max": 1310.19
+        }
       },
       "total_avg_output_power_dbm_max": 10.5,
-      "avg_launch_power_per_lane_dbm": { "min": -4.3, "max": 4.5 },
-      "oma_per_lane_dbm": { "min": -1.3, "max": 4.5 },
+      "avg_launch_power_per_lane_dbm": {
+        "min": -4.3,
+        "max": 4.5
+      },
+      "oma_per_lane_dbm": {
+        "min": -1.3,
+        "max": 4.5
+      },
       "inter_lane_launch_power_difference_oma_db_max": 5,
       "oma_minus_tdp_per_lane_dbm_min": -2.3,
       "tdp_db_max": 2.2,
@@ -104,13 +163,23 @@
       "optical_return_loss_tolerance_db_max": 20,
       "extinction_ratio_db_min": 3.5,
       "extinction_ratio_note": "3.5 dB, against 4.0 dB on the EML sibling. The one optical figure where the two variants differ.",
-      "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 }
+      "eye_mask": {
+        "X1": 0.25,
+        "X2": 0.4,
+        "X3": 0.45,
+        "Y1": 0.25,
+        "Y2": 0.28,
+        "Y3": 0.4
+      }
     },
     "rx": {
       "signaling_speed_gbps_per_lane_typ": 25.78,
       "damage_threshold_per_lane_dbm_min": 5.5,
       "lane_center_wavelengths_nm": "identical to the transmit table",
-      "avg_receive_power_per_lane_dbm": { "min": -10.6, "max": 4.5 },
+      "avg_receive_power_per_lane_dbm": {
+        "min": -10.6,
+        "max": 4.5
+      },
       "receive_power_oma_per_lane_dbm_max": 4.5,
       "sensitivity_oma_per_lane_dbm_max": -8.6,
       "electrical_upper_cutoff_frequency_ghz_max": 31,
@@ -131,10 +200,16 @@
         "eye_width_ui_min": 0.46,
         "eye_height_mv_min": 95,
         "applied_sinusoidal_jitter": "IEEE 802.3bm Table 88-13",
-        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 }
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        }
       },
       "rx": {
-        "differential_output_amplitude_mv_pp": { "min": 200, "max": 900 },
+        "differential_output_amplitude_mv_pp": {
+          "min": 200,
+          "max": 900
+        },
         "differential_termination_mismatch_pct_max": 10,
         "output_rise_fall_time_ps_min": 12,
         "output_rise_fall_note": "20 % to 80 %.",
@@ -163,7 +238,9 @@
     }
   },
   "measured_batches": [],
-  "compliance": [ "RoHS-6 (lead-free)" ],
+  "compliance": [
+    "RoHS-6 (lead-free)"
+  ],
   "compliance_note": "The feature list says RoHS-6 compliant, lead-free. No laser safety standard is cited and there is no laser safety section.",
   "coding": {
     "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
