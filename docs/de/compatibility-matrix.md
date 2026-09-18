@@ -283,6 +283,10 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Viavi | - | ➖ nicht getestet |
 | [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | Juniper | 740-082823 (QDD-400G-LR) | ➖ nicht getestet |
 | [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | UfiSpace | - | ➖ nicht getestet |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | Edgecore | - | ➖ nicht getestet |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | Juniper | - | ➖ nicht getestet |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | Nokia | - | ➖ nicht getestet |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | UfiSpace | - | ➖ nicht getestet |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Cisco | - | ✅ kompatibel |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Edgecore | - | ✅ kompatibel |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | GBC Photonics | QDDSSMOBQE0.5CGP | ✅ kompatibel |

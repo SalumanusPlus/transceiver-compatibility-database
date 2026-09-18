@@ -26,6 +26,7 @@
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | ET7402-LR4 (kompatybilny), ET7402-LR4-I (kompatybilny) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 
 ## Rekordy testów

@@ -14,6 +14,7 @@
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 
 ## Rekordy testów

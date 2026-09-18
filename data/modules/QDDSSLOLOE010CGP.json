@@ -20,23 +20,65 @@
   "wdm": "LAN-WDM",
   "wdm_note": "Eight LAN-WDM lanes with MUX/DEMUX in the module, on one duplex pair. The upper four are the same four the 100G LR4 modules in this dataset use — 1295.56, 1300.05, 1304.58 and 1309.14 nm — and the lower four extend the grid downward to 1273.54, 1277.89, 1282.26 and 1286.66 nm.",
   "wavelengths_nm": {
-    "lane0": { "min": 1272.55, "typ": 1273.54, "max": 1274.54 },
-    "lane1": { "min": 1276.89, "typ": 1277.89, "max": 1278.89 },
-    "lane2": { "min": 1281.25, "typ": 1282.26, "max": 1283.27 },
-    "lane3": { "min": 1285.65, "typ": 1286.66, "max": 1287.68 },
-    "lane4": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
-    "lane5": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
-    "lane6": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
-    "lane7": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+    "lane0": {
+      "min": 1272.55,
+      "typ": 1273.54,
+      "max": 1274.54
+    },
+    "lane1": {
+      "min": 1276.89,
+      "typ": 1277.89,
+      "max": 1278.89
+    },
+    "lane2": {
+      "min": 1281.25,
+      "typ": 1282.26,
+      "max": 1283.27
+    },
+    "lane3": {
+      "min": 1285.65,
+      "typ": 1286.66,
+      "max": 1287.68
+    },
+    "lane4": {
+      "min": 1294.53,
+      "typ": 1295.56,
+      "max": 1296.59
+    },
+    "lane5": {
+      "min": 1299.02,
+      "typ": 1300.05,
+      "max": 1301.09
+    },
+    "lane6": {
+      "min": 1303.54,
+      "typ": 1304.58,
+      "max": 1305.63
+    },
+    "lane7": {
+      "min": 1308.09,
+      "typ": 1309.14,
+      "max": 1310.19
+    }
   },
   "wavelengths_note": "Eight lanes, each with min, typical and max stated — unusually complete for a GBC datasheet, most of which give only the window edges. Lanes 4 to 7 match the LAN-WDM grid the LR4 modules here carry, to the hundredth of a nanometre.",
   "fiber": "SMF G.652",
-  "reach_m": { "SMF": 10000 },
+  "reach_m": {
+    "SMF": 10000
+  },
   "connector": "LC duplex",
   "electrical_interface": "400GAUI-8, 8x53.125G PAM4, 76-pin hot pluggable",
   "ddm": true,
-  "temperature_c": { "case_min": 0, "case_max": 70, "storage_min": -40, "storage_max": 85 },
-  "humidity_pct": { "min": 10, "max": 85 },
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 10,
+    "max": 85
+  },
   "humidity_note": "Stated as non-condensing. Lower limit 10 %, a fourth different value among the GBC datasheets here after 0, 5 and 15 %.",
   "fec_required": true,
   "fec_note": "The datasheet states no requirement in words. Its receiver note gives a BER of 2E-4, a pre-FEC figure, and 400GbE carries RS-FEC in the host PCS. Recorded as true on that basis. The note in question sits in the corrupted receiver table, so the figure is read from a note rather than from a row.",
@@ -45,7 +87,11 @@
     "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-03-31.",
     "revision": "v.210331.01H",
     "retrieved": "2026-09-18",
-    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
     "power_draw_w_typ": 13.4,
     "power_draw_w_max": 14.5,
     "supply_current_a_max": 4.185,
@@ -54,16 +100,31 @@
     "link_distance_km_max": 10,
     "link_distance_note": "Stated for G.652.",
     "absolute_maximum": {
-      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
-      "storage_temperature_c": { "min": -40, "max": 85 },
-      "relative_humidity_pct": { "min": 10, "max": 85 },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 10,
+        "max": 85
+      },
       "rx_damage_threshold_dbm_min": 5
     },
     "tx": {
       "signaling_speed_gbd": "26.5625 ± 100 ppm",
       "total_avg_launch_power_dbm_max": 13.2,
-      "avg_launch_power_per_lane_dbm": { "min": -2.8, "max": 5.3 },
-      "oma_per_lane_dbm": { "min": 0.2, "max": 5.7 },
+      "avg_launch_power_per_lane_dbm": {
+        "min": -2.8,
+        "max": 5.3
+      },
+      "oma_per_lane_dbm": {
+        "min": 0.2,
+        "max": 5.7
+      },
       "extinction_ratio_db_min": 3.5,
       "smsr_db_min": 30,
       "oma_minus_tdecq_per_lane_dbm_min_er_gt_4_5": -1.2,
@@ -98,7 +159,10 @@
         "signaling_rate_gbd_per_lane_typ": 26.5625,
         "modulation": "PAM4",
         "differential_voltage_pk_pk_mv_max": 880,
-        "common_mode_voltage_v": { "min": -0.3, "max": 2.8 },
+        "common_mode_voltage_v": {
+          "min": -0.3,
+          "max": 2.8
+        },
         "common_mode_noise_rms_mv_max": 17.5,
         "differential_termination_resistance_mismatch_pct_max": 10,
         "transition_time_ps_min": 12,
@@ -137,5 +201,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-18"
+  "last_updated": "2026-09-18",
+  "sibling_note": "QDDSSLOLOE040CGP, added in release 0.53.0, differs from this part in **one character** — the distance field, 040 against 010 — and its datasheet is dated one day later, v.210401.01H against v.210331.01H. It carries a receiver table with the same parameter vocabulary as this one and coherent values throughout. One detail localises the fault in this record's table: the literal token RS with its defining note sits on the **Receiver sensitivity** row on that sheet and on the **Receive Power (OMAouter)** row on this one, so the labels and values here are displaced relative to one another rather than the values being individually wrong. **No figure from that document is carried across to this record** — 10 km and 40 km do not share a receiver, and this record still derives no link budget. What it does give is a concrete repair template: GBC Photonics has a coherent sheet of the same family, one day younger, to correct this one against."
 }

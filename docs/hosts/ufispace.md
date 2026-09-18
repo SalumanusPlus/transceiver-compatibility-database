@@ -12,6 +12,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ untested | - (untested) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ untested | - (untested) |
 | [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | ➖ untested | - (untested) |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ untested | - (untested) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ compatible | - (compatible) |
 
 ## Test records

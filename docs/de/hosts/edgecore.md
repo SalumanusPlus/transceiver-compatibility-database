@@ -26,6 +26,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | ET7402-LR4 (kompatibel), ET7402-LR4-I (kompatibel) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatibel | - (kompatibel) |
 
 ## Testprotokolle

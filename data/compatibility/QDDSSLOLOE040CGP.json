@@ -1,0 +1,39 @@
+{
+  "module": "QDDSSLOLOE040CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Four entries, none carrying a part number, and **no native GBC Photonics row**. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so every row is status=untested. This is the same shape as O-band channels 83 and 93 — host vendors named, own manufacturer absent. The vendor set is distinctive: Nokia and UfiSpace appear here and on no other published list in this dataset, while Cisco, Arista and Huawei, which appear on most, do not. Nothing should be read across from the 10 km sibling QDDSSLOLOE010CGP, which is a different part with its own register.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 400G QSFP-DD port with no separate Edgecore part number."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 400G QSFP-DD port with no separate Juniper part number."
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 400G QSFP-DD port with no separate Nokia part number. Nokia appears on no other published compatibility list in this dataset, only in the vendor register."
+    },
+    {
+      "host_vendor": "UfiSpace",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 400G QSFP-DD port with no separate UfiSpace part number. UfiSpace appears on no other published compatibility list in this dataset, only in the vendor register — which fits a 40 km 400G part aimed at disaggregated transport hardware."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

@@ -32,6 +32,7 @@
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nietestowany | 740-085349 (QDD-400G-FR4) (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | 740-096176 (QDD-400G-LR4-10) (nietestowany) |
 | [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | ➖ nietestowany | 740-082823 (QDD-400G-LR) (nietestowany) |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatybilny | 740-085351 (QDD-400G-DR4) (kompatybilny) |
 
 ## Rekordy testów

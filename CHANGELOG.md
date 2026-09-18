@@ -3,6 +3,40 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.53.0] - 2026-09-18
+
+### Added
+- **New module `QDDSSLOLOE040CGP`** — QSFP-DD 400GBASE-ER8, eight LAN-WDM lanes, 26.5625 GBd PAM4, LC duplex, **40 km on G.652**. Thirty-eighth module, and the longest single-mode reach of any 400G part here.
+- Its register: 4 rows, all `untested`, no native GBC row. Nokia and UfiSpace appear on no other published list in this dataset.
+
+### It repairs the case for fixing the LR8 sheet
+- This part differs from `QDDSSLOLOE010CGP` in **one character** — `040` against `010` — and its datasheet is dated **one day later**, `v.210401.01H` against `v.210331.01H`.
+- Release 0.38.0 recorded the 10 km sheet's receiver table as unreadable and derived **no link budget** for it. This sheet, from the same template, carries a receiver table with the same parameter vocabulary and coherent values throughout.
+- **One detail localises the fault.** The literal token `RS` with its defining note sits on the **Receiver sensitivity** row here and on the **Receive Power (OMAouter)** row on the 10 km sheet. So that table's labels and values are **displaced relative to one another**, not individually wrong.
+- **No figure is carried across** — 10 km and 40 km do not share a receiver, and the LR8 record still derives no budget. What the LR8 record gains is a pointer: GBC Photonics has a coherent sheet of the same family, one day younger, to repair theirs against. That is a concrete thing to ask for.
+
+### Three traces of copy-paste from the 10 km sheet
+- The front page bullet reads "Single-Mode 8x53.125Gb/s **10km**" on a 40 km part, contradicting the description, the feature list and the operating conditions table, all three of which say 40 km.
+- The IEEE claim reads "Compliant to IEEE 802.3bs 400GBASE-ER8". **802.3bs is the amendment the 10 km sibling cites, correctly, for LR8**, and it specifies the 2 km and 10 km eight-lane PMDs; a 40 km ER8 came later. No copy of either document is held here, so the claim is recorded rather than called false — but `ieee` is left **null** where the sibling's is filled, and it should not be quoted in this form.
+- The revision date is one day after the sibling's.
+
+### Two of these will destroy each other on a patch cord
+- Maximum average launch is **+5.6 dBm per lane**; the receiver damage threshold is **-3.4 dBm per lane**. A direct connection applies **9.0 dB more than the receiver survives**. Even at the minimum launch of -0.6 dBm the margin is 2.8 dB the wrong way, and staying inside the specified -4.4 dBm maximum average receive power needs **at least 10.0 dB** of attenuation.
+- This is a 40 km transmitter and it is not safe to loop back, bench-test or short-span without a fixed attenuator. Recorded as `derived.back_to_back_warning`.
+
+### Budgets, and a sensitivity that is a formula again
+- Sensitivity is `RS = max(-16.1, SECQ - 17.5)` dBm at 2E-4 BER before FEC. Unlike the SR8, **both branches are comfortably positive and both are published**: **18.5 dB** against a clean transmitter, **16.5 dB** at the 3.4 dB TDECQ ceiling.
+- Lanes 5 to 8 sit at 1295.56, 1300.05, 1304.58 and 1309.14 nm — exactly the four LAN-WDM lanes the 100GBASE-LR4 modules use, and exactly the four O-band xWDM channels that fall on the grid.
+- A limit no other module here states: the OMA received on any two lanes may not differ by more than **5.8 dB**. That constrains the demultiplexer and the wavelength-dependent fibre loss, not the module.
+
+### Product page
+- "Długość fali TX: 1310 nm" for a module whose eight lanes span **1273.54 to 1309.14 nm** and none of which is at 1310 nm. The transmission-method row repeats the same label, so **the page never says anywhere that this is a multiplexed module** — a buyer specifying filters or monitoring from it has no idea there are eight carriers across 36 nm.
+- "Duplex" is, unusually, correct here: this genuinely is a two-fibre LC link, unlike the five parallel modules whose pages carry the label wrongly.
+
+### Two firsts, on the good side
+- Current and power agree at the limits: 4.444 A at 3.465 V is **15.40 W**, matching the stated maximum exactly. First GBC sheet here where they do.
+- Damage threshold identical in both tables (-3.4 dBm). Second GBC sheet that does not contradict itself on that figure, after the SR8.
+
 ## [0.52.0] - 2026-09-18
 
 ### Added

@@ -84,6 +84,7 @@ without qualification; it no longer can.
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
 | `QDDSMM85QV010CGP` | 400GBASE-SR8 | QSFP-DD | multimode | MPO-16/APC | 850 nm | **4 — wrong, is 8** | VCSEL | 100 m |
+| `QDDSSLOLOE040CGP` | 400GBASE-ER8 | QSFP-DD | single-mode | LC/UPC | LAN-WDM | 8 | EML | **40 km** |
 | `Q28SSLBBWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 20 km |
 | `Q28SSLABWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 10 km |
 | `Q28SSLBBWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 10 km |
@@ -314,6 +315,15 @@ optics behind them are close but not the same: four of the seventeen shared figu
 four times the reach for 0.7 dB of budget. The pattern now holds across LAN-WDM (10/20 km), BiDi
 (10/20 km) and parallel O-band (500 m / 2 km). In this catalogue the distance field is where a
 transmitter and a receiver get better, not where a label changes.
+
+**A sixth, and the shorter-reach sheet is the broken one.** `QDDSSLOLOE010CGP` and
+`QDDSSLOLOE040CGP` differ in one character, `010` against `040`, and their datasheets are one day
+apart. The 40 km sheet decodes cleanly and reads cleanly; the 10 km sheet carries a receiver table
+whose labels and values do not correspond, so no budget is derived for it. The pattern this file has
+been recording — that the distance field is where a transmitter and a receiver get better — cannot be
+checked across this pair either, for the same reason it could not be checked at 500 m: one of the two
+documents does not supply the numbers. Twice now the distance field has been reliable and the
+paperwork behind one end of the pair has not.
 
 **A fifth such family, and the first with three members.** `Q28SSLOBSE0-5CGP`, `Q28SSLOBSE002CGP`
 and `Q28SSLOBSE010CGP` differ only in the distance field — `0.5`, `002`, `010` — and they are the

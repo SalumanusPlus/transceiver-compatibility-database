@@ -32,6 +32,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nicht getestet | 740-085349 (QDD-400G-FR4) (nicht getestet) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nicht getestet | 740-096176 (QDD-400G-LR4-10) (nicht getestet) |
 | [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | ➖ nicht getestet | 740-082823 (QDD-400G-LR) (nicht getestet) |
+| [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatibel | 740-085351 (QDD-400G-DR4) (kompatibel) |
 
 ## Testprotokolle
