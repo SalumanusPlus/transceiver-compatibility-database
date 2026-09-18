@@ -5,7 +5,7 @@
 100GBASE-ZR4 BiDi QSFP28 Transceiver LWDM4 80km Single LC SMF Side B
 
 - Quelle: [`data/modules/Q28SSLBLWE080CGP.json`](../../../data/modules/Q28SSLBLWE080CGP.json)
-- Datenblatt: [v.210702.01D](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-q28sslalwe080cgp-100gbase-zr4-bidi-qsfp28-transceiv-14315-100000-33463.pdf) (retrieved 2026-09-18)
+- Datenblatt: [v.210702.01D](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-q28sslblwe080cgp-100gbase-zr4-bidi-qsfp28-transceiv-14316-100000-33464.pdf) (retrieved 2026-09-18)
 
 ## Datenblatt
 
@@ -64,17 +64,22 @@ Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgr
 
 ## Kodierungs-Kompatibilitätsregister
 
-Quelle: No coding data is held for this module. Its datasheet is held — one document covers both sides of the pair — but no product page was supplied for the B side, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The A-side page carries three rows: a native GBC row with the A-side part number, and Cisco and Huawei as generic 100G QSFP28 ports. **None of that is read across.** A BiDi link needs one module of each side, so a buyer ordering this link needs coding confirmed for both halves and has it published for neither more than one. Worth asking for the B-side page. The precedent is the 40 km BiDi pair in this dataset, where both sides' pages exist and their Juniper part numbers turned out to be consecutive catalogue numbers with opposite suffixes — so the two halves are not always coded identically and the B-side list cannot be assumed to mirror the A-side one. Snapshot 2026-09-18.
+Quelle: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Three entries, of which only the native GBC row carries a part number and it carries this module's own — the **B-side** code, correctly. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so both host rows are status=untested. **The two halves of this pair are coded alike.** The A-side list names the same three vendors in the same way, with its own part number in the native row. That is worth recording because it is not a rule: the 40 km BiDi pair in this dataset carries different Juniper part numbers on its two halves — 740-173676 on the A side and 740-173677 on the B — so a buyer still has to check both pages rather than assume. Here checking both confirms they match. The release 0.60.0 note on this register, written before this page was supplied, said the A-side list must not be read across; that was the right caution and the reading it warned against turns out to have been correct anyway. Snapshot 2026-09-18.
 
 | Hersteller des Hosts | OEM-Teilenummer | Status | Anmerkungen |
 |---|---|---|---|
+| GBC Photonics | Q28SSLBLWE080CGP | ✅ kompatibel | Native coding, factory default. The row carries the B-side part number and gets both the side letter and position 10 right. Worth checking on a BiDi page: the 40 km BiDi pair in this dataset has a page whose GBC row prints a different letter at position 10 from its own product code, and this pair's pages do not. |
+| Cisco | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Cisco part number, exactly as on the A-side page. |
+| Huawei | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Huawei part number, exactly as on the A-side page. |
 
 ## Host-Modelle mit passenden Ports
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
+| [Cisco](../hosts/cisco.md) | ➖ nicht getestet | 54 | 814 | - |
+| [Huawei](../hosts/huawei.md) | ➖ nicht getestet | 20 | 192 | - |
 
 ## Testprotokolle
 

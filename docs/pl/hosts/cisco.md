@@ -27,6 +27,7 @@
 | [Q28SSLALWE080CGP](../modules/Q28SSLALWE080CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLBBWE010CGP](../modules/Q28SSLBBWE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSLBLWE080CGP](../modules/Q28SSLBLWE080CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOBSE002CGP](../modules/Q28SSLOBSE002CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR-S (kompatybilny) |

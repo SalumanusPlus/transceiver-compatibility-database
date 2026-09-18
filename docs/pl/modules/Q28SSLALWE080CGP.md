@@ -64,7 +64,7 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Rejestr kompatybilności kodowań
 
-Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Three entries, of which only the native GBC row carries a part number and it carries this module's own — the A-side code, correctly. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so both host rows are status=untested. **No page was supplied for the B-side counterpart Q28SSLBLWE080CGP**, so its register is empty and typed none-supplied; nothing here should be read across to it, and a buyer needs coding for both halves, not one. Snapshot 2026-09-18.
+Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Three entries, of which only the native GBC row carries a part number and it carries this module's own — the A-side code, correctly. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so both host rows are status=untested. **The B-side page arrived afterwards and the two halves are coded alike**: the same three vendors, the same two generic host rows, and a native row carrying the B-side part number. That was checked rather than assumed, because it is not a rule — the 40 km BiDi pair in this dataset carries different Juniper part numbers on its two halves. A buyer needs coding confirmed for both halves of any BiDi link, and for this pair both are now published. Snapshot 2026-09-18.
 
 | Producent hosta | Numer części OEM | Status | Uwagi |
 |---|---|---|---|

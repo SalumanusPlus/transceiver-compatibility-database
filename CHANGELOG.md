@@ -3,6 +3,30 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.61.0] - 2026-09-18
+
+### Added
+- **Coding register for `Q28SSLBLWE080CGP`**, the B side of the BiDi ZR4 pair: 3 rows from the product page list read 2026-09-18. Replaces the empty `none-supplied` register published in 0.60.0 one release earlier.
+- No new module. This release closes the gap 0.60.0 opened and answers the question it left open.
+
+### The two halves are coded alike — checked, not assumed
+- The B-side list names the same three vendors in the same way as the A-side: Cisco and Huawei as generic 100G QSFP28 ports, and a native GBC row carrying **its own** part number, with the side letter and position 10 both right.
+- **That is not a rule and it was worth checking.** The 40 km BiDi pair in this dataset carries **different** Juniper part numbers on its two halves — `740-173676` against `740-173677`, consecutive catalogue numbers with opposite suffixes. Symmetric coding is what one hopes for and not what always happens.
+- Release 0.60.0 refused to read the A-side list across to the B side and said a buyer needs coding confirmed for both halves. The caution was right; the reading it warned against happens to have been correct here. Both records now carry the verified statement.
+
+### Both pages carry the Singlemode / Multimode error
+- 0.60.0 recorded "Medium transmisyjne: **Singlemode / Multimode**" on the A-side page as the most consequential page error in this dataset — an 80 km single-mode module offered as multimode-capable.
+- **The B-side page carries it too.** Two pages with the same error is not a typo; it is a property of how this pair's pages are built, which is the more serious reading and a clearer thing to take to whoever maintains them.
+
+### The sibling pages are not built consistently
+- The A-side page files the module under "Moduły 100/400/800G", the B-side under "Moduły optyczne".
+- The A-side transmission-method row says "**4x** LAN-WDM"; the B-side says only "Lan-WDM", so one states the lane count and the other does not.
+- Neither has an operating temperature row. Prices are identical, 2387.00 USD net on both.
+
+### Document accounting
+- `Q28SSLBLWE080CGP` now cites the copy hosted under its own product page (identifiers `14316/33464`) rather than the A side's (`14315/33463`). Same document, hosted twice — the O-band family precedent, where each channel record cites the copy linked from its own page.
+- Each copy was supplied twice, as a base file and a `-2` duplicate, so **four files for one document**.
+
 ## [0.60.0] - 2026-09-18
 
 ### Added
