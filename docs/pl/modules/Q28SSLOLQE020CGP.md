@@ -66,17 +66,46 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Rejestr kompatybilności kodowań
 
-Źródło: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The codings of Q28SSLOLQE010CGP are deliberately not carried across despite the shared wavelength plan: coding identifies a part number to a host, and these are two part numbers. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Twelve entries, of which two carry a part number — both Huawei, and both already in this dataset against the 10 km LR4 module. See the note on those two rows. Snapshot 2026-09-18.
 
 | Producent hosta | Numer części OEM | Status | Uwagi |
 |---|---|---|---|
+| GBC Photonics | - | ✅ kompatybilny | Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number. |
+| Arista | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Arista part number. |
+| Cisco | - | ➖ nietestowany | Listed with no Cisco part number. |
+| Edgecore | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Edgecore part number. |
+| Emerge | - | ➖ nietestowany | Listed with no Emerge part number, as in the 10 km LR4 module's register. |
+| Extreme | - | ➖ nietestowany | Listed with no Extreme part number. The 10 km LR4 module's register gives Extreme part 10403. |
+| Huawei | 02311KNU | ➖ nietestowany | The same Huawei part number is in the 10 km LR4 module's register, snapshot-backed, as compatible at register row 39203. Huawei's own part is a 10 km LR4; this module reaches 20 km. Coding it as 02311KNU makes it present itself to a host as Huawei's 10 km part, so a switch cannot tell the two GBC modules apart by their identity — inventory and DDM will read alike, and nothing in the coding tells an operator the link has 20 km of budget rather than 10. |
+| Huawei | 02312BSS | ➖ nietestowany | As above; register row 39206 on the 10 km LR4 module. |
+| Juniper | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Juniper part number. |
+| Nokia | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Nokia part number. |
+| Raisecom | - | ➖ nietestowany | Raisecom makes carrier access and transport equipment. First appearance in this dataset. |
+| UfiSpace | - | ➖ nietestowany | Listed with no UfiSpace part number. |
+
+## Numery części OEM: 100G-eLR4 QSFP28
+
+OEM part numbers listed against the 20 km eLR4 Q28SSLOLQE020CGP. eLR4 has no MSA and no IEEE clause of its own, and the OEM parts listed against it are ordinary 10 km 100GBASE-LR4 numbers — so every row here is a variant by reach, not an equivalent. Both are Huawei parts that also appear in data/oem-modules/100gbase-lr4-qsfp28.json as equivalents of the 10 km module, where they belong: there the reaches match, here they do not. Ten further vendors appear in this module's register with no part number of their own.
+
+| Producent hosta | Numer części OEM | Relacja | Kodowanie | Karta katalogowa | Uwagi |
+|---|---|---|---|---|---|
+| Huawei | 02311KNU | wariant | ➖ nietestowany | - | Huawei part for 100GBASE-LR4 at 10 km. This GBC module reaches 20 km, so the relation is variant rather than equivalent: the substitution goes one way. The module can stand in for the OEM part with margin to spare; the OEM part cannot stand in for this module on a 20 km span. Coded as this number, the module also presents itself to a host as the 10 km part, which is why a switch cannot distinguish it from Q28SSLOLQE010CGP by identity.; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Huawei | 02312BSS | wariant | ➖ nietestowany | - | Huawei part for 100GBASE-LR4 at 10 km. This GBC module reaches 20 km, so the relation is variant rather than equivalent: the substitution goes one way. The module can stand in for the OEM part with margin to spare; the OEM part cannot stand in for this module on a 20 km span. Coded as this number, the module also presents itself to a host as the 10 km part, which is why a switch cannot distinguish it from Q28SSLOLQE010CGP by identity.; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
 
 ## Modele hostów z pasującymi portami
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Producent hosta | Kodowanie | Modele | Porty | Testowane |
 |---|---|---|---|---|
+| [Arista](../hosts/arista.md) | ➖ nietestowany | 143 | 2963 | - |
+| [Cisco](../hosts/cisco.md) | ➖ nietestowany | 54 | 814 | - |
+| [Edgecore](../hosts/edgecore.md) | ➖ nietestowany | 8 | 82 | - |
+| [Extreme Networks](../hosts/extreme.md) | ➖ nietestowany | 34 | 336 | - |
+| [Huawei](../hosts/huawei.md) | ➖ nietestowany | 20 | 192 | - |
+| [Juniper](../hosts/juniper.md) | ➖ nietestowany | 86 | 1826 | - |
+| [Nokia](../hosts/nokia.md) | ➖ nietestowany | 8 | 246 | - |
+| [UfiSpace](../hosts/ufispace.md) | ➖ nietestowany | 4 | 67 | - |
 
 ## Rekordy testów
 

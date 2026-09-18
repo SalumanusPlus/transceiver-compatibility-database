@@ -155,6 +155,18 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Nokia | 3FE73400AA | ✅ kompatybilny |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | ➖ nietestowany |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | UfiSpace | - | ✅ kompatybilny |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | GBC Photonics | - | ✅ kompatybilny |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Arista | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Cisco | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Edgecore | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Emerge | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Extreme | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Huawei | 02311KNU | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Huawei | 02312BSS | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Juniper | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Nokia | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Raisecom | - | ➖ nietestowany |
+| [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | UfiSpace | - | ➖ nietestowany |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | GBC Photonics | QDDSSLOCQE010CGP | ✅ kompatybilny |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Arista | QDD-400G-LR4 | ➖ nietestowany |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Ciena | - | ➖ nietestowany |

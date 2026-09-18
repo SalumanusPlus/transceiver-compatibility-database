@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.28.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLOLQE020CGP`, the 20 km eLR4: 11 host-vendor rows plus the native GBC coding, from the product page list read 2026-09-18, all host rows `untested`.
+- `data/oem-modules/100g-elr4-20km-qsfp28.json`: 2 OEM part numbers, both marked **variant**.
+- **Raisecom** is new to the dataset — carrier access and transport equipment.
+
+### The same OEM identity on two different modules
+- The only two part numbers on this list, Huawei `02311KNU` and `02312BSS`, are the same numbers the 10 km `Q28SSLOLQE010CGP` carries in its snapshot-backed register, as `compatible` at rows 39203 and 39206. Huawei's own parts are 10 km LR4 parts.
+- So the relation here is `variant`, not `equivalent`: the substitution goes one way. This module can stand in for the OEM part with margin to spare; the OEM part cannot stand in for this one on a 20 km span. The LR4 class file keeps the same two numbers as `equivalent`, where the reaches genuinely match.
+- The operational consequence is recorded as `oem_identity_note`: **a module coded as either number announces itself as a 10 km part whichever GBC module it is.** Identity, inventory and DDM read alike from the switch, and nothing the host can see distinguishes an 11.6 dB link budget from a 7.3 dB one. The extra reach is real and invisible — it belongs in the fibre plant records, not in the switch.
+
+### A clean product page, said so explicitly
+- Every field on this page matches the datasheet: Duplex, LAN-WDM with all four lane centres spelled out, NRZ, EML and PIN, 20 km, 0 to 70 C. Worth recording, because the five BiDi pages read the same day carry between one and three errors each. These pages are not uniformly unreliable; the two families are maintained differently, and a reader should not discount the good ones.
+
+### Still empty
+- Eleven registers, of 25 modules.
+
 ## [0.27.0] - 2026-09-18
 
 ### Added

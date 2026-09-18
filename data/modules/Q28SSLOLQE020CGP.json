@@ -20,14 +20,32 @@
   "fec_note": "Datasheet note 2: the sensitivities are specified at a BER of 10^-12 with PRBS31. That is an error-free figure and no FEC is mentioned anywhere in the document. The extra 10 km over the LR4 sibling is bought with optics, not with coding gain.",
   "sibling_note": "Thirteen of the fifteen optical parameters this datasheet shares with Q28SSLOLQE010CGP are identical: total and per-lane average launch power, OMA maximum, extinction ratio, SMSR, TDP, transmitter reflectance, average receive power, receive OMA, stressed sensitivity, damage threshold and vertical eye closure. Exactly two differ, and they are exactly the two that buy the distance — see derived.reach_note.",
   "wavelengths_nm": {
-    "lane1": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
-    "lane2": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
-    "lane3": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
-    "lane4": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+    "lane1": {
+      "min": 1294.53,
+      "typ": 1295.56,
+      "max": 1296.59
+    },
+    "lane2": {
+      "min": 1299.02,
+      "typ": 1300.05,
+      "max": 1301.09
+    },
+    "lane3": {
+      "min": 1303.54,
+      "typ": 1304.58,
+      "max": 1305.63
+    },
+    "lane4": {
+      "min": 1308.09,
+      "typ": 1309.14,
+      "max": 1310.19
+    }
   },
   "wavelengths_note": "Datasheet states only the min and max of each lane window; typ is the LAN-WDM nominal centre, the midpoint of each window. The windows are identical to the two 10 km LAN-WDM modules in this dataset, so the wavelength plan does not change with the reach.",
   "fiber": "SMF G.652",
-  "reach_m": { "SMF": 20000 },
+  "reach_m": {
+    "SMF": 20000
+  },
   "reach_note": "The datasheet also gives a minimum link distance of 0.002 km — 2 m. Below that the receiver is overloaded and an attenuator is needed. Only the dual-rate Q28DSLOLQE010CGP states the same lower bound; most GBC datasheets here give none.",
   "connector": "LC duplex",
   "electrical_interface": "4x25G, 38-pin hot pluggable",
@@ -38,7 +56,10 @@
     "storage_min": -40,
     "storage_max": 85
   },
-  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
   "humidity_note": "Stated as non-condensing.",
   "datasheet": {
     "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-elr4-1310nm-20km-lc-single-ra-2513-100000-22991.pdf",
@@ -46,33 +67,65 @@
     "revision": "v.210414.01H",
     "retrieved": "2026-09-17",
     "conditions": "EOL, case 0 to +70 C, Vcc 3.135 to 3.465 V",
-    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
     "power_draw_w_max": 4.0,
     "supply_current_a_max": 1.1544,
     "supply_current_note": "Stated as steady state.",
-    "link_distance_km": { "min": 0.002, "max": 20 },
+    "link_distance_km": {
+      "min": 0.002,
+      "max": 20
+    },
     "absolute_maximum": {
-      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
-      "storage_temperature_c": { "min": -40, "max": 85 },
-      "relative_humidity_pct": { "min": 5, "max": 85 },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 5,
+        "max": 85
+      },
       "rx_damage_threshold_per_lane_dbm_min": 5.5
     },
     "tx": {
       "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
       "total_avg_launch_power_dbm_max": 10.5,
-      "avg_launch_power_per_lane_dbm": { "min": -4.3, "max": 4.5 },
-      "oma_per_lane_dbm": { "min": 1.0, "max": 4.5 },
+      "avg_launch_power_per_lane_dbm": {
+        "min": -4.3,
+        "max": 4.5
+      },
+      "oma_per_lane_dbm": {
+        "min": 1.0,
+        "max": 4.5
+      },
       "extinction_ratio_db_min": 4,
       "smsr_db_min": 30,
       "tdp_per_lane_db_max": 2.2,
       "reflectance_db_max": -12,
-      "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 },
+      "eye_mask": {
+        "X1": 0.25,
+        "X2": 0.4,
+        "X3": 0.45,
+        "Y1": 0.25,
+        "Y2": 0.28,
+        "Y3": 0.4
+      },
       "eye_mask_note": "Datasheet note 1: hit ratio 5 x 10^-5. Identical mask to both 10 km LAN-WDM modules.",
       "note": "This table has no 'Launch power in OMA minus TDP' row, which both 10 km LAN-WDM datasheets carry at -2.3 dBm minimum. With TDP capped at the same 2.2 dB and the OMA minimum raised to 1.0 dBm, the equivalent figure would be -1.2 dBm, but the datasheet does not state it and none is recorded here."
     },
     "rx": {
       "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
-      "avg_receive_power_per_lane_dbm": { "min": -10.6, "max": 4.5 },
+      "avg_receive_power_per_lane_dbm": {
+        "min": -10.6,
+        "max": 4.5
+      },
       "receive_power_oma_per_lane_dbm_max": 4.5,
       "channel_power_difference_db_max": 5.5,
       "damage_threshold_per_lane_dbm_min": 5.5,
@@ -136,5 +189,7 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "oem_identity_note": "The two OEM part numbers listed against this module, Huawei 02311KNU and 02312BSS, are the same numbers the 10 km Q28SSLOLQE010CGP carries in its snapshot-backed register. Huawei own parts are 10 km LR4 parts. So a module coded as either number announces itself to a host as a 10 km part whichever GBC module it actually is: identity, inventory and DDM read alike, and nothing the host can see says this link has 11.6 dB of budget rather than 7.3 dB. The extra reach is real and invisible. Record it in the fibre plant, not in the switch.",
+  "product_page_note": "Every field on the product page read 2026-09-18 matches this datasheet: module and transmission type Duplex, LAN-WDM with all four lane centres spelled out, NRZ, EML and PIN, 20 km, 0 to 70 C. Worth saying, because the five BiDi pages read the same day carry between one and three errors each. The pages are not uniformly unreliable; these two families are maintained differently."
 }

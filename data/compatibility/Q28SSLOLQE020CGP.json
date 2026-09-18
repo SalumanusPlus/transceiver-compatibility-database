@@ -1,10 +1,29 @@
 {
   "module": "Q28SSLOLQE020CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The codings of Q28SSLOLQE010CGP are deliberately not carried across despite the shared wavelength plan: coding identifies a part number to a host, and these are two part numbers. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Twelve entries, of which two carry a part number — both Huawei, and both already in this dataset against the 10 km LR4 module. See the note on those two rows.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number."
+    },
+    { "host_vendor": "Arista", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Arista part number." },
+    { "host_vendor": "Cisco", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Cisco part number." },
+    { "host_vendor": "Edgecore", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number." },
+    { "host_vendor": "Emerge", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Emerge part number, as in the 10 km LR4 module's register." },
+    { "host_vendor": "Extreme", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Extreme part number. The 10 km LR4 module's register gives Extreme part 10403." },
+    { "host_vendor": "Huawei", "oem_pn": "02311KNU", "status": "untested", "source": "vendor-published-list", "notes": "The same Huawei part number is in the 10 km LR4 module's register, snapshot-backed, as compatible at register row 39203. Huawei's own part is a 10 km LR4; this module reaches 20 km. Coding it as 02311KNU makes it present itself to a host as Huawei's 10 km part, so a switch cannot tell the two GBC modules apart by their identity — inventory and DDM will read alike, and nothing in the coding tells an operator the link has 20 km of budget rather than 10." },
+    { "host_vendor": "Huawei", "oem_pn": "02312BSS", "status": "untested", "source": "vendor-published-list", "notes": "As above; register row 39206 on the 10 km LR4 module." },
+    { "host_vendor": "Juniper", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Juniper part number." },
+    { "host_vendor": "Nokia", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Nokia part number." },
+    { "host_vendor": "Raisecom", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Raisecom makes carrier access and transport equipment. First appearance in this dataset." },
+    { "host_vendor": "UfiSpace", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no UfiSpace part number." }
+  ],
+  "last_updated": "2026-09-18"
 }
