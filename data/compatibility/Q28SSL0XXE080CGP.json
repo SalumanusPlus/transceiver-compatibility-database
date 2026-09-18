@@ -1,0 +1,10 @@
+{
+  "module": "Q28SSL0XXE080CGP",
+  "source": {
+    "type": "none-supplied",
+    "description": "No coding data is held for this module. The product page carries a Kompatybilność heading and the text supplied on 2026-09-18 ends immediately after it, with no rows beneath. That is not enough to call the list empty. QDDSSMOBQE002CGP is typed vendor-published-list with no records because its emptiness was confirmed separately by the page owner; here there is one reading, and a heading at the very end of a supplied extract cannot be told apart from an extract that stopped there. The register is therefore typed none-supplied rather than asserting a published empty list, and it should be upgraded once the page is checked. Either way no coding can be quoted for this part today. Note also that this is a template part number with the channel chosen at order time, so a coding list would have to apply across every channel; whether GBC codes per channel or per family is not stated anywhere either.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [],
+  "last_updated": "2026-09-18"
+}

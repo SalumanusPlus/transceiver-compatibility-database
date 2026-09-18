@@ -1,0 +1,184 @@
+{
+  "id": "Q28SSL0XXE080CGP",
+  "part_number_template": "Q28SSL0xxE080CGP",
+  "part_number_note": "**This is not a part number, it is a template.** The product page sells the module under the literal string Q28SSL0xxE080CGP and adds, in Polish, \"note: give the channel number when ordering\". The xx is the 100 GHz DWDM channel number and is chosen at order time. The record id uppercases it to XX because the id pattern is ^[A-Z0-9-]+$; the orderable part number is this string with the two characters replaced, for example Q28SSL034E080CGP for channel 34. No channel list is published anywhere this dataset has seen — not on the page, not in the datasheet's ordering table, which carries the same template row. This record therefore describes a family with no enumerated members. It is the only record here that does.",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G DWDM 100 GHz",
+  "standard_note": "No MSA and no IEEE PMD covers this interface. It is a single-wavelength 100G PAM4 line on the C-band 100 GHz DWDM grid, sold per channel, and the datasheet claims compliance only with the QSFP28 MSA and SFF-8636 for form factor and management. Nothing is claimed for the optical line.",
+  "msa": "QSFP28 MSA; SFF-8636",
+  "ieee": null,
+  "ieee_note": "The datasheet makes no IEEE claim.",
+  "description": "QSFP28 DWDM 80km LC SINGLE RATE 100GbE xxch 19x.x0THz 100GHz Single Mode EML",
+  "lanes": 1,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Datasheet note 1: the raw data rate is a minimum of 103.125 Gb/s and the actual optical signal rate is higher once the FEC code is added. The host side is four CAUI-4 lanes at 25.78125 Gb/s, so the module contains a gearbox as well as the FEC.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "transmitter_note": "The part description says EML while the feature list names an nCP4 silicon photonics optical engine — the same pairing as the O-band xWDM family, and neither is elaborated. Both recorded without a claim either way.",
+  "receiver": "PIN",
+  "receiver_note": "Named PIN on the Salumanus product page. The datasheet names no detector. Recorded from the page and labelled as such: it is the vendor filling a gap its own datasheet left, not a second source confirming it. Note that the O-band xWDM family's pages name an APD, so the two families are not described the same way.",
+  "wdm": "DWDM",
+  "wdm_channel": {
+    "channel": null,
+    "wavelength_nm": null,
+    "grid_ghz": 100,
+    "band": "C-band",
+    "note": "Sold per channel and fixed once built — this is not a tunable module, the feature list says \"Fixed wavelengths on 100GHz DWDM grid\". The channel is chosen at order time and no channel is recorded here because none is published: the datasheet's central wavelength row reads \"See Ordering Information\" and its ordering table carries only the template row xxch 19x.x0THz. The receiver operating window, 1527 to 1567 nm, is the only wavelength range this document states. A WDM link needs a matched pair at the same channel."
+  },
+  "tunable": false,
+  "fec_required": false,
+  "fec_note": "FEC is inside the module, not asked of the host — the feature list says \"PAM4 optical signal with integrated FEC\" and notes 2 and 3 specify the receiver against a post-FEC BER below 1E-15. The host sees a plain 4x25.78 Gb/s CAUI-4 interface and needs no FEC configuration for this link. Same arrangement as the O-band xWDM family.",
+  "wavelengths_nm": {
+    "tx": {
+      "stability_nm": 0.1,
+      "note": "Channel centre not published — see wdm_channel. Stability is ±0.1 nm about whatever channel is ordered."
+    },
+    "rx": {
+      "min": 1527,
+      "max": 1567
+    }
+  },
+  "wavelengths_note": "The receiver window spans 1527 to 1567 nm, which is the C band. The transmitter is channel-specific and its centre is not stated on this document for any channel.",
+  "fiber": "SMF",
+  "fiber_note": "The datasheet names no fibre grade, and for this module that matters more than usual — see derived.reach_reality_note, where the dispersion arithmetic depends on it.",
+  "reach_m": {
+    "SMF": 80000
+  },
+  "reach_note": "**The 80 km in the title is an application class, not an unaided reach.** The feature list says \"Up to 100km over SMF (with DCM and EDFA)\" — dispersion compensation and amplification, both named, both required. The datasheet's own numbers say the same thing more sharply and are worked through in derived.reach_reality_note: a 6.0 dB power budget and a ±30 ps/nm dispersion tolerance. Neither figure reaches 80 km of bare fibre, and the dispersion figure does not reach 2 km of it. The reach_m field holds 80000 because that is what the product is sold as; do not read it as a span this module drives on its own.",
+  "optical_amplifier": null,
+  "optical_amplifier_note": "The module contains no amplifier. The EDFA named in the feature list is external line equipment the buyer supplies, unlike Q28SSLOLQL080CGP in this dataset, which is also an 80 km part and carries an SOA inside. The two are not comparable as products: that one reaches 80 km on a 30 dB budget of its own, this one needs a line system.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25.78 Gbps CAUI-4",
+  "ddm": true,
+  "temperature_c": {
+    "case_min": 0,
+    "case_typ": 25,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85,
+    "absolute_max_case_min": -5,
+    "absolute_max_case_max": 75
+  },
+  "temperature_note": "The absolute maximum table prints the operating case temperature range as -5 to 75 with the unit V. It is degrees Celsius; the unit is a typo, and it is the same typo in the same row as on the O-band xWDM family datasheet.",
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "humidity_note": "Stated as non-condensing, in the absolute maximum table.",
+  "product_page_conflict": [
+    {
+      "field": "distance",
+      "product_page_says": "Dystans: 80 km",
+      "datasheet_says": "the title says 80 km, the feature list says \"Up to 100km over SMF (with DCM and EDFA)\", and the optical table gives a 6.0 dB budget and ±30 ps/nm of dispersion tolerance",
+      "resolution": "datasheet, read whole",
+      "note": "The page states a bare distance with no condition attached, and the condition is the whole story here. Neither the page nor the product title mentions DCM or EDFA anywhere. A buyer reading the distance row and ordering this for an 80 km unamplified span gets a link that does not come up — not marginally, by a wide margin on both power and dispersion. See derived.reach_reality_note. This is the most consequential product page omission recorded in this dataset."
+    },
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "Długość fali TX: 100 GHz DWDM nm",
+      "datasheet_says": "See Ordering Information; the ordering table carries only the template row",
+      "resolution": "neither source states a wavelength",
+      "note": "The page gives a grid name where a figure belongs, exactly as the O-band xWDM pages do. Here it is not a defect in the same way: no channel has been chosen, so there is no figure to give. It does mean that nothing published anywhere states which channels are available, which is a larger gap than a missing number."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-dwdm-80km-lc-single-rate-100g-14262-100000-33333.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2023-04-27 — the most recent GBC revision in this dataset. Five pages, including the part-number legend. The ordering table lists one row and it is the template, so the document enumerates no channels.",
+    "revision": "v.230427.02A",
+    "retrieved": "2026-09-18",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.47
+    },
+    "power_draw_w_typ": 4.7,
+    "power_draw_w_max": 5.5,
+    "power_note": "The recommended operating conditions row prints 4.7 under Typical and 5.5 under Maximum with the Minimum cell blank, and unlike the O-band family's sheet the 5.5 carries no stray full stop.",
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "operating_case_temperature_c": { "min": -5, "max": 75 },
+      "supply_voltage_v": { "min": 0, "max": 3.6 },
+      "relative_humidity_pct": { "min": 5, "max": 85 },
+      "rx_damage_threshold_dbm_min": 5,
+      "esd_sensitivity_v": 500,
+      "note": "The damage threshold is 5 dBm here and 4 dBm in the optical table. Both are recorded; the conservative 4 dBm applies. This is the fourth GBC datasheet in this dataset to contradict itself on that one figure, after the O-band xWDM family and two others."
+    },
+    "tx": {
+      "central_wavelength": "See Ordering Information (template row only)",
+      "central_wavelength_stability_nm": 0.1,
+      "avg_output_power_dbm": { "min": -2, "typ": -0.5, "max": 2 },
+      "avg_output_power_note": "Note 5: specified at beginning of life over the operating temperature with clean fibre connectors.",
+      "extinction_ratio_outer_db_min": 6,
+      "avg_output_power_tx_off_dbm_max": -30,
+      "reflectance_db_max": -26,
+      "tdecq_db_max": null,
+      "tdecq_note": "No TDECQ row on this datasheet, where the O-band xWDM family gives 3.6 dB. A PAM4 transmitter with no published eye-closure penalty cannot be assessed against a stressed receiver."
+    },
+    "rx": {
+      "operating_wavelength_nm": { "min": 1527, "max": 1567 },
+      "sensitivity_avg_power_dbm": { "typ": -9, "max": -8 },
+      "sensitivity_note": "Notes 2 and 5: for a post-FEC BER below 1E-15 with the integrated FEC, without dispersion and without noise load, at beginning of life over the operating temperature. The -8 dBm maximum is the guaranteed figure and is used in derived; the -9 dBm typical is not.",
+      "overload_avg_power_dbm_min": 4,
+      "damage_threshold_dbm_min": 4,
+      "damage_threshold_note": "Equal to the overload figure on this table, and contradicted by the 5 dBm in the absolute maximum table. See absolute_maximum.note.",
+      "sensitivity_at_osnr_32db_avg_power_dbm_max": -7,
+      "sensitivity_at_osnr_note": "Note 3: for a post-FEC BER below 1E-15 with the integrated FEC, without dispersion, at an OSNR of 32 dB in 0.1 nm, at beginning of life. A 100 GHz DWDM filter of adequate bandwidth must be used to remove out-of-band noise for this test. The 1 dB penalty between this and the noiseless -8 dBm is the cost of running on an amplified line.",
+      "dispersion_tolerance_ps_nm": { "min": -30, "max": 30 },
+      "dispersion_tolerance_note": "Note 4: defined as the dispersion causing an Rx OSNR penalty of less than 2 dB against no dispersion, at -6 dBm receive power with a PRBS15 signal at 2E-3 BER, at beginning of life, again with a 100 GHz filter. See derived.reach_reality_note — this is the number that decides what the module can actually span.",
+      "reflectance_db_max": -26,
+      "los_assert_dbm_min": -15,
+      "los_deassert_dbm_max": -10.5,
+      "los_hysteresis_db_typ": 1
+    },
+    "electrical": {
+      "reference": "Host 4x25.78 Gbps interface",
+      "data_rate_per_lane_gbps_typ": 25.78125,
+      "data_rate_variation_ppm": { "min": -100, "max": 100 },
+      "tx": {
+        "input_swing_differential_mv_pp_max": 900,
+        "input_swing_note": "AC coupled.",
+        "input_impedance_differential_ohm": { "min": 90, "typ": 100, "max": 110 }
+      },
+      "rx": {
+        "output_swing_differential_mv_pp_max": 900,
+        "output_swing_note": "AC coupled.",
+        "output_impedance_differential_ohm": { "min": 90, "typ": 100, "max": 110 }
+      },
+      "low_speed_signals": {
+        "lpmode_reset_modsel": { "vil_v": { "min": -0.3, "max": 0.8 }, "vih_v": { "min": 2, "max": "Vcc+0.3" } },
+        "modprs_int": { "vol_v": { "min": 0, "max": 0.4 }, "vol_note": "IOL = 2.0 mA.", "voh_v": { "min": "Vcc-0.5", "max": "Vcc+0.3" } },
+        "scl_sda": { "vil_v": { "min": -0.3, "max": "0.3*Vcc" }, "vih_v": { "min": "0.7*Vcc", "max": "Vcc+0.5" }, "vol_v": { "min": 0, "max": 0.4 }, "vol_note": "IOLmax = 3.0 mA.", "voh_v": { "min": "Vcc-0.5", "max": "Vcc+0.3" } }
+      },
+      "note": "The electrical section prints the heading \"Receiver\" twice — once over the output swing and impedance rows, and again over the low-speed signal block, which is not a receiver function. A layout slip, harmless."
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured.",
+    "avg_power_link_budget_db": {
+      "value": 6.0,
+      "formula": "tx.avg_output_power_dbm.min - rx.sensitivity_avg_power_dbm.max = -2 - (-8). Average power, against the guaranteed maximum sensitivity rather than the -9 dBm typical."
+    },
+    "avg_power_link_budget_at_osnr_32_db": {
+      "value": 5.0,
+      "formula": "tx.avg_output_power_dbm.min - rx.sensitivity_at_osnr_32db_avg_power_dbm_max = -2 - (-7). This is the figure to use on an amplified line, where 32 dB OSNR is a realistic assumption; the 6.0 dB above assumes no noise load at all."
+    },
+    "reach_reality_note": "**This module cannot drive 80 km of fibre by itself, and the gap is not marginal.** Two independent limits, both from the datasheet's own numbers.\n\nPower: the budget is 6.0 dB, or 5.0 dB on a line with 32 dB OSNR. Single-mode fibre in the C band runs about 0.20 to 0.25 dB/km — a textbook figure, not one from this datasheet — so 6.0 dB buys roughly 24 to 30 km of bare fibre before any connector, patch panel or DWDM multiplexer loss is counted, and a 100 GHz mux and demux pair alone will typically eat several decibels of that. 80 km of fibre is on the order of 18 dB, three times the whole budget.\n\nDispersion: the tolerance is ±30 ps/nm. G.652 fibre shows about 17 ps/(nm·km) around 1550 nm — again a textbook figure — so ±30 ps/nm is **under 2 km of standard fibre**. At 80 km the accumulated dispersion is on the order of 1360 ps/nm, some forty-five times the stated tolerance.\n\nThe datasheet is not hiding this: the feature list says \"Up to 100km over SMF (with DCM and EDFA)\" and both pieces of line equipment are named. The point of this note is that the product title says 80 km, the Salumanus distance row says 80 km, and neither mentions either. A buyer ordering this pair for an unamplified, uncompensated 80 km span has bought equipment that cannot work on it. See product_page_conflict.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No MSA or standard covers this interface, so there is no document to cite for a channel allowance and nothing is filled in. The 6.0 dB above has to carry the multiplexer and demultiplexer as well as the fibre, which is a large part of why it does not go far."
+    },
+    "comparison_note": "Q28SSLOLQL080CGP is the other 80 km module in this dataset and the two should not be compared on the reach figure alone. That part is four LAN-WDM lanes with an SOA inside and a 30 dB average-power budget, and it drives 80 km unaided. This is one C-band DWDM carrier with a 6 dB budget and no amplifier, intended to be dropped into an amplified, dispersion-compensated line where many such carriers share one fibre. They solve different problems and cost differently for that reason."
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS"
+  ],
+  "compliance_note": "The front page says RoHS. Unlike the O-band xWDM family's datasheet, this one cites no laser safety standard and carries no laser safety section at all.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

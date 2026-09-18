@@ -92,6 +92,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSLOCQD002CG**E**` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSMOBQD002CGP` | 100G PSM | QSFP28 | single-mode | **MPO/MPT** | O-band, 1 λ | 4 | DFB/DML | 2 km |
+| `Q28SSL0xxE080CGP` | 100G DWDM 100 GHz | QSFP28 | single-mode | LC/UPC | **100 GHz channel no.** | 1 | EML | 80 km |
 | `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
 | `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
@@ -173,6 +174,24 @@ No module record existed at the time, because `module.schema.json` requires a da
 been found — the file name slug is derivable from the pattern the other QSFP-DD parts follow, but the
 three numeric identifiers in it are not, and probing did not turn it up. The part is listed here so
 the eight-laser code is not recorded as unused.
+
+## A part number sold with a field left blank
+
+`Q28SSL0xxE080CGP` is the first entry here that is not a part number at all. The product page sells
+it under that literal string and tells the buyer to state the channel number when ordering; the
+datasheet's ordering table carries the same template row, `xxch 19x.x0THz`. The two characters are
+filled in at order time, giving `Q28SSL034E080CGP` and so on.
+
+It is also the first part to use the `0xx` bandwidth form — the legend's DWDM Fixed entry, `0xx` for
+a channel number on the 100 GHz grid, against `xxx` for one on the 50 GHz or O-band grid. The O-band
+family exercises the second; nothing had exercised the first. Both are three characters and both
+absorb the transmission-method position, exactly as the field-width warning near the top of this file
+says.
+
+**What the scheme cannot tell you here is which channels exist.** The bandwidth field has room for
+any two digits and nothing published — not the page, not the datasheet — enumerates the channels
+GBC will build. For the O-band family the ordering table at least listed eight, and even there two
+more turned out to be sold. Here it lists none.
 
 ## The vendor field is not decoration
 

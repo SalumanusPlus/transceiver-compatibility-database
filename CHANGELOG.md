@@ -3,6 +3,38 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.51.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSL0XXE080CGP`** — QSFP28 C-band DWDM on the 100 GHz grid, single wavelength, PAM4, EML, integrated FEC, sold as 80 km. Thirty-sixth module.
+- Its register: **empty and typed `none-supplied`**, not "published empty" — see below.
+
+### The 80 km in the title is an application class, not a reach
+This is the most consequential finding in this dataset so far, and it comes entirely out of the datasheet's own numbers.
+
+- **Power.** Budget is `-2 - (-8) = ` **6.0 dB**, or **5.0 dB** against the OSNR-32 dB sensitivity that applies on a real amplified line. C-band fibre runs about 0.20–0.25 dB/km, so 6.0 dB buys roughly **24 to 30 km of bare fibre** before a single connector or a 100 GHz mux/demux pair is counted. 80 km of fibre is on the order of 18 dB — three times the entire budget.
+- **Dispersion.** Tolerance is **±30 ps/nm**. G.652 shows about 17 ps/(nm·km) near 1550 nm, so that is **under 2 km of standard fibre**. At 80 km the accumulated dispersion is around 1360 ps/nm — roughly **forty-five times** the stated tolerance.
+- The datasheet is not hiding it: the feature list says "Up to 100km over SMF **(with DCM and EDFA)**", naming both pieces of line equipment. **The product title says 80 km and the Salumanus distance row says 80 km, and neither mentions either.** A buyer ordering a pair of these for an unamplified, uncompensated 80 km span has bought equipment that cannot work on it — not marginally, on both limits at once.
+- Recorded as `derived.reach_reality_note`, `reach_note`, `optical_amplifier_note` and a `product_page_conflict` entry. The two fibre coefficients are labelled in the record as textbook figures, not datasheet values.
+- **Do not compare this with `Q28SSLOLQL080CGP` on the reach figure.** That part is four LAN-WDM lanes with an SOA inside and a 30 dB budget, and it drives 80 km unaided. This is one carrier with 6 dB and no amplifier, meant to be dropped into a line system alongside many others. Same number in the title, different products.
+
+### A part number sold with a field left blank
+- The page sells this under the literal string `Q28SSL0xxE080CGP` and tells the buyer to state the channel when ordering. The datasheet's ordering table carries the same template row, `xxch 19x.x0THz`. The record id uppercases it to `Q28SSL0XXE080CGP`; `part_number_template` holds the printed form.
+- **No channel list is published anywhere** — not the page, not the datasheet. This is the only record here describing a family with no enumerated members. For the O-band family the ordering table at least listed eight, and even there two more turned out to be sold.
+- First part to exercise the `0xx` bandwidth form (100 GHz grid) against the `xxx` form the O-band family uses. New reference section.
+
+### The register is typed `none-supplied`, deliberately
+- The page carries a Kompatybilność heading and the supplied text ends right after it. That is **not** enough to call the list empty: `QDDSSMOBQE002CGP` is typed `vendor-published-list` with no records only because the page owner confirmed its emptiness separately. A heading at the very end of an extract cannot be told apart from an extract that stopped there.
+- Left as `none-supplied` with that reasoning written down, to be upgraded once the page is checked. First use of that type in the current dataset.
+
+### Smaller findings
+- **Fourth self-contradiction on the damage threshold**: 5 dBm in the absolute maximum table, 4 dBm in the optical table. The conservative 4 dBm applies. On this sheet 4 dBm is also exactly the overload figure.
+- **No TDECQ row at all**, where the O-band xWDM family gives 3.6 dB. A PAM4 transmitter with no published eye-closure penalty cannot be assessed against a stressed receiver.
+- The absolute maximum table prints the operating case temperature range with the unit **V** — the same typo in the same row as on the O-band family sheet.
+- The electrical section prints the heading "Receiver" twice, the second time over the low-speed signal block. Harmless layout slip.
+- No laser safety section of any kind, where the O-band family cites IEC 60825-1:2014 and 21 CFR 1040.10.
+- At `v.230427.02A` this is the most recent GBC revision in the dataset.
+
 ## [0.50.0] - 2026-09-18
 
 ### Added
