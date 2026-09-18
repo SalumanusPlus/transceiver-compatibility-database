@@ -1,0 +1,25 @@
+{
+  "module": "Q28DSLOLQE025CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Two entries, and **no native GBC Photonics row** — the third list in this dataset with hosts and no manufacturer row, after O-band channels 83 and 93 and the ER8. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so both rows are status=untested. Nothing should be read across from the 10 km dual-rate sibling Q28DSLOLQE010CGP or from either LR4 module; those are different parts with their own coding.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "740-061409 (JNP-QSFP-100G-LR4)",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Both Juniper identifiers. **Worth reading carefully before quoting:** the Juniper part this module is coded as is an LR4 part, and LR4 is Juniper's 10 km product. This module is a 25 km eLR4. Coding is about what the host is told, not about what the optics do, so a host will inventory this as a 10 km LR4 and any reach-based tooling or capacity planning that reads the part number will under-report the link. The optics are unaffected. Note also the adjacency in Juniper's numbering: 740-061408 is JNP-QSFP-100G-CWDM, which appears against the CWDM4 module in this dataset, and 740-061409 is the LR4 one here."
+    },
+    {
+      "host_vendor": "PacketLight",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no PacketLight part number. PacketLight is an OTN transport vendor, which fits a dual-rate part sold for OTU4 as much as for Ethernet — and it is the only vendor on this short list that is not a router vendor. It also appears on the LR4 DML module's published list and nowhere else in this dataset."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

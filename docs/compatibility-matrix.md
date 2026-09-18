@@ -35,6 +35,8 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28DSLOLQE010CGP](./modules/Q28DSLOLQE010CGP.md) | Juniper | - | ➖ untested |
 | [Q28DSLOLQE010CGP](./modules/Q28DSLOLQE010CGP.md) | Nokia | 3HE10550AA | ➖ untested |
 | [Q28DSLOLQE010CGP](./modules/Q28DSLOLQE010CGP.md) | PacketLight | - | ➖ untested |
+| [Q28DSLOLQE025CGP](./modules/Q28DSLOLQE025CGP.md) | Juniper | 740-061409 (JNP-QSFP-100G-LR4) | ➖ untested |
+| [Q28DSLOLQE025CGP](./modules/Q28DSLOLQE025CGP.md) | PacketLight | - | ➖ untested |
 | [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Arista | QSFP-100G-SWDM4 | ✅ compatible |
 | [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Aruba (HPE) | - | ⚠️ conditional |
 | [Q28SML85QV010CGP](./modules/Q28SML85QV010CGP.md) | Broadcom | - | ✅ compatible |

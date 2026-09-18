@@ -3,6 +3,40 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.56.0] - 2026-09-18
+
+### Added
+- **New module `Q28DSLOLQE025CGP`** — QSFP28 dual-rate 100GBASE-eLR4 / OTU4 4I1-9D1F, four LAN-WDM lanes, LC duplex, **25 km**, EML + PIN. Forty-first module.
+- Its register: 2 rows, both `untested`, no native GBC row.
+
+### The OTU4 table does not reach the 25 km the part is sold as
+- This part differs from `Q28DSLOLQE010CGP` in the distance field alone. **The Ethernet table moves as a longer reach should** — OMA budget 7.3 → **11.2 dB**, stressed 5.5 → **8.7 dB**.
+- **The OTU4 table does not move at all.** Every figure in it matches the 10 km sibling's OTU4 high-extinction-ratio case exactly: the same -2.5 to 4.5 dBm launch window, the same -10.3 dBm sensitivity, the same 5 and 5.5 dB channel power differences, the same 1.5 dB optical path penalty. Same **7.8 dB** budget at 10 km and at 25 km.
+- Work the arithmetic with the 0.32–0.40 dB/km that G.652 shows at 1310 nm — a textbook range, labelled as such in the record and not a datasheet figure. **7.8 dB covers roughly 20–24 km of bare fibre**, and the table's own 1.5 dB optical path penalty leaves **6.3 dB, or roughly 16–20 km**. The Ethernet mode's stressed 8.7 dB covers roughly 25–27 km, which is the design point for a 25 km part.
+- **So in Ethernet framing this module reaches what it claims and in OTU4 framing the published numbers do not get there.** Two readings are possible and the datasheet does not distinguish them: the OTU4 table was carried over unchanged, or the OTU4 mode genuinely reaches less. Recorded as `derived.otu4_reach_problem`, as an open question rather than a specification. **A 25 km OTU4 link should not be quoted from this document.**
+- Nothing is changed on the 10 km record as a result: at 10 km those same figures are comfortable.
+
+### Two modules called eLR4 at two different reaches
+- `Q28SSLOLQE020CGP` is eLR4 at 20 km and this is eLR4 at 25 km. **The name carries no fixed distance** — it is the industry term for the parts between IEEE's LR4 at 10 km and ER4 at 40 km, and IEEE specifies neither.
+- **They reach their distances by opposite means.** The 20 km part launches harder (OMA minimum +1.0 against -1.3 dBm, 2.3 dB more); the 25 km part hears deeper (stressed sensitivity -10.0 against -6.8 dBm, 3.2 dB more). Net stressed budgets 7.8 dB at 20 km and 8.7 dB at 25 km. A buyer constrained on launch power at the near end and one constrained on loss at the far end want different modules, and the reach figure alone does not say which.
+
+### One transmitter, two extinction ratios
+- The OTU4 table demands **ER ≥ 7 dB** where the Ethernet table demands **≥ 4 dB**. The same transmitter has to hold a 3 dB tighter extinction ratio to be compliant in OTN framing — the one parameter where the two modes make materially different demands.
+- The OTU4 table also states **no OMA row at all**, so that mode can only be budgeted in average power, and **no stressed sensitivity**; it substitutes a 1.5 dB optical path penalty allowance.
+- This sheet prints only the 7 dB extinction-ratio case where the 10 km sibling prints two cases per row separated by a vertical bar.
+
+### A fourth NRZ instance confirms 0.55.0
+- 0.57 UI and 228 mV appear again on an NRZ module with no PAM4 annotation — fourth instance after SR4, SWDM4 and the LR4 DML sheet, against four QSFP-DD PAM4 sheets giving 0.265 UI and 70 mV under the annotation. The reading settled in 0.55.0 holds.
+
+### Smaller findings
+- The absolute maximum table contains a row labelled **"Operating Relative Humidity"**. An operating range does not belong in an absolute maximum table; the LR4 DML sheet puts the same figures under a plain heading in the same table. Recorded as an operating range on the strength of the label.
+- Transmitter eye width and eye height are printed in the **Typical** column here and in the **Minimum** column on the LR4 DML sheet, with the same values. One placement is wrong; recorded as printed on each.
+- Same Zin/Zout "10 %" mislabel as the LR4 DML sheet — the quantity is the differential termination mismatch.
+- The Ethernet table states **no SMSR**; the OTU4 table does, at 30 dB. A transmitter does not change its side-mode suppression with the framing, so that is an omission rather than a difference.
+- No damage threshold in the absolute maximum table, where the LR4 DML sheet has one; the figure appears only inside the two optical tables.
+- The Juniper coding is **`JNP-QSFP-100G-LR4`, a 10 km part number, on a 25 km module.** The optics are unaffected, but a host will inventory this as a 10 km LR4 and reach-based tooling that reads the part number will under-report the link. Recorded on the register row.
+- The page again gives "1310 nm" in its wavelength row and then lists all four LAN-WDM lanes correctly two rows below — second page in this dataset to do both.
+
 ## [0.55.0] - 2026-09-18
 
 ### Added

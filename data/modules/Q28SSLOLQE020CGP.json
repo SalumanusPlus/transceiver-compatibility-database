@@ -18,7 +18,7 @@
   "wdm_note": "Four LAN-WDM lanes with MUX/DEMUX in the module, on one duplex pair. Same grid and same four windows as Q28SSLOLQE010CGP and Q28DSLOLQE010CGP.",
   "fec_required": false,
   "fec_note": "Datasheet note 2: the sensitivities are specified at a BER of 10^-12 with PRBS31. That is an error-free figure and no FEC is mentioned anywhere in the document. The extra 10 km over the LR4 sibling is bought with optics, not with coding gain.",
-  "sibling_note": "Thirteen of the fifteen optical parameters this datasheet shares with Q28SSLOLQE010CGP are identical: total and per-lane average launch power, OMA maximum, extinction ratio, SMSR, TDP, transmitter reflectance, average receive power, receive OMA, stressed sensitivity, damage threshold and vertical eye closure. Exactly two differ, and they are exactly the two that buy the distance — see derived.reach_note.",
+  "sibling_note": "Q28DSLOLQE025CGP, added in release 0.56.0, is also called eLR4 and reaches 25 km, which shows that the name carries no fixed distance — it is the industry term for the 20 to 30 km parts between IEEE's LR4 at 10 km and ER4 at 40 km. The two reach their distances by opposite means: this part launches harder, OMA minimum +1.0 dBm against that one's -1.3 dBm, while that one hears deeper, stressed sensitivity -10.0 dBm against this record's -6.8 dBm. Net stressed budgets of 7.8 dB here and 8.7 dB there. It also differs in the data-rate field, being dual rate 100GbE/OTU4 where this part is single rate.",
   "wavelengths_nm": {
     "lane1": {
       "min": 1294.53,
@@ -189,7 +189,7 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17",
+  "last_updated": "2026-09-18",
   "oem_identity_note": "The two OEM part numbers listed against this module, Huawei 02311KNU and 02312BSS, are the same numbers the 10 km Q28SSLOLQE010CGP carries in its snapshot-backed register. Huawei own parts are 10 km LR4 parts. So a module coded as either number announces itself to a host as a 10 km part whichever GBC module it actually is: identity, inventory and DDM read alike, and nothing the host can see says this link has 11.6 dB of budget rather than 7.3 dB. The extra reach is real and invisible. Record it in the fibre plant, not in the switch.",
   "product_page_note": "Every field on the product page read 2026-09-18 matches this datasheet: module and transmission type Duplex, LAN-WDM with all four lane centres spelled out, NRZ, EML and PIN, 20 km, 0 to 70 C. Worth saying, because the five BiDi pages read the same day carry between one and three errors each. The pages are not uniformly unreliable; these two families are maintained differently."
 }

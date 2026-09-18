@@ -92,6 +92,7 @@ without qualification; it no longer can.
 | `Q28SSLBBWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 40 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
+| `Q28DSLOLQE025CGP` | 100GBASE-eLR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | **25 km** |
 | `Q28SSL071E025CGP` … `Q28SSL105E025CGP`, incl. `Q28SSL083E025CGP` and `Q28SSL093E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
 | `Q28SSLOBSE0-5CGP` | 100GBASE-DR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **500 m** |
 | `Q28SSLOBSE002CGP` | 100G-FR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **2 km** |
@@ -345,6 +346,15 @@ minimum rising -0.8 → -0.2 → +0.7 dBm, stressed sensitivity deepening -1.9 �
 optical return loss tolerance falling 21.4 → 17.1 → 15.6 dB the other way. Three points, one field,
 no exceptions. Where the 500 m QSFP28 part and the 10 km LR8 left the claim untestable for want of
 numbers, this family supplies them.
+
+**A seventh, where the distance field moved and half the datasheet did not.** `Q28DSLOLQE010CGP`
+and `Q28DSLOLQE025CGP` differ in the distance field alone, `010` against `025`, and both are dual
+rate — 100GbE and OTU4, with a separate optical table for each mode. The Ethernet table behaves as
+this section has been claiming: the OMA budget rises from 7.3 to 11.2 dB and the stressed budget
+from 5.5 to 8.7 dB. **The OTU4 table is numerically identical between the two parts**, giving the
+same 7.8 dB at both reaches. So within one pair of part numbers the field is load-bearing for one
+framing and inert for the other. The 25 km record treats that as an open question rather than a
+specification, because the OTU4 figures do not cover 25 km of fibre.
 
 **A sixth, and the shorter-reach sheet is the broken one.** `QDDSSLOLOE010CGP` and
 `QDDSSLOLOE040CGP` differ in one character, `010` against `040`, and their datasheets are one day

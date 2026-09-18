@@ -1,0 +1,205 @@
+{
+  "id": "Q28DSLOLQE025CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100GBASE-eLR4 / OTU4 4I1-9D1F",
+  "standard_note": "Dual rate. The Ethernet side is called eLR4, which is not an IEEE PMD name — IEEE specifies LR4 at 10 km and ER4 at 40 km, and eLR4 is the industry term for the 20 to 30 km parts that sit between them. This dataset now holds two GBC parts called eLR4 at two different reaches, 20 km and this one at 25 km, which shows the name carries no fixed distance. The OTU4 side names a real ITU-T application code, 4I1-9D1F.",
+  "msa": "QSFP28 MSA",
+  "ieee": null,
+  "ieee_note": "The front page names 100GBASE-eLR4 and the electrical table cites IEEE 802.3bm Table 88-13 for applied sinusoidal jitter, but no IEEE PMD covers a 25 km four-lane LAN-WDM interface, so no clause is entered.",
+  "otn": "OTU4 4I1-9D1F",
+  "otn_note": "ITU-T G.959.1 application code. 4I1-9D1F reads as four channels, intra-office, 1 span, 9 for the 111.8 Gb/s bit rate class, D for the fibre type and F for the FEC assumption. The datasheet names it in the applications list and gives it its own optical table.",
+  "description": "QSFP28 eLR4 1310nm 25km LC DUAL RATE 100GbE/OTU4 Single Mode EML+PIN",
+  "dual_rate": true,
+  "rates": [
+    { "name": "100GBASE-eLR4", "aggregate_gbps": 103.0, "lane_gbps": 25.78, "tolerance": "±100 ppm", "fec": false },
+    { "name": "OTU4 4I1-9D1F", "aggregate_gbps": 111.8, "lane_gbps": 27.95, "tolerance": "±20 ppm", "fec": true }
+  ],
+  "rate_note": "The feature list says \"Supports 103Gbps and 112Gbps\", which are the two aggregates rounded. The optical tables give 25.78 and 27.95 Gb/s per lane. The tolerance tightens from ±100 ppm on Ethernet to ±20 ppm on OTU4, as on the 10 km dual-rate sibling.",
+  "sibling_note": "**Three near relatives in this dataset, and it is worth being precise about which is which.** Q28DSLOLQE010CGP differs in the distance field alone, 010 against 025 — the same dual-rate LR4/OTU4 part at 10 km. Q28SSLOLQE020CGP differs in two positions, the data-rate field (S single against D dual) and the distance (020 against 025) — a single-rate eLR4 at 20 km. So this part is the dual-rate sibling of the 10 km module and the dual-rate cousin of the 20 km one, and all three run the same four LAN-WDM lanes.",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78,
+  "lane_rate_gbps_otu4": 27.95,
+  "aggregate_rate_gbps": 103.0,
+  "aggregate_rate_gbps_otu4": 111.8,
+  "modulation": "NRZ",
+  "transmitter": "EML",
+  "transmitter_note": "Feature list: \"Four 25Gbps/28Gbps EML LAN-WDM channels on transmitter side\".",
+  "receiver": "PIN + TIA array",
+  "wdm": "LAN-WDM",
+  "wdm_note": "Four LAN-WDM lanes at 1295.56, 1300.05, 1304.58 and 1309.14 nm, identical in both operating modes and identical to every other LAN-WDM module in this dataset.",
+  "fec_required": false,
+  "fec_note": "Not for the Ethernet mode: 100GBASE-eLR4 is four 25G NRZ carriers specified with a stressed sensitivity, not a pre-FEC BER. The OTU4 application code 4I1-9D1F assumes FEC in the OTN framing, which is a property of the transport layer and not something this module asks of an Ethernet host.",
+  "wavelengths_nm": {
+    "lane0": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
+    "lane1": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
+    "lane2": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
+    "lane3": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+  },
+  "wavelengths_note": "The datasheet prints the four lanes four times — transmit and receive, in each of the two mode tables — and all four printings agree.",
+  "fiber": "SMF",
+  "fiber_note": "The datasheet names no fibre grade, which matters here because the reach question below turns on the attenuation assumed.",
+  "reach_m": { "SMF": 25000 },
+  "reach_note": "25 km, stated in the feature list and the part description. **That figure is supported by the Ethernet table and not by the OTU4 table** — see derived.otu4_reach_problem. Read reach_m as the Ethernet reach.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G / 28G",
+  "ddm": true,
+  "temperature_c": { "case_min": 0, "case_max": 70, "storage_min": -40, "storage_max": 85 },
+  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_note": "The row is labelled \"Operating Relative Humidity\" and printed inside the **absolute maximum** table, which is a contradiction in placement: an operating range is not an absolute maximum. Recorded as an operating range on the strength of the label, with the placement noted.",
+  "product_page_conflict": [
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "Długość fali TX: 1310 nm",
+      "datasheet_says": "four LAN-WDM lanes at 1295.56, 1300.05, 1304.58 and 1309.14 nm",
+      "resolution": "datasheet",
+      "note": "None of the four lanes is at 1310 nm. As on the LR4 DML page, the same page then gets it right two rows below — the transmission-method row reads \"Lan-WDM [1295.56, 1300.05, 1304.58, 1309.14 nm]\" and lists all four. Second page in this dataset to state a full lane list and contradict its own wavelength row."
+    },
+    {
+      "field": "module type and transmission type",
+      "product_page_says": "Typ modułu: Duplex; Typ transmisji: Duplex",
+      "datasheet_says": "duplex LC receptacles, four LAN-WDM lanes multiplexed",
+      "resolution": "partly correct",
+      "note": "Duplex is right — a two-fibre LC link. It is still not a transmission method, and it is redundant with a transmission-method row on the same page that does the job properly."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-elr4-1310nm-25km-lc-dual-rate-2332-100000-22334.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 and the revision string is dated 2020-09-17 — two weeks after the LR4 DML sheet, which is the oldest document here. Six pages, including the part-number legend.",
+    "revision": "v.200917.01E",
+    "retrieved": "2026-09-18",
+    "defects": [
+      "The electrical table labels two rows \"Input Impedance (Differential)\" and \"Output Impedance (Differential)\", symbols Zin and Zout, and gives each a maximum of **10 %**. An impedance is not a percentage; the quantity is the differential termination **mismatch**, which the SR8 and ER8 sheets state correctly at the same 10 %. Identical defect to the LR4 DML sheet.",
+      "The absolute maximum table contains a row labelled \"Operating Relative Humidity\". An operating range does not belong in an absolute maximum table. The LR4 DML sheet puts the same figures under a plain \"Relative Humidity\" heading in the same table.",
+      "The transmitter eye width and eye height are printed in the **Typical** column here (0.46 UI, 95 mV) and in the **Minimum** column on the LR4 DML sheet, with the same values. One of the two placements is wrong; recorded as printed on each.",
+      "There is no damage threshold row in the absolute maximum table, where the LR4 DML sheet has one. The figure appears only inside the two optical tables, at 5.5 dBm per lane in both."
+    ],
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 4.5,
+    "power_draw_note": "The feature list says \"Power dissipation < 4.5W\" against a table maximum of 4.5 W — the fifth GBC sheet here with that mismatch. Same figure as the 10 km dual-rate sibling; the single-rate 20 km eLR4 draws 4.0 W.",
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "operating_relative_humidity_pct": { "min": 5, "max": 85 },
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 }
+    },
+    "modes": {
+      "100GBASE-eLR4": {
+        "tx": {
+          "signaling_speed_gbps_per_lane": "25.78 ± 100 ppm",
+          "lane_center_wavelengths_nm": {
+            "lane0": { "min": 1294.53, "typ": 1295.56, "max": 1296.59 },
+            "lane1": { "min": 1299.02, "typ": 1300.05, "max": 1301.09 },
+            "lane2": { "min": 1303.54, "typ": 1304.58, "max": 1305.63 },
+            "lane3": { "min": 1308.09, "typ": 1309.14, "max": 1310.19 }
+          },
+          "total_avg_output_power_dbm_max": 10.5,
+          "avg_launch_power_per_lane_dbm": { "min": -2.5, "max": 4.5 },
+          "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+          "oma_per_lane_dbm": { "min": -1.3, "max": 4.5 },
+          "optical_return_loss_tolerance_db_max": 20,
+          "extinction_ratio_db_min": 4,
+          "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 },
+          "note": "This table states no SMSR. The OTU4 table on the next page does, at 30 dB minimum. A transmitter does not change its side-mode suppression with the framing, so the omission is on the Ethernet table rather than a real difference."
+        },
+        "rx": {
+          "signaling_speed_gbps_per_lane": "25.78 ± 100 ppm",
+          "damage_threshold_per_lane_dbm_min": 5.5,
+          "avg_receive_power_per_lane_dbm": { "min": -14.5, "max": 4.5 },
+          "sensitivity_oma_per_lane_dbm_max": -12.5,
+          "stressed_sensitivity_oma_per_lane_dbm_max": -10.0,
+          "optical_return_loss_db_max": -26,
+          "los_assert_dbm_min": -25,
+          "los_deassert_dbm_max": -13,
+          "los_hysteresis_db_min": 0.5,
+          "stressed_test_conditions": {
+            "vecp_db_typ": 2.5,
+            "j2_jitter_ui_typ": 0.33,
+            "j4_jitter_ui_typ": 0.48,
+            "srs_eye_mask": { "X1": 0.39, "X2": 0.5, "X3": 0.5, "Y1": 0.39, "Y2": 0.39, "Y3": 0.4 }
+          }
+        }
+      },
+      "OTU4 4I1-9D1F": {
+        "note": "**This table is numerically identical to the 10 km sibling's OTU4 high-extinction-ratio case** — same -2.5 to 4.5 dBm launch window, same -10.3 dBm sensitivity, same 5 and 5.5 dB channel power differences, same 1.5 dB optical path penalty, same 7 dB extinction ratio minimum. Two differences in what is printed rather than in the numbers: the 10 km sheet prints two extinction-ratio cases per row separated by a vertical bar, and this sheet prints only the 7 dB case; and this sheet gives no OMA row at all, so the OTU4 mode can only be budgeted in average power. See derived.otu4_reach_problem for why the identity matters.",
+        "tx": {
+          "signaling_speed_gbps_per_lane": "27.95 ± 20 ppm",
+          "lane_center_wavelengths_nm": "identical to the Ethernet table",
+          "total_avg_output_power_dbm_max": 10.5,
+          "avg_launch_power_per_lane_dbm": { "min": -2.5, "max": 4.5 },
+          "max_channel_power_difference_db_max": 5,
+          "smsr_db_min": 30,
+          "optical_return_loss_tolerance_db_max": 20,
+          "extinction_ratio_db_min": 7,
+          "extinction_ratio_note": "7 dB against the Ethernet table's 4 dB. The same transmitter has to hold a 3 dB tighter extinction ratio to be compliant in OTU4 framing — the one parameter where the two modes make materially different demands.",
+          "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 }
+        },
+        "rx": {
+          "signaling_speed_gbps_per_lane": "27.95 ± 20 ppm",
+          "damage_threshold_per_lane_dbm_min": 5.5,
+          "avg_receive_power_per_lane_dbm": { "min": -14.5, "max": 4.5 },
+          "sensitivity_per_lane_dbm_max": -10.3,
+          "sensitivity_note": "Printed without the word OMA, unlike the Ethernet table's row. Average power, and the only sensitivity this mode states — there is no stressed figure.",
+          "max_channel_power_difference_db_max": 5.5,
+          "max_optical_path_penalty_db_max": 1.5,
+          "optical_return_loss_db_max": -26,
+          "los_assert_dbm_min": -25,
+          "los_deassert_dbm_max": -13,
+          "los_hysteresis_db_min": 0.5
+        }
+      }
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_per_lane_mv_pp_min": 900,
+        "differential_termination_mismatch_pct_max": 10,
+        "eye_width_ui_typ": 0.46,
+        "eye_height_mv_typ": 95,
+        "eye_placement_note": "Both printed in the Typical column here and in the Minimum column on the LR4 DML sheet. See defects.",
+        "applied_sinusoidal_jitter": "IEEE 802.3bm Table 88-13",
+        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 }
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp": { "min": 200, "max": 900 },
+        "differential_termination_mismatch_pct_max": 10,
+        "output_rise_fall_time_ps_min_lr4": 12,
+        "output_rise_fall_time_ps_min_otu4": 9.5,
+        "output_rise_fall_note": "20 % to 80 %. Two separate rows, one per mode — the only GBC sheet in this dataset that states a different electrical transition time for each framing.",
+        "eye_width_ui_min": 0.57,
+        "eye_height_differential_mv_min": 228,
+        "vertical_eye_closure_db_max": 5.5
+      },
+      "note": "0.57 UI and 228 mV again, on an NRZ module and with no PAM4 annotation. This is the fourth NRZ instance in this dataset after the SR4, SWDM4 and LR4 DML sheets, against four QSFP-DD PAM4 sheets that give 0.265 UI and 70 mV under the PAM4 annotation. It confirms the reading settled in release 0.55.0: those are GBC's NRZ figures, and on the two QSFP28 single-lambda PAM4 sheets it is the values that were carried over, not the annotation."
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The two modes are budgeted on different metrics — the Ethernet mode in OMA, the OTU4 mode in average power — so the figures below are not a like-for-like comparison and must not be read as one.",
+    "oma_link_budget_ethernet_db": {
+      "value": 11.2,
+      "formula": "modes['100GBASE-eLR4'].tx.oma_per_lane_dbm.min - modes['100GBASE-eLR4'].rx.sensitivity_oma_per_lane_dbm_max = -1.3 - (-12.5)"
+    },
+    "stressed_oma_link_budget_ethernet_db": {
+      "value": 8.7,
+      "formula": "modes['100GBASE-eLR4'].tx.oma_per_lane_dbm.min - modes['100GBASE-eLR4'].rx.stressed_sensitivity_oma_per_lane_dbm_max = -1.3 - (-10.0). This is the figure that has to cover 25 km."
+    },
+    "avg_power_link_budget_otu4_db": {
+      "value": 7.8,
+      "formula": "modes['OTU4 4I1-9D1F'].tx.avg_launch_power_per_lane_dbm.min - modes['OTU4 4I1-9D1F'].rx.sensitivity_per_lane_dbm_max = -2.5 - (-10.3). Average power, not OMA. Identical to the 10 km sibling's OTU4 budget, from identical figures."
+    },
+    "otu4_reach_problem": "**The OTU4 table does not support the 25 km this part is sold as, and it is identical to the 10 km sibling's.** Every figure in it — the -2.5 to 4.5 dBm launch window, the -10.3 dBm sensitivity, the 5 and 5.5 dB channel power differences, the 1.5 dB optical path penalty — matches the 10 km dual-rate module's OTU4 high-extinction-ratio case exactly, giving the same 7.8 dB budget at both reaches, while the Ethernet table changes substantially between the two parts (7.3 dB at 10 km against 11.2 dB here). Work the arithmetic, using the 0.32 to 0.40 dB/km that G.652 fibre shows at 1310 nm — a textbook range, not a datasheet figure. The OTU4 budget of 7.8 dB covers roughly 20 to 24 km of bare fibre before any connector or patch panel, and the table's own 1.5 dB optical path penalty allowance leaves 6.3 dB, which covers roughly 16 to 20 km. The Ethernet mode's stressed 8.7 dB covers roughly 25 to 27 km, which is the design point for a 25 km part. **So in Ethernet framing this module reaches what it claims and in OTU4 framing the published numbers do not get there.** Two readings are possible and the datasheet does not distinguish them: either the OTU4 table was carried over from the 10 km sheet unchanged, or the OTU4 mode genuinely reaches less than the part is sold as. In neither case should a 25 km OTU4 link be quoted from this document. Worth asking GBC Photonics which it is, and asking for an OTU4 table specific to this reach.",
+    "family_comparison": "Two eLR4 parts here reach their distances by opposite means. The single-rate 20 km Q28SSLOLQE020CGP launches harder — OMA minimum +1.0 dBm against this part's -1.3 dBm, 2.3 dB more — while this 25 km part hears deeper, stressed sensitivity -10.0 dBm against that part's -6.8 dBm, 3.2 dB more. Net stressed budgets of 7.8 dB at 20 km and 8.7 dB at 25 km. A buyer with a launch-power constraint at the near end and a buyer with a loss budget at the far end will want different ones of these, and the reach figure alone does not say which.",
+    "back_to_back_note": "Maximum average launch is 4.5 dBm per lane in both modes and the damage threshold is 5.5 dBm per lane, so two of these on a short patch cord will not damage each other. Average receive power is specified up to 4.5 dBm, equal to the maximum launch, so a short link is within specification as well as safe.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No IEEE PMD covers a 25 km four-lane LAN-WDM interface, so there is no clause to cite for a channel allowance."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [ "RoHS-6 (lead-free)" ],
+  "compliance_note": "No laser safety standard is cited and there is no laser safety section.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}
