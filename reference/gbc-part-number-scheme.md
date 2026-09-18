@@ -73,6 +73,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSL071E025CGP` … `Q28SSL105E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
+| `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
@@ -91,6 +92,18 @@ Two limits show up at the same time. The bandwidth field records **one** spacing
 module the datasheet says supports both 75 and 100 GHz. And the laser field says `E`, EML, for a
 coherent transmitter that cannot be an EML — see the module record. The asterisk in the table
 below marks that second point.
+
+## The laser field carries a power class, and it does not always fit
+
+The legend pairs laser type with a power class: `E` is EML, `H` is EML high power, `D` is DFB/DML,
+`L` is DFB/DML low power. There is no code for an EML at low power, and `Q28SSLOLQL080CGP` needs
+one — its description reads "EML+PIN SOA" and "LOW POWER 4.5W". It carries `L`, which the legend
+reads as DFB/DML. So the field says DFB/DML and the description says EML, and the low power in
+question is electrical consumption rather than a laser class.
+
+That is the second laser-field mismatch here, after `QDDSSL75TEDSHCGP`, whose `E` claims an EML
+for a coherent transmitter that cannot be one. Both are marked with an asterisk in the table. The
+laser field is the one position in this scheme that should not be trusted without the datasheet.
 
 ## What the decoding settles
 

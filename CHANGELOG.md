@@ -3,6 +3,34 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.19.0] - 2026-09-18
+
+### Added
+- Module `Q28SSLOLQL080CGP` (GBC Photonics QSFP28 100G-ZR4, LAN-WDM, EML + PIN with an SOA, LC duplex, 80 km) from datasheet v.240128.01H. Twenty-fifth module, longest reach in the dataset, and the first with an optical amplifier.
+- Module records may carry `optical_amplifier`; `tools/build_docs.py` renders it as its own row.
+
+### The largest budget here, and where it comes from
+- **30 dB** in average power, against 18.5 dB for the 40 km BiDi part with an APD and 11.6 dB for the 20 km eLR4. Eight times the reach of the 10 km LR4 for 0.5 W more, on the same wavelength plan and the same 38-pin interface. Both ends of the optics pay for it: the transmitter launches 6.3 dB harder per lane at its minimum, 2.0 dBm against -4.3 dBm, and the receiver hears 17.4 dB deeper, -28 dBm against -10.6 dBm. The third part of the trade is FEC — this module is specified at BER 5E-5 with it, where the 10 km and 20 km LAN-WDM parts are error-free at 1E-12 without.
+- Per-lane and total launch powers are consistent for four lanes: 2.0 dBm per lane gives 8.02 dBm against a stated 8.0, and 6.5 dBm gives 12.52 against 12.5.
+
+### Attenuate before connecting two of these
+- Maximum receive power is -7 dBm and minimum launch is 2.0 dBm, so a direct link needs **9.0 dB of attenuation to work, 13.5 dB at maximum launch**. And the maximum launch power of 6.5 dBm per lane is exactly the receiver damage threshold of 6.5 dBm — a short link at the top of the launch window sits on the damage limit with no margin. Recorded in `derived.back_to_back_attenuation_db` as a warning, the second such in this dataset after the O-band xWDM family.
+
+### Where the SOA sits is not stated
+- The part description reads "EML+PIN SOA" and names one amplifier without saying which side it is on. Both sides show evidence: a PIN reaching -28 dBm average per lane at 25.78 Gb/s is far beyond an unamplified PIN, and 2.0 to 6.5 dBm per lane after a four-lane multiplexer is above what an EML gives alone. The datasheet settles neither and names no second amplifier. Recorded as an open question rather than resolved.
+
+### The laser field says DFB/DML for an EML
+- Position 10 carries `L`, which the scheme reads as DFB/DML low power, while the description says EML and the low power in question is 4.5 W of electrical consumption. The legend pairs laser type with a power class and has no code for a low-power EML. This is the second laser-field mismatch in the dataset after `QDDSSL75TEDSHCGP`, whose `E` claims an EML for a coherent transmitter that cannot be one. The reference file now marks both and says the laser field is the one position in the scheme not to trust without the datasheet.
+
+### Recorded from the datasheet rather than resolved
+- The applications line calls this "100GBASE-ZR4". IEEE defines no such PMD; ZR4 is an industry designation with no clause and no MSA behind it. `standard` is `100G-ZR4` and `ieee` is null.
+- The receiver block heads its wavelength rows "Transmit wavelengths"; the difference in launch power between lanes is given in dBm for what is a ratio; the transmitter data rate row carries an "At 1 MHz" remark belonging to a voltage measurement; the absolute maximum supply voltage is printed "-0,5" with a decimal comma and carries a "Non-condensing" remark that belongs to the humidity row.
+- On the credit side, the damage threshold is 6.5 dBm in both tables. Three other GBC datasheets here contradict themselves on exactly that figure; this one does not.
+- Unique to this datasheet: a 5 % transmitter eye mask margin, and a receiver 3 dB electrical upper cutoff frequency of 31 GHz.
+
+### Empty coding register, published as such
+- Nineteen registers now stand empty, of 25 modules.
+
 ## [0.18.0] - 2026-09-17
 
 ### Added

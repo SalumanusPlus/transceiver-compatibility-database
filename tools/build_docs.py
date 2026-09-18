@@ -136,6 +136,8 @@ def module_page(lang, L, m):
         ("Transmitter / receiver",
          f"{m.get('transmitter') or 'not stated'} / {m.get('receiver') or 'not stated'}"),
     ]
+    if m.get("optical_amplifier"):
+        rows.append(("Optical amplifier", m["optical_amplifier"]))
     if m.get("wdm_channel"):
         wc = m["wdm_channel"]
         fam = (m.get("wdm_family") or {}).get("members") or []
