@@ -1,0 +1,113 @@
+{
+  "id": "100g-4wdm-40-qsfp28",
+  "standard": "100G-4WDM-40",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers listed against the 40 km Q28SSLOLQE040CGP: four LAN-WDM lanes on a duplex LC pair, EML and APD, host FEC required. The class is the 4-Wavelength WDM MSA's 40 km variant, commonly sold as ER4. Do not match these against the 10 km or 20 km LAN-WDM parts in this dataset: the wavelength plan is the same but the reach class, the receiver and the FEC requirement are not. Ciena, UfiSpace, Viavi and a second Juniper row appear in the register with no part number of their own.",
+  "gbc_modules": [
+    "Q28SSLOLQE040CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SSLOLQE040CGP, read 2026-09-18. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-ER4L-S",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-ERL-S",
+      "relation": "equivalent",
+      "relation_note": "Listed alongside QSFP-100G-ER4L-S; the source list does not say how the two differ.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "02311YXR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-071175 (QSFP-100G-ER4L)",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "MikroTik",
+      "part_number": "Q28+31DLC40D",
+      "relation": "equivalent",
+      "relation_note": "MikroTik names the reach in the part: 40D here against 10D for the 10 km LR4.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Nokia",
+      "part_number": "3FE73402AA",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Nokia",
+      "part_number": "3HE11239AA",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

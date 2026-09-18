@@ -17,6 +17,7 @@
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | - (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 3HE10550AA (kompatybilny), 3AL82074AA (kompatybilny), 3FE73400AA (kompatybilny) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nietestowany | 3FE73402AA (nietestowany), 3HE11239AA (nietestowany) |
 
 ## Rekordy testów
 

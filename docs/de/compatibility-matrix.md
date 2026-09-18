@@ -184,6 +184,18 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Nokia | - | ➖ nicht getestet |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Raisecom | - | ➖ nicht getestet |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | UfiSpace | - | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | GBC Photonics | Q28SSLOLQD040CGP | ✅ kompatibel |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Ciena | - | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Cisco | QSFP-100G-ER4L-S | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Cisco | QSFP-100G-ERL-S | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Huawei | 02311YXR | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Juniper | 740-071175 (QSFP-100G-ER4L) | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Juniper | - | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | MikroTik | Q28+31DLC40D | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Nokia | 3FE73402AA | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Nokia | 3HE11239AA | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | UfiSpace | - | ➖ nicht getestet |
+| [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Viavi | - | ➖ nicht getestet |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | GBC Photonics | Q28SSLOLQL080CGP | ✅ kompatibel |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | Cisco | - | ➖ nicht getestet |
 | [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | Cisco | QDD-400G-ZR-S | ➖ nicht getestet |

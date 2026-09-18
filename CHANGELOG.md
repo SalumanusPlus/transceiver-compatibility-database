@@ -3,6 +3,28 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.38.0] - 2026-09-18
+
+### Added
+- Module `Q28SSLOLQE040CGP` (GBC Photonics QSFP28 100G-4WDM-40, four LAN-WDM lanes, EML + APD, 40 km) from datasheet v.210316.02H, with its coding register — 11 host rows plus the native GBC coding, the **richest published list in this dataset** at seven part numbers — and `data/oem-modules/100g-4wdm-40-qsfp28.json`. Twenty-nine modules.
+- Unlike eLR4 and ZR4, the neighbouring reaches in this family, this one has a real document behind its name: the 4-Wavelength WDM MSA, claimed explicitly. The product title calls it ER4, the industry shorthand; the datasheet uses both.
+
+### The laser field again, on a different page
+- The product code and datasheet read `Q28SSLOLQE040CGP`, with `E`. The GBC Photonics row of its own compatibility list reads `Q28SSLOLQD040CGP`, with `D` — DFB/DML, against a datasheet that says EML+APD. Position 10 and nowhere else.
+- That is the **second independent instance**, after `Q28SSLOLQL080CGP` whose key features line writes `E` where its product code writes `L`. Two pages, two different wrong letters, one field. Recorded in the reference file: position 10 is where these part numbers get written wrong, and a number copied from anywhere but the product code needs checking before it reaches an order form.
+
+### Attenuate before connecting, again
+- Damage threshold **-2.5 dBm**, which is this module's own minimum average launch power. A direct connection sits at the damage limit at its most favourable and above it everywhere else; 1 dB of attenuation is needed at minimum launch and 10 dB at maximum before the receiver will even work.
+- Third module in this dataset that must not be plugged into itself, after the O-band xWDM family and the 80 km ZR4.
+
+### The LAN-WDM family, end to end
+- With this part the family reads 7.3 dB at 10 km, 11.6 dB at 20 km, **19.0 dB at 40 km** and 30.0 dB at 80 km, on one wavelength plan, one electrical interface and one connector. Doubling the reach costs between 4 and 11 dB each time, paid in three places: a harder transmitter, a better receiver, and — from 40 km onwards — a switch from PIN to APD and a host-FEC dependency the 10 and 20 km parts do not have.
+- Smaller differences worth noting: transmitter reflectance is -26 dB here against -12 dB on the 10 and 20 km parts, TDP rises to 3.0 dB from 2.2, and the extinction ratio minimum to 4.5 dB from 4.0.
+- The receiver block again heads its wavelength rows "Transmit wavelengths", exactly as on the 80 km ZR4 datasheet.
+
+### Still empty
+- Six registers, of 29 modules, all six O-band channels.
+
 ## [0.37.0] - 2026-09-18
 
 ### A published empty list is not the same as no list

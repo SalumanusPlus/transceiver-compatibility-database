@@ -1,0 +1,29 @@
+{
+  "module": "Q28SSLOLQE040CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Twelve entries, seven of which carry a part number — the richest published list in this dataset. Note that the native GBC row carries the wrong part number; see product_page_conflict on the module record.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOLQD040CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. Transcribed as printed, and as printed it is wrong: the product code and the datasheet both give Q28SSLOLQE040CGP, with E in the laser field, where this row gives D. See product_page_conflict on the module record."
+    },
+    { "host_vendor": "Ciena", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Ciena part number." },
+    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-ER4L-S", "status": "untested", "source": "vendor-published-list", "notes": null },
+    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-ERL-S", "status": "untested", "source": "vendor-published-list", "notes": "A second Cisco part alongside the ER4L-S above. The names differ by one character, 4, and the list does not say how the parts differ." },
+    { "host_vendor": "Huawei", "oem_pn": "02311YXR", "status": "untested", "source": "vendor-published-list", "notes": null },
+    { "host_vendor": "Juniper", "oem_pn": "740-071175 (QSFP-100G-ER4L)", "status": "untested", "source": "vendor-published-list", "notes": null },
+    { "host_vendor": "Juniper", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "A second Juniper row, listed as a generic 100G QSFP28 port with no part number, alongside the numbered one above." },
+    { "host_vendor": "MikroTik", "oem_pn": "Q28+31DLC40D", "status": "untested", "source": "vendor-published-list", "notes": "MikroTik's own naming carries the reach: 40D against the Q28+31DLC10D listed for the 10 km LR4 module in this dataset. One digit apart for four times the distance." },
+    { "host_vendor": "Nokia", "oem_pn": "3FE73402AA", "status": "untested", "source": "vendor-published-list", "notes": null },
+    { "host_vendor": "Nokia", "oem_pn": "3HE11239AA", "status": "untested", "source": "vendor-published-list", "notes": "A second Nokia part. The 10 km LR4 module's register lists 3HE10550AA, 3AL82074AA and 3FE73400AA — none of them these two." },
+    { "host_vendor": "UfiSpace", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no UfiSpace part number." },
+    { "host_vendor": "Viavi", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Second appearance of a test and measurement manufacturer in this dataset, after the 400G-LR4-10 module." }
+  ],
+  "last_updated": "2026-09-18"
+}
