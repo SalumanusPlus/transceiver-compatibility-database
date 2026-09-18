@@ -3,6 +3,27 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.45.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL101E025CGP`, channel 101 — the last unread page of the O-band xWDM family: **7 rows, including Arista**, from the product page list read 2026-09-18. All host rows `untested`. Replaces the empty register published in 0.30.0.
+- **Every register in the dataset now has records**, except `QDDSSMOBQE002CGP`, whose list is published empty rather than missing — settled in 0.37.0.
+
+### A third form, on the last page read
+- The family's eight lists take **three** distinct forms, not one and not two. Four channels (71, 75, 91, 105) name six vendors. Three (81, 85, 95) add Infinera. One — 101 — adds **Arista instead**, and is the only page in the family to name Arista at all, and the only seven-vendor page without Infinera.
+- Nothing about the channels predicts the form. Not the grid: 81 and 101 are on LAN-WDM lanes, 85 and 95 are not, and both groups appear in both seven-vendor forms and the six-vendor one. Not a contiguous band: 81 and 85 are adjacent and both add Infinera, while 91 sits between 85 and 95 and adds nothing.
+- **This closes the question the dataset has been arguing with itself about since 0.33.0.** The reading changed three times as pages arrived: 0.33.0 suggested one shared list, 0.40.0 and 0.41.0 called 95 a lone outlier, 0.43.0 called the split four against three. Every one of those was a count of whichever pages had turned up. The last page carries a form no other page has — so every majority this family showed along the way would have produced a wrong record if it had been used to fill an empty register. Seven registers were held empty on that reasoning and all seven were right to be.
+
+### The grid label, settled with the full set
+- Channel 101 at 1309.14 nm is a LAN-WDM lane, so its page's "Lan-WDM" row happens to be true.
+- With all eight read: the row is printed unchanged on every page and comes out **true on exactly the four on-grid channels (71, 81, 91, 101) and false on the four off-grid ones (75, 85, 95, 105)**. Four and four. A buyer matching these modules to a LAN-WDM multiplexer on the strength of that row will be right half the time.
+- The wavelength row carried no figure on all eight pages — "Lan-WDM nm" against a number printed in the page title, eight times out of eight.
+
+### Changed
+- `family_list_note`, `receiver_note` and `product_page_conflict` rewritten on all eight channel records to the complete picture rather than a running count. The per-channel conflict notes now give each channel's own distance from the grid.
+- All eight register descriptions rewritten; the Infinera notes on 81, 85 and 95 now name channel 101's Arista row as the other seven-vendor form.
+- `reference/gbc-part-number-scheme.md`: corrected the claim that the four off-grid channels "fall midway between" LAN-WDM lanes — channel 105 at 1311.43 nm sits 2.29 nm above the highest lane, outside the grid rather than between two lanes. Added that the eight parts share every datasheet parameter but not their compatibility lists.
+
 ## [0.44.0] - 2026-09-18
 
 ### Added

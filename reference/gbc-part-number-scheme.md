@@ -244,6 +244,13 @@ them. A link needs two modules of the same channel, and a multi-channel system n
 number per channel plus a passive multiplexer — none of which the part number hints at beyond the
 three digits.
 
+Two corrections to the sentence above, from reading all eight product pages on 2026-09-18. Three of
+the other four channels fall midway between LAN-WDM lanes; the fourth, `105` at 1311.43 nm, sits
+2.29 nm **above** the highest lane and is outside the grid altogether rather than between two of its
+lanes. And the eight parts share every datasheet parameter but not their published compatibility
+lists: four name six host vendors, three add Infinera, one adds Arista. The part number encodes the
+channel and nothing about which hosts the module is coded for.
+
 The distance field is read against the medium field: `010` is 100 m on multimode
 and 10 km on single-mode. The two SR4/SWDM4 parts and the two 10 km single-mode
 parts all carry `010` and mean different things by it.

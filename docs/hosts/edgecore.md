@@ -14,6 +14,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSL085E025CGP](../modules/Q28SSL085E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ untested | - (untested) |
+| [Q28SSL101E025CGP](../modules/Q28SSL101E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | - (compatible), ET7402-LR1 (untested) |

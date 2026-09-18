@@ -12,6 +12,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSL085E025CGP](../modules/Q28SSL085E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ untested | - (untested) |
+| [Q28SSL101E025CGP](../modules/Q28SSL101E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | 160-9433-900 (compatible) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | 160-9403-900 (compatible) |
