@@ -154,7 +154,7 @@ OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, L
 
 ## Host-Modelle mit passenden Ports
 
-Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|

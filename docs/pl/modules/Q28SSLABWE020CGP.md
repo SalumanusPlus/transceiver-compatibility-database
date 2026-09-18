@@ -73,7 +73,7 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Modele hostów z pasującymi portami
 
-Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Producent hosta | Kodowanie | Modele | Porty | Testowane |
 |---|---|---|---|---|

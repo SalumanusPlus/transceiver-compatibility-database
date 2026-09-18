@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.20.0] - 2026-09-18
+
+### Added
+- Coding register for `QDDSSLOCQE010CGP`, the first of the empty registers to be filled: 8 host-vendor rows plus the native GBC coding, from the product page compatibility list read 2026-09-18. All host rows `untested` — a published list is not a register snapshot and not a test.
+- `data/oem-modules/400g-lr4-10-qsfp-dd.json`: 3 OEM part numbers. Ciena, Cisco, Huawei, UfiSpace and Viavi appear in the register with no part number of their own.
+- **Viavi** is the first test and measurement manufacturer in any register here. Every other vendor in this dataset's registers makes switches or routers; a coding for Viavi means the module can be driven by field test gear.
+
+### The CWDM finding confirmed a third time
+- Release 0.9.0 recorded that this module is named LR4 while its optics are CWDM, on the evidence of the datasheet's lane windows and the `OC` bandwidth code in the part number. The product page, not held at the time, states it outright: transmit wavelength 1270/1290/1310/1330 nm, transmission method "CWDM [1270, 1290, 1310, 1330 nm]". Three independent sources now agree against the name.
+
+### Two reporting errors in the generated pages, fixed
+- `host_models_note` was hardcoded to "100GBASE-X QSFP28 ports" in all three languages and appeared on every module page, including the four QSFP-DD ones — telling a reader that the listed hosts have QSFP28 ports when the page had correctly filtered them to QSFP-DD. The filtering was right; only the sentence was wrong. It now takes the port type from the host files themselves, `100gbase-x-qsfp28` or `400gbase-x-qsfpdd`.
+- The host table on `compatibility-matrix.md` had a five-column header — Host vendor, Form factor, Models, Ports, Test records — and four-cell rows. Every number sat one column to the left of its heading, so model counts read as form factors. The missing cell is now filled from `form_factors`.
+- Both defects entered in 0.8.0, when hosts were generalised beyond one port type. Nothing in the data was wrong; the pages described it wrongly.
+
+### Still empty
+- Eighteen registers, of 25 modules.
+
 ## [0.19.2] - 2026-09-18
 
 ### Fixed — found by auditing this dataset against its own earlier releases

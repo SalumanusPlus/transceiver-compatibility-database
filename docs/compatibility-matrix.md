@@ -117,6 +117,15 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Nokia | 3FE73400AA | ✅ compatible |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | Palo Alto Networks | PAN-QSFP28-100GBASE-LR4 | ➖ untested |
 | [Q28SSLOLQE010CGP](./modules/Q28SSLOLQE010CGP.md) | UfiSpace | - | ✅ compatible |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | GBC Photonics | QDDSSLOCQE010CGP | ✅ compatible |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Arista | QDD-400G-LR4 | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Ciena | - | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Cisco | - | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Huawei | - | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Infinera | ZXS-QDL4ZZZZ-00 | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Juniper | 740-096176 (QDD-400G-LR4-10) | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | UfiSpace | - | ➖ untested |
+| [QDDSSLOCQE010CGP](./modules/QDDSSLOCQE010CGP.md) | Viavi | - | ➖ untested |
 | [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Cisco | - | ✅ compatible |
 | [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | Edgecore | - | ✅ compatible |
 | [QDDSSMOBQE0-5CGP](./modules/QDDSSMOBQE0-5CGP.md) | GBC Photonics | QDDSSMOBQE0.5CGP | ✅ compatible |
@@ -126,33 +135,33 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 ## Host models with matching ports
 
-Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 / 400gbase-x-qsfpdd ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Host vendor | Form factor | Models | Ports | Test records |
 |---|---|---|---|---|
-| [Alcatel-Lucent](./hosts/alcatel-lucent.md) | 2 | 8 | 0 |
-| [Arista](./hosts/arista-qsfpdd.md) | 35 | 546 | 2 |
-| [Arista](./hosts/arista.md) | 143 | 2963 | 2 |
-| [Ciena](./hosts/ciena-qsfpdd.md) | 8 | 94 | 2 |
-| [Ciena](./hosts/ciena.md) | 7 | 70 | 2 |
-| [Cisco](./hosts/cisco-qsfpdd.md) | 18 | 337 | 1 |
-| [Cisco](./hosts/cisco.md) | 54 | 814 | 1 |
-| [Dell](./hosts/dell.md) | 11 | 99 | 0 |
-| [Edgecore](./hosts/edgecore.md) | 8 | 82 | 0 |
-| [Extreme Networks](./hosts/extreme.md) | 34 | 336 | 1 |
-| [Fortinet](./hosts/fortinet-qsfpdd.md) | 3 | 8 | 0 |
-| [Fortinet](./hosts/fortinet.md) | 15 | 126 | 0 |
-| [HPE / Aruba](./hosts/hpe-aruba.md) | 22 | 174 | 0 |
-| [Huawei](./hosts/huawei.md) | 20 | 192 | 1 |
-| [Infinera](./hosts/infinera.md) | 1 | 12 | 2 |
-| [Juniper](./hosts/juniper-qsfpdd.md) | 32 | 764 | 0 |
-| [Juniper](./hosts/juniper.md) | 86 | 1826 | 0 |
-| [MikroTik](./hosts/mikrotik.md) | 6 | 28 | 0 |
-| [Nokia](./hosts/nokia-qsfpdd.md) | 11 | 416 | 2 |
-| [Nokia](./hosts/nokia.md) | 8 | 246 | 2 |
-| [NVIDIA / Mellanox](./hosts/nvidia-mellanox-qsfpdd.md) | 1 | 32 | 0 |
-| [NVIDIA / Mellanox](./hosts/nvidia-mellanox.md) | 10 | 248 | 0 |
-| [Palo Alto Networks](./hosts/palo-alto-qsfpdd.md) | 1 | 6 | 0 |
-| [Palo Alto Networks](./hosts/palo-alto.md) | 19 | 86 | 0 |
-| [UfiSpace](./hosts/ufispace-qsfpdd.md) | 1 | 2 | 0 |
-| [UfiSpace](./hosts/ufispace.md) | 4 | 67 | 0 |
+| [Alcatel-Lucent](./hosts/alcatel-lucent.md) | QSFP28 | 2 | 8 | 0 |
+| [Arista](./hosts/arista-qsfpdd.md) | QSFP-DD | 35 | 546 | 2 |
+| [Arista](./hosts/arista.md) | QSFP28 | 143 | 2963 | 2 |
+| [Ciena](./hosts/ciena-qsfpdd.md) | QSFP-DD | 8 | 94 | 2 |
+| [Ciena](./hosts/ciena.md) | QSFP28 | 7 | 70 | 2 |
+| [Cisco](./hosts/cisco-qsfpdd.md) | QSFP-DD | 18 | 337 | 1 |
+| [Cisco](./hosts/cisco.md) | QSFP28 | 54 | 814 | 1 |
+| [Dell](./hosts/dell.md) | QSFP28 | 11 | 99 | 0 |
+| [Edgecore](./hosts/edgecore.md) | QSFP28 | 8 | 82 | 0 |
+| [Extreme Networks](./hosts/extreme.md) | QSFP28 | 34 | 336 | 1 |
+| [Fortinet](./hosts/fortinet-qsfpdd.md) | QSFP-DD | 3 | 8 | 0 |
+| [Fortinet](./hosts/fortinet.md) | QSFP28 | 15 | 126 | 0 |
+| [HPE / Aruba](./hosts/hpe-aruba.md) | QSFP28 | 22 | 174 | 0 |
+| [Huawei](./hosts/huawei.md) | QSFP28 | 20 | 192 | 1 |
+| [Infinera](./hosts/infinera.md) | QSFP28 | 1 | 12 | 2 |
+| [Juniper](./hosts/juniper-qsfpdd.md) | QSFP-DD | 32 | 764 | 0 |
+| [Juniper](./hosts/juniper.md) | QSFP28 | 86 | 1826 | 0 |
+| [MikroTik](./hosts/mikrotik.md) | QSFP28 | 6 | 28 | 0 |
+| [Nokia](./hosts/nokia-qsfpdd.md) | QSFP-DD | 11 | 416 | 2 |
+| [Nokia](./hosts/nokia.md) | QSFP28 | 8 | 246 | 2 |
+| [NVIDIA / Mellanox](./hosts/nvidia-mellanox-qsfpdd.md) | QSFP-DD | 1 | 32 | 0 |
+| [NVIDIA / Mellanox](./hosts/nvidia-mellanox.md) | QSFP28 | 10 | 248 | 0 |
+| [Palo Alto Networks](./hosts/palo-alto-qsfpdd.md) | QSFP-DD | 1 | 6 | 0 |
+| [Palo Alto Networks](./hosts/palo-alto.md) | QSFP28 | 19 | 86 | 0 |
+| [UfiSpace](./hosts/ufispace-qsfpdd.md) | QSFP-DD | 1 | 2 | 0 |
+| [UfiSpace](./hosts/ufispace.md) | QSFP28 | 4 | 67 | 0 |

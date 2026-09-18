@@ -9,6 +9,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | 160-9433-900 (compatible) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | 160-9403-900 (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | XCVR-Q10V31 (compatible), XCVR-Q10V01 (incompatible) |
+| [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ untested | - (untested) |
 
 ## Test records
 

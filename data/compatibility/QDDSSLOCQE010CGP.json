@@ -1,10 +1,26 @@
 {
   "module": "QDDSSLOCQE010CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03 that backs the other six modules here. The record exists because every module needs one and because an empty register is itself a fact worth publishing: nothing is known about which hosts this module has been coded for, including the native GBC coding, which is assumed for the other modules only because their product pages list it. Fill from a register snapshot or a product-page list.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03 that backs the first six modules in this dataset: there are no register row ids behind these rows and no lab or field confirmation is held for any of them, so every host row is status=untested. Four of the nine entries carry a part number.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "QDDSSLOCQE010CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others'."
+    },
+    { "host_vendor": "Arista", "oem_pn": "QDD-400G-LR4", "status": "untested", "source": "vendor-published-list", "notes": "The part number carries no reach suffix where the Juniper entry's does. 400G LR4 is sold in more than one reach class and the list does not say which Arista part is meant. Confirm the reach before substituting." },
+    { "host_vendor": "Ciena", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Ciena part number." },
+    { "host_vendor": "Cisco", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Cisco part number." },
+    { "host_vendor": "Huawei", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 400G QSFP-DD port with no separate Huawei part number." },
+    { "host_vendor": "Infinera", "oem_pn": "ZXS-QDL4ZZZZ-00", "status": "untested", "source": "vendor-published-list", "notes": "One character from the Infinera part listed against the DR4 module here, ZXS-QDD4ZZZZ-00: D for DR4, L for LR4. Worth care on an order form." },
+    { "host_vendor": "Juniper", "oem_pn": "740-096176 (QDD-400G-LR4-10)", "status": "untested", "source": "vendor-published-list", "notes": "The -10 suffix names the 10 km reach class, matching this module." },
+    { "host_vendor": "UfiSpace", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 400G QSFP-DD port with no separate UfiSpace part number." },
+    { "host_vendor": "Viavi", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Viavi makes test and measurement platforms, not switches. This is the first test-equipment vendor in any register in this dataset; a coding for it exists so the module can be driven by field test gear." }
+  ],
+  "last_updated": "2026-09-18"
 }

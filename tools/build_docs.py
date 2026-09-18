@@ -216,9 +216,12 @@ def module_page(lang, L, m):
             s.append(f"| {esc(r['vendor'])} | {esc(r['part_number'])} | {L['relation'][r['relation']]} | {SICON[r['coding_status']]} {cs} | {link(lb['datasheet'], r.get('datasheet_url')) if r.get('datasheet_url') else '-'} | {esc(note)} |")
     # host models per vendor
     if c and hosts:
-        s += ["", f"## {lb['host_models']}", "", lb["host_models_note"], "",
-              f"| {lb['host_vendor']} | {lb['coding']} | {lb['models']} | {lb['ports']} | {lb['tested']} |", "|---|---|---|---|---|"]
         vendors = sorted({r["host_vendor"] for r in c["records"]})
+        shown = [h for v in vendors for h in hosts_for_vendor(v, m["form_factor"])]
+        ptypes = sorted({h.get("source", {}).get("port_type") for h in shown} - {None}) or [m["form_factor"]]
+        s += ["", f"## {lb['host_models']}", "",
+              lb["host_models_note"].format(ports=" / ".join(ptypes)), "",
+              f"| {lb['host_vendor']} | {lb['coding']} | {lb['models']} | {lb['ports']} | {lb['tested']} |", "|---|---|---|---|---|"]
         for v in vendors:
             hs = hosts_for_vendor(v, m["form_factor"])
             if not hs:
@@ -292,10 +295,13 @@ def matrix_page(lang, L):
             st = L["status"].get(r["status"], r["status"])
             s.append(f"| [{mid}]({up}/modules/{mid}.md) | {esc(r['host_vendor'])} | {esc(r['oem_pn'] or '-')} | {SICON[r['status']]} {st} |")
     if hosts:
-        s += ["", f"## {lb['host_models']}", "", lb["host_models_note"], "",
+        allp = sorted({h.get("source", {}).get("port_type") for h in hosts.values()} - {None})
+        s += ["", f"## {lb['host_models']}", "",
+              lb["host_models_note"].format(ports=" / ".join(allp)), "",
               f"| {lb['host_vendor']} | Form factor | {lb['models']} | {lb['ports']} | {lb['test_records']} |", "|---|---|---|---|---|"]
         for h in sorted(hosts.values(), key=lambda h: h["vendor"].lower()):
-            s.append(f"| [{esc(h['vendor'])}]({up}/hosts/{h['id']}.md) | {len(h['models'])} | {sum(x['port_count'] for x in h['models'])} | {len(tests_for_host(h))} |")
+            ff = ", ".join(h.get("form_factors", [])) or "-"
+            s.append(f"| [{esc(h['vendor'])}]({up}/hosts/{h['id']}.md) | {ff} | {len(h['models'])} | {sum(x['port_count'] for x in h['models'])} | {len(tests_for_host(h))} |")
     return clean(s)
 
 

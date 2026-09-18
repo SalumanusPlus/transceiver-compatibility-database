@@ -30,7 +30,7 @@ labels:
   relation: "Relation"
   no_coding: "no coding in register"
   host_models: "Host models with matching ports"
-  host_models_note: "Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records."
+  host_models_note: "Models whose device-type definition lists {ports} ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records."
   models: "Models"
   model: "Model"
   part_number: "Part number"

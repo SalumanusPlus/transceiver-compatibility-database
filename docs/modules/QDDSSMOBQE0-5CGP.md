@@ -89,7 +89,7 @@ OEM part numbers marketed for 400GBASE-DR4 QSFP-DD (4 x 100G PAM4, 1311 nm, MPO-
 
 ## Host models with matching ports
 
-Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 400gbase-x-qsfpdd ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|

@@ -96,7 +96,7 @@ OEM part numbers marketed for single-wavelength 100G over 10 km SMF (1310 nm, 53
 
 ## Host models with matching ports
 
-Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|

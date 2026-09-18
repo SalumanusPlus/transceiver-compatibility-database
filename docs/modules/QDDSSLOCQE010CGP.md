@@ -78,17 +78,41 @@ No measured batches published yet. Values below are datasheet limits.
 
 ## Coding compatibility register
 
-Source: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03 that backs the other six modules here. The record exists because every module needs one and because an empty register is itself a fact worth publishing: nothing is known about which hosts this module has been coded for, including the native GBC coding, which is assumed for the other modules only because their product pages list it. Fill from a register snapshot or a product-page list. Snapshot 2026-09-17.
+Source: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03 that backs the first six modules in this dataset: there are no register row ids behind these rows and no lab or field confirmation is held for any of them, so every host row is status=untested. Four of the nine entries carry a part number. Snapshot 2026-09-18.
 
 | Host vendor | OEM part number | Status | Notes |
 |---|---|---|---|
+| GBC Photonics | QDDSSLOCQE010CGP | ✅ compatible | Native coding, factory default. The product page labels this row 'ex. Cisco&Others'. |
+| Arista | QDD-400G-LR4 | ➖ untested | The part number carries no reach suffix where the Juniper entry's does. 400G LR4 is sold in more than one reach class and the list does not say which Arista part is meant. Confirm the reach before substituting. |
+| Ciena | - | ➖ untested | Listed with no Ciena part number. |
+| Cisco | - | ➖ untested | Listed with no Cisco part number. |
+| Huawei | - | ➖ untested | Listed as a generic 400G QSFP-DD port with no separate Huawei part number. |
+| Infinera | ZXS-QDL4ZZZZ-00 | ➖ untested | One character from the Infinera part listed against the DR4 module here, ZXS-QDD4ZZZZ-00: D for DR4, L for LR4. Worth care on an order form. |
+| Juniper | 740-096176 (QDD-400G-LR4-10) | ➖ untested | The -10 suffix names the 10 km reach class, matching this module. |
+| UfiSpace | - | ➖ untested | Listed as a generic 400G QSFP-DD port with no separate UfiSpace part number. |
+| Viavi | - | ➖ untested | Viavi makes test and measurement platforms, not switches. This is the first test-equipment vendor in any register in this dataset; a coding for it exists so the module can be driven by field test gear. |
+
+## OEM part numbers: 400G-LR4-10 QSFP-DD
+
+OEM part numbers marketed for 400G LR4 at 10 km in QSFP-DD (4 x 100G PAM4 on the CWDM grid, duplex LC). Note two traps. First, this class is CWDM despite the LR4 name — the 100G LR4 parts use LAN-WDM and will not interoperate with it. Second, 400G LR4 exists in more than one reach class, and only the Juniper entry here names one. Ciena, Cisco, Huawei, UfiSpace and Viavi appear in the coding register with no part number of their own and so have no row.
+
+| Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
+|---|---|---|---|---|---|
+| Arista | QDD-400G-LR4 | equivalent | ➖ untested | - | Reach class not stated on the source list; 400G LR4 is sold in more than one. Confirm before substituting.; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Infinera | ZXS-QDL4ZZZZ-00 | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Juniper | 740-096176 (QDD-400G-LR4-10) | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
 
 ## Host models with matching ports
 
-Models whose device-type definition lists 100GBASE-X QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 400gbase-x-qsfpdd ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|
+| [Arista](../hosts/arista-qsfpdd.md) | ➖ untested | 35 | 546 | - |
+| [Ciena](../hosts/ciena-qsfpdd.md) | ➖ untested | 8 | 94 | - |
+| [Cisco](../hosts/cisco-qsfpdd.md) | ➖ untested | 18 | 337 | - |
+| [Juniper](../hosts/juniper-qsfpdd.md) | ➖ untested | 32 | 764 | - |
+| [UfiSpace](../hosts/ufispace-qsfpdd.md) | ➖ untested | 1 | 2 | - |
 
 ## Test records
 

@@ -1,0 +1,57 @@
+{
+  "id": "400g-lr4-10-qsfp-dd",
+  "standard": "400G-LR4-10",
+  "form_factor": "QSFP-DD",
+  "description": "OEM part numbers marketed for 400G LR4 at 10 km in QSFP-DD (4 x 100G PAM4 on the CWDM grid, duplex LC). Note two traps. First, this class is CWDM despite the LR4 name — the 100G LR4 parts use LAN-WDM and will not interoperate with it. Second, 400G LR4 exists in more than one reach class, and only the Juniper entry here names one. Ciena, Cisco, Huawei, UfiSpace and Viavi appear in the coding register with no part number of their own and so have no row.",
+  "gbc_modules": [
+    "QDDSSLOCQE010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for QDDSSLOCQE010CGP, read 2026-09-18. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Arista",
+      "part_number": "QDD-400G-LR4",
+      "relation": "equivalent",
+      "relation_note": "Reach class not stated on the source list; 400G LR4 is sold in more than one. Confirm before substituting.",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Infinera",
+      "part_number": "ZXS-QDL4ZZZZ-00",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-096176 (QDD-400G-LR4-10)",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}
