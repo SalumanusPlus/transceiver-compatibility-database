@@ -74,6 +74,12 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Supermicro | TRX-100GbE-SR4-FIN | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ✅ kompatibel |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ZTE | 033030600022 | ➖ nicht getestet |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | GBC Photonics | - | ✅ kompatibel |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | Arista | - | ➖ nicht getestet |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | Cisco | - | ➖ nicht getestet |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | Dell | - | ➖ nicht getestet |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | Extreme | - | ➖ nicht getestet |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | Huawei | - | ➖ nicht getestet |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Arista | - | ➖ nicht getestet |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Dell | - | ➖ nicht getestet |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Huawei | - | ➖ nicht getestet |

@@ -9,6 +9,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ untested | 10403 (untested) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ conditional | - (conditional) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | 100G-QSFP28-SR4-I (compatible) |
+| [Q28SSLABWE020CGP](../modules/Q28SSLABWE020CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ⚠️ conditional | - (conditional) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | 100G-QSFP28-CWDM4-2KM (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | 10403 (compatible) |

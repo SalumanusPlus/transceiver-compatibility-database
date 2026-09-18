@@ -16,6 +16,7 @@ QSFP28 BiDi TX: 1271nm 20km LC SINGLE RATE 100GbE Single Mode EML+PIN
 | Lanes x rate | 1 x 106.25 Gb/s (PAM4) |
 | Transmitter / receiver | EML / PIN |
 | Product page conflict | transmit wavelength — page says 1290 nm, datasheet says 1271 nm; the datasheet is followed |
+| Product page conflict | operating case temperature — page says -5 to 75 C, datasheet says 0 to 70 C; the datasheet is followed |
 | BiDi | side A · TX 1271.0 nm · RX 1331.0 nm · pairs with Q28SSLBBWE020CGP |
 | Fiber / reach | SMF 9/125 um / SMF 20000 m |
 | Connector | LC simplex |
@@ -66,17 +67,28 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Rejestr kompatybilności kodowań
 
-Źródło: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Six entries and not one carries a part number, including the GBC Photonics row — the thinnest list in this dataset. A row without a part number records that some coding exists for that host and nothing about which of its optics the module is meant to replace. Note also that the page carrying this list states two fields wrongly; see product_page_conflict on the module record. Snapshot 2026-09-18.
 
 | Producent hosta | Numer części OEM | Status | Uwagi |
 |---|---|---|---|
+| GBC Photonics | - | ✅ kompatybilny | Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number. |
+| Arista | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Arista part number. |
+| Cisco | - | ➖ nietestowany | Listed with no Cisco part number. |
+| Dell | - | ➖ nietestowany | Listed with no Dell part number. |
+| Extreme | - | ➖ nietestowany | Listed with no Extreme part number. |
+| Huawei | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Huawei part number. |
 
 ## Modele hostów z pasującymi portami
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Producent hosta | Kodowanie | Modele | Porty | Testowane |
 |---|---|---|---|---|
+| [Arista](../hosts/arista.md) | ➖ nietestowany | 143 | 2963 | - |
+| [Cisco](../hosts/cisco.md) | ➖ nietestowany | 54 | 814 | - |
+| [Dell](../hosts/dell.md) | ➖ nietestowany | 11 | 99 | - |
+| [Extreme Networks](../hosts/extreme.md) | ➖ nietestowany | 34 | 336 | - |
+| [Huawei](../hosts/huawei.md) | ➖ nietestowany | 20 | 192 | - |
 
 ## Rekordy testów
 

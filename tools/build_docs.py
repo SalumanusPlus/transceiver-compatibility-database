@@ -149,8 +149,8 @@ def module_page(lang, L, m):
         rows.append(("Tuning", f"{fr.get('min')}-{fr.get('max')} THz"
                                + (", " + " / ".join(f"{x} GHz" for x in sp) + " spacing" if sp else "")
                                + (" (ITU-T grid)" if m.get("wdm") == "DWDM" else "")))
-    if m.get("product_page_conflict"):
-        c = m["product_page_conflict"]
+    ppc = m.get("product_page_conflict")
+    for c in (ppc if isinstance(ppc, list) else [ppc] if ppc else []):
         rows.append(("Product page conflict",
                      f"{c.get('field','?')} — page says {c.get('product_page_says','?')}, "
                      f"datasheet says {c.get('datasheet_says','?')}; "

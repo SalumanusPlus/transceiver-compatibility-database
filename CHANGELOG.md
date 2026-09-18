@@ -3,6 +3,22 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.24.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLABWE020CGP`, the 20 km BiDi A-side: 6 rows from the product page list read 2026-09-18, all host rows `untested`. **Not one entry carries a part number**, the GBC Photonics row included — the thinnest list in this dataset. No OEM class file follows, because there is nothing to put in one.
+- `product_page_conflict` may now be a list. This module needs two.
+
+### The product page was revised, and it went both ways
+- The page text for this module has been read twice, on 2026-09-17 and 2026-09-18, and changed between the readings.
+- **Fixed:** module type and transmission type, which said "Duplex" and "Duplex" for a single-fibre BiDi part, now read "BiDi (WDM)" and "Simplex".
+- **Introduced:** operating case temperature moved from a correct 0 to 70 C to **-5 to 75 C**. Datasheet v.240426.02L gives 0 to 70 C and states no -5/75 figure anywhere. That pair does exist in this dataset — in the 10 km BiDi datasheet, where it is the *absolute maximum* operating case range, a survival limit. The page has either taken a figure from another document or promoted a survival range to an operating specification; either way it now overstates the usable range by 5 C at each end.
+- **Untouched:** transmit wavelength, still 1290 nm against a datasheet 1271 nm. Two errors fixed, one introduced, and the one that stops a link from coming up left alone.
+- `Q28SSLBBWE020CGP` carries a note that its own page has not been re-read since 2026-09-17, so it is not known whether the same revision reached it.
+
+### Still empty
+- Fifteen registers, of 25 modules.
+
 ## [0.23.0] - 2026-09-18
 
 ### Confirmed, not added

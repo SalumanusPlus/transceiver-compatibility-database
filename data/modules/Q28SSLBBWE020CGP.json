@@ -202,5 +202,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "product_page_revision_note": "The A-side page was revised between 2026-09-17 and 2026-09-18: module type and transmission type were corrected to \"BiDi (WDM)\" and \"Simplex\", the operating temperature was changed from a correct 0 to 70 C to an incorrect -5 to 75 C, and the transmit wavelength was left wrong. This B-side page has not been re-read since 2026-09-17, so it is not known whether the same revision reached it. Re-read before relying on any field of it."
 }

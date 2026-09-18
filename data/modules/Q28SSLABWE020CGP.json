@@ -25,13 +25,22 @@
     "counterpart_note": "Confirmed, not derived: the B-side datasheet is held here too and the wavelengths mirror exactly. The part number was predicted from the manufacturer scheme before that datasheet arrived, by substituting BB for AB, and the prediction was right.",
     "note": "A BiDi link needs one module of each side. Two A-side modules facing each other will not pass traffic. Note also that this part and the 40 km Q28SSLABWE040CGP carry the same AB code and are not interchangeable: they work on different wavelength pairs. The AB code says which side a module is, not which pair it belongs to."
   },
-  "product_page_conflict": {
-    "field": "transmit wavelength",
-    "product_page_says": "1290 nm",
-    "datasheet_says": "1271 nm",
-    "resolution": "datasheet",
-    "note": "The Salumanus product title for this code reads 'BiDi TX: 1290nm'. The datasheet states 1271 nm twice — in the part description and as the typical of a transmit window of 1264.5 to 1277.5 nm. 1290 nm falls outside that window entirely, so the two cannot both be describing this transmitter. The datasheet is followed. This is the most consequential product-page error found in this dataset so far: a BiDi module bought on the wrong wavelength pair does not link at all, and the buyer has no second chance to notice, because the part number does not carry the wavelength either."
-  },
+  "product_page_conflict": [
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "1290 nm",
+      "datasheet_says": "1271 nm",
+      "resolution": "datasheet",
+      "note": "The Salumanus product title for this code reads 'BiDi TX: 1290nm'. The datasheet states 1271 nm twice — in the part description and as the typical of a transmit window of 1264.5 to 1277.5 nm. 1290 nm falls outside that window entirely, so the two cannot both be describing this transmitter. The datasheet is followed. This is the most consequential product-page error found in this dataset so far: a BiDi module bought on the wrong wavelength pair does not link at all, and the buyer has no second chance to notice, because the part number does not carry the wavelength either. Still unfixed as of the page text read 2026-09-18, which corrected two other fields on the same page but not this one."
+    },
+    {
+      "field": "operating case temperature",
+      "product_page_says": "-5 to 75 C",
+      "datasheet_says": "0 to 70 C",
+      "resolution": "datasheet",
+      "note": "New in the page text read 2026-09-18; the text read 2026-09-17 said 0 to 70 C, which matched the datasheet. Datasheet v.240426.02L gives 0 to 70 C as the recommended operating case temperature and states no -5/75 figure anywhere. That pair does exist in this dataset — in the 10 km BiDi datasheet v.221006.01E, where it is the ABSOLUTE MAXIMUM operating case range, a survival limit rather than an operating one. So the page has either taken a figure from a different document or promoted a survival range to an operating specification. Either way it now overstates the temperature range a buyer can design to by 5 C at each end."
+    }
+  ],
   "wavelengths_nm": {
     "tx": {
       "min": 1264.5,
@@ -201,5 +210,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "product_page_revision_note": "The page text for this module has been read twice and changed between the readings. On 2026-09-17 it gave module type \"Duplex\" and transmission type \"Duplex\" for a single-fibre BiDi part; on 2026-09-18 both read \"BiDi (WDM)\" and \"Simplex\", which is correct. In the same revision the operating temperature moved from a correct 0 to 70 C to an incorrect -5 to 75 C, and the transmit wavelength stayed at 1290 nm against a datasheet 1271 nm. Two errors fixed, one introduced, and the one that stops a link from coming up left alone."
 }
