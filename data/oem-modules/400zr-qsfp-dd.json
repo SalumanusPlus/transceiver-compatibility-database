@@ -1,0 +1,29 @@
+{
+  "id": "400zr-qsfp-dd",
+  "standard": "400ZR",
+  "form_factor": "QSFP-DD",
+  "description": "OEM part numbers listed against the coherent 400ZR module QDDSSL75TEDSHCGP. One entry. A coherent line interface is not a coding problem the way a direct-detect module is: beyond accepting the identity, a host has to provision channel frequency, grid spacing and transmit power, and supply 16.5 W. An OEM cross-reference says nothing about whether it will do any of that.",
+  "gbc_modules": [
+    "QDDSSL75TEDSHCGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for QDDSSL75TEDSHCGP, read 2026-09-18. No coding register snapshot and no test record backs this row, so coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Cisco",
+      "part_number": "QDD-400G-ZR-S",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "C-band DWDM tunable (191.3-196.1 THz)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

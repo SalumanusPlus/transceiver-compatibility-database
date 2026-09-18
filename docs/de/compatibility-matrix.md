@@ -167,6 +167,7 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Nokia | - | ➖ nicht getestet |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | Raisecom | - | ➖ nicht getestet |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | UfiSpace | - | ➖ nicht getestet |
+| [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | Cisco | QDD-400G-ZR-S | ➖ nicht getestet |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | GBC Photonics | QDDSSLOCQE010CGP | ✅ kompatibel |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Arista | QDD-400G-LR4 | ➖ nicht getestet |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Ciena | - | ➖ nicht getestet |

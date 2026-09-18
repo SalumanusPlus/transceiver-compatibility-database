@@ -1,10 +1,12 @@
 {
   "module": "QDDSSL75TEDSHCGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. Host support matters more than usual for a coherent module: beyond accepting the coding, a host has to provision the channel frequency, the grid spacing and the transmit power, and to supply 16.5 W and the cooling for it. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row id, no lab or field confirmation, so the row is status=untested. One entry — the shortest list in this dataset, against the most expensive module in it. There is no GBC Photonics native row either, the third register here without one. For a coherent module that thinness is not surprising: accepting the coding is the least of what a host has to do, since it must also provision the channel frequency, the grid spacing and the transmit power, and supply 16.5 W with the cooling for it.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    { "host_vendor": "Cisco", "oem_pn": "QDD-400G-ZR-S", "status": "untested", "source": "vendor-published-list", "notes": "Cisco's own 400ZR part. The only entry on the list." }
+  ],
+  "last_updated": "2026-09-18"
 }

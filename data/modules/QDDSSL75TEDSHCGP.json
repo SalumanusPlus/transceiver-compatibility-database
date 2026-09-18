@@ -20,6 +20,22 @@
   "transmitter_note": "The part description and the laser field of the part number both say EML. That does not fit the rest of the document. A coherent 400ZR transmitter produces a dual-polarisation 16QAM constellation, which requires a tunable laser driving an I-Q modulator; an electro-absorption modulated laser modulates intensity only and cannot generate an I-Q constellation at all. The datasheet's own optical table confirms the coherent architecture by specifying I-Q amplitude imbalance and X/Y polarisation power difference, neither of which exists in an EML link. Recorded as printed and flagged, not corrected.",
   "receiver": "coherent, with local oscillator",
   "receiver_note": "The datasheet does not name a detector. It specifies a frequency offset acquisition range between the received signal and the local oscillator, which is a coherent receiver property.",
+  "product_page_conflict": [
+    {
+      "field": "receiver type",
+      "product_page_says": "APD",
+      "datasheet_says": "not named; a coherent receiver with a local oscillator",
+      "resolution": "datasheet",
+      "note": "A coherent receiver mixes the incoming signal with a local oscillator and takes its gain from that mixing, using balanced photodiodes. An avalanche photodiode supplies gain of its own at the cost of excess noise, which is what coherent detection exists to avoid needing. APD does not fit the architecture the datasheet describes — the same optical table that specifies an LO acquisition range, I-Q amplitude imbalance and X/Y polarisation power difference. This is the second impossible component claim on this part, after the EML in its own part description and part number. Recorded as printed on the page and not adopted."
+    },
+    {
+      "field": "reach",
+      "product_page_says": "120 km",
+      "datasheet_says": "target reach 80 km minimum, amplified link, noise limited",
+      "resolution": "datasheet",
+      "note": "These are not the same kind of statement and neither is simply wrong. 120 km is the reach class named by the part number: the distance field reads DSH, which the manufacturer scheme glosses as DCO Short Haul (120 km). 80 km is what the optical table specifies as a minimum target on an amplified, noise-limited link. The record keeps 80 km because it is the figure with a specification behind it, and notes 120 km as the class label. Anyone planning a span should treat 120 km as a category, not as a budget — the module has 2 dB of passive loss budget and its reach comes from amplifiers and OSNR."
+    }
+  ],
   "tunable": true,
   "frequency_thz": {
     "min": 191.3,

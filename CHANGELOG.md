@@ -3,6 +3,23 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.29.0] - 2026-09-18
+
+### Added
+- Coding register for `QDDSSL75TEDSHCGP`, the coherent 400ZR: **one row**, Cisco `QDD-400G-ZR-S`, `untested`. The shortest list in this dataset against its most expensive module, and the third register here with no GBC Photonics native row.
+- `data/oem-modules/400zr-qsfp-dd.json`: 1 OEM part number.
+
+### A second impossible component on the same part
+- The page gives the receiver as **APD**. A coherent receiver mixes the incoming signal with a local oscillator and takes its gain from that mixing, on balanced photodiodes; an avalanche photodiode supplies gain of its own at the cost of excess noise, which is what coherent detection exists to avoid needing. It does not fit the architecture the datasheet describes — the same optical table that specifies an LO acquisition range, I-Q amplitude imbalance and X/Y polarisation power difference.
+- This is the second impossible component claim on this module, after the EML that its own part description and part number both assert for a transmitter that must be a tunable laser with an I-Q modulator. Recorded as printed and not adopted; `receiver` stays "coherent, with local oscillator".
+
+### 120 km against 80 km, and both are true statements
+- The page gives the reach as 120 km, the datasheet as a minimum target of 80 km on an amplified, noise-limited link. Neither is simply wrong: **120 km is the reach class named by the part number** — the distance field reads `DSH`, which the manufacturer's own scheme glosses as DCO Short Haul (120 km) — while 80 km is the figure with a specification behind it.
+- The record keeps 80 km and notes 120 km as a class label. Anyone planning a span should read 120 km as a category rather than a budget: this module has 2 dB of passive loss budget and buys its reach with amplifiers and OSNR.
+
+### Still empty
+- Ten registers, of 25 modules.
+
 ## [0.28.0] - 2026-09-18
 
 ### Added

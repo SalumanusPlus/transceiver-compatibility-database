@@ -16,6 +16,8 @@ QSFP-DD Coherent DWDM ZR 75/100GHz DCO Short Haul LC SINGLE RATE 400GbE Single M
 | Lanes x rate | 1 x 425.0 Gb/s (16QAM) |
 | Transmitter / receiver | EML (as stated) / coherent, with local oscillator |
 | Tuning | 191.3-196.1 THz, 75 GHz / 100 GHz spacing (ITU-T grid) |
+| Product page conflict | receiver type — page says APD, datasheet says not named; a coherent receiver with a local oscillator; the datasheet is followed |
+| Product page conflict | reach — page says 120 km, datasheet says target reach 80 km minimum, amplified link, noise limited; the datasheet is followed |
 | Fiber / reach | SMF G.652 / SMF 80000 m |
 | Connector | LC duplex |
 | DDM | yes |
@@ -66,17 +68,27 @@ Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgr
 
 ## Kodierungs-Kompatibilitätsregister
 
-Quelle: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. Host support matters more than usual for a coherent module: beyond accepting the coding, a host has to provision the channel frequency, the grid spacing and the transmit power, and to supply 16.5 W and the cooling for it. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Quelle: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row id, no lab or field confirmation, so the row is status=untested. One entry — the shortest list in this dataset, against the most expensive module in it. There is no GBC Photonics native row either, the third register here without one. For a coherent module that thinness is not surprising: accepting the coding is the least of what a host has to do, since it must also provision the channel frequency, the grid spacing and the transmit power, and supply 16.5 W with the cooling for it. Snapshot 2026-09-18.
 
 | Hersteller des Hosts | OEM-Teilenummer | Status | Anmerkungen |
 |---|---|---|---|
+| Cisco | QDD-400G-ZR-S | ➖ nicht getestet | Cisco's own 400ZR part. The only entry on the list. |
+
+## OEM-Teilenummern: 400ZR QSFP-DD
+
+OEM part numbers listed against the coherent 400ZR module QDDSSL75TEDSHCGP. One entry. A coherent line interface is not a coding problem the way a direct-detect module is: beyond accepting the identity, a host has to provision channel frequency, grid spacing and transmit power, and supply 16.5 W. An OEM cross-reference says nothing about whether it will do any of that.
+
+| Hersteller des Hosts | OEM-Teilenummer | Beziehung | Kodierung | Datenblatt | Anmerkungen |
+|---|---|---|---|---|---|
+| Cisco | QDD-400G-ZR-S | gleichwertig | ➖ nicht getestet | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
 
 ## Host-Modelle mit passenden Ports
 
-Models whose device-type definition lists QSFP-DD ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 400gbase-x-qsfpdd ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
+| [Cisco](../hosts/cisco-qsfpdd.md) | ➖ nicht getestet | 18 | 337 | - |
 
 ## Testprotokolle
 
