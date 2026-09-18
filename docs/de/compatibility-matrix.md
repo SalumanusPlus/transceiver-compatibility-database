@@ -74,6 +74,12 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Supermicro | TRX-100GbE-SR4-FIN | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ✅ kompatibel |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ZTE | 033030600022 | ➖ nicht getestet |
+| [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | GBC Photonics | Q28SSL091E025CGP | ✅ kompatibel |
+| [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Ciena | - | ➖ nicht getestet |
+| [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Cisco | - | ➖ nicht getestet |
+| [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Edgecore | - | ➖ nicht getestet |
+| [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Huawei | - | ➖ nicht getestet |
+| [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Juniper | - | ➖ nicht getestet |
 | [Q28SSLABWE010CGP](../modules/Q28SSLABWE010CGP.md) | GBC Photonics | - | ✅ kompatibel |
 | [Q28SSLABWE010CGP](../modules/Q28SSLABWE010CGP.md) | Arista | - | ➖ nicht getestet |
 | [Q28SSLABWE010CGP](../modules/Q28SSLABWE010CGP.md) | Cisco | - | ➖ nicht getestet |

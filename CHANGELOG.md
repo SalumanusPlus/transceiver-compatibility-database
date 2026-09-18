@@ -3,6 +3,23 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.31.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL091E025CGP`, channel 91 of the O-band xWDM family: 6 rows from the product page list read 2026-09-18, all host rows `untested`. Only the native GBC row carries a part number, and unusually it carries the module's own — most recent lists in this dataset leave that row as N/A. The other seven channels' registers stay empty; their pages have not been read and it is not known whether their lists match.
+
+### A gap in the datasheet filled by the vendor's own page
+- The datasheet names no detector for this family. The channel 91 page says **APD**, which is consistent with everything the datasheet does say — a 25 km O-band link with integrated FEC and an average-power sensitivity of -15 dBm. `receiver` moves from null to APD on all eight channel records, labelled as coming from the product page rather than the datasheet, and applied family-wide because a detector type is not channel-specific.
+- Unlike the coherent module, where the page's APD claim contradicts the architecture its own datasheet describes, nothing here argues against it. The two claims are recorded differently for that reason.
+
+### The grid label is right by accident on this channel and wrong on half the family
+- The page's wavelength row reads "Lan-WDM nm" — **no figure at all**, where the product title on the same page gives 1304.58 nm.
+- The grid label is also wrong for the family. Channel 91 does sit on a LAN-WDM lane, so the label happens to hold here, but only four of the eight channels do. Channels 75, 85, 95 and 105 fall midway between LAN-WDM lanes at 1297.80, 1302.31, 1306.85 and 1311.43 nm. The datasheet is precise — O-band xWDM at 200 GHz spacing, *aligned to* the 800 GHz LAN-WDM grid — and aligned to a grid is not the same as being on it.
+- A buyer matching this module to a LAN-WDM multiplexer on the strength of that row would be right on four channels and wrong on four.
+
+### Still empty
+- Nine registers, of 25 modules.
+
 ## [0.30.0] - 2026-09-18
 
 ### A twelve-fibre module described as Duplex, on both parallel-optics pages
