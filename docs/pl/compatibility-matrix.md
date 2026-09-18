@@ -279,6 +279,13 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Nokia | 3HE11239AA | ➖ nietestowany |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | UfiSpace | - | ➖ nietestowany |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | Viavi | - | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | Ciena | - | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | Cisco | QSFP-100G-ER4L-S | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | Edgecore | ET7402-ER4 | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | Huawei | 02311YXR | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | Juniper | 740-071175 (QSFP-100G-ER4L) | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | Nokia | - | ➖ nietestowany |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | UfiSpace | - | ➖ nietestowany |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | GBC Photonics | Q28SSLOLQL080CGP | ✅ kompatybilny |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | Cisco | - | ➖ nietestowany |
 | [Q28SSMOBQD002CGP](../modules/Q28SSMOBQD002CGP.md) | GBC Photonics | - | ➖ nietestowany |

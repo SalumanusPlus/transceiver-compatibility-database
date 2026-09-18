@@ -30,6 +30,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | QSFP-100G-LR4-D (740-073859) (kompatibel) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nicht getestet | 740-071175 (QSFP-100G-ER4L) (nicht getestet), - (nicht getestet) |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | ➖ nicht getestet | 740-071175 (QSFP-100G-ER4L) (nicht getestet) |
 | [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | ➖ nicht getestet | 740-114928 (QSFP-DD-SR8) (nicht getestet) |
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nicht getestet | 740-085349 (QDD-400G-FR4) (nicht getestet) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nicht getestet | 740-096176 (QDD-400G-LR4-10) (nicht getestet) |

@@ -34,6 +34,7 @@
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP28-100G-LR4 (kompatybilny), 02311KNU (kompatybilny), 02311KNU-I (kompatybilny), 02312BSS (kompatybilny) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | 02311KNU (nietestowany), 02312BSS (nietestowany) |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nietestowany | 02311YXR (nietestowany) |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | ➖ nietestowany | 02311YXR (nietestowany) |
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 

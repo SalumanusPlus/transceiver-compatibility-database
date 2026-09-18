@@ -1,0 +1,71 @@
+{
+  "id": "100g-zr4-qsfp28",
+  "standard": "100G-ZR4",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers the GBC 100G ZR4 modules are coded as. **Read the relation field carefully here: not one of these is a ZR4 part.** ZR4 — four LAN-WDM lanes at 80 km with an SOA — has no IEEE PMD and, on the evidence of this list, no OEM part number of its own either. Every entry below is an ER4 or ER4L part, which is the 40 km class, and the GBC modules are coded to present themselves as one. That is a coding statement and not an optical one: the module still does 80 km on a 30 dB budget. What it means in practice is that a host inventories the module as a 40 km part, and any capacity planning or reach validation that reads the part number will under-report the link by half. relation=variant throughout for that reason. All rows are untested: they come from a published product-page list, not from the coding register. Two GBC modules sit behind this class — Q28SSLOLQE080CGP at 5.5 W and Q28SSLOLQL080CGP at 4.5 W, differing in position 10 of the part number — and only the first has a list naming host part numbers.",
+  "gbc_modules": [
+    "Q28SSLOLQE080CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Salumanus product page for Q28SSLOLQE080CGP, read 2026-09-18"
+  },
+  "modules": [
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-ER4L-S",
+      "relation": "variant",
+      "relation_note": "Cisco's 40 km ER4 lite part. The GBC module is coded as this and reaches 80 km.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM 1295-1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list. No register row, no lab or field confirmation."
+    },
+    {
+      "vendor": "Edgecore",
+      "part_number": "ET7402-ER4",
+      "relation": "variant",
+      "relation_note": "Edgecore's 40 km ER4 part. The GBC module is coded as this and reaches 80 km.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM 1295-1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list. No register row, no lab or field confirmation."
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "02311YXR",
+      "relation": "variant",
+      "relation_note": "Huawei part numbers carry no reach in the string, so the class of the part it names cannot be read from it here.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM 1295-1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list. No register row, no lab or field confirmation."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-071175",
+      "relation": "variant",
+      "relation_note": "Juniper's orderable number for QSFP-100G-ER4L, the 40 km part; the product page gives both forms. The GBC module is coded as this and reaches 80 km.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM 1295-1310nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list. No register row, no lab or field confirmation."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

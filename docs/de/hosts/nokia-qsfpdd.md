@@ -18,6 +18,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | 3HE10550AA (kompatibel), 3AL82074AA (kompatibel), 3FE73400AA (kompatibel) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nicht getestet | 3FE73402AA (nicht getestet), 3HE11239AA (nicht getestet) |
+| [Q28SSLOLQE080CGP](../modules/Q28SSLOLQE080CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [QDDSSLOLOE040CGP](../modules/QDDSSLOLOE040CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 
 ## Testprotokolle

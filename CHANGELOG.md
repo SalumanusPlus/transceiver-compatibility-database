@@ -3,6 +3,42 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.57.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSLOLQE080CGP`** — QSFP28 100G-ZR4, four LAN-WDM lanes, LC duplex, **80 km**, EML + PIN with an SOA, host FEC. Forty-second module.
+- Its register: 7 rows, four with real OEM part numbers. New OEM class `100g-zr4-qsfp28`.
+
+### This corrects a reading this dataset has carried since the reference file was written
+- `reference/gbc-part-number-scheme.md` has said that `Q28SSLOLQL080CGP` carries `L` — DFB/DML in the legend — while its description says EML, and counted that as **one of two proven instances where position 10 cannot be trusted**.
+- **That was the wrong diagnosis.** This module is a second, real, orderable ZR4 at 80 km with the same four LAN-WDM lanes, the same 8.0–12.5 dBm total launch, the same 6 dB extinction ratio, the same -28 dBm sensitivity, the same damage threshold and eye mask, and **the same 30.0 dB budget**. What differs is **5.5 W against 4.5 W**. The pair is a power pair: GBC uses `L` for the low-power half of its legend meaning and disregards the DFB/DML half, on a family the legend has no code for — an EML at low power. The field is not written wrongly; it is written with half its meaning.
+- **One genuine laser-field mismatch remains** in this dataset, `QDDSSL75TEDSHCGP`, whose `E` claims an EML for a coherent transmitter that cannot be one. Corrected on the reference file and on the `L` variant's record.
+
+### And it makes a known page defect considerably worse
+- The `Q28SSLOLQL080CGP` product page prints its part number twice, differing at position 10: `...QL080...` in the product code field and `...QE080...` in the key features line. This dataset read that as hesitation over an ambiguous code.
+- **The key features line names a different real product** — the 5.5 W part. A typo produces a string nobody sells and order entry catches it. Naming the wrong sibling produces a **valid order for the wrong module**, and nothing catches it until a line card's power budget does. **Order against the product code field.**
+- The same may be true of a second page. `Q28SSLOLQE040CGP` is printed as `...QD040...` in the GBC row of its own compatibility list. That was read as a second typo; it should now be re-checked, because **if a `Q28SSLOLQD040CGP` exists, that page is naming a sibling too.** No datasheet for such a part is held here.
+- The reference file now separates the three distinct risks position 10 carries: half-meaning, plain error, and being the only thing dividing two real products.
+
+### Two 80 km modules, and they are not alternatives
+- This one carries its own SOA, has 30.0 dB of budget and drives 80 km unaided. `Q28SSL0XXE080CGP` is one C-band DWDM carrier with 6.0 dB and no amplifier, for an amplified and dispersion-compensated line. Same number in the title, different engineering.
+- **This part's numbers do support its title**, unlike that one's. At the 0.32–0.40 dB/km G.652 shows at 1310 nm, 80 km is 26–32 dB against a 30.0 dB budget — tight at the worse end, which is what an 80 km part with an SOA should look like. And at 1310 nm chromatic dispersion on G.652 is near zero, which is why an O-band ZR4 needs no compensation where a C-band part does.
+
+### Two of these will destroy each other on a patch cord
+- Maximum average launch is **+6.5 dBm per lane** and the receiver damage threshold is **+6.5 dBm per lane** — exactly equal, **no margin at all**. The specified maximum average receive power is -7 dBm, 13.5 dB below the maximum launch, so a short link needs **at least 13.5 dB** of attenuation to stay in specification.
+
+### Every coded part number is a 40 km part
+- All four named host part numbers are ER4 or ER4L — Cisco `QSFP-100G-ER4L-S`, Edgecore `ET7402-ER4`, Juniper `740-071175 (QSFP-100G-ER4L)` — which is the 40 km class, against this module's 80 km. **ZR4 appears to have no OEM part number of its own.** The optics are unaffected, but a host inventories the module as a 40 km part and reach-based tooling will under-report the link by half. Recorded on every row and in the new class file, with `relation=variant` throughout.
+
+### Datasheet defects
+- **The running header has been injected into two table rows.** The supply voltage row reads "Supply Voltage VCC **Transceivers** 0 3.6 V" and the lane 1 transmit wavelength row reads "λC1 1299.02 -**Transceivers** 1301.09 nm". Figures either side are intact and recorded; the layout is not.
+- The receiver optical table labels its wavelength rows **"Transmit wavelengths"**.
+- The transmit wavelength rows leave the typical column empty, so **this sheet never states the four nominals** that every other LAN-WDM sheet here prints.
+- The feature list mentions no digital diagnostics, which every other GBC QSFP28 sheet does. `ddm` is recorded true on the MSA claim alone — weaker evidence than elsewhere.
+- Inter-lane launch power difference printed in **dBm**; a difference between two powers belongs in dB.
+- Relative humidity minimum **15 %**, the highest floor of any GBC sheet here.
+- Fifth NRZ instance of 0.57 UI and 228 mV with no PAM4 annotation, here with the symbols EW15/EH15. Confirms 0.55.0 again.
+
 ## [0.56.0] - 2026-09-18
 
 ### Added

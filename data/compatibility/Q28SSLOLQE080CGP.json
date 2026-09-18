@@ -1,0 +1,60 @@
+{
+  "module": "Q28SSLOLQE080CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Seven entries, four with real OEM part numbers, and **no native GBC Photonics row**. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so every row is status=untested. **One thing to read before quoting any of it:** every named part number here is an ER4 or ER4L part, and those are 40 km products. This module is 80 km. Coding is about what the host is told, so a host will inventory this as a 40 km module — see the individual rows. Nothing should be read across from the low-power sibling Q28SSLOLQL080CGP, whose own published list has two rows and names no host part number at all.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no Ciena part number."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-ER4L-S",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Cisco part number. ER4L is Cisco's 40 km lite product; this module is 80 km, so the host will report a 40 km part. The optics are unaffected and the coding is what was asked for, but reach-based tooling that reads the part number will under-report the link by half."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": "ET7402-ER4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Edgecore part number, and an ER4 — 40 km. Same caveat as the Cisco row."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02311YXR",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Huawei part number. Huawei numbers carry no reach in the string, so nothing can be read from it either way."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "740-071175 (QSFP-100G-ER4L)",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Both Juniper identifiers. ER4L again — Juniper's 40 km product against this module's 80 km. Same caveat as the Cisco row."
+    },
+    {
+      "host_vendor": "Nokia",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Nokia part number."
+    },
+    {
+      "host_vendor": "UfiSpace",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no UfiSpace part number. Nokia and UfiSpace appear together here and on the ER8 list, and on no other published list in this dataset — both are transport-oriented vendors, which fits an 80 km part."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

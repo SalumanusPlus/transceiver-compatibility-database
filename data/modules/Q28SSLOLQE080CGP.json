@@ -1,0 +1,158 @@
+{
+  "id": "Q28SSLOLQE080CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G-ZR4",
+  "standard_note": "No IEEE PMD covers a four-lane LAN-WDM interface at 80 km. ZR4 is an industry name for the class above ER4, and IEEE specifies neither ER4 at 40 km nor anything beyond it in this form factor. The applications list names \"100GBASE-ZR4\", which is not an IEEE designation.",
+  "msa": "QSFP28 MSA",
+  "ieee": null,
+  "ieee_note": "The feature list claims the QSFP28 MSA and makes no IEEE claim for the optical line.",
+  "description": "QSFP28 ZR4 1310nm 80km LC SINGLE RATE 100GbE Single Mode EML+PIN SOA",
+  "sibling_note": "**`Q28SSLOLQL080CGP` and this part differ in exactly one character: position 10, `L` against `E`. They are two real products and the difference is electrical power, not laser type.** This part draws 5.5 W maximum and 5.0 W typical; the `L` part is described as \"ZR4 **LOW POWER 4.5W**\" and draws 4.5 W. Both say EML+PIN SOA in their descriptions, and every optical figure the two datasheets share is identical — total launch 8.0 to 12.5 dBm, per-lane 2.0 to 6.5 dBm, extinction ratio 6 dB, SMSR 30 dB, sensitivity -28 dBm, damage threshold 6.5 dBm, the same eye mask, the same LOS thresholds. **Both give the same 30.0 dB average-power budget.** So GBC is using the `L` code for the low-power half of its meaning and disregarding the DFB/DML half, and this is the third pair in this dataset where position 10 separates two orderable products rather than describing one. See laser_code_note.",
+  "laser_code_note": "This part corrects a reading recorded in `reference/gbc-part-number-scheme.md` since that file was written. The `L` variant's transmitter is an EML while the legend reads `L` as DFB/DML, and the reference treated that as a mismatch in an ambiguous field — one of two proven instances where position 10 cannot be trusted. **The better explanation is now visible: `L` is being used for its power class and not its laser type, and `E` is the standard-power member of the same pair.** The field is not being written wrongly here; it is being used with only half of its legend meaning, on a module family the legend has no code for — an EML at low power. The reference file is corrected accordingly, and the warning about position 10 stands for a different reason than it did.",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Four electrical lanes to four optical lanes, one for one. The feature list states the 103.125 Gb/s aggregate.",
+  "modulation": "NRZ",
+  "modulation_note": "From the Salumanus product page. The datasheet does not name it; 25.78125 Gb/s per lane with an eye mask and no TDECQ is the NRZ arrangement.",
+  "transmitter": "EML",
+  "transmitter_note": "The part description says EML. The datasheet's feature list does not name the laser type at all.",
+  "receiver": "PIN",
+  "receiver_note": "The part description says PIN, with an SOA in front of it — see optical_amplifier. The product page writes the pair as \"PIN+SOA\".",
+  "optical_amplifier": "SOA",
+  "optical_amplifier_note": "A semiconductor optical amplifier inside the module, named in the part description as EML+PIN SOA. This is what makes a -28 dBm average-power sensitivity possible and it is why this module reaches 80 km on its own, unlike the C-band DWDM part in this dataset which needs an external EDFA and a dispersion compensator. Same arrangement as the low-power sibling.",
+  "wdm": "LAN-WDM",
+  "wdm_note": "Four LAN-WDM lanes multiplexed onto one duplex pair — the feature list calls it a \"4 LAN-WDM lanes MUX/DEMUX design\". The same four wavelengths as every other LAN-WDM module here.",
+  "fec_required": true,
+  "fec_note": "The applications list is explicit: \"100G 80km applications **with FEC on host side**\". The optical table states no pre-FEC BER, so the requirement rests on that line alone — but it is stated in words, which most GBC sheets do not do.",
+  "wavelengths_nm": {
+    "lane0": { "min": 1294.53, "max": 1296.59 },
+    "lane1": { "min": 1299.02, "max": 1301.09 },
+    "lane2": { "min": 1303.54, "max": 1305.63 },
+    "lane3": { "min": 1308.09, "max": 1310.19 }
+  },
+  "wavelengths_note": "The datasheet gives minimum and maximum only, with no typical column filled — unlike most LAN-WDM sheets here, which also print 1295.56, 1300.05, 1304.58 and 1309.14 nm as the nominals. The windows are the standard ones and the nominals are their midpoints, but this document does not state them.",
+  "fiber": "SMF",
+  "fiber_note": "The datasheet names no fibre grade.",
+  "reach_m": { "SMF": 80000 },
+  "reach_note": "Up to 80 km on single-mode fibre, with host FEC. Unlike the C-band DWDM 80 km part in this dataset, this one carries its own amplifier and the 30.0 dB budget supports the distance without external line equipment.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G",
+  "electrical_interface_note": "The feature list says a hot-pluggable 38-pin electrical interface, which is the QSFP28 pin count.",
+  "ddm": true,
+  "ddm_note": "Not stated in the feature list on this sheet, which is unusual — the low-power sibling's page and most GBC sheets name digital diagnostics explicitly. Recorded true on the QSFP28 MSA claim, which is weaker evidence than elsewhere in this dataset.",
+  "temperature_c": { "case_min": 0, "case_max": 70, "storage_min": -40, "storage_max": 85 },
+  "humidity_pct": { "min": 15, "max": 85 },
+  "humidity_note": "Printed in the absolute maximum table, so a storage limit. The minimum is **15 %**, the highest floor of any GBC sheet in this dataset — the others give 0, 5 or 10 %.",
+  "product_page_conflict": [
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "Długość fali TX: 1310 nm",
+      "datasheet_says": "four LAN-WDM lanes spanning 1294.53 to 1310.19 nm",
+      "resolution": "datasheet",
+      "note": "1310 nm is a band label. Here the page's transmission-method row says \"4x LAN-WDM\", which at least states that the module is multiplexed and how many lanes — better than the ER8 page, which says neither, and worse than the LR4 and eLR4 pages, which list all four wavelengths."
+    },
+    {
+      "field": "module type and transmission type",
+      "product_page_says": "Typ modułu: Duplex; Typ transmisji: Duplex",
+      "datasheet_says": "LC duplex connector, four LAN-WDM lanes multiplexed",
+      "resolution": "partly correct",
+      "note": "Duplex is right — a two-fibre LC link. It is still not a transmission method, and on this page it contradicts the transmission-method row two lines below, which correctly says 4x LAN-WDM."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-zr4-1310nm-80km-lc-single-rat-14271-100000-22337.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2022-09-16. The low-power sibling's sheet is v.240128.01H, sixteen months later — so the standard-power part documented here is the earlier of the two, and the low-power variant came afterwards.",
+    "revision": "v.220916.03H",
+    "retrieved": "2026-09-18",
+    "defects": [
+      "**The running header has been injected into two table rows.** The absolute maximum table's supply voltage row reads \"Supply Voltage VCC **Transceivers** 0 3.6 V\", and the transmit wavelength row for lane 1 reads \"λC1 1299.02 -**Transceivers** 1301.09 nm\". The word is the second line of the page header, \"QSFP28 Series Transceivers\", landing inside the tables. The figures either side of it are intact and are recorded; the layout is not.",
+      "The receiver optical table labels its wavelength rows \"**Transmit** wavelengths\". They are the receive windows and they are identical to the transmit ones, so nothing is lost, but the label is copied from the table above.",
+      "The transmit wavelength rows give a minimum and a maximum and leave the typical column empty. Every other LAN-WDM sheet in this dataset prints the four nominals as well.",
+      "The feature list does not mention digital diagnostic monitoring, which every other GBC QSFP28 sheet here does."
+    ],
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_typ": 5.0,
+    "power_draw_w_max": 5.5,
+    "power_note": "The feature list says \"Maximum power consumption 5.5W\" and the electrical table gives 5.0 W typical and 5.5 W maximum. For once the two agree exactly, with no \"<\" against \"≤\" mismatch. The low-power sibling is 4.5 W.",
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 15, "max": 85 },
+      "supply_voltage_v": { "min": 0, "max": 3.6 },
+      "note": "No damage threshold row here; the figure appears only in the optical table, at 6.5 dBm per lane."
+    },
+    "tx": {
+      "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
+      "lane_wavelength_windows_nm": {
+        "lane0": { "min": 1294.53, "max": 1296.59 },
+        "lane1": { "min": 1299.02, "max": 1301.09 },
+        "lane2": { "min": 1303.54, "max": 1305.63 },
+        "lane3": { "min": 1308.09, "max": 1310.19 }
+      },
+      "smsr_db_min": 30,
+      "total_avg_launch_power_dbm": { "min": 8.0, "max": 12.5 },
+      "avg_launch_power_per_lane_dbm": { "min": 2.0, "max": 6.5 },
+      "launch_power_difference_between_lanes_db_max": 3,
+      "launch_power_difference_note": "The row is headed \"Difference in launch power between any two lanes (Average and OMA)\" and carries the unit dBm. A difference between two powers is a ratio and belongs in dB. Recorded as 3 dB.",
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "extinction_ratio_db_min": 6,
+      "optical_return_loss_tolerance_db_max": 20,
+      "reflectance_db_max": -12,
+      "eye_mask": { "X1": 0.25, "X2": 0.4, "X3": 0.45, "Y1": 0.25, "Y2": 0.28, "Y3": 0.4 }
+    },
+    "rx": {
+      "signaling_speed_gbps_per_lane": "25.78125 ± 100 ppm",
+      "lane_wavelength_windows_nm": "identical to the transmit table, though labelled Transmit wavelengths",
+      "avg_receive_power_per_lane_dbm": { "min": -28, "max": -7 },
+      "reflectance_db_max": -26,
+      "sensitivity_avg_per_lane_dbm_max": -28,
+      "damage_threshold_per_lane_dbm_min": 6.5,
+      "los_assert_dbm_min": -40,
+      "los_deassert_dbm_max": -29,
+      "los_hysteresis_db_min": 0.5,
+      "note": "Average power throughout — this sheet states no OMA sensitivity and no stressed sensitivity, so the budget below is in average power and is not comparable lane-for-lane with the OMA budgets of the other LAN-WDM modules here."
+    },
+    "electrical": {
+      "tx": {
+        "data_rate_gbps_per_lane_typ": 25.78125,
+        "differential_voltage_pk_pk_mv_max": 900,
+        "common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "eye_width_ui_min": 0.46,
+        "eye_height_mv_min": 95,
+        "eye_symbols": "EW15 / EH15"
+      },
+      "rx": {
+        "data_rate_gbps_per_lane_typ": 25.78125,
+        "differential_output_voltage_swing_mv_max": 900,
+        "eye_width_ui_min": 0.57,
+        "eye_height_mv_min": 228,
+        "eye_symbols": "EW15 / EH15"
+      },
+      "note": "0.57 UI and 228 mV again on an NRZ module with no PAM4 annotation — the fifth instance in this dataset, after SR4, SWDM4, the LR4 DML sheet and the dual-rate eLR4. The symbols EW15 and EH15 point at a 1E-15 probability, which no other GBC sheet here states. It confirms once more the reading settled in release 0.55.0: those are GBC's NRZ figures."
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The budget is in average power, as the datasheet states both ends that way; it is not comparable lane-for-lane with the OMA budgets of the other LAN-WDM modules here.",
+    "avg_power_link_budget_db": {
+      "value": 30.0,
+      "formula": "tx.avg_launch_power_per_lane_dbm.min - rx.sensitivity_avg_per_lane_dbm_max = 2.0 - (-28). Identical to the low-power sibling's, from identical figures. Largest budget in this dataset by a wide margin."
+    },
+    "reach_sanity_note": "Unlike the C-band DWDM 80 km part in this dataset, this one's numbers support its title. Using the 0.32 to 0.40 dB/km that G.652 shows at 1310 nm — a textbook range, not a datasheet figure — 80 km of fibre is 26 to 32 dB. The 30.0 dB budget sits inside that at the better end and is tight at the worse end, which is what an 80 km part with an SOA in front of the receiver should look like. There is no dispersion figure on this sheet at all, and at 1310 nm chromatic dispersion is near zero on G.652, which is why an O-band ZR4 can do without the compensation a C-band part needs.",
+    "back_to_back_warning": "**Two of these on a short patch cord will destroy each other.** Maximum average launch is +6.5 dBm per lane and the receiver damage threshold is +6.5 dBm per lane — exactly equal, so there is no margin at all, and the specified maximum average receive power is -7 dBm, which is 13.5 dB below the maximum launch. A short link needs at least **13.5 dB** of attenuation to stay in specification and any direct connection sits at the damage limit. This is a module with an SOA and a 30 dB budget; treat it like a long-haul transmitter.",
+    "comparison_note": "Two 80 km modules in this dataset and they are not alternatives. This one is four LAN-WDM lanes with an SOA inside, 30.0 dB of budget, and it drives 80 km unaided. Q28SSL0XXE080CGP is one C-band DWDM carrier with 6.0 dB and no amplifier, meant for an amplified and dispersion-compensated line carrying many channels. Same number in the title, different engineering and different price.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No IEEE PMD covers this interface, so there is no clause to cite for a channel allowance."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [ "RoHS 2.0" ],
+  "compliance_note": "The feature list says RoHS 2.0 and the front page says RoHS Compliant. No laser safety standard is cited and there is no laser safety section, which for a module launching up to +12.5 dBm total is a gap worth querying.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

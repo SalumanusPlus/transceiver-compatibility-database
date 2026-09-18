@@ -101,7 +101,8 @@ without qualification; it no longer can.
 | `Q28SSLOCQD002CG**E**` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSMOBQD002CGP` | 100G PSM | QSFP28 | single-mode | **MPO/MPT** | O-band, 1 λ | 4 | DFB/DML | 2 km |
 | `Q28SSL0xxE080CGP` | 100G DWDM 100 GHz | QSFP28 | single-mode | LC/UPC | **100 GHz channel no.** | 1 | EML | 80 km |
-| `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
+| `Q28SSLOLQE080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 80 km, 5.5 W |
+| `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L — power class, not laser** | 80 km, 4.5 W |
 | `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
@@ -130,25 +131,40 @@ below marks that second point.
 
 The legend pairs laser type with a power class: `E` is EML, `H` is EML high power, `D` is DFB/DML,
 `L` is DFB/DML low power. There is no code for an EML at low power, and `Q28SSLOLQL080CGP` needs
-one — its description reads "EML+PIN SOA" and "LOW POWER 4.5W". It carries `L`, which the legend
-reads as DFB/DML. So the field says DFB/DML and the description says EML, and the low power in
-question is electrical consumption rather than a laser class.
+one — its description reads "EML+PIN SOA" and "LOW POWER 4.5W".
 
-That is the second laser-field mismatch here, after `QDDSSL75TEDSHCGP`, whose `E` claims an EML
-for a coherent transmitter that cannot be one. Both are marked with an asterisk in the table. The
-laser field is the one position in this scheme that should not be trusted without the datasheet.
+**Corrected 2026-09-18.** This file previously called that a mismatch: the field said DFB/DML, the
+description said EML, and it was counted as one of two proven instances where position 10 cannot be
+trusted. `Q28SSLOLQE080CGP` arrived and showed what is really going on. It is a second, real,
+orderable ZR4 at 80 km, with the same four LAN-WDM lanes, the same 8.0 to 12.5 dBm total launch, the
+same 6 dB extinction ratio, the same -28 dBm sensitivity and the same 30.0 dB budget — and **5.5 W
+against the other's 4.5 W**. So the pair is a power pair. GBC is using `L` for the low-power half of
+its legend meaning and disregarding the DFB/DML half, on a family the legend has no code for. The
+field is not written wrongly here; it is written with half its meaning.
 
-The vendor's own product page for `Q28SSLOLQL080CGP` makes the point for us. It prints the part
-number twice and the two copies differ at position 10 and nowhere else — `...QL080...` in the product
-code field, `...QE080...` in the key features line. Whoever wrote that page hesitated between the
-DFB/DML code and the EML code in exactly the field that has no entry for this module. A part number
-copied from that line is a different sixteen-character code; order against the product code.
+That leaves **one** genuine laser-field mismatch in this dataset, `QDDSSL75TEDSHCGP`, whose `E`
+claims an EML for a coherent transmitter that cannot be one.
 
-It happened again on a different page. `Q28SSLOLQE040CGP` is printed as `...QD040...` — `D`,
-DFB/DML — in the GBC row of its own compatibility list, against `E`, EML, in its product code and in
-a datasheet that says EML+APD. Two independent pages, two different wrong letters, one field.
-Position 10 is where these part numbers get written wrong. A number copied from anywhere but the
-product code should be checked against the datasheet before it reaches an order form.
+**The correction makes the page defect worse, not better.** The product page for
+`Q28SSLOLQL080CGP` prints the part number twice and the two copies differ at position 10 and nowhere
+else — `...QL080...` in the product code field, `...QE080...` in the key features line. That is not
+hesitation over an ambiguous code: **the key features line names a different real product**, the
+5.5 W sibling. A typo produces a sixteen-character string nobody sells, and order entry catches it.
+Naming the wrong sibling produces a valid order for the wrong module, and nothing catches it until
+the power budget of a line card does. Order against the product code field.
+
+The same thing may be happening on a second page and this file cannot yet say. `Q28SSLOLQE040CGP` is
+printed as `...QD040...` — `D`, DFB/DML — in the GBC row of its own compatibility list, against `E`
+in its product code and in a datasheet that says EML+APD. That was read as a second typo. In light of
+the ZR4 pair it should be re-checked: **if a `Q28SSLOLQD040CGP` exists, that page is naming a sibling
+too.** No datasheet for such a part is held here.
+
+Position 10 therefore carries three different risks at once, and they need separating. It can be
+written with only half its legend meaning (`L` on the ZR4 pair). It can be simply wrong
+(`QDDSSL75TEDSHCGP`). And it can be the **only** thing distinguishing two products that are both
+real and both orderable — the ZR4 power pair, and `Q28SSLOLQE010CGP` against `Q28SSLOLQD010CGP`,
+where it separates an EML from a DML. A number copied from anywhere but the product code field
+should be checked against the datasheet before it reaches an order form.
 
 ## Where the names confuse, the part numbers do not
 
