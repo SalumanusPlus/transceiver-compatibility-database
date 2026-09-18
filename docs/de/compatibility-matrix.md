@@ -74,6 +74,11 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | Supermicro | TRX-100GbE-SR4-FIN | ➖ nicht getestet |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ✅ kompatibel |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ZTE | 033030600022 | ➖ nicht getestet |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Arista | - | ➖ nicht getestet |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Dell | - | ➖ nicht getestet |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Huawei | - | ➖ nicht getestet |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Juniper | 740-173676 (QSFP-100G-ERBD-U) | ➖ nicht getestet |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Nokia | - | ➖ nicht getestet |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ✅ kompatibel |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ✅ kompatibel |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Edgecore | - | ✅ kompatibel |

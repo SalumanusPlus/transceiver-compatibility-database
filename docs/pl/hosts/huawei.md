@@ -11,6 +11,7 @@
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nietestowany | OSN010N24 (nietestowany), 34061478 (nietestowany) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | 02311GBW (kompatybilny), 02313URQ (kompatybilny) |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | 02311MNN (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP28-100G-LR4 (kompatybilny), 02311KNU (kompatybilny), 02311KNU-I (kompatybilny), 02312BSS (kompatybilny) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | - (nietestowany) |

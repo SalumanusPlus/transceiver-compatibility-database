@@ -11,6 +11,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nicht getestet | 3HE10550AA (nicht getestet) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatibel | 3HE10551AA (kompatibel) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | 1AB474800004 (kompatibel) |
+| [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatibel | - (kompatibel) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ bedingt kompatibel | - (bedingt kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | 3HE10550AA (kompatibel), 3AL82074AA (kompatibel), 3FE73400AA (kompatibel) |

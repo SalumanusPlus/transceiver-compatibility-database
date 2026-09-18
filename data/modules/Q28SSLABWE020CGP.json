@@ -50,7 +50,7 @@
     "SMF": 20000
   },
   "connector": "LC simplex",
-  "connector_note": "The datasheet and the product title say only 'LC'. A BiDi module transmits and receives on different wavelengths over one fibre, so the connector is a simplex LC. Recorded as simplex with the datasheet's silence noted.",
+  "connector_note": "The datasheet and the product title say only 'LC'. A BiDi module transmits and receives on different wavelengths over one fibre, so the connector is a simplex LC. Recorded as simplex with the datasheet's silence noted. The product page for this part contradicts the reading: its technical data gives the module type as \"Duplex\" and the transmission type as \"Duplex\". A BiDi module works on one fibre by definition, so that is wrong. The 40 km BiDi page, read 2026-09-18, gets it right — \"BiDi (WDM)\" and \"Simplex\" — which shows the vendor can describe these parts correctly and did not here. Together with the transmit wavelength recorded in product_page_conflict, this page carries two independent errors about the same module.",
   "electrical_interface": "4x25G",
   "electrical_interface_note": "Datasheet describes a 100 ohm differential impedance system and gives no lane count for the electrical side; 4x25G is the QSFP28 arrangement and is recorded on that basis, not on a datasheet statement.",
   "ddm": true,

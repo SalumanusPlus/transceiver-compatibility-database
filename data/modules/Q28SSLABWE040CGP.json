@@ -27,15 +27,25 @@
     "note": "A BiDi link needs one module of each side. Two A-side modules facing each other will not pass traffic: both would transmit on 1309.14 nm and listen on 1304.58 nm. This is the single most consequential fact about ordering this part and it appears in neither the product title nor the datasheet body — only in the part number."
   },
   "wavelengths_nm": {
-    "tx": { "min": 1308.61, "typ": 1309.14, "max": 1309.66 },
-    "rx": { "min": 1304.06, "typ": 1304.58, "max": 1305.1 }
+    "tx": {
+      "min": 1308.61,
+      "typ": 1309.14,
+      "max": 1309.66
+    },
+    "rx": {
+      "min": 1304.06,
+      "typ": 1304.58,
+      "max": 1305.1
+    }
   },
   "wavelengths_note": "The two wavelengths are lanes 3 and 2 of the LAN-WDM grid used by the LR4 modules in this dataset — 1309.14 nm and 1304.58 nm are exactly Q28SSLOLQE010CGP's lane3 and lane2 centres. The BiDi pair is cut from a grid the dataset already holds, which makes the values checkable against another record rather than only against this datasheet.",
   "fiber": "SMF 9/125 um",
-  "reach_m": { "SMF": 40000 },
+  "reach_m": {
+    "SMF": 40000
+  },
   "reach_note": "Longest reach in this dataset, four times the 10 km parts.",
   "connector": "LC simplex",
-  "connector_note": "The datasheet and the product title say only 'LC'. A BiDi module transmits and receives on different wavelengths over one fibre, so the connector is a simplex LC, and the mechanical drawing shows a single ferrule. Recorded as simplex with the datasheet's silence noted: someone ordering duplex patch cords for this module has bought one cord too many and will connect it wrongly.",
+  "connector_note": "The datasheet and the product title say only 'LC'. A BiDi module transmits and receives on different wavelengths over one fibre, so the connector is a simplex LC, and the mechanical drawing shows a single ferrule. Recorded as simplex with the datasheet's silence noted: someone ordering duplex patch cords for this module has bought one cord too many and will connect it wrongly. Confirmed in release 0.22.0 by the Salumanus product page, which was not held when this record was written: its technical data gives the module type as \"BiDi (WDM)\" and the transmission type as \"Simplex\" outright. The inference stands; it is now also stated by the vendor.",
   "electrical_interface": "4x25G",
   "ddm": true,
   "laser_safety": "Class 1",
@@ -45,7 +55,10 @@
     "storage_min": -40,
     "storage_max": 85
   },
-  "humidity_pct": { "min": 15, "max": 85 },
+  "humidity_pct": {
+    "min": 15,
+    "max": 85
+  },
   "fec_required": true,
   "fec_note": "Datasheet note 2 on the reach row: 'Distances are based on FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC.' The bit error rate is specified as 2.4E-4, a pre-FEC figure, and the receiver sensitivities are measured against it.",
   "datasheet": {
@@ -53,15 +66,28 @@
     "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2024-08-02 — the newest document in this dataset.",
     "revision": "v.240802.01L",
     "retrieved": "2026-09-17",
-    "supply_voltage_v": { "min": 3.13, "typ": 3.3, "max": 3.47 },
+    "supply_voltage_v": {
+      "min": 3.13,
+      "typ": 3.3,
+      "max": 3.47
+    },
     "supply_voltage_note": "3.13 to 3.47 V. Every other GBC datasheet in this dataset gives 3.135 to 3.465 V. The difference is rounding, not a different part, but it is recorded as printed.",
     "power_draw_w_max": 4.5,
     "supply_current_a_max": 1.435,
     "power_note": "Printed as 4500 mW and 1435 mA. Both sit in a table headed 'Transmitter Parameter', although supply current and power dissipation are module-level figures and not transmitter ones.",
     "absolute_maximum": {
-      "storage_temperature_c": { "min": -40, "max": 85 },
-      "relative_humidity_pct": { "min": 15, "max": 85 },
-      "supply_voltage_v": { "min": -0.5, "max": 3.6 }
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 15,
+        "max": 85
+      },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      }
     },
     "link": {
       "baud_rate_gbd": "53.125 ± 100 ppm",
@@ -71,14 +97,21 @@
       "reach_basis_note": "Datasheet note 2: 'Distances are based on FC-PI-6 Rev. 3.1 and IEEE 802.3 standards, with FEC.' FC-PI-6 is a Fibre Channel physical interface document, an unexpected reference for a 100G Ethernet part. Recorded as printed; neither document is held here."
     },
     "tx": {
-      "launch_power_avg_dbm": { "min": 1.7, "max": 7.1 },
+      "launch_power_avg_dbm": {
+        "min": 1.7,
+        "max": 7.1
+      },
       "launch_power_oma_dbm_min_tdecq_lt_1_4": 4.7,
       "launch_power_oma_dbm_min_tdecq_1_4_to_max": "3.3 + TDECQ",
       "launch_power_oma_dbm_max": 7.9,
       "oma_note": "Two-part minimum, flat at 4.7 dBm while TDECQ stays under 1.4 dB and sloped as 3.3 plus TDECQ above it, up to the 3.9 dB TDECQ limit.",
       "extinction_ratio_db_min": 5,
       "extinction_ratio_unit_note": "The table prints the unit for extinction ratio as dBm. Extinction ratio is a ratio and its unit is dB. Transcribed here as dB with the error noted.",
-      "center_wavelength_nm": { "min": 1308.61, "typ": 1309.14, "max": 1309.66 },
+      "center_wavelength_nm": {
+        "min": 1308.61,
+        "typ": 1309.14,
+        "max": 1309.66
+      },
       "tdecq_db_max": 3.9,
       "rin_15_oma_db_hz_max": -136,
       "optical_return_loss_tolerance_db_max": 15,
@@ -86,8 +119,15 @@
       "note": "Datasheet note 1: Class 1 laser safety per FDA/CDRH and EN (IEC) 60825."
     },
     "rx": {
-      "center_wavelength_nm": { "min": 1304.06, "typ": 1304.58, "max": 1305.1 },
-      "receive_power_avg_dbm": { "min": -16.0, "max": -3.4 },
+      "center_wavelength_nm": {
+        "min": 1304.06,
+        "typ": 1304.58,
+        "max": 1305.1
+      },
+      "receive_power_avg_dbm": {
+        "min": -16.0,
+        "max": -3.4
+      },
       "sensitivity_oma_dbm_max_tecq_lt_1_4": -13.8,
       "sensitivity_oma_dbm_max_tecq_1_4_to_3_9": "-15.2 + TECQ",
       "sensitivity_avg_dbm_max_tecq_lt_1_4": -14.0,
@@ -100,12 +140,26 @@
     },
     "electrical": {
       "tx": {
-        "input_differential_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
-        "differential_input_swing_mv_pp": { "min": 180, "max": 900 }
+        "input_differential_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "differential_input_swing_mv_pp": {
+          "min": 180,
+          "max": 900
+        }
       },
       "rx": {
-        "output_differential_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
-        "differential_output_swing_mv_pp": { "min": 300, "max": 900 }
+        "output_differential_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "differential_output_swing_mv_pp": {
+          "min": 300,
+          "max": 900
+        }
       }
     }
   },

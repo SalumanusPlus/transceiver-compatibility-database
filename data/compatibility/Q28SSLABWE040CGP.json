@@ -1,10 +1,16 @@
 {
   "module": "Q28SSLABWE040CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every row is status=untested. Five entries, one of which carries a part number. This is also the first register in this dataset with no GBC Photonics native row at all — every other list here names one, whether with a part number or as N/A. Whether that means no native coding is offered for this part, or simply that the row was omitted, the list does not say.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    { "host_vendor": "Arista", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Arista part number." },
+    { "host_vendor": "Dell", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Dell part number." },
+    { "host_vendor": "Huawei", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number." },
+    { "host_vendor": "Juniper", "oem_pn": "740-173676 (QSFP-100G-ERBD-U)", "status": "untested", "source": "vendor-published-list", "notes": "The only part number on this list, and it carries a side. ERBD reads as extended-reach BiDi, and the -U suffix marks one half of a pair — BiDi parts are sold in halves, as this module is. It is listed against the A-side, so the matching Juniper part for the B-side Q28SSLBBWE040CGP is presumably the other suffix. What U and its counterpart stand for is not stated on the list and is not assumed here; confirm the convention with the manufacturer before ordering a pair." },
+    { "host_vendor": "Nokia", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Nokia part number." }
+  ],
+  "last_updated": "2026-09-18"
 }

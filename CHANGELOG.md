@@ -3,6 +3,27 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.22.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLABWE040CGP`, the 40 km BiDi A-side: 5 host-vendor rows from the product page list read 2026-09-18, all `untested`.
+- `data/oem-modules/100g-er1-40-bidi-qsfp28.json`: 1 OEM part number.
+
+### First register with no native GBC row
+- Every other list in this dataset names GBC Photonics, with a part number or as N/A. This one does not. Whether that means no native coding is offered for the part or simply that the row was omitted, the list does not say, and the register says so rather than filling the gap.
+
+### An OEM part number that carries a side
+- Juniper `740-173676 (QSFP-100G-ERBD-U)` is the only part number on the list. ERBD reads as extended-reach BiDi and the `-U` suffix marks one half of a pair — the same way this module is one half of a pair. It is listed against the A-side, so the matching Juniper part for the B-side `Q28SSLBBWE040CGP` is presumably the other suffix. What `U` stands for is not stated and is not assumed; the record says to confirm the convention before ordering a pair. This is the first cross-vendor sign in this dataset that another manufacturer splits its BiDi catalogue the same way.
+
+### The simplex reading is now the vendor's too
+- Release 0.11.0 recorded the connector as simplex LC by inference: the datasheet says only "LC", and a BiDi module works on one fibre by definition. The product page, not held at the time, states it outright — module type "BiDi (WDM)", transmission type "Simplex".
+
+### Which makes the 20 km pages worse
+- The pages for `Q28SSLABWE020CGP` and `Q28SSLBBWE020CGP` give module type "Duplex" and transmission type "Duplex" for parts that are BiDi on one fibre. The 40 km page proves the vendor can describe these correctly. Each 20 km page now carries two independent errors about the same module: the transmit wavelength, recorded in `product_page_conflict` since release 0.12.0, and this. Both records say so.
+
+### Still empty
+- Sixteen registers, of 25 modules.
+
 ## [0.21.0] - 2026-09-18
 
 ### Added

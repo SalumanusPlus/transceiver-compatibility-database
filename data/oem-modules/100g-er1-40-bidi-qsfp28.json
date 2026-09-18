@@ -1,0 +1,29 @@
+{
+  "id": "100g-er1-40-bidi-qsfp28",
+  "standard": "100G-ER1-40",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers listed against the BiDi A-side Q28SSLABWE040CGP: one wavelength each way on a single fibre, 1309.14 nm out and 1304.58 nm in, 40 km, simplex LC. A BiDi link needs one module of each side, so an OEM cross-reference for a BiDi part is a cross-reference for one half of a pair — the Juniper entry's -U suffix shows the vendor naming its halves the same way. Arista, Dell, Huawei and Nokia appear in the register with no part number of their own. Do not match these against the 20 km BiDi parts in this dataset: those work on CWDM 1271/1331 nm, not LAN-WDM.",
+  "gbc_modules": [
+    "Q28SSLABWE040CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SSLABWE040CGP, read 2026-09-18. No coding register snapshot and no test record backs this row, so coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Juniper",
+      "part_number": "740-173676 (QSFP-100G-ERBD-U)",
+      "relation": "equivalent",
+      "relation_note": "One half of a BiDi pair, as this module is. The suffix convention is the vendor's and is not decoded here.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi TX 1309.14nm / RX 1304.58nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

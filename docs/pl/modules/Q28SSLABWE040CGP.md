@@ -63,17 +63,35 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Rejestr kompatybilności kodowań
 
-Źródło: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every row is status=untested. Five entries, one of which carries a part number. This is also the first register in this dataset with no GBC Photonics native row at all — every other list here names one, whether with a part number or as N/A. Whether that means no native coding is offered for this part, or simply that the row was omitted, the list does not say. Snapshot 2026-09-18.
 
 | Producent hosta | Numer części OEM | Status | Uwagi |
 |---|---|---|---|
+| Arista | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Arista part number. |
+| Dell | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Dell part number. |
+| Huawei | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Huawei part number. |
+| Juniper | 740-173676 (QSFP-100G-ERBD-U) | ➖ nietestowany | The only part number on this list, and it carries a side. ERBD reads as extended-reach BiDi, and the -U suffix marks one half of a pair — BiDi parts are sold in halves, as this module is. It is listed against the A-side, so the matching Juniper part for the B-side Q28SSLBBWE040CGP is presumably the other suffix. What U and its counterpart stand for is not stated on the list and is not assumed here; confirm the convention with the manufacturer before ordering a pair. |
+| Nokia | - | ➖ nietestowany | Listed as a generic 100G QSFP28 port with no separate Nokia part number. |
+
+## Numery części OEM: 100G-ER1-40 QSFP28
+
+OEM part numbers listed against the BiDi A-side Q28SSLABWE040CGP: one wavelength each way on a single fibre, 1309.14 nm out and 1304.58 nm in, 40 km, simplex LC. A BiDi link needs one module of each side, so an OEM cross-reference for a BiDi part is a cross-reference for one half of a pair — the Juniper entry's -U suffix shows the vendor naming its halves the same way. Arista, Dell, Huawei and Nokia appear in the register with no part number of their own. Do not match these against the 20 km BiDi parts in this dataset: those work on CWDM 1271/1331 nm, not LAN-WDM.
+
+| Producent hosta | Numer części OEM | Relacja | Kodowanie | Karta katalogowa | Uwagi |
+|---|---|---|---|---|---|
+| Juniper | 740-173676 (QSFP-100G-ERBD-U) | odpowiednik | ➖ nietestowany | - | One half of a BiDi pair, as this module is. The suffix convention is the vendor's and is not decoded here.; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
 
 ## Modele hostów z pasującymi portami
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Producent hosta | Kodowanie | Modele | Porty | Testowane |
 |---|---|---|---|---|
+| [Arista](../hosts/arista.md) | ➖ nietestowany | 143 | 2963 | - |
+| [Dell](../hosts/dell.md) | ➖ nietestowany | 11 | 99 | - |
+| [Huawei](../hosts/huawei.md) | ➖ nietestowany | 20 | 192 | - |
+| [Juniper](../hosts/juniper.md) | ➖ nietestowany | 86 | 1826 | - |
+| [Nokia](../hosts/nokia.md) | ➖ nietestowany | 8 | 246 | - |
 
 ## Rekordy testów
 
