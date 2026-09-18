@@ -60,6 +60,17 @@
     "absolute_max_case_max": 75
   },
   "temperature_note": "This is the only GBC datasheet in this dataset that separates an absolute maximum operating case temperature, -5 to +75 C, from the recommended 0 to +70 C. The wider pair is a survival range, not an operating one.",
+  "product_page_conflict": [
+    {
+      "field": "operating case temperature",
+      "product_page_says": "-5 to 70 C",
+      "datasheet_says": "0 to 70 C recommended; -5 to 75 C absolute maximum",
+      "resolution": "datasheet",
+      "note": "The page figure is neither range. It takes the low end from the absolute maximum, -5 C, and the high end from the recommended operating range, 70 C, and prints the result as the operating temperature. The datasheet is careful to separate the two — this is the only GBC document in this dataset that does — and the page undoes that separation. A buyer reading it would believe the module is specified to operate at -5 C, where the datasheet only promises it will survive there."
+    }
+  ],
+  "product_page_wavelength_note": "The page gives the transmit wavelength as 1270 nm against an optical table value of 1271 nm. That is NOT an error of the kind the 20 km pages carry: 1270 nm is what this module own datasheet prints in its part description, and both figures sit in the same lane window. Rounding, not a different wavelength. Recorded here so the two cases are not confused when the BiDi pages are reviewed together.",
+  "product_page_family_note": "Across the four BiDi product pages read on 2026-09-18, the operating temperature row is right once and wrong three times, each time differently. The 40 km page gives 0 to 70 C, matching its datasheet. This page splices two ranges into -5 to 70 C. Both 20 km pages give -5 to 75 C, which is the absolute maximum range of THIS module datasheet applied to modules whose own datasheets contain no such figure at all. Whoever maintains these rows is drawing on the wrong document, or on the wrong row of the right one.",
   "humidity_pct": {
     "min": 5,
     "max": 85

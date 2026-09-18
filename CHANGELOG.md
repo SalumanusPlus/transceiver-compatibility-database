@@ -3,6 +3,21 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.26.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLABWE010CGP`, the 10 km BiDi A-side: 4 rows from the product page list read 2026-09-18, all host rows `untested`, none carrying a part number.
+
+### A third way to get the temperature wrong
+- The page gives the operating case temperature as **-5 to 70 C**. That is neither of the datasheet's two ranges: it takes the low end from the absolute maximum (-5 C) and the high end from the recommended operating range (70 C). This datasheet, v.221006.01E, is the only GBC document in this dataset that separates a survival range from an operating one, and the page undoes the separation. A buyer reading it would believe the module is specified to operate at -5 C, where the datasheet only promises it survives there.
+- With four BiDi pages now read on the same day, the temperature row is right once and wrong three times, each differently: the 40 km page gives 0 to 70 C and matches its datasheet; this page splices two ranges; both 20 km pages give -5 to 75 C, which is **this** module's absolute maximum applied to modules whose own datasheets contain no such figure. Whoever maintains these rows is reading the wrong document, or the wrong row of the right one. Recorded as `product_page_family_note`.
+
+### Not an error, and said so
+- The page gives the transmit wavelength as 1270 nm against an optical table value of 1271 nm. Unlike the 20 km pages, this is not a different wavelength: 1270 nm is what this module's own datasheet prints in its part description, and both figures sit in the same lane window. Rounding. Recorded explicitly so the two cases are not conflated when the BiDi pages are reviewed together — the 20 km wavelengths need fixing, this one does not.
+
+### Still empty
+- Thirteen registers, of 25 modules. The 10 km B-side list has not been read, so no pair coverage comparison is possible for this pair yet — unlike the 20 km pair, where the two halves turned out to be listed against different hosts.
+
 ## [0.25.0] - 2026-09-18
 
 ### Added

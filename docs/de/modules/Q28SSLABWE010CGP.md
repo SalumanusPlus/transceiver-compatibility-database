@@ -15,6 +15,7 @@ QSFP28 BiDi TX: 1270nm 10km LC SINGLE RATE 100GbE Single Mode EML+PIN
 | Standard | 100G-LR1 |
 | Lanes x rate | 1 x 106.25 Gb/s (PAM4) |
 | Transmitter / receiver | EML / PIN |
+| Product page conflict | operating case temperature — page says -5 to 70 C, datasheet says 0 to 70 C recommended; -5 to 75 C absolute maximum; the datasheet is followed |
 | BiDi | side A · TX 1271.0 nm · RX 1331.0 nm · pairs with Q28SSLBBWE010CGP |
 | Fiber / reach | SMF / SMF 10000 m |
 | Connector | LC simplex (BiDi) |
@@ -66,17 +67,24 @@ Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgr
 
 ## Kodierungs-Kompatibilitätsregister
 
-Quelle: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Quelle: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Four entries, none carrying a part number. The B-side list for this pair has not been read, so no pair coverage comparison is possible yet — see the 20 km pair, where the two halves turned out to be listed against different hosts. Snapshot 2026-09-18.
 
 | Hersteller des Hosts | OEM-Teilenummer | Status | Anmerkungen |
 |---|---|---|---|
+| GBC Photonics | - | ✅ kompatibel | Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number. |
+| Arista | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Arista part number. |
+| Cisco | - | ➖ nicht getestet | Listed with no Cisco part number. |
+| Huawei | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Huawei part number. |
 
 ## Host-Modelle mit passenden Ports
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
+| [Arista](../hosts/arista.md) | ➖ nicht getestet | 143 | 2963 | - |
+| [Cisco](../hosts/cisco.md) | ➖ nicht getestet | 54 | 814 | - |
+| [Huawei](../hosts/huawei.md) | ➖ nicht getestet | 20 | 192 | - |
 
 ## Testprotokolle
 

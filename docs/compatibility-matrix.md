@@ -72,6 +72,10 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | Supermicro | TRX-100GbE-SR4-FIN | ➖ untested |
 | [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | UfiSpace | - | ✅ compatible |
 | [Q28SMM85QV010CGP](./modules/Q28SMM85QV010CGP.md) | ZTE | 033030600022 | ➖ untested |
+| [Q28SSLABWE010CGP](./modules/Q28SSLABWE010CGP.md) | GBC Photonics | - | ✅ compatible |
+| [Q28SSLABWE010CGP](./modules/Q28SSLABWE010CGP.md) | Arista | - | ➖ untested |
+| [Q28SSLABWE010CGP](./modules/Q28SSLABWE010CGP.md) | Cisco | - | ➖ untested |
+| [Q28SSLABWE010CGP](./modules/Q28SSLABWE010CGP.md) | Huawei | - | ➖ untested |
 | [Q28SSLABWE020CGP](./modules/Q28SSLABWE020CGP.md) | GBC Photonics | - | ✅ compatible |
 | [Q28SSLABWE020CGP](./modules/Q28SSLABWE020CGP.md) | Arista | - | ➖ untested |
 | [Q28SSLABWE020CGP](./modules/Q28SSLABWE020CGP.md) | Cisco | - | ➖ untested |
