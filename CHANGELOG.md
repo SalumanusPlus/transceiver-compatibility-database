@@ -3,6 +3,29 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.41.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL075E025CGP`, channel 75 of the O-band xWDM family: 6 rows from the product page list read 2026-09-18, all host rows `untested`, native GBC row carrying this channel's own part number. Replaces the empty register published in 0.30.0.
+
+### Four lists agree, one still does not
+- Fifth of eight channel pages read. Channels 71, 75, 91 and 105 now carry identical six-vendor lists; channel 95 alone carries seven, adding Infinera.
+- **Four agreeing lists still do not license filling channels 81, 85 and 101.** The argument has not changed since 0.40.0 and does not get stronger by repetition: 95 is a read page that differs, with nothing on it to explain why. Until a channel's own page is read, its register stays empty.
+
+### The grid label, now three false instances against two true
+- Channel 75 at 1297.80 nm sits almost exactly midway between two LAN-WDM lanes — 2.24 nm above 1295.56 and 2.25 nm below 1300.05. Its page carries the same "Lan-WDM" row, and here it is simply false.
+- All five read pages print that row unchanged: true on 71 and 91, false on 75, 95 and 105. This confirms from five instances what 0.40.0 concluded from four — one boilerplate line repeated across the family, carrying no information about the channel being sold. A buyer taking it at face value will order the wrong multiplexer on four of the eight channels.
+- The wavelength row again carries no figure, reading "Lan-WDM nm" where the title of the same page gives 1297.80 nm. Fifth page in a row.
+
+### The derived datasheet URL holds, fifth time
+- The datasheet copy supplied for this channel is the file this dataset already cited for it: identifiers `13976-100000-33358`, matching character for character the URL derived in release 0.30.0 from the channel-to-identifier pattern rather than read from the page. Same family document, revision `v.220519.01A`.
+
+### Changed
+- `receiver_note` on all eight channels now cites five read pages for the APD detector. The datasheet still names no detector at all.
+
+### Still empty
+- Three registers of 29 modules, all O-band channels: 81, 85 and 101. `QDDSSMOBQE002CGP` also has no records, but that is a published empty list rather than a missing one — settled in release 0.37.0.
+
 ## [0.40.0] - 2026-09-18
 
 ### Added

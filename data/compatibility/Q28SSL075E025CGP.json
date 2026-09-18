@@ -1,10 +1,53 @@
 {
   "module": "Q28SSL075E025CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Six entries, of which only the native GBC row carries a part number and it carries this channel's own. This is the fifth page of the eight-channel family to be read, and it replaces the empty register published for this channel in release 0.30.0. The list is identical vendor for vendor to channels 71, 91 and 105; channel 95 alone adds a seventh vendor, Infinera. Four of the five read now agree, which leaves 95 a single outlier — but it does not turn the six-vendor list into a family default, and the three unread channels are still not filled from it. See family_list_note on the module record.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSL075E025CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. This row carries the module's own part number, as it does on every read page of this family."
+    },
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no Ciena part number."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Juniper part number."
+    }
+  ],
+  "last_updated": "2026-09-18"
 }

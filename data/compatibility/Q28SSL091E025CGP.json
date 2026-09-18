@@ -2,7 +2,7 @@
   "module": "Q28SSL091E025CGP",
   "source": {
     "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Six entries, of which only the native GBC row carries a part number. Four pages of the eight-channel family have now been read. Channels 71 and 105 carry lists identical to this one; channel 95 carries a seventh vendor, Infinera, that none of the other three lists. The family does NOT share one compatibility list, so the four unread channels cannot be filled from this one. See family_list_note on the module record.",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Six entries, of which only the native GBC row carries a part number. Five pages of the eight-channel family have now been read. Channels 71, 75 and 105 carry lists identical to this one; channel 95 carries a seventh vendor, Infinera, that none of the other four lists. The family does NOT share one compatibility list, so the three unread channels cannot be filled from this one. See family_list_note on the module record.",
     "snapshot_date": "2026-09-18"
   },
   "records": [

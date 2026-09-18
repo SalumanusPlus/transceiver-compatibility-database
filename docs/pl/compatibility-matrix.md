@@ -80,6 +80,12 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSL071E025CGP](../modules/Q28SSL071E025CGP.md) | Edgecore | - | ➖ nietestowany |
 | [Q28SSL071E025CGP](../modules/Q28SSL071E025CGP.md) | Huawei | - | ➖ nietestowany |
 | [Q28SSL071E025CGP](../modules/Q28SSL071E025CGP.md) | Juniper | - | ➖ nietestowany |
+| [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | GBC Photonics | Q28SSL075E025CGP | ✅ kompatybilny |
+| [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | Ciena | - | ➖ nietestowany |
+| [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | Cisco | - | ➖ nietestowany |
+| [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | Edgecore | - | ➖ nietestowany |
+| [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | Huawei | - | ➖ nietestowany |
+| [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | Juniper | - | ➖ nietestowany |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | GBC Photonics | Q28SSL091E025CGP | ✅ kompatybilny |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Ciena | - | ➖ nietestowany |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | Cisco | - | ➖ nietestowany |
