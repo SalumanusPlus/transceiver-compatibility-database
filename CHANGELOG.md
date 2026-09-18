@@ -3,6 +3,39 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.54.0] - 2026-09-18
+
+### Added
+- **New module `QDDSSMOBQE010CGP`** — QSFP-DD 4x100G-LR1 breakout, four parallel 1311 nm lanes at 53.125 GBd PAM4, MPO-12, **10 km**. Thirty-ninth module.
+- Its register: empty, typed `none-supplied` on the same reasoning as 0.51.0.
+
+### Three reaches, one field, and the first clean proof of the claim
+- `QDDSSMOBQE0-5CGP` (500 m), `QDDSSMOBQE002CGP` (2 km) and this part differ **only in the distance field**. All three now carry complete optical tables — **the first distance family here where that is true.**
+- The numbers move monotonically with the field. Stressed OMA budgets: **1.1 dB → 2.3 dB → 4.8 dB**. Transmit OMAouter minimum: -0.8 → -0.2 → +0.7 dBm. Stressed sensitivity: -1.9 → -2.5 → -4.1 dBm. Optical return loss tolerance the other way: 21.4 → 17.1 → 15.6 dB, a longer-reach receiver being less tolerant of reflections.
+- `reference/gbc-part-number-scheme.md` has claimed since it was written that the distance field is where a transmitter and a receiver get better rather than where a label changes. At 500 m QSFP28 and at 10 km LR8 that claim was untestable for want of numbers. **This family supplies them.**
+
+### It pairs with the QSFP28 LR1, on thirteen matching figures
+- Per lane, this module and `Q28SSLOBSE010CGP` agree on: the transmit OMAouter window (0.7–4.7 dBm), the average launch window (-1.4–4.5 dBm), **both** OMAouter-minus-TDECQ limits, the TDECQ ceiling, SMSR, extinction ratio, optical return loss tolerance, damage threshold, receive OMAouter maximum, average receive window, receiver reflectance and LOS hysteresis.
+- The sensitivity floors agree too: the QSFP28 part states a flat **-6.1 dBm**, this one states **Max(-6.1, SECQ - 7.5)** — the same floor made conditional.
+- Three things differ and none prevents a link: 1311 against 1310 nm nominal, both inside the shared window, and the two LOS thresholds. Recorded on both records.
+- Two conditions, as for the 2 km pair: an **MPO-12 to four LC duplex harness**, and budget on this module's **stressed -4.1 dBm**, because the QSFP28 part publishes no stressed figure. And the commercial asymmetry again — the QSFP28 end is in the vendor register with graded rows, this end has no published list at all.
+
+### The PAM4 eye figures: the QSFP28 pair is now the outlier
+- Release 0.49.0 recorded that the two QSFP28 single-lambda sheets pair a "@TP4, all 3 PAM4 eyes" annotation with 0.57 UI and 228 mV, and could not settle which half was wrong.
+- **All three QSFP-DD parallel O-band sheets give 0.265 UI and 70 mV under the same annotation** — the near-end 400GAUI-8 values the SR8 and ER8 sheets also give. So the QSFP-DD family is internally consistent and consistent with the electrical standard it cites, and the QSFP28 pair stands alone. Added to both QSFP28 records; still not resolved, but the doubt is now much better founded.
+
+### The datasheet calls a breakout a 400GbE LR module
+- The ordering row reads "QSFP-DD **LR** 1310nm 10km MPO SINGLE RATE **400GbE**". This is a **4x100G breakout**: four independent 100G-LR1 links on four fibre pairs, each terminating on a separate QSFP28 port. The Salumanus page title gets it right — "4xLR1 ... 4x100GbE" — and the datasheet does not. The 2 km sibling's ordering row has the same defect.
+- A buyer reading the ordering row may expect one 400G link over four pairs, which is not what this does.
+
+### Smaller findings
+- **Sixth parallel module labelled "Duplex"** on its product page, after DR4, SR4, 4xFR1, PSM and SR8. The page also omits the **-12** from MPO-12.
+- The page gives 1310 nm where the datasheet says 1311 — the QSFP28 LR1 sibling's figure, so the page appears to have taken it from the wrong document of the pair.
+- Note 8 cites "IEEE Std **802.3cd** clause 140.1.1" for the stressed sensitivity BER. Clause 140 is where this family of PMDs lives and 802.3cd is the amendment that created it **for the 500 m variant**; the 10 km variant was added later. Right clause, wrong amendment for this reach. Recorded, not asserted — no copy held.
+- Note 4 is attached to a transmitter reflectance row **that exists** here. On both QSFP28 single-lambda sheets the same note is orphaned.
+- Third GBC datasheet that does not contradict itself on the damage threshold, after the SR8 and ER8.
+- Operating humidity minimum **0 %**, as on the CWDM4 Ethernet Line sheet.
+
 ## [0.53.0] - 2026-09-18
 
 ### Added

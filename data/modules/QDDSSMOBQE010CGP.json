@@ -1,0 +1,182 @@
+{
+  "id": "QDDSSMOBQE010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP-DD",
+  "standard": "4x100G-LR1",
+  "standard_note": "Four independent 100G-LR lanes on four fibre pairs, not a 400GbE interface. The Salumanus product title says so — 4xLR1, 4x100GbE — and the datasheet's own ordering row does not: it reads \"QSFP-DD LR 1310nm 10km MPO SINGLE RATE 400GbE\". A 400GbE host port cannot use this module as a single 400G link over four fibre pairs; it is a breakout, and each lane terminates on a separate 100G-LR1 port at the far end. See product_page_conflict and interoperability_note.",
+  "msa": "QSFP-DD MSA",
+  "ieee": null,
+  "ieee_note": "The feature list claims only the QSFP-DD MSA for the module. The optical table cites IEEE by clause twice — note 3 for Ceq, from IEEE Std 802.3-2018 clause 121.8.5.3, and note 8 for the stressed sensitivity BER, from IEEE Std 802.3cd clause 140.1.1 — but makes no compliance claim of its own. On the note 8 citation: clause 140 is where this family of single-wavelength 100G PMDs lives, and 802.3cd is the amendment that created it for the 500 m variant; the 10 km variant was added to that clause by a later amendment. The citation is therefore pointing at the right clause through the wrong amendment for this reach. No copy of either document is held here, so this is recorded rather than asserted, and no IEEE claim is entered on the record.",
+  "description": "QSFP-DD 4xLR1 1310nm 10km MPO SINGLE RATE 4x100GbE Single Mode EML",
+  "sibling_note": "Three QSFP-DD parts in this dataset differ **only in the distance field**: QDDSSMOBQE0-5CGP at 500 m (400GBASE-DR4), QDDSSMOBQE002CGP at 2 km (4x100G-FR1) and this one at 10 km. Same module type, rate, medium, MPO connector, O-band single wavelength, four lasers, EML, commercial. This is the third three-member distance family here and the first where all three carry complete, coherent optical tables — see derived.family_progression.",
+  "lanes": 4,
+  "lane_baud_gbd": 53.125,
+  "lane_rate_gbps": 106.25,
+  "aggregate_rate_gbps": 425.0,
+  "rate_note": "Four optical lanes at 53.125 GBd PAM4, 106.25 Gb/s each. The host side is eight lanes at 53.125 Gb/s, so there is a 2:1 gearbox inside: eight electrical lanes in, four optical carriers out. The feature list states both numbers and the 425 Gb/s aggregate.",
+  "modulation": "PAM4",
+  "modulation_note": "Stated in the optical table as a parameter row, which most GBC sheets here do not do.",
+  "transmitter": "EML",
+  "receiver": "PIN + TIA array",
+  "receiver_note": "Feature list: \"PIN and TIA array on the receiver side\". The product page agrees, naming PIN. Stated on both sources, unlike the three QSFP28 single-lambda siblings where neither source names a detector.",
+  "wdm": null,
+  "wdm_note": "Not a WDM module. All four lanes run at the same 1311 nm nominal on separate fibre pairs — parallel, not multiplexed.",
+  "parallel": true,
+  "breakout": {
+    "lanes": 4,
+    "lane_rate_gbps": 100,
+    "far_end": "four separate 100G-LR1 ports",
+    "note": "A 4x100G breakout. The far end is four independent 100G-LR1 links, each on its own fibre pair inside the MPO-12, each terminating on a separate QSFP28 port. The four lanes do not have to go to the same place."
+  },
+  "interoperability_note": "**This module pairs with Q28SSLOBSE010CGP, the QSFP28 100G-LR1 in this dataset, and the two datasheets agree on almost every figure.** Comparing per lane: the transmit OMAouter window (0.7 to 4.7 dBm), the average launch window (-1.4 to 4.5 dBm), both OMAouter-minus-TDECQ limits (-0.7 and -0.6 dBm), the TDECQ ceiling (3.4 dB), SMSR (30 dB), extinction ratio (3.5 dB), optical return loss tolerance (15.6 dB), the damage threshold (5.5 dBm), the receive OMAouter maximum (4.7 dBm), the average receive window (-7.7 to 4.5 dBm), receiver reflectance (-26 dB) and LOS hysteresis (0.5 dB) are identical — thirteen figures. The sensitivity floors match too: the QSFP28 part states a flat -6.1 dBm and this one states Max(-6.1, SECQ - 7.5), the same floor made conditional. Three things differ and none prevents a link: the nominal centre wavelength is 1311 nm here against 1310 nm there, both inside the shared 1304.5 to 1317.5 nm window; and the LOS thresholds differ, assert -15 against -30 dBm and de-assert -10 against -15 dBm, which affects when each end reports loss of signal and not whether it works. Two practical conditions, the same as for the 2 km pair: an **MPO-12 to four LC duplex breakout harness** is required, this end being parallel and that end duplex; and budget on the stressed figure, -4.1 dBm OMAouter here, because the QSFP28 part publishes no stressed sensitivity at all. Note also that the QSFP28 part is covered by the GBC coding register with graded rows while this one has no published coding list — the two ends of that link are not equally orderable against a named host.",
+  "fec_required": true,
+  "fec_note": "Host RS-FEC. The stressed receiver sensitivity is specified against \"the BER specified in IEEE Std 802.3cd clause 140.1.1\" (note 8), which is a pre-FEC reference rather than an error-free figure, and 100GbE single-wavelength PMDs carry RS-FEC in the host PCS. The datasheet does not use the word FEC anywhere, unlike the QSFP28 LR1 sibling whose feature list says \"Up to 10km over SMF with FEC\".",
+  "wavelengths_nm": {
+    "per_lane": { "min": 1304.5, "typ": 1311, "max": 1317.5 }
+  },
+  "wavelengths_note": "One nominal wavelength for all four lanes; the datasheet gives a single centre wavelength row for transmit and an identical one for receive. The 1311 nm nominal is 1 nm from the QSFP28 LR1 sibling's 1310 nm, both well inside the shared window — the same 1 nm offset the 2 km pair shows.",
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says only \"Up to 10km over SMF\" and names no fibre grade.",
+  "reach_m": { "SMF": 10000 },
+  "connector": "MPO-12",
+  "connector_note": "The feature list says MPO-12 explicitly. Eight of the twelve fibres are used, four each way. The product page says only MPO, and prints \"Typ modułu: Duplex\" and \"Typ transmisji: Duplex\" for a parallel module — see product_page_conflict.",
+  "electrical_interface": "8x53.125 Gbps PAM4",
+  "ddm": true,
+  "ddm_note": "Feature list: I2C interface with integrated Digital Diagnostic Monitoring.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 0, "max": 85 },
+  "humidity_note": "Printed in the recommended operating conditions table, so this is an operating range. The minimum is 0 %, as on the CWDM4 Ethernet Line sheet and unlike the 5 % most GBC sheets here give.",
+  "product_page_conflict": [
+    {
+      "field": "module type and transmission type",
+      "product_page_says": "Typ modułu: Duplex; Typ transmisji: Duplex",
+      "datasheet_says": "MPO-12 connector; four parallel lanes",
+      "resolution": "datasheet",
+      "note": "Both rows are wrong. This is a parallel module on a twelve-fibre MPO with eight fibres in use. Duplex means a two-fibre link. The connector row on the same page correctly says MPO, so the page contradicts itself. **Sixth parallel module in this dataset labelled Duplex**, after the DR4, SR4, 4xFR1, PSM and SR8 pages. The page also omits the -12 from MPO-12."
+    },
+    {
+      "field": "interface name and rate",
+      "product_page_says": "4xLR1 ... 4x100GbE (title); Przepływność: 400 Gb",
+      "datasheet_says": "the ordering row reads \"QSFP-DD LR 1310nm 10km MPO SINGLE RATE 400GbE\"",
+      "resolution": "product page title",
+      "note": "Here the page title is right and the datasheet's ordering row is wrong. This is a 4x100G breakout: four independent 100G-LR1 links on four fibre pairs, each terminating on a separate QSFP28 port. Calling it \"LR ... 400GbE\" invites a buyer to plug it into a 400GbE port expecting one 400G link over four pairs, which is not what it does. The page's own rate row then says 400 Gb, which is the aggregate and is true in that sense but does not settle the ambiguity the ordering row creates. The 2 km sibling's ordering row has the same defect."
+    },
+    {
+      "field": "transmit wavelength",
+      "product_page_says": "Długość fali TX: 1310 nm",
+      "datasheet_says": "1311 nm nominal, 1304.5 to 1317.5 nm",
+      "resolution": "datasheet",
+      "note": "A 1 nm difference and of no consequence for a link, both figures sitting inside the same window. Recorded because the QSFP28 LR1 sibling's datasheet does say 1310 nm, so the page appears to have taken the number from the wrong document of the pair."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-4xlr1-1310nm-10km-mpo-single-13908-100000-23002.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-02-18 — the same revision string as the 2 km sibling, v.210218.01E, which is consistent with the two sheets having been produced together.",
+    "revision": "v.210218.01E",
+    "retrieved": "2026-09-18",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 10,
+    "power_note": "The feature list says \"Power dissipation < 10W\" and the table gives 10 W as the maximum. The same \"< against ≤\" mismatch as on three other GBC sheets here.",
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "rx_damage_threshold_dbm_min": 5.5,
+      "note": "5.5 dBm here and 5.5 dBm in the optical table. Third GBC datasheet in this dataset that does not contradict itself on the damage threshold, after the SR8 and the ER8."
+    },
+    "tx": {
+      "signaling_speed_gbd": "53.125 ± 100 ppm",
+      "modulation_format": "PAM4",
+      "center_wavelength_nm": { "min": 1304.5, "typ": 1311, "max": 1317.5 },
+      "smsr_db_min": 30,
+      "avg_launch_power_per_lane_dbm": { "min": -1.4, "max": 4.5 },
+      "avg_launch_power_note": "Note 1: the minimum is informative and not the principal indicator of signal strength.",
+      "oma_outer_per_lane_dbm": { "min": 0.7, "max": 4.7 },
+      "oma_outer_note": "Note 2: the OMAouter minimum must be exceeded even when TDECQ is below 1.4 dB for an extinction ratio of 4.5 dB or better, or below 1.3 dB for one under 4.5 dB.",
+      "oma_outer_minus_tdecq_dbm_min_er_ge_4_5": -0.7,
+      "oma_outer_minus_tdecq_dbm_min_er_lt_4_5": -0.6,
+      "tdecq_db_max": 3.4,
+      "tdecq_minus_10log10_ceq_db_max": 3.4,
+      "ceq_note": "Note 3: Ceq is the coefficient defined in IEEE Std 802.3-2018 clause 121.8.5.3, accounting for reference equalizer noise enhancement.",
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -15,
+      "extinction_ratio_db_min": 3.5,
+      "optical_return_loss_tolerance_db_max": 15.6,
+      "reflectance_db_max": -26,
+      "reflectance_note": "Note 4: transmitter reflectance is defined looking into the transmitter. On this sheet the note is attached to a transmitter reflectance row that exists — on the two QSFP28 single-lambda sheets the same note is orphaned.",
+      "transition_time_ps_max": 17,
+      "rin17_1_oma_db_hz_max": -136
+    },
+    "rx": {
+      "signaling_speed_gbd": "53.125 ± 100 ppm",
+      "center_wavelength_nm": { "min": 1304.5, "typ": 1311, "max": 1317.5 },
+      "damage_threshold_per_lane_dbm_min": 5.5,
+      "damage_threshold_note": "Note 5: the receiver must tolerate this average power continuously without damage and does not have to operate correctly at it.",
+      "avg_receive_power_per_lane_dbm": { "min": -7.7, "max": 4.5 },
+      "avg_receive_power_note": "Note 6: the minimum is informative.",
+      "receive_power_oma_outer_per_lane_dbm_max": 4.7,
+      "reflectance_db_max": -26,
+      "sensitivity_oma_outer_per_lane_dbm_max": "Max(-6.1, SECQ - 7.5)",
+      "sensitivity_note": "Note 7: informative, and defined for a transmitter with SECQ up to 3.4 dB. Conditional in the same form as the 2 km sibling's Max(-4.5, SECQ - 5.9) and the ER8's Max(-16.1, SECQ - 17.5). At the 3.4 dB SECQ ceiling this table allows, the value becomes -4.1 dBm — exactly the stressed sensitivity below, so the two rows agree at the ceiling.",
+      "stressed_sensitivity_oma_outer_per_lane_dbm_max": -4.1,
+      "stressed_sensitivity_note": "Note 8: measured with a conformance test signal at TP3 for the BER specified in IEEE Std 802.3cd clause 140.1.1. See ieee_note on the amendment cited.",
+      "stressed_test_conditions": {
+        "secq_db_typ": 3.4,
+        "secq_minus_10log10_ceq_db_max": 3.4
+      },
+      "los_assert_dbm_min": -15,
+      "los_deassert_dbm_max": -10,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp_min": 900,
+        "differential_input_swing_note": "Printed in the Minimum column, as on the QSFP28 FR1 sheet and unlike the QSFP28 LR1 sheet, which prints the same 900 mVpp figure as a typical. Note 1: an exception to IEEE 802.3bs 120E.3.1.2 in that the pattern is PRBS31Q or scrambled idle.",
+        "differential_input_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "stressed_eye_width_ui_min": 0.265,
+        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "dc_common_mode_note": "Note 2: generated by the host; the specification includes ground offset effects."
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp_max": 900,
+        "differential_output_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "output_rise_fall_time_ps_min": 9.5,
+        "output_rise_fall_note": "20 % to 80 %.",
+        "eye_width_ui_min": 0.265,
+        "eye_height_differential_mv_min": 70
+      },
+      "note": "The eye figures here are 0.265 UI and 70 mV, annotated \"@TP4, all 3 PAM4 eyes, 1E-5\" — and they are the near-end 400GAUI-8 figures the SR8 and ER8 sheets in this dataset also give. The two QSFP28 single-lambda sheets carry the same PAM4 annotation against 0.57 UI and 228 mV instead. So the QSFP-DD sheets are internally consistent with each other and with the electrical standard they cite, and the QSFP28 pair is the outlier. That strengthens the doubt recorded on those two records without resolving which of their two figures is wrong."
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The unstressed sensitivity is marked informative and is conditional on the transmitter's SECQ, so the stressed figure is the one to budget on.",
+    "oma_link_budget_stressed_db": {
+      "value": 4.8,
+      "formula": "tx.oma_outer_per_lane_dbm.min - rx.stressed_sensitivity_oma_outer_per_lane_dbm_max = 0.7 - (-4.1). The figure to use: both terms are unconditional and the stressed sensitivity is measured with the full 3.4 dB SECQ applied."
+    },
+    "oma_link_budget_clean_transmitter_db": {
+      "value": 6.8,
+      "formula": "tx.oma_outer_per_lane_dbm.min - (-6.1) = 0.7 - (-6.1). Valid only where the transmitter's stressed eye closure is 1.4 dB or less, the branch of the Max() in which the sensitivity floor is -6.1 dBm. Identical to the unstressed budget the QSFP28 LR1 sibling publishes, from identical figures."
+    },
+    "family_progression": "The three QSFP-DD parallel O-band parts differ only in the distance field, and their optics move monotonically with it. Stressed OMA budgets run **1.1 dB at 500 m, 2.3 dB at 2 km and 4.8 dB at 10 km** — transmit OMAouter minimum rising from -0.8 to -0.2 to +0.7 dBm and stressed sensitivity deepening from -1.9 to -2.5 to -4.1 dBm. Optical return loss tolerance moves the other way, 21.4 to 17.1 to 15.6 dB, a longer-reach receiver being less tolerant of reflections. This is the first three-member distance family in this dataset where all three sheets carry complete optical tables, so it is the first clean confirmation of what the part-number reference has been claiming: the distance field is where a transmitter and a receiver get better, not where a label changes.",
+    "back_to_back_note": "Maximum average launch is 4.5 dBm per lane and the damage threshold is 5.5 dBm per lane, so two of these on a short trunk will not damage each other — 1 dB of headroom. Average receive power is specified up to 4.5 dBm, equal to the maximum launch, so a short link is within specification as well as safe.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No MSA is claimed for the optical interface and no copy of the IEEE clause the notes cite is held here, so there is no document to quote for a channel allowance."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Safety certification: TUV / UL / FDA (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

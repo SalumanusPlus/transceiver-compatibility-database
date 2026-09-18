@@ -1,0 +1,10 @@
+{
+  "module": "QDDSSMOBQE010CGP",
+  "source": {
+    "type": "none-supplied",
+    "description": "No coding data is held for this module. The product page carries a Kompatybilność heading and the text supplied on 2026-09-18 ends immediately after it, with no rows beneath. That is not enough to call the list empty, on the same reasoning as Q28SSL0XXE080CGP: a heading at the very end of a supplied extract cannot be told apart from an extract that stopped there. It is suggestive that the 2 km sibling QDDSSMOBQE002CGP does publish a genuinely empty compatibility section, confirmed by the page owner and settled in release 0.37.0 — but a sibling's page is not this page, and this dataset has been wrong four times about what the O-band channel pages shared. Typed none-supplied rather than asserting a published empty list, to be upgraded once the page is checked. Either way no coding can be quoted for this part today, and note that its natural link partner, the QSFP28 100G-LR1 Q28SSLOBSE010CGP, IS covered by the vendor register with graded rows. The two ends of that link are not equally orderable against a named host.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [],
+  "last_updated": "2026-09-18"
+}

@@ -109,6 +109,7 @@ without qualification; it no longer can.
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
 | `QDDSSMOBQE002CGP` | 4x100G-FR1 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 2 km |
 | `QDDSSMOBQE0-5CGP` | 400GBASE-DR4 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 500 m |
+| `QDDSSMOBQE010CGP` | 4x100G-LR1 | QSFP-DD | single-mode | MPO-12 | O-band, 1 λ | 4 | EML | **10 km** |
 
 ## The tunable and coherent codes, exercised
 
@@ -315,6 +316,15 @@ optics behind them are close but not the same: four of the seventeen shared figu
 four times the reach for 0.7 dB of budget. The pattern now holds across LAN-WDM (10/20 km), BiDi
 (10/20 km) and parallel O-band (500 m / 2 km). In this catalogue the distance field is where a
 transmitter and a receiver get better, not where a label changes.
+
+**That family has three members, and it is the clean proof of the claim.** `QDDSSMOBQE010CGP`
+joined it on 2026-09-18 at `010`, 10 km. All three sheets carry complete optical tables — the first
+distance family here where that is true — and the numbers move monotonically with the field:
+stressed OMA budgets of **1.1 dB at 500 m, 2.3 dB at 2 km and 4.8 dB at 10 km**, transmit OMAouter
+minimum rising -0.8 → -0.2 → +0.7 dBm, stressed sensitivity deepening -1.9 → -2.5 → -4.1 dBm, and
+optical return loss tolerance falling 21.4 → 17.1 → 15.6 dB the other way. Three points, one field,
+no exceptions. Where the 500 m QSFP28 part and the 10 km LR8 left the claim untestable for want of
+numbers, this family supplies them.
 
 **A sixth, and the shorter-reach sheet is the broken one.** `QDDSSLOLOE010CGP` and
 `QDDSSLOLOE040CGP` differ in one character, `010` against `040`, and their datasheets are one day
