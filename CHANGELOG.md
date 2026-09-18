@@ -3,6 +3,28 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.42.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL081E025CGP`, channel 81 of the O-band xWDM family: **7 rows**, including Infinera, from the product page list read 2026-09-18. All host rows `untested`, native GBC row carrying this channel's own part number. Replaces the empty register published in 0.30.0.
+
+### Channel 95 was never the outlier — correcting 0.40.0 and 0.41.0
+- Those two releases described channel 95 as a lone anomaly against an otherwise uniform six-vendor family, on four then five read pages. **Channel 81 carries the same seven vendors.** Two of the six read pages take the seven-vendor form and four take the six-vendor form — a third of what has been read, not a stray.
+- The counts in those releases were right; the reading built on them was an artefact of which pages happened to arrive first. Withdrawn here and in the register descriptions of all five earlier channels.
+- **Nothing separates the two groups.** Channel 81 sits on a LAN-WDM lane and channel 95 does not, so it is not a grid property. They are not adjacent, not a parity class, and the datasheet gives all eight channels one identical set of parameters. Two Infinera channels cannot support a rule; any periodicity read off them would be numerology.
+- Channels 85 and 101 stay empty. They could fall either way, and this release is the reason that refusal was worth holding: had the empty registers been filled from the majority at any point since 0.33.0 — which was on the table then — channel 81 would now be wrong, and wrong in the direction that loses a vendor a customer could have ordered against.
+
+### The grid label: three true, three false
+- Channel 81 at 1300.05 nm is a LAN-WDM lane, the same wavelength as lane 1 of every LAN-WDM LR4 module here, so its page's "Lan-WDM" row happens to be true. Across six read pages the row is now true on 71, 81 and 91 and false on 75, 95 and 105 — an even split, printed unchanged every time. It is boilerplate and says nothing about the channel being sold.
+- The wavelength row again carries no figure, reading "Lan-WDM nm" against 1300.05 nm in the page title. Sixth page in a row.
+
+### Changed
+- `family_list_note` rewritten on all six read channels; `receiver_note` on all eight now cites six read pages for the APD detector.
+- The Infinera row on channel 95 no longer calls itself the single entry showing the lists are not uniform.
+
+### Still empty
+- Two registers of 29 modules, O-band channels 85 and 101. `QDDSSMOBQE002CGP` also has no records, but that is a published empty list rather than a missing one — settled in release 0.37.0.
+
 ## [0.41.0] - 2026-09-18
 
 ### Added

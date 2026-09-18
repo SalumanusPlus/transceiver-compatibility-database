@@ -2,7 +2,7 @@
   "module": "Q28SSL095E025CGP",
   "source": {
     "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list includes Infinera where the channel 71, 75, 91 and 105 lists do not. Five pages of the family have now been read and this is the only one of them that does — a single outlier, not a variant shared with any sibling. The eight channels of this family do NOT share one list — see the note on this module record.",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list includes Infinera, where the channel 71, 75, 91 and 105 lists do not. It is not alone in that — channel 81, read afterwards, carries the same seven. Two of the six read pages take this form and four take the other, and no property of the channels separates them: 81 sits on a LAN-WDM lane, this one does not, and they are not adjacent. Releases 0.40.0 and 0.41.0 called this channel a lone outlier; that was an artefact of reading order and is withdrawn. See family_list_note on the module record.",
     "snapshot_date": "2026-09-18"
   },
   "records": [
@@ -46,7 +46,7 @@
       "oem_pn": null,
       "status": "untested",
       "source": "vendor-published-list",
-      "notes": "Present here and absent from the channel 91 and channel 105 lists. Whether Infinera really is coded for this channel and not for those, or whether the other two pages are simply incomplete, neither source says — but it is the single entry that shows the family's lists are not uniform."
+      "notes": "Listed with no Infinera part number. Present here and on channel 81, absent from channels 71, 75, 91 and 105. Whether Infinera really is coded for these two channels and not for those four, or whether the other pages are simply incomplete, no source says. It is not a grid property — 81 is on a LAN-WDM lane and this channel is not — and the two are not adjacent. Recorded as read, with no attempt to infer the rule."
     },
     {
       "host_vendor": "Juniper",

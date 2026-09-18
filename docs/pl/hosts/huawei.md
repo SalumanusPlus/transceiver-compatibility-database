@@ -13,6 +13,7 @@
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | 02311GBW (kompatybilny), 02313URQ (kompatybilny) |
 | [Q28SSL071E025CGP](../modules/Q28SSL071E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL075E025CGP](../modules/Q28SSL075E025CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSL081E025CGP](../modules/Q28SSL081E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ nietestowany | - (nietestowany) |

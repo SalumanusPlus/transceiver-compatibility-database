@@ -1,10 +1,60 @@
 {
   "module": "Q28SSL081E025CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list includes Infinera, as channel 95 does and as channels 71, 75, 91 and 105 do not. This is the sixth page of the eight-channel family to be read, and it replaces the empty register published for this channel in release 0.30.0. It also ends the reading of the last two releases, which had channel 95 as a single anomaly against a uniform family — two of six read pages carry the extra vendor, and no property of the channels separates the two groups. See family_list_note on the module record.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSL081E025CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. This row carries the module's own part number, as it does on every read page of this family."
+    },
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no Ciena part number."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number."
+    },
+    {
+      "host_vendor": "Infinera",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no Infinera part number. The Infinera row is on two of the six read pages of this family — this channel and channel 95 — and absent from 71, 75, 91 and 105. Nothing on any page says why. This channel sits on a LAN-WDM lane and 95 does not, so it is not a grid property; they are not adjacent channels either. Recorded as read, with no attempt to infer the rule."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Juniper part number."
+    }
+  ],
+  "last_updated": "2026-09-18"
 }

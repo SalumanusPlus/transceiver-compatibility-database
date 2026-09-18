@@ -15,7 +15,7 @@
   "transmitter": "EML",
   "transmitter_note": "The part description says EML while the feature list names an nCP4 silicon photonics optical engine. Electro-absorption modulators can be built in silicon photonics, so the two are not necessarily in conflict, and neither is elaborated. Both are recorded without a claim either way.",
   "receiver": "APD",
-  "receiver_note": "Named APD on the Salumanus product pages for this family, read 2026-09-18. Five of the eight channel pages have been read — 71, 75, 91, 95 and 105 — and all five print the same detector row. The datasheet, which covers all eight channels with one set of parameters, names no detector at all. An APD is consistent with everything the datasheet does say: a 25 km O-band link with integrated FEC and an average-power sensitivity of -15 dBm. Recorded from the pages and labelled as such, because it is the vendor filling a gap its own datasheet left, not a second source confirming it. Applied to all eight channels because a detector type is a property of the family, not of a channel.",
+  "receiver_note": "Named APD on the Salumanus product pages for this family, read 2026-09-18. Six of the eight channel pages have been read — 71, 75, 81, 91, 95 and 105 — and all six print the same detector row. The datasheet, which covers all eight channels with one set of parameters, names no detector at all. An APD is consistent with everything the datasheet does say: a 25 km O-band link with integrated FEC and an average-power sensitivity of -15 dBm. Recorded from the pages and labelled as such, because it is the vendor filling a gap its own datasheet left, not a second source confirming it. Applied to all eight channels because a detector type is a property of the family, not of a channel.",
   "wdm": "O-band xWDM",
   "wdm_channel": {
     "channel": 81,
@@ -46,6 +46,7 @@
     ],
     "note": "Eight channels in one datasheet, all sharing every parameter but the wavelength."
   },
+  "family_list_note": "The eight channels of this family do not share one compatibility list, and the difference is not a single stray page. Six of the eight have now been read. Channels 81 and 95 carry seven vendors, including Infinera; channels 71, 75, 91 and 105 carry six and omit it. Nothing read so far explains which channel gets the Infinera row: 81 sits on a LAN-WDM lane and 95 does not, they are not adjacent, and they do not form a parity class or any other group the datasheet recognises — the datasheet gives all eight channels one identical set of parameters. Releases 0.40.0 and 0.41.0 described channel 95 as the lone outlier against an otherwise uniform family; channel 81 shows that was an artefact of which pages had been read, not a property of the family. Two of six read pages differ, a third of them. The two unread channels, 85 and 101, could fall either way and are not filled here. Any periodicity read off two Infinera channels would be numerology, not inference.",
   "tunable": false,
   "fec_required": false,
   "fec_note": "FEC is inside the module, not asked of the host — the feature list says \"PAM4 optical signal with integrated FEC\" and note 4 specifies the receiver against a post-FEC BER below 1E-15. This is the first module in this dataset whose FEC is its own: every other PAM4 part here is specified at a pre-FEC error rate and leans on the host PCS. It also means the host sees a plain 4x25.78 Gb/s CAUI-4 interface and needs no FEC configuration for this link.",
@@ -61,6 +62,15 @@
     }
   },
   "wavelengths_note": "Transmit wavelength is the channel centre with a stability of ±0.1 nm. The receiver is broadband, 1290 to 1325 nm, so it accepts any channel of the family — only the transmitter is channel-specific.",
+  "product_page_conflict": [
+    {
+      "field": "transmission grid and transmit wavelength",
+      "product_page_says": "Lan-WDM, with no figure in the wavelength row",
+      "datasheet_says": "O-band xWDM on a 200 GHz grid aligned to the 800 GHz LAN-WDM grid; this channel at 1300.05 nm",
+      "resolution": "datasheet",
+      "note": "The wavelength field carries no number — it reads \"Lan-WDM nm\" where the product title of the same page gives 1300.05 nm. The grid label holds here only by coincidence: 1300.05 nm is a LAN-WDM lane, the same wavelength as lane 1 of every LAN-WDM LR4 module in this dataset. Six pages of this family have now been read and all six print this row unchanged — true on 71, 81 and 91, false on 75, 95 and 105, an even three and three. It is one boilerplate line repeated across the family and it carries no information about the channel being sold. Being on the grid does not make this module an LR4 lane either: LR4 is four lanes of 25.78 Gb/s NRZ, this is one lane of 103.125 Gb/s PAM4, and they do not interoperate on any wavelength."
+    }
+  ],
   "fiber": "SMF G.652",
   "reach_m": {
     "SMF": 25000
