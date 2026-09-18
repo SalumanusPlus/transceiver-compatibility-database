@@ -11,6 +11,7 @@
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | ET7402-SR4 (kompatybilny) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | - (kompatybilny), ET7402-LR1 (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | ET7402-LR4 (kompatybilny), ET7402-LR4-I (kompatybilny) |

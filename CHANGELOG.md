@@ -3,6 +3,21 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.33.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL105E025CGP`, channel 105 of the O-band xWDM family: 6 rows from the product page list read 2026-09-18, all host rows `untested`, native GBC row carrying this channel's own part number.
+- The list is identical vendor for vendor to channel 91's, which suggests the eight channels share one list. Six of the eight pages remain unread, so it is a suggestion and not a conclusion.
+
+### The grid mislabel, now caught being wrong rather than lucky
+- Release 0.31.0 recorded that the channel 91 page says "Lan-WDM" and noted the label held there **only by coincidence**: 91 ch sits on a LAN-WDM lane, but four of the eight channels do not. The prediction was that the same row would appear unchanged on a channel where it is false.
+- The channel 105 page carries exactly that row. At **1311.43 nm this channel is 2.29 nm from the nearest LAN-WDM lane at 1309.14 nm** — a different channel, not a rounding of one. Pairing this module with a LAN-WDM multiplexer on the strength of that row means pairing it with the wrong passband.
+- So the label is not a loose description that happens to fit some channels; it is printed unchanged on a channel where it is plainly wrong. Both records now say so, and the channel 91 note records the confirmation.
+- The wavelength row again carries no figure, reading "Lan-WDM nm" where the product title on the same page gives 1311.43 nm.
+
+### Still empty
+- Seven registers, of 25 modules.
+
 ## [0.32.0] - 2026-09-18
 
 ### Added

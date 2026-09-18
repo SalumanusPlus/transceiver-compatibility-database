@@ -61,6 +61,15 @@
     }
   },
   "wavelengths_note": "Transmit wavelength is the channel centre with a stability of ±0.1 nm. The receiver is broadband, 1290 to 1325 nm, so it accepts any channel of the family — only the transmitter is channel-specific.",
+  "product_page_conflict": [
+    {
+      "field": "transmission grid and transmit wavelength",
+      "product_page_says": "Lan-WDM, with no figure in the wavelength row",
+      "datasheet_says": "O-band xWDM on a 200 GHz grid aligned to the 800 GHz LAN-WDM grid; this channel at 1311.43 nm",
+      "resolution": "datasheet",
+      "note": "Here the grid label is simply wrong. Release 0.31.0 recorded the same row on the channel 91 page and noted that it held there only by coincidence, because 91 ch happens to sit on a LAN-WDM lane while four of the eight channels do not. This is one of those four. At 1311.43 nm this channel is 2.29 nm from the nearest LAN-WDM lane at 1309.14 nm — a different channel, not a rounding of one. A buyer pairing this module with a LAN-WDM multiplexer on the strength of that row would be pairing it with the wrong passband. The wavelength row also carries no figure at all, reading \"Lan-WDM nm\" where the product title of the same page gives 1311.43 nm."
+    }
+  ],
   "fiber": "SMF G.652",
   "reach_m": {
     "SMF": 25000
