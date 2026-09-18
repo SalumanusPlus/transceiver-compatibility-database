@@ -87,6 +87,10 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLABWE040CGP](./modules/Q28SSLABWE040CGP.md) | Huawei | - | ➖ untested |
 | [Q28SSLABWE040CGP](./modules/Q28SSLABWE040CGP.md) | Juniper | 740-173676 (QSFP-100G-ERBD-U) | ➖ untested |
 | [Q28SSLABWE040CGP](./modules/Q28SSLABWE040CGP.md) | Nokia | - | ➖ untested |
+| [Q28SSLBBWE010CGP](./modules/Q28SSLBBWE010CGP.md) | GBC Photonics | - | ✅ compatible |
+| [Q28SSLBBWE010CGP](./modules/Q28SSLBBWE010CGP.md) | Arista | - | ➖ untested |
+| [Q28SSLBBWE010CGP](./modules/Q28SSLBBWE010CGP.md) | Cisco | - | ➖ untested |
+| [Q28SSLBBWE010CGP](./modules/Q28SSLBBWE010CGP.md) | Huawei | - | ➖ untested |
 | [Q28SSLBBWE020CGP](./modules/Q28SSLBBWE020CGP.md) | Cisco | - | ➖ untested |
 | [Q28SSLBBWE020CGP](./modules/Q28SSLBBWE020CGP.md) | Dell | - | ➖ untested |
 | [Q28SSLBBWE020CGP](./modules/Q28SSLBBWE020CGP.md) | Extreme | - | ➖ untested |

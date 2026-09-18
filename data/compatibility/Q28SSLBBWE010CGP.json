@@ -1,10 +1,21 @@
 {
   "module": "Q28SSLBBWE010CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Four entries, none carrying a part number. This list is identical to the A-side's, vendor for vendor — see pair_coverage_note on the module record.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number."
+    },
+    { "host_vendor": "Arista", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Arista part number." },
+    { "host_vendor": "Cisco", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Cisco part number." },
+    { "host_vendor": "Huawei", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number." }
+  ],
+  "last_updated": "2026-09-18"
 }

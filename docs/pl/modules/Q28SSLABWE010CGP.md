@@ -67,7 +67,7 @@ Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty kata
 
 ## Rejestr kompatybilności kodowań
 
-Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Four entries, none carrying a part number. The B-side list for this pair has not been read, so no pair coverage comparison is possible yet — see the 20 km pair, where the two halves turned out to be listed against different hosts. Snapshot 2026-09-18.
+Źródło: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Four entries, none carrying a part number. The B-side list was read the same day and is identical to this one, vendor for vendor — see pair_coverage_note on the module record, and contrast the 20 km pair, whose halves differ. Snapshot 2026-09-18.
 
 | Producent hosta | Numer części OEM | Status | Uwagi |
 |---|---|---|---|

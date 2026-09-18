@@ -60,6 +60,17 @@
     "absolute_max_case_max": 75
   },
   "temperature_note": "This is the only GBC datasheet in this dataset that separates an absolute maximum operating case temperature, -5 to +75 C, from the recommended 0 to +70 C. The wider pair is a survival range, not an operating one.",
+  "product_page_conflict": [
+    {
+      "field": "operating case temperature",
+      "product_page_says": "-5 to 70 C",
+      "datasheet_says": "0 to 70 C recommended; -5 to 75 C absolute maximum",
+      "resolution": "datasheet",
+      "note": "The same splice as on the A-side page: the low end from the absolute maximum and the high end from the recommended range, printed as one operating figure. Read literally it promises operation at -5 C where the datasheet promises only survival."
+    }
+  ],
+  "product_page_wavelength_note": "The page gives the transmit wavelength as 1330 nm against an optical table value of 1331 nm. Rounding, not an error: 1330 nm is what this module own datasheet prints in its part description and both sit in the same lane window. Unlike the 20 km pages, nothing here needs correcting.",
+  "pair_coverage_note": "Both halves of this pair carry the same list, vendor for vendor: Arista, Cisco, Huawei and a native GBC row on each. That matters for a BiDi part, because a link needs one module of each side and only the coding both halves have is usable. Here the intersection is the whole list, so nothing is lost. Contrast the 20 km pair, where the A-side names Arista and a native GBC row that the B-side does not — this pair shows that matching lists are what the vendor produces when both pages are kept together, which makes that divergence worth querying with the manufacturer rather than designing around.",
   "humidity_pct": {
     "min": 5,
     "max": 85

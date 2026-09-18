@@ -213,5 +213,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "pair_coverage_note": "Both halves of this pair carry the same list, vendor for vendor: Arista, Cisco, Huawei and a native GBC row on each. That matters for a BiDi part, because a link needs one module of each side and only the coding both halves have is usable. Here the intersection is the whole list, so nothing is lost. Contrast the 20 km pair, where the A-side names Arista and a native GBC row that the B-side does not — this pair shows that matching lists are what the vendor produces when both pages are kept together, which makes that divergence worth querying with the manufacturer rather than designing around."
 }

@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.27.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLBBWE010CGP`, the 10 km BiDi B-side: 4 rows from the product page list read 2026-09-18, all host rows `untested`, none carrying a part number. **Both BiDi pairs in this dataset are now complete**, records and registers on all four halves.
+
+### This pair's halves match; the other pair's do not
+- The 10 km A-side and B-side carry the same list vendor for vendor — Arista, Cisco, Huawei and a native GBC row on each. For a BiDi part that is what you want: a link needs one module of each side, so only the coding both halves have is usable, and here the intersection is the whole list.
+- The 20 km pair does not match: its A-side names Arista and a native GBC row that its B-side does not. With the 10 km pair as a control, matching lists are evidently what these pages look like when both are maintained together, so the 20 km divergence is more likely a gap in one page than a real difference in coding. The lists still do not say, so the advice on those records stands — order to the intersection and ask the manufacturer.
+
+### The temperature splice is on both halves
+- The B-side page gives -5 to 70 C, the same splice as the A-side: low end from the absolute maximum, high end from the recommended range. Five BiDi pages have now been read and the operating temperature row is right on one of them.
+
+### Not an error, again
+- Transmit wavelength 1330 nm against an optical table value of 1331 nm. Rounding, as on the A-side: 1330 nm is what this module's own datasheet prints in its part description. Recorded so the 10 km pages are not swept into the 20 km wavelength correction, which is a genuine error.
+
+### Still empty
+- Twelve registers, of 25 modules.
+
 ## [0.26.0] - 2026-09-18
 
 ### Added
