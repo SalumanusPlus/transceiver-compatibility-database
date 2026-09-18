@@ -79,7 +79,7 @@ OEM part numbers listed against the BiDi A-side Q28SSLABWE040CGP: one wavelength
 
 | Hersteller des Hosts | OEM-Teilenummer | Beziehung | Kodierung | Datenblatt | Anmerkungen |
 |---|---|---|---|---|---|
-| Juniper | 740-173676 (QSFP-100G-ERBD-U) | gleichwertig | ➖ nicht getestet | - | One half of a BiDi pair, as this module is. The suffix convention is the vendor's and is not decoded here.; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Juniper | 740-173676 (QSFP-100G-ERBD-U) | gleichwertig | ➖ nicht getestet | - | One half of a BiDi pair, as this module is. Its counterpart is 740-173677 (QSFP-100G-ERBD-D), listed on the product page of the B-side module Q28SSLBBWE040CGP: the next catalogue number, the opposite suffix. Neither vendor states what U and D abbreviate.; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
 
 ## Host-Modelle mit passenden Ports
 

@@ -23,8 +23,9 @@
     "tx_nm": 1309.14,
     "rx_nm": 1304.58,
     "counterpart_part_number": "Q28SSLBBWE040CGP",
-    "counterpart_note": "Derived from the manufacturer's part number scheme, not confirmed against a catalogue: positions 7-8 of this part are AB, which the scheme reads as Single Lambda BiDi A-Side, and BB is the B-Side. Substituting gives Q28SSLBBWE040CGP. Verify with the manufacturer before ordering.",
-    "note": "A BiDi link needs one module of each side. Two A-side modules facing each other will not pass traffic: both would transmit on 1309.14 nm and listen on 1304.58 nm. This is the single most consequential fact about ordering this part and it appears in neither the product title nor the datasheet body — only in the part number."
+    "counterpart_note": "Confirmed in release 0.23.0, having been derived from the part number scheme in 0.11.0 before any B-side document existed here. The Salumanus product page for Q28SSLBBWE040CGP, read 2026-09-18, exists and gives a transmit wavelength of 1305 nm — which rounds this module receive centre of 1304.58 nm, so the pair mirrors as expected. The B-side datasheet is still not held here, so no module record is written for it; only the part number, the wavelength direction and the OEM pairing are confirmed.",
+    "note": "A BiDi link needs one module of each side. Two A-side modules facing each other will not pass traffic: both would transmit on 1309.14 nm and listen on 1304.58 nm. This is the single most consequential fact about ordering this part and it appears in neither the product title nor the datasheet body — only in the part number.",
+    "counterpart_oem_pairing": "Juniper numbers its halves in step with GBC. This A-side carries Juniper 740-173676 (QSFP-100G-ERBD-U); the B-side page carries 740-173677 (QSFP-100G-ERBD-D) — the next catalogue number, the opposite suffix. The -U/-D convention guessed at in 0.22.0 is now visible from both ends, though what the letters abbreviate is still not stated by either vendor."
   },
   "wavelengths_nm": {
     "tx": {

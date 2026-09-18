@@ -130,9 +130,15 @@ duplex LC, same LAN-WDM grid, same four EML lasers, same 10 km, same commercial 
 The `D` adds OTU4 alongside 100GbE. A transposed character in an order is not a cosmetic error
 here — it is the difference between a module that will carry OTU4 and one that will not.
 
-The A/B substitution has been tested once and held. `Q28SSLBBWE020CGP` was predicted from
+The A/B substitution has been tested twice and held both times. `Q28SSLBBWE020CGP` was predicted from
 `Q28SSLABWE020CGP` by swapping `AB` for `BB`, before its datasheet was in hand; the datasheet then
 arrived and matched, wavelengths mirrored exactly. `tools/validate.py` now checks that mirror
+
+The 40 km pair confirmed it a second time: `Q28SSLBBWE040CGP` was derived from
+`Q28SSLABWE040CGP` in release 0.11.0, and its product page turned up in 0.23.0 with a transmit
+wavelength of 1305 nm — the A-side's receive centre of 1304.58 nm, rounded. Juniper numbers its own
+halves the same way, `QSFP-100G-ERBD-U` against `QSFP-100G-ERBD-D` on consecutive catalogue numbers,
+so the pairing is a property of the interface rather than of one vendor's scheme.
 whenever both sides of a pair are in `data/modules/`, so a one-nanometre slip in a transcription
 fails the build instead of failing in a cage.
 

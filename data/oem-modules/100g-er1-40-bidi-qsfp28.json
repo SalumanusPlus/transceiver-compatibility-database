@@ -14,7 +14,7 @@
       "vendor": "Juniper",
       "part_number": "740-173676 (QSFP-100G-ERBD-U)",
       "relation": "equivalent",
-      "relation_note": "One half of a BiDi pair, as this module is. The suffix convention is the vendor's and is not decoded here.",
+      "relation_note": "One half of a BiDi pair, as this module is. Its counterpart is 740-173677 (QSFP-100G-ERBD-D), listed on the product page of the B-side module Q28SSLBBWE040CGP: the next catalogue number, the opposite suffix. Neither vendor states what U and D abbreviate.",
       "form_factor": "QSFP28",
       "speed_g": 100.0,
       "media": "SMF",

@@ -3,6 +3,23 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.23.0] - 2026-09-18
+
+### Confirmed, not added
+- `Q28SSLBBWE040CGP` exists. It was derived from the part number scheme in release 0.11.0, by substituting `BB` for `AB`, before any B-side document was held here. Its product page, read 2026-09-18, gives a transmit wavelength of 1305 nm — the A-side's receive centre of 1304.58 nm, rounded — so the pair mirrors as expected.
+- Juniper numbers its halves in step: the A-side carries `740-173676 (QSFP-100G-ERBD-U)`, the B-side `740-173677 (QSFP-100G-ERBD-D)`. Consecutive catalogue numbers, opposite suffixes. The `-U`/`-D` reading guessed at in 0.22.0 is now visible from both ends, though neither vendor says what the letters abbreviate.
+- The A/B substitution in the part number scheme has now been tested twice and held both times, on the 20 km and 40 km pairs.
+
+### Not added, and why
+- **No module record for `Q28SSLBBWE040CGP`.** `module.schema.json` requires a datasheet with a source, a revision and a retrieval date, and the B-side datasheet is not held here. The A-side document, v.240802.01L, names only the A-side part number, so citing it for this one would put parameters under a part number whose datasheet has not been read. The 10 km BiDi pair was different: one document named both sides, which is why both were recorded in 0.14.0.
+- Constructing the B-side datasheet URL was attempted, the way the O-band family's eight were recovered in 0.19.1. It did not resolve — the A-side file name embeds the part number and the wavelength, and the B-side slug is not derivable from it. **Send the B-side datasheet and the record follows, with its coding register held ready.**
+
+### Held, not published
+- The B-side compatibility list — Arista, Dell, Huawei, Nokia as generic 100G QSFP28 ports and the Juniper `-D` part — is not written to `data/compatibility/` because the validator requires the module record to exist first. It will go in with the record.
+
+### Still empty
+- Sixteen registers, of 25 modules.
+
 ## [0.22.0] - 2026-09-18
 
 ### Added
