@@ -23,6 +23,7 @@
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | ➖ nietestowany | QDD-400G-ZR-S (nietestowany) |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nietestowany | QDD-400G-FR4-S (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 

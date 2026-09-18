@@ -1,0 +1,23 @@
+{
+  "module": "QDDSSLOCQE002CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18 and held since then pending this record. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Six entries, four of which carry a part number.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "QDDSSLOCQE002CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default, carrying the module's own part number."
+    },
+    { "host_vendor": "Ciena", "oem_pn": "160-9600-900", "status": "untested", "source": "vendor-published-list", "notes": null },
+    { "host_vendor": "Cisco", "oem_pn": "QDD-400G-FR4-S", "status": "untested", "source": "vendor-published-list", "notes": null },
+    { "host_vendor": "Huawei", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 400G QSFP-DD port with no separate Huawei part number." },
+    { "host_vendor": "Infinera", "oem_pn": "ZXS-QDF4ZZZZ-00", "status": "untested", "source": "vendor-published-list", "notes": "Third Infinera part in this dataset differing by one character in the same position: ZXS-QDD4ZZZZ-00 for DR4, ZXS-QDL4ZZZZ-00 for the 10 km CWDM part, ZXS-QDF4ZZZZ-00 here. D, L and F for DR4, LR4 and FR4. Care on an order form." },
+    { "host_vendor": "Juniper", "oem_pn": "740-085349 (QDD-400G-FR4)", "status": "untested", "source": "vendor-published-list", "notes": "One catalogue number below the Juniper DR4 part, 740-085351 (QDD-400G-DR4), listed against QDDSSMOBQE0-5CGP." }
+  ],
+  "last_updated": "2026-09-18"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "400g-fr4-qsfp-dd",
+  "standard": "400G-FR4",
+  "form_factor": "QSFP-DD",
+  "description": "OEM part numbers marketed for 400G FR4 in QSFP-DD: four CWDM lanes multiplexed onto one duplex LC pair, 2 km. Do not confuse with the 4xFR1 parts, which reach the same 2 km on an MPO-12 with one wavelength on each of four fibre pairs and do not interoperate with these. Huawei appears in the register with no part number of its own.",
+  "gbc_modules": [
+    "QDDSSLOCQE002CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for QDDSSLOCQE002CGP, read 2026-09-18. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Ciena",
+      "part_number": "160-9600-900",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Cisco",
+      "part_number": "QDD-400G-FR4-S",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Infinera",
+      "part_number": "ZXS-QDF4ZZZZ-00",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-085349 (QDD-400G-FR4)",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "CWDM (1271/1291/1311/1331nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

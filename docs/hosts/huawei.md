@@ -16,9 +16,11 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLBBWE010CGP](../modules/Q28SSLBBWE010CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ untested | - (untested) |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | 02311MNN (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | QSFP28-100G-LR4 (compatible), 02311KNU (compatible), 02311KNU-I (compatible), 02312BSS (compatible) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ untested | 02311KNU (untested), 02312BSS (untested) |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ untested | - (untested) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ untested | - (untested) |
 
 ## Test records

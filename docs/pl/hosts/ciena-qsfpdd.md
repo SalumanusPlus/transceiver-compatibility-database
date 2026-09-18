@@ -13,6 +13,7 @@
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | 160-9433-900 (kompatybilny) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | 160-9403-900 (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | XCVR-Q10V31 (kompatybilny), XCVR-Q10V01 (niekompatybilny) |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nietestowany | 160-9600-900 (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 
 ## Rekordy testów

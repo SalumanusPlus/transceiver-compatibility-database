@@ -14,11 +14,14 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ nicht getestet | - (nicht getestet) |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | ➖ nicht getestet | 740-173676 (QSFP-100G-ERBD-U) (nicht getestet) |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | ➖ nicht getestet | 740-173677 (QSFP-100G-ERBD-D) (nicht getestet) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatibel | - (kompatibel) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatibel | JNP-QSFP-100G-CWDM (740-061408) (kompatibel) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatibel | QSFP-100G-LR4-D (740-073859) (kompatibel) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nicht getestet | - (nicht getestet) |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nicht getestet | 740-085349 (QDD-400G-FR4) (nicht getestet) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nicht getestet | 740-096176 (QDD-400G-LR4-10) (nicht getestet) |
+| [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | ➖ nicht getestet | 740-082823 (QDD-400G-LR) (nicht getestet) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatibel | 740-085351 (QDD-400G-DR4) (kompatibel) |
 
 ## Testprotokolle

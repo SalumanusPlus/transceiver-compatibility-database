@@ -3,6 +3,37 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.36.0] - 2026-09-18
+
+Three datasheets arrived together and all three modules are now recorded. The dataset holds **28 modules**.
+
+### Added
+- `Q28SSLBBWE040CGP` (QSFP28 100G-ER1-40 BiDi B-side, 40 km) from datasheet v.240802.01L — the same revision as the A-side and identical to it in every parameter but the two wavelengths. **All three BiDi pairs are now complete**, and the validator checks every mirror.
+- `QDDSSLOCQE002CGP` (QSFP-DD 400G-FR4, four CWDM lanes on duplex LC, 2 km) from datasheet v.210105.01E, with 4 OEM part numbers.
+- `QDDSSLOLOE010CGP` (QSFP-DD 400GBASE-LR8, eight LAN-WDM lanes, 10 km) from datasheet v.210331.01H, with 1 OEM part number.
+- Registers for all three, from the product page lists held since 2026-09-18.
+
+### The LR8 receiver table cannot be read, and nothing from it is recorded
+- Its row labels and values do not correspond, and at least six rows carry a unit or a sign impossible for the quantity named: a second row headed "Signaling speed per lane" carrying dBm, a "Center wavelength" carrying 5.7 dBm, a damage threshold in dB, a reflectance of -25.1 dBm in the Minimum column, a stressed sensitivity of 0.5 dB, and a stressed eye closure of **-26 dB** where SECQ is a positive penalty of a few dB.
+- Two sensitivity figures are given and they disagree by roughly 6.5 dB: a row reading -11.1 dBm, and a note giving `RS = max(-6.6, SECQ-8)` dBm at BER 2E-4.
+- An offset of two rows between labels and values makes several land plausibly — 5.7 dBm matching the transmitter's OMA maximum, -26 dB matching a reflectance — but that is a reconstruction, and reconstructing a receiver specification from a misprinted table is the one thing this dataset exists not to do. Every row is transcribed verbatim under `printed_rows` so the claim can be checked, marked not to be used as parameters.
+- **No link budget is derived.** The transmitter side is sound — 0.2 to 5.7 dBm OMA per lane, TDECQ capped at 3.1 dB, tighter than the 3.4 dB the four-lane parts allow — and only the receiver end is unknown. A corrected page is needed from the manufacturer.
+- The transmitter table has its own defect, milder: the unit column is shifted, so launch powers carry "dBm dB" and SMSR carries "dB ps". There the labels and values do correspond, so it is readable and is transcribed with units corrected.
+
+### The FR4 datasheet settles the correction made in 0.35.0
+- Its part description reads "QSFP-DD FR4 **CWDM** (1270/1290/1310/1330nm)". Release 0.17.0 had recorded that 400GBASE-FR4 uses LAN-WDM; 0.35.0 corrected that from the product page; the datasheet now says it in the part number's own description.
+- Same budgets as the parallel 4xFR1 part at the same 2 km — 4.3 dB unstressed, 2.3 dB stressed, on both. Two modules reaching the same distance with the same margin by different means, one multiplexing four CWDM lanes onto a pair and one running a wavelength on each of four pairs. When the budgets match, the fibre plant is the whole of the decision.
+
+### The eight-laser code, confirmed against its datasheet
+- Release 0.34.0 decoded `QDDSSLOLOE010CGP` from sixteen characters alone and concluded 400GBASE-LR8. The datasheet claims exactly that, in IEEE terms — an explicit compliance claim, unusual among the QSFP-DD parts here, which otherwise claim an MSA or nothing.
+- Its lanes 4 to 7 are the LAN-WDM grid the 100G LR4 modules carry, to the hundredth of a nanometre; lanes 0 to 3 extend it down to 1273.54 nm.
+
+### An OEM class file cannot span both halves of a BiDi pair
+- Adding both 40 km halves to one `gbc_modules` list failed validation, correctly: the validator requires every part number in a class file to appear in the register of every module listed, and the two halves carry disjoint OEM numbers. Split into an A-side file and a B-side file. Ordering the wrong half is the mistake these records exist to prevent, and the tooling refuses to blur them.
+
+### Still empty
+- Seven registers, of 28 modules: `QDDSSMOBQE002CGP` and six O-band channels.
+
 ## [0.35.0] - 2026-09-18
 
 ### Correction: 400GBASE-FR4 is CWDM, not LAN-WDM

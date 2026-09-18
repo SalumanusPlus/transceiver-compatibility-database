@@ -73,7 +73,7 @@ Source: Compatibility list published on the Salumanus product page for this modu
 
 ## OEM part numbers: 100G-ER1-40 QSFP28
 
-OEM part numbers listed against the BiDi A-side Q28SSLABWE040CGP: one wavelength each way on a single fibre, 1309.14 nm out and 1304.58 nm in, 40 km, simplex LC. A BiDi link needs one module of each side, so an OEM cross-reference for a BiDi part is a cross-reference for one half of a pair — the Juniper entry's -U suffix shows the vendor naming its halves the same way. Arista, Dell, Huawei and Nokia appear in the register with no part number of their own. Do not match these against the 20 km BiDi parts in this dataset: those work on CWDM 1271/1331 nm, not LAN-WDM.
+OEM part numbers listed against the BiDi A-side Q28SSLABWE040CGP: one wavelength each way on a single fibre, 1309.14 nm out and 1304.58 nm in, 40 km, simplex LC. A BiDi link needs one module of each side, so this file covers one half of a pair; the other half is in data/oem-modules/100g-er1-40-bidi-b-side-qsfp28.json. They are separate files because the validator requires every part number here to appear in the register of every module listed in gbc_modules, and the two halves carry disjoint OEM numbers — which is correct, since ordering the wrong half is the mistake this dataset exists to prevent. Arista, Dell, Huawei and Nokia appear in the register with no part number of their own. Do not match these against the 20 km BiDi parts, which work on CWDM.
 
 | Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
 |---|---|---|---|---|---|

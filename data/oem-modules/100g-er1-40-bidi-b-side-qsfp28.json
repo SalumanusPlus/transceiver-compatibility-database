@@ -1,0 +1,29 @@
+{
+  "id": "100g-er1-40-bidi-b-side-qsfp28",
+  "standard": "100G-ER1-40",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers listed against the BiDi B-side Q28SSLBBWE040CGP: 1304.58 nm out and 1309.14 nm in, 40 km, simplex LC. The A-side half is in data/oem-modules/100g-er1-40-bidi-qsfp28.json. Both vendors split this interface into halves and number them in step — Juniper 740-173676 with suffix U against 740-173677 with suffix D, consecutive catalogue numbers. Arista, Dell, Huawei and Nokia appear in the register with no part number of their own.",
+  "gbc_modules": [
+    "Q28SSLBBWE040CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28SSLBBWE040CGP, read 2026-09-18. No coding register snapshot and no test record backs this row, so coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Juniper",
+      "part_number": "740-173677 (QSFP-100G-ERBD-D)",
+      "relation": "equivalent",
+      "relation_note": "The B-side half of Juniper's pair; the A-side carries 740-173676 (QSFP-100G-ERBD-U).",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "BiDi TX 1304.58nm / RX 1309.14nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

@@ -21,6 +21,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | ➖ untested | - (untested) |
 | [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | ➖ untested | QDD-400G-ZR-S (untested) |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ untested | QDD-400G-FR4-S (untested) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ untested | - (untested) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ compatible | - (compatible) |
 

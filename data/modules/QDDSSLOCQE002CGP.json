@@ -1,0 +1,144 @@
+{
+  "id": "QDDSSLOCQE002CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP-DD",
+  "standard": "400G-FR4",
+  "standard_note": "The datasheet writes the grid into the part description itself — 'QSFP-DD FR4 CWDM (1270/1290/1310/1330nm)' — which settles a question this dataset got wrong once. Release 0.17.0 recorded that 400GBASE-FR4 uses LAN-WDM; it does not, it is CWDM, and release 0.35.0 corrected that on the strength of this module's product page. The datasheet now says it outright. Note the contrast with QDDSSLOCQE010CGP, the 10 km part with the same OC bandwidth code and the same CWDM grid, which is sold as LR4 — a name that belongs to LAN-WDM. Same family, one name right and one wrong.",
+  "msa": "QSFP-DD MSA",
+  "ieee": null,
+  "ieee_note": "The datasheet makes no IEEE compliance claim. Its IEEE references are to particular provisions only: 802.3bs 120E.3.1.2 for the electrical test pattern and 802.3-2018 clause 121.8.5.3 for the Ceq coefficient.",
+  "description": "QSFP-DD FR4 CWDM (1270/1290/1310/1330nm) 2km LC SINGLE RATE 400GbE Single Mode EML",
+  "lanes": 4,
+  "electrical_lanes": 8,
+  "lane_baud_gbd": 53.125,
+  "lane_rate_gbps": 106.25,
+  "aggregate_rate_gbps": 425.0,
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "receiver": "PIN + TIA array",
+  "wdm": "CWDM",
+  "wdm_note": "Four CWDM lanes multiplexed onto one duplex LC pair. This is the distinction from QDDSSMOBQE002CGP, the 4xFR1 part at the same 2 km, which puts one wavelength on each of four fibre pairs of an MPO-12. Same band, same reach, same modulation, and they do not interoperate — one multiplexes, the other parallelises.",
+  "wavelengths_nm": {
+    "lane0": { "min": 1264.5, "typ": 1271.0, "max": 1277.5 },
+    "lane1": { "min": 1284.5, "typ": 1291.0, "max": 1297.5 },
+    "lane2": { "min": 1304.5, "typ": 1311.0, "max": 1317.5 },
+    "lane3": { "min": 1324.5, "typ": 1331.0, "max": 1337.5 }
+  },
+  "wavelengths_note": "Datasheet states only the min and max of each lane window; typ is the CWDM nominal centre, the exact midpoint of each. The same four windows as Q28SSLOCQD002CGP and QDDSSLOCQE010CGP.",
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says only 'Up to 2km over SMF' and names no fibre grade.",
+  "reach_m": { "SMF": 2000 },
+  "connector": "LC duplex",
+  "electrical_interface": "8x53.125G PAM4",
+  "ddm": true,
+  "temperature_c": { "case_min": 0, "case_max": 70, "storage_min": -40, "storage_max": 85 },
+  "humidity_pct": { "min": 0, "max": 85 },
+  "humidity_note": "Lower limit 0 %. The GBC datasheets in this dataset give four different lower limits — 0, 5, 10 and 15 % — with no evident pattern.",
+  "fec_required": true,
+  "fec_note": "The datasheet does not state the requirement in words. It specifies the receiver against a conformance BER from IEEE Std 802.3-2018 rather than an error-free figure, which is a pre-FEC reference, and 400GbE carries RS-FEC in the host PCS. Recorded as true on that basis.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-fr4-1310nm-2km-lc-single-rat-2517-100000-22995.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-01-05 — the oldest QSFP-DD document in this dataset.",
+    "revision": "v.210105.01E",
+    "retrieved": "2026-09-18",
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 10.0,
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "rx_damage_threshold_dbm_min": 4.5,
+      "note": "4.5 dBm in both tables. This datasheet does not contradict itself on the figure, unlike the 500 m and 2 km parallel-optics parts and the CWDM4 module."
+    },
+    "tx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_lane0_nm": { "min": 1264.5, "max": 1277.5 },
+      "center_wavelength_lane1_nm": { "min": 1284.5, "max": 1297.5 },
+      "center_wavelength_lane2_nm": { "min": 1304.5, "max": 1317.5 },
+      "center_wavelength_lane3_nm": { "min": 1324.5, "max": 1337.5 },
+      "smsr_db_min": 30,
+      "total_avg_launch_power_dbm_max": 9.3,
+      "avg_launch_power_per_lane_dbm": { "min": -3.3, "max": 3.5 },
+      "oma_outer_per_lane_dbm": { "min": -0.3, "max": 3.7 },
+      "launch_power_difference_between_lanes_db_max": 4,
+      "oma_outer_minus_tdecq_dbm_min_er_ge_4_5": -1.7,
+      "oma_outer_minus_tdecq_dbm_min_er_lt_4_5": -1.6,
+      "tdecq_db_max": 3.4,
+      "tdecq_minus_10log10_ceq_db_max": 3.4,
+      "avg_launch_power_off_transmitter_dbm_max": -20,
+      "extinction_ratio_db_min": 3.5,
+      "transition_time_ps_max": 17,
+      "rin_17_1_oma_db_hz_max": -136,
+      "optical_return_loss_tolerance_db_max": 17.1,
+      "reflectance_db_max": -26,
+      "note": "Datasheet note 1: the minimum average launch power is informative, not the principal indicator of signal strength. Note 2: the OMAouter minimum must be met even when TDECQ is below 1.4 dB at ER of 4.5 dB or better, or below 1.3 dB at a lower ER. Note 3 defines Ceq from IEEE Std 802.3-2018 clause 121.8.5.3 and, unlike QDDSSLOCQE010CGP, this datasheet carries the row it belongs to. Note 4: reflectance is defined looking into the transmitter."
+    },
+    "rx": {
+      "signaling_speed_gbd_typ": 53.125,
+      "center_wavelength_lane0_nm": { "min": 1264.5, "max": 1277.5 },
+      "center_wavelength_lane1_nm": { "min": 1284.5, "max": 1297.5 },
+      "center_wavelength_lane2_nm": { "min": 1304.5, "max": 1317.5 },
+      "center_wavelength_lane3_nm": { "min": 1324.5, "max": 1337.5 },
+      "damage_threshold_per_lane_dbm_min": 4.5,
+      "avg_receive_power_per_lane_dbm": { "min": -7.3, "max": 3.5 },
+      "receive_power_oma_outer_per_lane_dbm_max": 3.7,
+      "receive_power_difference_between_lanes_db_max": 4.1,
+      "reflectance_db_max": -26,
+      "sensitivity_oma_outer_per_lane_dbm_max": "max(-4.6, SECQ - 6.0)",
+      "stressed_sensitivity_oma_outer_per_lane_dbm_max": -2.6,
+      "stressed_test_conditions": {
+        "secq_db_typ": 3.4,
+        "secq_minus_10log10_ceq_db_max": 3.4,
+        "aggressor_oma_outer_dbm_typ": 1.5
+      },
+      "los_assert_dbm_min": -15,
+      "los_deassert_dbm_max": -9.5,
+      "los_hysteresis_db_min": 0.5,
+      "note": "Datasheet note 4: the sensitivity is informative and defined for a transmitter with SECQ up to 3.4 dB, so it bounds what is available rather than giving design margin. Note 3 is truncated in the document — it reads 'Ce Measured with conformance test signal at TP3 for the BER specified in IEEE Std 802.3-2018 clause.' with no clause number and a stray fragment at the front. The BER reference is therefore incomplete as printed."
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp_typ": 900,
+        "differential_input_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "stressed_eye_width_ui_min": 0.265,
+        "stressed_eye_note": "At TP4, all three PAM4 eyes, 1E-5.",
+        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 }
+      },
+      "rx": {
+        "differential_output_amplitude_mv_pp_max": 900,
+        "differential_output_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "output_rise_fall_time_ps_min": 9.5,
+        "output_rise_fall_note": "20% to 80%",
+        "eye_width_ui_min": 0.265,
+        "eye_height_differential_mv_min": 70,
+        "eye_note": "At TP4, all three PAM4 eyes, 1E-5."
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The unstressed sensitivity is marked informative and defined for a transmitter with SECQ up to 3.4 dB, so the first figure is an upper bound on what is available rather than design margin.",
+    "oma_link_budget_db": {
+      "value": 4.3,
+      "formula": "tx.oma_outer_per_lane_dbm.min - the -4.6 dBm branch of rx.sensitivity_oma_outer_per_lane_dbm_max = -0.3 - (-4.6)"
+    },
+    "stressed_oma_link_budget_db": {
+      "value": 2.3,
+      "formula": "tx.oma_outer_per_lane_dbm.min - rx.stressed_sensitivity_oma_outer_per_lane_dbm_max = -0.3 - (-2.6)"
+    },
+    "sibling_comparison_note": "Identical budgets to QDDSSMOBQE002CGP, the parallel 4xFR1 part at the same 2 km: 4.3 dB unstressed and 2.3 dB stressed on both. The two reach the same distance with the same margin by different means — this one multiplexes four CWDM lanes onto a duplex pair, that one runs one wavelength on each of four fibre pairs — and they do not interoperate. When the budgets match, the fibre plant is the whole of the decision.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The 100G Lambda MSA 400G-FR4 specification states the channel insertion loss allowance. No copy is held here, so the figure is left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Safety certification: TUV / UL / FDA (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

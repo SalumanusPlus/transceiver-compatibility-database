@@ -1,0 +1,96 @@
+# Q28SSLBBWE040CGP - GBC Photonics QSFP28 100G-ER1-40
+
+QSFP28 BiDi TX: 1305nm 40km LC SINGLE RATE 100GbE Single Mode EML+APD
+
+- Source: [`data/modules/Q28SSLBBWE040CGP.json`](../../data/modules/Q28SSLBBWE040CGP.json)
+- Datasheet: [v.240802.01L](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-bidi-tx-1305nm-40km-lc-single-14301-100001-33434.pdf) (retrieved 2026-09-17)
+
+## Datasheet
+
+| Parameter | Value |
+|---|---|
+| Form factor / MSA | QSFP28 / 100G-ER1-40 MSA; SFF-8679 hardware; SFF-8636 management; SFF-8661 |
+| Standard | 100G-ER1-40 |
+| Lanes x rate | 1 x 106.25 Gb/s (PAM4) |
+| Transmitter / receiver | EML / APD |
+| BiDi | side B · TX 1304.58 nm · RX 1309.14 nm · pairs with Q28SSLABWE040CGP |
+| Fiber / reach | SMF 9/125 um / SMF 40000 m |
+| Connector | LC simplex |
+| DDM | yes |
+| Case temperature | 0 to 70 °C |
+| Supply voltage | min 3.13, typ 3.3, max 3.47 V |
+| Power draw max | 4.5 W |
+| Wavelength tx | min 1304.06, typ 1304.58, max 1305.1 nm |
+| Wavelength rx | min 1308.61, typ 1309.14, max 1309.66 nm |
+| TX launch_power_avg_dbm | min 1.7, max 7.1 |
+| TX launch_power_oma_dbm_min_tdecq_lt_1_4 | 4.7 |
+| TX launch_power_oma_dbm_min_tdecq_1_4_to_max | 3.3 + TDECQ |
+| TX launch_power_oma_dbm_max | 7.9 |
+| TX oma_note | Two-part minimum, flat at 4.7 dBm while TDECQ stays under 1.4 dB and sloped as 3.3 plus TDECQ above it, up to the 3.9 dB TDECQ limit. |
+| TX extinction_ratio_db_min | 5 |
+| TX extinction_ratio_unit_note | The table prints the unit for extinction ratio as dBm. Extinction ratio is a ratio and its unit is dB. Transcribed here as dB with the error noted. |
+| TX center_wavelength_nm | min 1304.06, typ 1304.58, max 1305.1 |
+| TX tdecq_db_max | 3.9 |
+| TX rin_15_oma_db_hz_max | -136 |
+| TX optical_return_loss_tolerance_db_max | 15 |
+| TX power_at_tx_disable_dbm_max | -15 |
+| TX note | Datasheet note 1: Class 1 laser safety per FDA/CDRH and EN (IEC) 60825. |
+| RX center_wavelength_nm | min 1308.61, typ 1309.14, max 1309.66 |
+| RX receive_power_avg_dbm | min -16.0, max -3.4 |
+| RX sensitivity_oma_dbm_max_tecq_lt_1_4 | -13.8 |
+| RX sensitivity_oma_dbm_max_tecq_1_4_to_3_9 | -15.2 + TECQ |
+| RX sensitivity_avg_dbm_max_tecq_lt_1_4 | -14.0 |
+| RX sensitivity_avg_dbm_max_tecq_1_4_to_3_9 | -15.4 + TECQ |
+| RX reflectance_db_max | -26 |
+| RX los_assert_dbm_min | -24 |
+| RX los_deassert_dbm_max | -16 |
+| RX los_hysteresis_db_min | 0.5 |
+| RX note | Sensitivities mirror the transmitter: flat below a 1.4 dB penalty, sloped above it, in both OMA and average power. Remark 1: measured with a PRBS31Q pattern at 53.125 GBd, BER < 2.4E-4. The stated minimum receive power, -16.0 dBm, sits 2 dB below the stated average-power sensitivity of -14.0 dBm; the datasheet does not reconcile the two and the lower figure should not be read as a guaranteed operating point. |
+
+## Derived values (calculated, not measured)
+
+| Value | Result | Basis |
+|---|---|---|
+| oma_link_budget_db | 18.5 | tx.launch_power_oma_dbm_min_tdecq_lt_1_4 - rx.sensitivity_oma_dbm_max_tecq_lt_1_4 = 4.7 - (-13.8) |
+| avg_power_link_budget_db | 15.7 | tx.launch_power_avg_dbm.min - rx.sensitivity_avg_dbm_max_tecq_lt_1_4 = 1.7 - (-14.0) |
+| msa_channel_insertion_loss_db |  | The 100G-ER1-40 MSA specification states the channel insertion loss allowance. No copy is held here, so the figure is left null rather than filled from memory. |
+
+## Measured batches
+
+No measured batches published yet. Values below are datasheet limits.
+
+## Coding compatibility register
+
+Source: Compatibility list published on the Salumanus product page for this module, read 2026-09-18 and held since then pending this record. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every row is status=untested. Five entries, one of which carries a part number. As on the A-side, there is no GBC Photonics native row. The two halves carry identical vendor lists. Snapshot 2026-09-18.
+
+| Host vendor | OEM part number | Status | Notes |
+|---|---|---|---|
+| Arista | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Arista part number. |
+| Dell | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Dell part number. |
+| Huawei | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Huawei part number. |
+| Juniper | 740-173677 (QSFP-100G-ERBD-D) | ➖ untested | The B-side half of Juniper's pair. The A-side module carries 740-173676 (QSFP-100G-ERBD-U) — the previous catalogue number, the opposite suffix. Both vendors split this interface into halves and number them in step. |
+| Nokia | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Nokia part number. |
+
+## OEM part numbers: 100G-ER1-40 QSFP28
+
+OEM part numbers listed against the BiDi B-side Q28SSLBBWE040CGP: 1304.58 nm out and 1309.14 nm in, 40 km, simplex LC. The A-side half is in data/oem-modules/100g-er1-40-bidi-qsfp28.json. Both vendors split this interface into halves and number them in step — Juniper 740-173676 with suffix U against 740-173677 with suffix D, consecutive catalogue numbers. Arista, Dell, Huawei and Nokia appear in the register with no part number of their own.
+
+| Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
+|---|---|---|---|---|---|
+| Juniper | 740-173677 (QSFP-100G-ERBD-D) | equivalent | ➖ untested | - | The B-side half of Juniper's pair; the A-side carries 740-173676 (QSFP-100G-ERBD-U).; Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+
+## Host models with matching ports
+
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+
+| Host vendor | Coding | Models | Ports | Tested |
+|---|---|---|---|---|
+| [Arista](../hosts/arista.md) | ➖ untested | 143 | 2963 | - |
+| [Dell](../hosts/dell.md) | ➖ untested | 11 | 99 | - |
+| [Huawei](../hosts/huawei.md) | ➖ untested | 20 | 192 | - |
+| [Juniper](../hosts/juniper.md) | ➖ untested | 86 | 1826 | - |
+| [Nokia](../hosts/nokia.md) | ➖ untested | 8 | 246 | - |
+
+## Test records
+
+-

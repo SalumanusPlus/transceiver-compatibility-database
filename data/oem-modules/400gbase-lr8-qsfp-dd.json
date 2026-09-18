@@ -1,0 +1,29 @@
+{
+  "id": "400gbase-lr8-qsfp-dd",
+  "standard": "400GBASE-LR8",
+  "form_factor": "QSFP-DD",
+  "description": "OEM part numbers listed against the eight-lane QDDSSLOLOE010CGP: eight LAN-WDM lanes multiplexed onto one duplex LC pair, 10 km. Not interchangeable with the four-lane 400G parts in this dataset — QDDSSLOCQE010CGP reaches the same 10 km on four CWDM lanes and is a different PMD. UfiSpace appears in the register with no part number of its own.",
+  "gbc_modules": [
+    "QDDSSLOLOE010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for QDDSSLOLOE010CGP, read 2026-09-18. No coding register snapshot and no test record backs this row, so coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Juniper",
+      "part_number": "740-082823 (QDD-400G-LR)",
+      "relation": "equivalent",
+      "relation_note": "Juniper's name carries no 8 and no reach suffix; confirm the interface before substituting.",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM, 8 lanes 1273.54-1309.14nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

@@ -109,6 +109,11 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Dell | - | ➖ nietestowany |
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Extreme | - | ➖ nietestowany |
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Huawei | - | ➖ nietestowany |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Arista | - | ➖ nietestowany |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Dell | - | ➖ nietestowany |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Huawei | - | ➖ nietestowany |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Juniper | 740-173677 (QSFP-100G-ERBD-D) | ➖ nietestowany |
+| [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Nokia | - | ➖ nietestowany |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ✅ kompatybilny |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ✅ kompatybilny |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Edgecore | - | ✅ kompatybilny |
@@ -182,6 +187,12 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | GBC Photonics | Q28SSLOLQL080CGP | ✅ kompatybilny |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | Cisco | - | ➖ nietestowany |
 | [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | Cisco | QDD-400G-ZR-S | ➖ nietestowany |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | GBC Photonics | QDDSSLOCQE002CGP | ✅ kompatybilny |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | Ciena | 160-9600-900 | ➖ nietestowany |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | Cisco | QDD-400G-FR4-S | ➖ nietestowany |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | Huawei | - | ➖ nietestowany |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | Infinera | ZXS-QDF4ZZZZ-00 | ➖ nietestowany |
+| [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | Juniper | 740-085349 (QDD-400G-FR4) | ➖ nietestowany |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | GBC Photonics | QDDSSLOCQE010CGP | ✅ kompatybilny |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Arista | QDD-400G-LR4 | ➖ nietestowany |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Ciena | - | ➖ nietestowany |
@@ -191,6 +202,8 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Juniper | 740-096176 (QDD-400G-LR4-10) | ➖ nietestowany |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | UfiSpace | - | ➖ nietestowany |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | Viavi | - | ➖ nietestowany |
+| [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | Juniper | 740-082823 (QDD-400G-LR) | ➖ nietestowany |
+| [QDDSSLOLOE010CGP](../modules/QDDSSLOLOE010CGP.md) | UfiSpace | - | ➖ nietestowany |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Cisco | - | ✅ kompatybilny |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | Edgecore | - | ✅ kompatybilny |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | GBC Photonics | QDDSSMOBQE0.5CGP | ✅ kompatybilny |

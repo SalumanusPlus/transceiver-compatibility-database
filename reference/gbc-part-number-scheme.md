@@ -68,6 +68,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLABWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 10 km |
 | `Q28SSLBBWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 10 km |
 | `Q28SSLABWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 20 km |
+| `Q28SSLBBWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 40 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
 | `Q28SSL071E025CGP` … `Q28SSL105E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
@@ -76,6 +77,8 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
+| `QDDSSLOCQE002CGP` | 400G-FR4 | QSFP-DD | single-mode | LC/UPC | CWDM | 4 | EML | 2 km |
+| `QDDSSLOLOE010CGP` | 400GBASE-LR8 | QSFP-DD | single-mode | LC/UPC | LAN-WDM | **8** | EML | 10 km |
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
 | `QDDSSMOBQE002CGP` | 4x100G-FR1 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 2 km |
 | `QDDSSMOBQE0-5CGP` | 400GBASE-DR4 | QSFP-DD | single-mode | MPO/MPT | O-band, 1 λ | 4 | EML | 500 m |
@@ -137,7 +140,11 @@ single-rate single-mode QSFP-DD on LC, LAN-WDM, **eight lasers**, EML, 10 km, co
 LAN-WDM lanes on a duplex pair at 400G over 10 km is 400GBASE-LR8, and the product title says LR8.
 The scheme predicted the interface from the part number alone, before any datasheet for it was held.
 
-No module record exists for it yet, because `module.schema.json` requires a datasheet and none has
+Its datasheet arrived on 2026-09-18 and the record now exists; the decode held in every field. The
+paragraph is kept because it shows the scheme naming an interface before any document for it was in
+hand. The original wording follows.
+
+No module record existed at the time, because `module.schema.json` requires a datasheet and none had
 been found — the file name slug is derivable from the pattern the other QSFP-DD parts follow, but the
 three numeric identifiers in it are not, and probing did not turn it up. The part is listed here so
 the eight-laser code is not recorded as unused.
