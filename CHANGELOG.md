@@ -3,6 +3,26 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.32.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLOLQL080CGP`, the 80 km ZR4: 2 rows from the product page list read 2026-09-18 — Cisco as a generic 100G QSFP28 port, and the native GBC coding carrying the module's own part number. No OEM class file follows; there is no OEM part number to put in one.
+
+### The page prints this module's part number two different ways
+- The product code field and the datasheet both read `Q28SSLOLQL080CGP`. The key features line on the same page reads `Q28SSLOLQE080CGP`. The difference is at **position 10 and nowhere else** — the laser field.
+- That is precisely the position release 0.19.0 flagged as not fitting this module: the scheme reads `L` as DFB/DML low power, this transmitter is an EML, and there is no code for a low-power EML. **The vendor's own page hesitating between the two letters in exactly that field is the best evidence yet that it is being made to carry more than it can.** Recorded in the reference file alongside the original finding.
+- Practical effect: a part number copied from the features line is a different sixteen-character code. Order against the product code.
+
+### Where the SOA sits, half-answered
+- Release 0.19.0 left it open: the datasheet names one amplifier in "EML+PIN SOA" without saying which side, and both sides showed evidence. The page gives the receiver as **"PIN+SOA"**, placing it on the receive path as a pre-amplifier — the vendor's own parsing of its own string, and consistent with a PIN reaching -28 dBm average per lane.
+- The transmit side stays open. The page names one amplifier and puts it on the receiver, while 2.0 to 6.5 dBm per lane after a four-lane multiplexer is still more than an EML gives alone. `optical_amplifier_placement` is set to `receiver`, labelled as page-sourced.
+
+### Also on this page
+- The wavelength row reads "Lan-WDM nm" with no figure, as on the O-band channel page. The transmission method row does better, reading "4x LAN-WDM", which is correct. Module type, transmission type, modulation, reach and temperature all match the datasheet.
+
+### Still empty
+- Eight registers, of 25 modules.
+
 ## [0.31.0] - 2026-09-18
 
 ### Added

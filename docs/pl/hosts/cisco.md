@@ -20,6 +20,7 @@
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | - (niekompatybilny), QSFP-100G-CWDM4-S (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR4-S (kompatybilny) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | ➖ nietestowany | QDD-400G-ZR-S (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [QDDSSMOBQE0-5CGP](../modules/QDDSSMOBQE0-5CGP.md) | ✅ kompatybilny | - (kompatybilny) |

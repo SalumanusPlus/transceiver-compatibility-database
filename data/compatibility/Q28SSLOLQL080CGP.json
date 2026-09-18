@@ -1,10 +1,19 @@
 {
   "module": "Q28SSLOLQL080CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The codings of the other LAN-WDM modules are deliberately not carried across: coding identifies a part number to a host, and these are different part numbers. An empty register is published rather than an assumed one.",
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row id, no lab or field confirmation, so the host row is status=untested. Two entries, of which only the native GBC row carries a part number. Note that the same page writes this module's part number two different ways; see product_page_conflict on the module record before ordering against anything copied from it.",
     "snapshot_date": "2026-09-18"
   },
-  "records": [],
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOLQL080CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. This row carries the correct part number, with L in the laser field — unlike the key features line on the same page, which writes E."
+    },
+    { "host_vendor": "Cisco", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number. The only host on the list." }
+  ],
   "last_updated": "2026-09-18"
 }

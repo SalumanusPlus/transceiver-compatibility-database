@@ -105,6 +105,12 @@ That is the second laser-field mismatch here, after `QDDSSL75TEDSHCGP`, whose `E
 for a coherent transmitter that cannot be one. Both are marked with an asterisk in the table. The
 laser field is the one position in this scheme that should not be trusted without the datasheet.
 
+The vendor's own product page for `Q28SSLOLQL080CGP` makes the point for us. It prints the part
+number twice and the two copies differ at position 10 and nowhere else — `...QL080...` in the product
+code field, `...QE080...` in the key features line. Whoever wrote that page hesitated between the
+DFB/DML code and the EML code in exactly the field that has no entry for this module. A part number
+copied from that line is a different sixteen-character code; order against the product code.
+
 ## What the decoding settles
 
 **`QDDSSLOCQE010CGP` is named LR4 and is not LAN-WDM.** Its bandwidth field is

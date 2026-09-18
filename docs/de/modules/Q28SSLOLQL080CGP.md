@@ -16,6 +16,8 @@ QSFP28 ZR4 LOW POWER 4.5W 1310nm 80km LC SINGLE RATE 100GbE Single Mode EML+PIN 
 | Lanes x rate | 4 x 25.78125 Gb/s (NRZ) |
 | Transmitter / receiver | EML / PIN |
 | Optical amplifier | SOA |
+| Product page conflict | part number — page says Q28SSLOLQE080CGP in the key features line, datasheet says Q28SSLOLQL080CGP; the datasheet is followed |
+| Product page conflict | transmit wavelength — page says "Lan-WDM nm", with no figure, datasheet says four LAN-WDM lanes at 1295.56, 1300.05, 1304.58 and 1309.14 nm; the datasheet is followed |
 | Fiber / reach | SMF G.652 / SMF 80000 m |
 | Connector | LC duplex |
 | DDM | yes |
@@ -72,17 +74,20 @@ Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgr
 
 ## Kodierungs-Kompatibilitätsregister
 
-Quelle: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. The codings of the other LAN-WDM modules are deliberately not carried across: coding identifies a part number to a host, and these are different part numbers. An empty register is published rather than an assumed one. Snapshot 2026-09-18.
+Quelle: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row id, no lab or field confirmation, so the host row is status=untested. Two entries, of which only the native GBC row carries a part number. Note that the same page writes this module's part number two different ways; see product_page_conflict on the module record before ordering against anything copied from it. Snapshot 2026-09-18.
 
 | Hersteller des Hosts | OEM-Teilenummer | Status | Anmerkungen |
 |---|---|---|---|
+| GBC Photonics | Q28SSLOLQL080CGP | ✅ kompatibel | Native coding, factory default. This row carries the correct part number, with L in the laser field — unlike the key features line on the same page, which writes E. |
+| Cisco | - | ➖ nicht getestet | Listed as a generic 100G QSFP28 port with no separate Cisco part number. The only host on the list. |
 
 ## Host-Modelle mit passenden Ports
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Hersteller des Hosts | Kodierung | Modelle | Ports | Getestet |
 |---|---|---|---|---|
+| [Cisco](../hosts/cisco.md) | ➖ nicht getestet | 54 | 814 | - |
 
 ## Testprotokolle
 
