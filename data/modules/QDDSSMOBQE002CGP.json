@@ -204,5 +204,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "coding_availability_note": "Nothing is published about coding for this part. Its product page carries a compatibility section that is empty — confirmed empty on 2026-09-18, not merely unread — and it does not appear in the coding register snapshot of 2026-07-03. Two independent sources, both blank, and not even the native GBC row that every other list in this dataset carries.\n\nSet that against QDDSSMOBQE0-5CGP, the 500 m sibling one character away in the distance field, which has six codings from the register snapshot with row ids behind five of them: Cisco, Edgecore, Infinera, Juniper, UfiSpace and the native GBC coding. Two parts from one family, one comprehensively coded and one not coded at all as far as anything published shows.\n\nThe practical consequence is narrow and worth stating: this module cannot be ordered coded for a named host on published information. That is a question for the manufacturer, not an inference to draw from the sibling — coding identifies a part number to a host, and these are two part numbers."
 }

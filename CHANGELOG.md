@@ -3,6 +3,20 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.37.0] - 2026-09-18
+
+### A published empty list is not the same as no list
+- Release 0.30.0 recorded that the compatibility section on `QDDSSMOBQE002CGP`'s product page appeared with nothing under it, and deliberately kept the register typed `none-supplied` because it could not be told whether the section was genuinely empty or the reading incomplete. It has now been confirmed empty.
+- The register is retyped `vendor-published-list` with no records. The distinction carries weight: a list that was never read tells you nothing, a list that is published and blank tells you the vendor advertises no coding for this part.
+- **Two independent sources agree on the absence.** The page section is empty, and the module is missing from the coding register snapshot of 2026-07-03 that backs six other modules here. Not even the native GBC Photonics row appears, which every other list in this dataset carries in some form.
+
+### The sibling makes the gap stark
+- `QDDSSMOBQE0-5CGP`, one character away in the distance field, has **six** codings from the register snapshot, five of them with row ids: Cisco, Edgecore, Infinera, Juniper, UfiSpace and the native GBC coding. Two parts from one family, one comprehensively coded and one not coded at all as far as anything published shows.
+- The consequence is narrow and stated on the module record: this part cannot be ordered coded for a named host on published information. That is a question for the manufacturer and not an inference to draw from the sibling — coding identifies a part number to a host, and these are two part numbers.
+
+### Still empty
+- Six registers, of 28 modules, and all six are O-band channels: 71, 75, 81, 85, 95 and 101. Channels 91 and 105 are done and their lists are identical, so confirming that the family shares one list would close all six at once.
+
 ## [0.36.0] - 2026-09-18
 
 Three datasheets arrived together and all three modules are now recorded. The dataset holds **28 modules**.
