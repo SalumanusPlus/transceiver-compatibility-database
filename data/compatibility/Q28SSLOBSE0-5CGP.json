@@ -1,0 +1,60 @@
+{
+  "module": "Q28SSLOBSE0-5CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries. Two carry real OEM part numbers — Arista and Juniper — which is unusual for a published list in this dataset and the reason an OEM class file exists for this interface. The 10 km sibling Q28SSLOBSE010CGP is covered by the register instead and its rows are graded from it; the two must not be read as equally evidenced.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOBSE0.5CGP",
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. Printed with the full stop, as on the datasheet; the record id spells it with a hyphen."
+    },
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QSFP-100G-DR",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Arista part number, not a generic port description. The same part number appears in the OEM class file for the 10 km LR1 module as a variant explicitly marked 'not LR' — this is the module it actually corresponds to."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number, although Cisco does sell QSFP-100G-DR and QSFP-100G-DR-S for this interface."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number, although Huawei does sell QSFP28-100G-DR for this interface."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "740-088322 (QSFP-100G-DR)",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The page gives both of Juniper's identifiers: 740-088322 is the orderable part number and QSFP-100G-DR the marketing name. Recorded together, as the validator indexes the part number before the parenthesis."
+    },
+    {
+      "host_vendor": "NVIDIA / Mellanox",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The page writes MELLANOX with no bracketed port description, where the other N/A rows carry one. Recorded under the dataset's canonical vendor name."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

@@ -147,6 +147,13 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Huawei | - | ➖ nietestowany |
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Juniper | 740-173677 (QSFP-100G-ERBD-D) | ➖ nietestowany |
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | Nokia | - | ➖ nietestowany |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | GBC Photonics | Q28SSLOBSE0.5CGP | ✅ kompatybilny |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | Arista | QSFP-100G-DR | ➖ nietestowany |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | Cisco | - | ➖ nietestowany |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | Edgecore | - | ➖ nietestowany |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | Huawei | - | ➖ nietestowany |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | Juniper | 740-088322 (QSFP-100G-DR) | ➖ nietestowany |
+| [Q28SSLOBSE0-5CGP](../modules/Q28SSLOBSE0-5CGP.md) | NVIDIA / Mellanox | - | ➖ nietestowany |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ✅ kompatybilny |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ✅ kompatybilny |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Edgecore | - | ✅ kompatybilny |

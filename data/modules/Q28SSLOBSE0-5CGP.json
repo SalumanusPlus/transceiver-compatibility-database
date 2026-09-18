@@ -1,0 +1,100 @@
+{
+  "id": "Q28SSLOBSE0-5CGP",
+  "part_number": "Q28SSLOBSE0.5CGP",
+  "part_number_note": "The printed part number contains a full stop in the distance field, which the record id cannot carry — id pattern is ^[A-Z0-9-]+$. The id substitutes a hyphen, as QDDSSMOBQE0-5CGP does for QDDSSMOBQE0.5CGP. Order against the printed form.",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100GBASE-DR",
+  "msa": "QSFP28 MSA",
+  "msa_note": "The datasheet claims the QSFP28 MSA for the form factor and IEEE 802.3cd for the optical line. It does not claim the 100G Lambda MSA, which its 10 km sibling Q28SSLOBSE010CGP does claim.",
+  "ieee": "IEEE 802.3cd (100GBASE-DR)",
+  "ieee_note": "The feature list reads \"IEEE802.3cd 100GBASE-DR Specification compliant\" and names no clause. 100GBASE-DR is specified in Clause 140 of IEEE 802.3cd-2018; the clause number is not printed on the datasheet and is not asserted here. Note that the product description calls the interface DR1, which is not an IEEE name — IEEE writes 100GBASE-DR and the 100G Lambda MSA writes 100G-DR, both without a digit. The same three-way naming muddle affects the 10 km sibling, where GBC writes LR1 against IEEE 100GBASE-LR1 and MSA 100G-LR.",
+  "description": "QSFP28 SINGLE LAMBDA DR1 1310nm 500m LC SINGLE RATE 100GbE Single Mode EML",
+  "lanes": 1,
+  "aggregate_rate_gbps": 100.0,
+  "rate_note": "The datasheet states only \"Supports 100Gbps\" and prints no signalling rate anywhere. The 53.125 GBd PAM4 carrier that 100GBASE-DR uses is not on this document, so no baud figure is recorded here, unlike the 10 km sibling whose optical table prints it.",
+  "modulation": "PAM4",
+  "modulation_note": "From the Salumanus product page. The datasheet never uses the word PAM4 — it is implied by the IEEE 802.3cd 100GBASE-DR claim and by a single 1310 nm carrier at 100 Gb/s, but it is not printed.",
+  "transmitter": "EML",
+  "receiver": null,
+  "receiver_note": "Neither the datasheet nor the product page states the detector type, and the product page has no receiver row at all. This is the second module in this dataset with that gap, and the other is the 10 km sibling Q28SSLOBSE010CGP — the two single-lambda O-band parts are exactly the two whose pages omit the row. A PIN detector is the ordinary choice for a 500 m 1310 nm link, but ordinary is not stated, so the field is left null. Worth asking the manufacturer.",
+  "wdm": null,
+  "wdm_note": "Single wavelength. One 1310 nm carrier replaces the four 25G NRZ carriers of a CWDM4 or LR4 module, which is why this part needs host FEC where they do not.",
+  "fec_required": true,
+  "fec_note": "The feature list says \"Up to 500m over SMF with FEC\", and 100GBASE-DR carries RS-FEC in the host PCS. The datasheet gives no receiver sensitivity at all, so unlike every other FEC-dependent module in this dataset there is no pre-FEC BER figure here to corroborate it. Recorded true on the feature line and the IEEE claim.",
+  "wavelengths_nm": {
+    "lane1": {
+      "typ": 1310
+    }
+  },
+  "wavelengths_note": "1310 nm is the only wavelength figure on the document, and it appears in the part description rather than in a table. No tolerance, no centre wavelength range, no SMSR. The 10 km sibling prints 1304.5 / 1310 / 1317.5 nm; nothing equivalent is given here and nothing is carried across, because a shorter-reach part is not obliged to hold the same window.",
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says only \"Up to 500m over SMF\" and names no fibre grade.",
+  "reach_m": {
+    "SMF": 500
+  },
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G",
+  "electrical_interface_note": "The feature list says \"4x25G electrical interface\", which for a single-lambda optical output means a gearbox inside the module. There is no electrical characteristics table on this datasheet to check that against — no swing, no impedance, no eye figures. The 10 km sibling has such a table and it is self-contradictory; this one simply has none.",
+  "ddm": true,
+  "ddm_note": "Feature list: I2C interface with integrated Digital Diagnostic Monitoring. No memory map or accuracy figures are given.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-single-lambda-dr1-1310nm-500m-3538-100000-23116.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-09-07.",
+    "revision": "v.210907.02E",
+    "retrieved": "2026-09-18",
+    "completeness_note": "This is the thinnest datasheet in this dataset. Three pages: a feature list, absolute maximum ratings, recommended operating conditions, and the generic part-number legend. There is NO optical characteristics table and NO electrical characteristics table. No launch power, no OMA, no extinction ratio, no TDECQ, no SMSR, no receiver sensitivity, no overload, no LOS thresholds, no reflectance. Every other module in this dataset carries at least an optical table. Nothing in derived can be computed as a result, and the record is correspondingly short. This is a gap in the vendor's document, not in the transcription — worth asking GBC Photonics for a complete sheet.",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "power_draw_w_max": 4.0,
+    "power_note": "The feature list says \"Power dissipation < 4W\" and the table gives 4 W as the maximum. Strictly the two disagree — a maximum of 4 W permits exactly 4 W, which \"< 4W\" does not — but the intent is plain and the table governs.",
+    "absolute_maximum": {
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "rx_damage_threshold_dbm_min": 6.5,
+      "note": "The damage threshold is printed in the Minimum column, which is the correct placement for a level the receiver must tolerate. At +6.5 dBm it is a decibel above the 10 km sibling's +5.5 dBm and nine decibels above the O-band xWDM family's -2.4 dBm."
+    }
+  },
+  "derived": {
+    "note": "Nothing can be derived. The datasheet prints no transmitter output power and no receiver sensitivity, so no link budget, no TDECQ-adjusted budget and no back-to-back check can be formed. This is the only module in this dataset with an empty derived block, and the reason is the source document, not the method.",
+    "avg_power_link_budget_db": {
+      "value": null,
+      "source": "No launch power and no sensitivity on the datasheet."
+    },
+    "oma_link_budget_db": {
+      "value": null,
+      "source": "No OMA figures on the datasheet."
+    },
+    "comparison_note": "The 10 km sibling Q28SSLOBSE010CGP is the same interface at twenty times the reach and carries a full optical table with a 6.8 dB unstressed OMA budget. A buyer comparing the two on paper can compare the 10 km part against a standard and cannot do the same for this one."
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Safety certification: TUV / UL / FDA (as stated on the datasheet)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

@@ -3,6 +3,33 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.44.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSLOBSE0-5CGP`** — QSFP28 single-lambda 100GBASE-DR, 1310 nm, 500 m over SMF, LC duplex, host FEC required. Thirtieth module in the dataset. Printed part number is `Q28SSLOBSE0.5CGP`; the id substitutes a hyphen for the full stop, as `QDDSSMOBQE0-5CGP` already does.
+- Coding register for it: 7 rows from the product page list read 2026-09-18, all host rows `untested`. Two carry real OEM part numbers — Arista `QSFP-100G-DR` and Juniper `740-088322 (QSFP-100G-DR)` — which is unusual for a published list here.
+- OEM class `100g-dr1-qsfp28` with 5 part numbers. Only the Arista and Juniper rows carry a coding status; Cisco's two and Huawei's are the same interface with no coding recorded for this module, so `coding_status` is null rather than guessed.
+
+### The thinnest datasheet in the dataset, and what that costs
+- Three pages: feature list, absolute maximum ratings, recommended operating conditions, and the generic part-number legend. **There is no optical characteristics table and no electrical characteristics table.** No launch power, no OMA, no extinction ratio, no TDECQ, no SMSR, no sensitivity, no overload, no LOS thresholds, no reflectance.
+- Consequence: `derived` is empty. No link budget, no TDECQ-adjusted budget, no back-to-back check. This is the only module here with nothing derived, and the reason is the source document. Recorded as `datasheet.completeness_note` rather than left to be inferred from absent fields.
+- A buyer can compare the 10 km sibling against a standard on paper and cannot do the same for this part. Worth asking GBC Photonics for a complete sheet.
+- Two figures had to be left out rather than borrowed: the 1310 nm centre wavelength has no tolerance on this document, and the 53.125 GBd PAM4 carrier is not printed. Neither was carried across from the 10 km sibling — a shorter-reach part is not obliged to hold the same window. PAM4 itself comes from the product page; the datasheet never uses the word.
+
+### One interface, three names again
+- The description calls it DR1. IEEE 802.3cd writes 100GBASE-DR and the 100G Lambda MSA writes 100G-DR — neither with a digit, and none of the five OEM part numbers in the new class file carries one. The same muddle affects the 10 km sibling (GBC LR1, IEEE 100GBASE-LR1, MSA 100G-LR).
+- The two siblings also disagree about their own pedigree: the 10 km sheet claims the 100G Lambda MSA and no IEEE clause; this one claims IEEE 802.3cd and no MSA. The part-number scheme encodes them identically.
+
+### Cross-references
+- `100g-lr1-qsfp28` lists `QSFP-100G-DR` for Arista, Cisco, Juniper and Huawei as variants marked "not LR". Its description now points at the DR class those rows actually belong to.
+- `reference/gbc-part-number-scheme.md`: decode row added, and a new paragraph on the fifth family separated by the distance field alone. It is the first such pair where the claim that the distance field is "where a transmitter and a receiver get better" **cannot be checked** — the 500 m sheet has no optics to compare.
+
+### Notable for its absence
+- The product page for this module carries no defect. Temperature, distance, wavelength, connector and modulation all agree with the datasheet. After seven consecutive O-band pages with a false or empty grid row, that is worth recording. It does omit the receiver row — the second module here whose page does, and the other is its 10 km sibling.
+
+### Still empty
+- One register of 30 modules: O-band channel 101. `QDDSSMOBQE002CGP` also has no records, but that is a published empty list rather than a missing one — settled in release 0.37.0.
+
 ## [0.43.0] - 2026-09-18
 
 ### Added
