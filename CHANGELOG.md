@@ -3,6 +3,23 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.34.0] - 2026-09-18
+
+### A new module, decoded but not recorded
+- `QDDSSLOLOE010CGP` (GBC Photonics QSFP-DD LR8, 1310 nm, 10 km, LC duplex, 400GbE, EML) arrived as a product page with no datasheet. **No module record is written**, because `module.schema.json` requires a datasheet source, revision and retrieval date and none is held. The same rule kept `Q28SSLBBWE040CGP` out in release 0.23.0.
+- Its compatibility list — Juniper `740-082823 (QDD-400G-LR)` and UfiSpace as a generic 400G QSFP-DD port — is held rather than published, since the validator requires the module record first.
+- Constructing the datasheet URL was attempted. The file name slug follows the pattern the other QSFP-DD parts use and is derivable; the three numeric identifiers in it are not, and probing plausible values did not resolve. **Send the datasheet and the record and its register follow together.**
+
+### The eight-laser code is in use
+- The transmission method list has carried `0` for eight lasers since the scheme was first transcribed in release 0.9.0, and nothing in this catalogue used it. This part does: `QDD | S | S | L | OL | O | E | 010 | C | GP` reads as single rate, single mode, LC, LAN-WDM, **eight lasers**, EML, 10 km, commercial.
+- Eight LAN-WDM lanes on a duplex pair carrying 400G over 10 km is 400GBASE-LR8, and the product title says LR8. The scheme identified the interface from the part number alone, before any datasheet for it existed here. Recorded in the reference file so the code is not left marked unused.
+
+### Noted for when the record is written
+- The product page omits the receiver row entirely, as the 100G-LR1 page does. The Juniper cross-reference reads `QDD-400G-LR` with no `8` and no reach suffix, where the 400G LR4-10 module in this dataset carries `740-096176 (QDD-400G-LR4-10)`. Both will need care.
+
+### Still empty
+- Seven registers, of 25 modules.
+
 ## [0.33.0] - 2026-09-18
 
 ### Added

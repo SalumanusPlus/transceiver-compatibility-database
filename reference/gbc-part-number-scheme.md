@@ -111,6 +111,19 @@ code field, `...QE080...` in the key features line. Whoever wrote that page hesi
 DFB/DML code and the EML code in exactly the field that has no entry for this module. A part number
 copied from that line is a different sixteen-character code; order against the product code.
 
+## A code seen in use before its module reached the dataset
+
+The transmission method list includes `0` for eight lasers, and until 2026-09-18 nothing in this
+catalogue used it. `QDDSSLOLOE010CGP` does: `QDD | S | S | L | OL | O | E | 010 | C | GP` reads as a
+single-rate single-mode QSFP-DD on LC, LAN-WDM, **eight lasers**, EML, 10 km, commercial. Eight
+LAN-WDM lanes on a duplex pair at 400G over 10 km is 400GBASE-LR8, and the product title says LR8.
+The scheme predicted the interface from the part number alone, before any datasheet for it was held.
+
+No module record exists for it yet, because `module.schema.json` requires a datasheet and none has
+been found — the file name slug is derivable from the pattern the other QSFP-DD parts follow, but the
+three numeric identifiers in it are not, and probing did not turn it up. The part is listed here so
+the eight-laser code is not recorded as unused.
+
 ## What the decoding settles
 
 **`QDDSSLOCQE010CGP` is named LR4 and is not LAN-WDM.** Its bandwidth field is
