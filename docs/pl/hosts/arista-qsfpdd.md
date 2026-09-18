@@ -21,6 +21,7 @@
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | QSFP-100G-CWDM4 (kompatybilny) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | QSFP-100G-LR4 (kompatybilny) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | ➖ nietestowany | QDD-400G-SR8 (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | QDD-400G-LR4 (nietestowany) |
 
 ## Rekordy testów

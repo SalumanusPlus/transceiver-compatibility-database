@@ -1,0 +1,178 @@
+{
+  "id": "QDDSMM85QV010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP-DD",
+  "standard": "400GBASE-SR8",
+  "msa": "QSFP-DD MSA; CMIS 4.0",
+  "msa_note": "The feature list claims the QSFP-DD MSA and, separately, compliance with the QSFP-DD CMIS 4.0 management interface. CMIS is named with a version here, which no other GBC datasheet in this dataset does for its management interface.",
+  "ieee": "IEEE 802.3cm (400GBASE-SR8); IEEE 802.3bs (400GAUI-8)",
+  "ieee_note": "Both claimed by name in the feature list, one for the optical PMD and one for the host electrical interface. This is the most specific and most plausible IEEE claim on any GBC datasheet in this dataset — 400GBASE-SR8 is genuinely specified in IEEE 802.3cm-2020 and 400GAUI-8 in 802.3bs, and the optical table's parameter set (OMAouter, TDECQ, SECQ, encircled flux, RIN12OMA) is the one that clause uses. No copy of either standard is held here, so the claim is recorded rather than verified, but nothing on the document contradicts it.",
+  "description": "QSFP-DD SR8 850nm 100m MPO SINGLE RATE 400GbE Multi Mode VCSEL",
+  "part_number_defect": {
+    "field": "position 9, transmission method",
+    "printed": "Q",
+    "legend_meaning": "4 lasers",
+    "actual": "8 lanes",
+    "note": "**The part number is wrong in one position, and this is the first module in this dataset where that is true.** Position 9 reads Q, which the GBC legend defines as four lasers. This module has eight: the feature list says \"8 channels full-duplex transceiver module\", the interface is 400GBASE-SR8, and the electrical interface is 400GAUI-8. The legend's code for eight lasers is 0, and the LR8 part in this dataset, QDDSSLOLOE010CGP, uses it correctly in that position. How the error arose is visible in the part number itself: QDDSMM85QV010CGP is Q28SMM85QV010CGP — the 100G SR4 module in this dataset — with QSFP28 changed to QSFP-DD and nothing else touched. The two differ at positions 2 and 3 only. Doubling the lane count did not reach position 9. Consequence for a reader: the part number cannot tell SR4 from SR8 except through the form factor field, and decoding position 9 on this part gives the wrong answer. See reference/gbc-part-number-scheme.md."
+  },
+  "lanes": 8,
+  "lane_baud_gbd": 26.5625,
+  "lane_rate_gbps": 53.125,
+  "aggregate_rate_gbps": 425.0,
+  "rate_note": "Eight optical lanes and eight electrical lanes, one for one — no gearbox. 26.5625 GBd PAM4 is 53.125 Gb/s per lane and 425 Gb/s aggregate, which the feature list states in that form. The front page writes the same thing as \"8x53.125Gb/s\".",
+  "modulation": "PAM4",
+  "modulation_note": "Stated in the recommended operating conditions table, which is unusual — most GBC sheets here leave it to the optical table or omit it. The unit column on that row prints V, which is a typo; modulation format has no unit.",
+  "transmitter": "VCSEL",
+  "receiver": null,
+  "receiver_note": "Neither the datasheet nor the product page states the detector type. The product page has no receiver row at all — the fourth module here with that gap, after the three single-lambda O-band siblings. A PIN array is the ordinary choice for an 850 nm multimode receiver, but ordinary is not stated, so the field is left null.",
+  "wdm": null,
+  "wdm_note": "Not a WDM module. Eight parallel lanes at one nominal 850 nm wavelength on sixteen fibres.",
+  "parallel": true,
+  "fec_required": true,
+  "fec_note": "The feature list is explicit: \"Maximum link length of 70m OM3, 100m OM4 with FEC\". 400GBASE-SR8 carries RS-FEC in the host PCS. The reach figures on this record are the FEC figures and there is no non-FEC reach stated at all, unlike the SR4 sibling whose datasheet gives both and where the uncoded budget is negative.",
+  "wavelengths_nm": {
+    "per_lane": { "min": 840, "max": 868 },
+    "rms_spectral_width_nm_max": 0.65
+  },
+  "wavelengths_note": "One nominal wavelength for all eight lanes; the datasheet gives a single centre wavelength range, not eight. The product page says 850 nm, which sits inside the 840 to 868 nm window the datasheet states.",
+  "fiber": "MMF OM3 / OM4 / OM5",
+  "fiber_note": "The recommended operating conditions table gives all three grades separately. The feature list names only OM3 and OM4; OM5 appears in the table at the same 100 m as OM4 and is omitted from the features.",
+  "reach_m": { "OM3": 70, "OM4": 100, "OM5": 100 },
+  "reach_note": "With FEC, which for this interface is not optional. OM5 reaches no further than OM4 here: OM5 is specified for wideband multimode WDM and this module is single-wavelength parallel, so its extra bandwidth buys nothing.",
+  "connector": "MPO-16 APC",
+  "connector_note": "The feature list says \"Single MPO-16/APC receptacle\". Sixteen fibres, eight each way, and an angled polish — which is unusual on a multimode module and is what 400GBASE-SR8 uses. The product page says only MPO, and prints \"Typ modułu: Duplex\" and \"Typ transmisji: Duplex\" for a sixteen-fibre parallel module. See product_page_conflict.",
+  "electrical_interface": "400GAUI-8",
+  "electrical_interface_note": "Eight host lanes at 26.5625 GBd PAM4. This datasheet has the most complete electrical table in this dataset by a wide margin: it specifies module output and module input separately at TP4 and TP1/TP1a, gives near-end and far-end eye symmetry mask widths and eye heights, a far-end pre-cursor ISI ratio, and cites IEEE 802.3-2018 equations 83E-2, 83E-3, 83E-5 and 83E-6 for the four return-loss limits plus IEEE 802.3bs 120E.3.4.1 for the stressed input test. Two other modules here publish no electrical table at all.",
+  "ddm": true,
+  "ddm_note": "Feature list: digital diagnostic functions, with CMIS 4.0 named as the management interface.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_note": "Printed in the absolute maximum table, so this is a storage limit. No operating humidity range is given.",
+  "product_page_conflict": [
+    {
+      "field": "module type and transmission type",
+      "product_page_says": "Typ modułu: Duplex; Typ transmisji: Duplex",
+      "datasheet_says": "8 channels full-duplex; single MPO-16/APC receptacle",
+      "resolution": "datasheet",
+      "note": "Both rows are wrong. This is a parallel module on a sixteen-fibre MPO, eight fibres each way. Duplex means a two-fibre link. The datasheet's phrase \"8 channels full-duplex\" may be where the page's author took the word from, but full-duplex there describes each channel carrying traffic both ways as a system, not a two-fibre interface. The connector row on the same page correctly says MPO. **Fifth parallel module in this dataset labelled Duplex**, after the DR4, SR4, 4xFR1 and PSM pages. The page also omits the MPO-16 and APC parts, which matter: a buyer with MPO-12 UPC trunk cable cannot use this module."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-sr8-850nm-100m-mpo-single-ra-2514-100000-23000-2.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-03-31. Six pages, including the part-number legend.",
+    "revision": "v.210331.01H",
+    "retrieved": "2026-09-18",
+    "defects": [
+      "The recommended operating conditions table gives the modulation format as PAM4 and prints **V** in the unit column. Modulation format has no unit. Third stray V in a unit column across this dataset, after two operating-case-temperature rows.",
+      "The receiver sensitivity row carries the unit **dB** where the quantity is an optical power in **dBm**. The value itself is a formula, Max(-6.5, SECQ - 7), which is correct in form.",
+      "The feature list says \"Maximum power dissipation <10W\" while the electrical table gives 10 W as the maximum. A maximum of 10 W permits exactly 10 W, which \"<10W\" does not. Same mismatch as on the 500 m DR1 sheet.",
+      "The feature list names OM3 and OM4 only; the recommended operating conditions table also specifies OM5, at the same 100 m as OM4."
+    ],
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_typ": 9,
+    "power_draw_w_max": 10,
+    "steady_state_current_ma_max": 3189,
+    "sustained_peak_current_ma_max": 3300,
+    "instantaneous_peak_current_ma_max": 4000,
+    "current_note": "Note 1: the module must stay within its declared power class. Three separate current limits — steady state, sustained peak and instantaneous peak — which no other module in this dataset distinguishes.",
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.3, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 5, "max": 85 },
+      "damage_threshold_per_lane_dbm_min": 5,
+      "note": "The damage threshold is 5 dBm per lane in both the absolute maximum table and the optical table. This is the first GBC datasheet in this dataset that does not contradict itself on that figure."
+    },
+    "tx": {
+      "center_wavelength_nm": { "min": 840, "max": 868 },
+      "rms_spectral_width_nm_max": 0.65,
+      "avg_launch_power_per_lane_dbm": { "min": -6.5, "max": 4 },
+      "oma_outer_per_lane_dbm": { "min": -4.5, "max": 3 },
+      "oma_outer_minus_tdecq_per_lane_dbm_min": -5.9,
+      "tdecq_db_max": 4.5,
+      "tdecq_minus_10log10_ceq_db_max": 4.5,
+      "extinction_ratio_db_min": 3,
+      "transition_time_ps_max": 34,
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "rin12_oma_db_hz_max": -128,
+      "optical_return_loss_tolerance_db_max": 12,
+      "encircled_flux": { "ge_pct_at_19um": 86, "le_pct_at_4_5um": 30 },
+      "encircled_flux_note": "At least 86 % of the power within a 19 µm diameter and at most 30 % within 4.5 µm. The only encircled flux specification in this dataset; it is what keeps a VCSEL launch inside the modal bandwidth the fibre is graded for."
+    },
+    "rx": {
+      "avg_receive_power_per_lane_dbm": { "min": -8.4, "max": 4 },
+      "receive_power_oma_per_lane_dbm_max": 3,
+      "damage_threshold_per_lane_dbm_min": 5,
+      "reflectance_db_max": -12,
+      "sensitivity_oma_outer_per_lane_dbm_max": "Max(-6.5, SECQ - 7)",
+      "sensitivity_note": "A conditional limit, not a number: the receiver must reach -6.5 dBm OMAouter against a clean transmitter, and the requirement relaxes one-for-one as the transmitter's stressed eye closure grows beyond 0.5 dB. With the 4.5 dB SECQ ceiling this table allows, the required sensitivity becomes -2.5 dBm. Printed with the unit dB; the quantity is in dBm.",
+      "stressed_sensitivity_oma_per_lane_dbm_max": -3.4,
+      "stressed_test_conditions": {
+        "secq_db_max": 4.5,
+        "secq_minus_10log10_ceq_db_max": 4.5,
+        "aggressor_lane_oma_outer_dbm_max": 3,
+        "note": "The aggressor condition is what makes this an eight-lane test rather than eight one-lane tests: every other lane runs at up to 3 dBm OMAouter while the lane under test is measured."
+      },
+      "los_assert_dbm_min": -24.6,
+      "los_deassert_dbm_max": -8,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "data_rate_per_lane_gbd_typ": 26.5625,
+      "data_rate_accuracy_ppm": { "min": -100, "max": 100 },
+      "module_output_tp4": {
+        "differential_voltage_pk_pk_mv_max": 900,
+        "common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "common_mode_note": "Note 2: generated by the host; the specification includes ground offset effects.",
+        "ac_common_mode_output_voltage_rms_mv_max": 17.5,
+        "transition_time_ps_min": 9.5,
+        "transition_time_note": "20 % to 80 %.",
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "near_end_esmw_ui": 0.265,
+        "near_end_eye_height_differential_mv_min": 70,
+        "far_end_esmw_ui": 0.20,
+        "far_end_eye_height_differential_mv_min": 30,
+        "far_end_precursor_isi_ratio_pct": { "min": -4.5, "max": 2.5 },
+        "differential_output_return_loss": "IEEE 802.3-2018 Equation (83E-2)",
+        "common_to_differential_conversion_return_loss": "IEEE 802.3-2018 Equation (83E-3)"
+      },
+      "module_input_tp1": {
+        "differential_termination_resistance_mismatch_pct_max": 10,
+        "overload_differential_voltage_pk_pk_mv_min": 900,
+        "overload_note": "At TP1a.",
+        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "single_ended_voltage_tolerance_v": { "min": -0.4, "max": 3.3 },
+        "stressed_input_test": "IEEE 802.3bs 120E.3.4.1, at TP1a",
+        "differential_input_return_loss": "IEEE 802.3-2018 Equation (83E-5)",
+        "differential_to_common_mode_input_return_loss": "IEEE 802.3-2018 Equation (83E-6)"
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. This module's receiver sensitivity is a conditional formula rather than a single figure, so there is no one budget number that covers the whole compliance space. See conditional_sensitivity_note before quoting any of these.",
+    "oma_link_budget_clean_transmitter_db": {
+      "value": 2.0,
+      "formula": "tx.oma_outer_per_lane_dbm.min - (-6.5) = -4.5 - (-6.5). Valid only where the transmitter's stressed eye closure is 0.5 dB or less, which is the branch of the Max() in which the sensitivity limit is -6.5 dBm. This is the budget that has to carry the fibre and both MPO ferrules over 100 m of OM4."
+    },
+    "conditional_sensitivity_note": "The sensitivity limit is Max(-6.5, SECQ - 7) dBm OMAouter, so it moves with the transmitter. Against a clean transmitter it is -6.5 dBm and the budget is 2.0 dB. Against a transmitter at the 4.5 dB SECQ ceiling it becomes -2.5 dBm, and subtracting that from the -4.5 dBm minimum OMAouter gives a negative number. **That subtraction is not a budget and is not published here as one.** Two reasons. First, the stressed sensitivity of -3.4 dBm is itself measured with the 4.5 dB SECQ already applied, so pairing it with a worst-case transmitter double-counts the penalty. Second, a transmitter sitting at the -4.5 dBm minimum OMAouter cannot also carry 4.5 dB of TDECQ: the OMAouter-minus-TDECQ floor of -5.9 dBm caps its TDECQ at 1.4 dB. The worst launch and the worst eye do not occur together in a compliant part, and any arithmetic that assumes they do produces a figure with no physical meaning. Contrast the SR4 sibling in this dataset, where the negative uncoded budget IS published, because there the two figures being subtracted are both unconditional.",
+    "back_to_back_note": "Maximum average launch is 4 dBm per lane and the damage threshold is 5 dBm per lane, so two of these on a short trunk will not damage each other. Average receive power is specified up to 4 dBm, equal to the maximum launch, so a short link is within specification as well as safe.",
+    "comparison_note": "Q28SMM85QV010CGP is the 100G SR4 module in this dataset and is the closest thing to a sibling — same 850 nm VCSEL technology, same 100 m OM4 target, same MPO shape, and a part number identical but for the form factor field. They are not the same generation of interface: SR4 is four lanes of 25.78 Gb/s NRZ, this is eight lanes of 26.5625 GBd PAM4, and PAM4 is why this datasheet carries TDECQ, SECQ and an encircled flux specification where the SR4's carries none of them. They do not interoperate and the part numbers do not say so.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "IEEE 802.3cm Clause 138 states the channel insertion loss allowance for OM3 and OM4 separately. No copy of the standard is held here, so the figures are left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [ "RoHS 2.0" ],
+  "compliance_note": "The feature list says RoHS 2.0, a phrasing no other GBC sheet here uses — the others say RoHS, RoHS-6 or RoHS 6/6. No laser safety standard is cited and there is no laser safety section, which for an 850 nm VCSEL array is a gap worth querying.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

@@ -261,6 +261,10 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | GBC Photonics | Q28SSLOLQL080CGP | ✅ kompatybilny |
 | [Q28SSLOLQL080CGP](../modules/Q28SSLOLQL080CGP.md) | Cisco | - | ➖ nietestowany |
 | [Q28SSMOBQD002CGP](../modules/Q28SSMOBQD002CGP.md) | GBC Photonics | - | ➖ nietestowany |
+| [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | GBC Photonics | - | ➖ nietestowany |
+| [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | Arista | QDD-400G-SR8 | ➖ nietestowany |
+| [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | Edgecore | - | ➖ nietestowany |
+| [QDDSMM85QV010CGP](../modules/QDDSMM85QV010CGP.md) | Juniper | 740-114928 (QSFP-DD-SR8) | ➖ nietestowany |
 | [QDDSSL75TEDSHCGP](../modules/QDDSSL75TEDSHCGP.md) | Cisco | QDD-400G-ZR-S | ➖ nietestowany |
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | GBC Photonics | QDDSSLOCQE002CGP | ✅ kompatybilny |
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | Ciena | 160-9600-900 | ➖ nietestowany |

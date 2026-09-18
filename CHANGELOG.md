@@ -3,6 +3,40 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.52.0] - 2026-09-18
+
+### Added
+- **New module `QDDSMM85QV010CGP`** — QSFP-DD 400GBASE-SR8, eight lanes at 850 nm, 26.5625 GBd PAM4, MPO-16 APC, 70 m OM3 / 100 m OM4, host RS-FEC. Thirty-seventh module.
+- Its register: 4 rows, two with real OEM part numbers (Arista `QDD-400G-SR8`, Juniper `740-114928`). New OEM class `400gbase-sr8-qsfp-dd`.
+
+### The part number is wrong, and this file has to withdraw a claim
+- **Position 9 reads `Q`, four lasers, on an eight-lane module.** The datasheet says "8 channels full-duplex", the interface is 400GBASE-SR8 and the host side is 400GAUI-8. The legend's eight-laser code is `0`, which `QDDSSLOLOE010CGP` uses correctly.
+- **How it happened is visible in the number itself:** `QDDSMM85QV010CGP` is `Q28SMM85QV010CGP` — the 100G SR4 module here — with `Q28` changed to `QDD` and nothing else touched. The two differ at positions 2 and 3 alone. Doubling the lane count never reached position 9.
+- `reference/gbc-part-number-scheme.md` has said since it was written that **every module decodes without contradiction**. That is no longer true and the sentence is now qualified, the table row marked, and a new section added. Position 10 was the one position this file told readers not to trust; **two of the sixteen positions have now been caught carrying a value the datasheet contradicts, and both sit in the four characters that describe the optics.**
+- Consequence: the scheme cannot tell SR4 from SR8 except through the form-factor field.
+
+### The sensitivity is a formula, so no single budget is published
+- The receiver sensitivity limit is **`Max(-6.5, SECQ - 7)`** dBm OMAouter — it moves with the transmitter. Against a clean transmitter it is -6.5 dBm and the budget is **2.0 dB**, which is what this record publishes with the condition attached.
+- Against a transmitter at the 4.5 dB SECQ ceiling the limit becomes -2.5 dBm and the naive subtraction goes negative. **That is not published as a budget, and the record says why**: the -3.4 dBm stressed sensitivity already has the 4.5 dB SECQ applied, so pairing it with a worst-case transmitter double-counts; and a transmitter at the -4.5 dBm minimum OMAouter cannot carry 4.5 dB of TDECQ anyway, because the OMAouter-minus-TDECQ floor of -5.9 dBm caps it at 1.4 dB. The worst launch and the worst eye do not occur together in a compliant part.
+- Contrast the SR4 sibling, where a **negative** uncoded budget **is** published — there both figures being subtracted are unconditional.
+
+### The best datasheet in this dataset, on the electrical side
+- Module output and module input specified separately at TP4 and TP1/TP1a, near-end and far-end eye symmetry mask widths and eye heights, far-end pre-cursor ISI ratio, three distinct current limits (steady state, sustained peak, instantaneous peak), and four return-loss limits cited to IEEE 802.3-2018 equations 83E-2, 83E-3, 83E-5 and 83E-6 plus IEEE 802.3bs 120E.3.4.1 for the stressed input test.
+- It is also the **first GBC datasheet here that does not contradict itself on the receiver damage threshold** — 5 dBm per lane in both tables.
+- Only encircled flux specification in the dataset: ≥86 % within 19 µm, ≤30 % within 4.5 µm.
+
+### Product page
+- **Fifth parallel module labelled "Duplex"**, after the DR4, SR4, 4xFR1 and PSM pages. This one is sixteen fibres.
+- The page says only "MPO" and omits **MPO-16** and **APC**. That matters commercially: a buyer with MPO-12 UPC trunk cable from existing 100G plant cannot use this module.
+- No receiver row — fourth module here with that gap.
+
+### Smaller findings
+- Modulation format row prints **V** in the unit column. Third stray V unit in this dataset.
+- Receiver sensitivity row carries the unit **dB** where the quantity is in dBm.
+- "Maximum power dissipation <10W" against a table maximum of 10 W — same mismatch as the 500 m DR1 sheet.
+- The feature list names OM3 and OM4; the table also specifies **OM5**, at the same 100 m as OM4. OM5 buys nothing here, being a wideband-WDM grade on a single-wavelength parallel module.
+- RoHS **2.0** — a fourth different RoHS phrasing across GBC sheets. No laser safety section at all, which for an 850 nm VCSEL array is worth querying.
+
 ## [0.51.0] - 2026-09-18
 
 ### Added

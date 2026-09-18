@@ -1,0 +1,39 @@
+{
+  "module": "QDDSMM85QV010CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so every row is status=untested. Four entries, two of which carry real OEM part numbers — Arista and Juniper — and the native GBC Photonics row is present but written N/A rather than naming this module's own part number. Do not read the SR4 sibling's register across: Q28SMM85QV010CGP is backed by the vendor register with graded rows including incompatible and conditional findings, and it is a different interface as well as a different generation.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The page prints N/A where the module's own part number would go. Status is untested rather than compatible on the same reasoning as Q28SSMOBQD002CGP: on the lists that grade a native row compatible, that row names the part it codes for, and this one names nothing. The factory default presumably works — it is the factory default — but nothing published here says so."
+    },
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QDD-400G-SR8",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Arista part number, not a generic port description."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 400G QSFP-DD port with no separate Edgecore part number."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "740-114928 (QSFP-DD-SR8)",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The page gives both of Juniper's identifiers: 740-114928 is the orderable part number and QSFP-DD-SR8 the marketing name. Recorded together, as the validator indexes the part number before the parenthesis."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

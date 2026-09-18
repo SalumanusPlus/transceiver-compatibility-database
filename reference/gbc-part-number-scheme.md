@@ -70,14 +70,20 @@ picked, and the table above keeps the earlier reading.
 
 ## Decoded against the dataset
 
-Every module in `data/modules/` decodes without contradiction. Checked
-2026-09-17 against the records as written.
+Every module in `data/modules/` decodes without contradiction **except one**. Checked
+2026-09-17 and re-checked 2026-09-18 against the records as written.
+
+The exception is `QDDSMM85QV010CGP`, whose transmission-method position says four lasers on an
+eight-lane module — see "The transmission method field has now been wrong once" below. The table
+marks it. Until that part arrived the claim above held for every record, and the file said so
+without qualification; it no longer can.
 
 | Part number | Standard | Module | Medium | Connector | Bandwidth | Lasers | Laser | Distance |
 |---|---|---|---|---|---|---|---|---|
 | `QDDSSL75TEDSHCGP` | 400ZR | QSFP-DD | single-mode | LC/UPC | **DWDM tunable 75 GHz** | tunable | EML* | DCO short haul |
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
+| `QDDSMM85QV010CGP` | 400GBASE-SR8 | QSFP-DD | multimode | MPO-16/APC | 850 nm | **4 — wrong, is 8** | VCSEL | 100 m |
 | `Q28SSLBBWE020CGP` | 100G-LR1-20 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 20 km |
 | `Q28SSLABWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 10 km |
 | `Q28SSLBBWE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 10 km |
@@ -192,6 +198,29 @@ says.
 any two digits and nothing published — not the page, not the datasheet — enumerates the channels
 GBC will build. For the O-band family the ordering table at least listed eight, and even there two
 more turned out to be sold. Here it lists none.
+
+## The transmission method field has now been wrong once
+
+Position 10, the laser field, has been the one this file told readers not to trust without the
+datasheet. On 2026-09-18 position 9 joined it.
+
+`QDDSMM85QV010CGP` reads `QDD | S | M | M | 85 | Q | V | 010 | C | GP`: single-rate multimode
+QSFP-DD on MPO, 850 nm, **four lasers**, VCSEL, 100 m, commercial. The module has eight. Its
+datasheet says "8 channels full-duplex transceiver module", the interface is 400GBASE-SR8 and the
+host side is 400GAUI-8. The legend's code for eight lasers is `0`, and `QDDSSLOLOE010CGP` uses it
+correctly in that position.
+
+**The part number shows how it happened.** `QDDSMM85QV010CGP` is `Q28SMM85QV010CGP` — the 100G SR4
+module in this dataset — with `Q28` changed to `QDD` and nothing else touched. The two differ at
+positions 2 and 3 alone. Doubling the lane count did not reach position 9.
+
+Two consequences for anyone decoding a GBC part. The scheme cannot distinguish SR4 from SR8 except
+through the form-factor field, so a reader who looks at position 9 to count lanes gets the wrong
+answer on this part. And the earlier finding about position 10 is no longer a special case: **two
+of the sixteen positions have now been caught carrying a value contradicted by the datasheet, and
+both are in the four characters that describe the optics.** Decode the form factor, medium,
+connector, bandwidth, distance and temperature with confidence. Check positions 9 and 10 against
+the datasheet every time.
 
 ## The vendor field is not decoration
 

@@ -1,0 +1,43 @@
+{
+  "id": "400gbase-sr8-qsfp-dd",
+  "standard": "400GBASE-SR8",
+  "form_factor": "QSFP-DD",
+  "description": "OEM part numbers marketed for 400GBASE-SR8 (eight parallel lanes at 850 nm, 26.5625 GBd PAM4, MPO-16 APC, 70 m OM3 / 100 m OM4, host RS-FEC required). Specified in IEEE 802.3cm. relation=equivalent means the same eight-lane parallel multimode interface and reach. Both rows come from the published product-page list and are untested: no register row, no lab or field confirmation. Do not substitute against 400GBASE-SR4.2 or SR4 parts, which use four lanes and a different MPO; and note the connector detail, because MPO-16 with an angled polish will not mate with the MPO-12 UPC trunk cable common in existing 100G plant. The 100G SR4 module in this dataset, Q28SMM85QV010CGP, carries a part number identical to the GBC SR8 but for the form factor field and is a different interface — see part_number_defect on the module record.",
+  "gbc_modules": [
+    "QDDSMM85QV010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Salumanus product page for QDDSMM85QV010CGP, read 2026-09-18"
+  },
+  "modules": [
+    {
+      "vendor": "Arista",
+      "part_number": "QDD-400G-SR8",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list with this part number. No register row, no lab or field confirmation."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-114928",
+      "relation": "equivalent",
+      "relation_note": "Juniper's orderable part number for QSFP-DD-SR8; the product page gives both forms.",
+      "form_factor": "QSFP-DD",
+      "speed_g": 400.0,
+      "media": "MMF",
+      "wavelength": "850nm",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list with this part number. No register row, no lab or field confirmation."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}
