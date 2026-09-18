@@ -88,17 +88,53 @@ No measured batches published yet. Values below are datasheet limits.
 
 ## Coding compatibility register
 
-Source: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. Do not carry the codings of Q28SSLOLQE010CGP across on the strength of the shared optics: coding identifies the part to the host, and these are two part numbers. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Source: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03 that backs the first six modules here: no register row ids, no lab or field confirmation, so every host row is status=untested. Eight of the thirteen entries carry a part number. Worth reading against the single-rate sibling Q28SSLOLQE010CGP, whose register is snapshot-backed and shares four of these rows — see the notes on the individual entries and on the transport vendors. Snapshot 2026-09-18.
 
 | Host vendor | OEM part number | Status | Notes |
 |---|---|---|---|
+| GBC Photonics | - | ✅ compatible | Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number, as on the SWDM4 and LR1 modules here. |
+| Cisco | QSFP-100G-LR4-S | ➖ untested | Also in the snapshot-backed register of the single-rate Q28SSLOLQE010CGP, where it is compatible. Same part, two modules, two different grades of evidence. |
+| Dell | - | ➖ untested | Listed with no Dell part number. |
+| Edgecore | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Edgecore part number. |
+| Extreme | 10403 | ➖ untested | Also in the single-rate module's snapshot-backed register, where it is compatible. |
+| Fortinet | FN-TRAN-QSFP28-LR | ➖ untested | Also in the single-rate module's snapshot-backed register, where it is compatible. Listed for FortiGate platforms. |
+| Huawei | OSN010N24 | ➖ untested | OSN is Huawei's optical transport line, not a switch. It does not appear in the single-rate module's register — see the transport note on this file. |
+| Huawei | 34061478 | ➖ untested | Not in the single-rate module's register, which lists four other Huawei parts instead: QSFP28-100G-LR4, 02311KNU, 02311KNU-I and 02312BSS. |
+| Juniper | 740-061409 (JNP-QSFP-100G-LR4) | ➖ untested | Not in the single-rate module's register. |
+| Juniper | 740-073859 (QSFP-100G-LR4-D) | ➖ untested | The same part appears in the single-rate module's register written the other way round, as 'QSFP-100G-LR4-D (740-073859)'. Transcribed as printed on each list. The two spellings do not match automatically: the validator keys a register row on whatever stands before the bracket, so this row indexes as 740-073859 and the other as QSFP-100G-LR4-D. Anyone querying across the two registers has to allow for it. |
+| Juniper | - | ➖ untested | A third Juniper row, listed as a generic 100G QSFP28 port with no part number, alongside the two numbered ones above. |
+| Nokia | 3HE10550AA | ➖ untested | Also in the single-rate module's snapshot-backed register, where it is compatible. |
+| PacketLight | - | ➖ untested | PacketLight makes optical transport equipment. First appearance in this dataset, and it fits: this is the dual-rate part that carries OTU4, which is a transport rate rather than an Ethernet one. |
+
+## OEM part numbers: 100GBASE-LR4 / OTU4 4I1-9D1F QSFP28
+
+OEM part numbers listed against the dual-rate Q28DSLOLQE010CGP, which carries OTU4 alongside 100GBASE-LR4 on LAN-WDM optics identical to the single-rate part. This overlaps data/oem-modules/100gbase-lr4-qsfp28.json by PMD and exists separately for one reason: the two modules' registers rest on different evidence. That file is bound to Q28SSLOLQE010CGP and a coding register snapshot, where rows are compatible; this one is bound to a product page list, where every row is untested. Four part numbers appear in both files with different coding status, and that difference is the point rather than an inconsistency. Dell, Edgecore, PacketLight and a third Juniper row appear in this module's register with no part number and so have no row here.
+
+| Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
+|---|---|---|---|---|---|
+| Cisco | QSFP-100G-LR4-S | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Extreme | 10403 | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Fortinet | FN-TRAN-QSFP28-LR | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Huawei | OSN010N24 | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Huawei | 34061478 | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Juniper | 740-061409 (JNP-QSFP-100G-LR4) | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Juniper | 740-073859 (QSFP-100G-LR4-D) | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
+| Nokia | 3HE10550AA | equivalent | ➖ untested | - | Part number taken from the vendor published compatibility list; OEM datasheet not yet linked. |
 
 ## Host models with matching ports
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|
+| [Cisco](../hosts/cisco.md) | ➖ untested | 54 | 814 | - |
+| [Dell](../hosts/dell.md) | ➖ untested | 11 | 99 | - |
+| [Edgecore](../hosts/edgecore.md) | ➖ untested | 8 | 82 | - |
+| [Extreme Networks](../hosts/extreme.md) | ➖ untested | 34 | 336 | - |
+| [Fortinet](../hosts/fortinet.md) | ➖ untested | 15 | 126 | - |
+| [Huawei](../hosts/huawei.md) | ➖ untested | 20 | 192 | - |
+| [Juniper](../hosts/juniper.md) | ➖ untested | 86 | 1826 | - |
+| [Nokia](../hosts/nokia.md) | ➖ untested | 8 | 246 | - |
 
 ## Test records
 

@@ -2,7 +2,7 @@
   "id": "100gbase-lr4-qsfp28",
   "standard": "100GBASE-LR4",
   "form_factor": "QSFP28",
-  "description": "OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, LC duplex) and their nearest variants. relation=equivalent means the same IEEE PMD and reach; relation=variant means a different PMD, reach or temperature range and is listed to prevent wrong substitutions.",
+  "description": "OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, LC duplex) and their nearest variants. relation=equivalent means the same IEEE PMD and reach; relation=variant means a different PMD, reach or temperature range and is listed to prevent wrong substitutions. See also data/oem-modules/100gbase-lr4-otu4-qsfp28.json, the same PMD class bound to the dual-rate Q28DSLOLQE010CGP. Four part numbers appear in both files with different coding status: this one rests on a coding register snapshot, that one on a product page list.",
   "gbc_modules": [
     "Q28SSLOLQE010CGP"
   ],
@@ -527,7 +527,7 @@
       "datasheet_url": null,
       "source": "vendor-register",
       "coding_status": "compatible",
-      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked"
+      "coding_note": "part number known only from the coding register; OEM datasheet not yet linked The dual-rate module lists this same part the other way round, as \"740-073859 (QSFP-100G-LR4-D)\". Each list is transcribed as printed, so the two spellings index differently and do not match automatically."
     },
     {
       "vendor": "Juniper",

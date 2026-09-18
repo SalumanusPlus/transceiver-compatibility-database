@@ -6,6 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ untested | - (untested) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | ET7402-SR4 (compatible) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ compatible | - (compatible), ET7402-LR1 (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | - (compatible) |

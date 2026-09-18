@@ -6,6 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ untested | 10403 (untested) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ conditional | - (conditional) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ compatible | 100G-QSFP28-SR4-I (compatible) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ⚠️ conditional | - (conditional) |

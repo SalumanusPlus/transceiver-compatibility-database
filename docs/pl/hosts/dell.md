@@ -8,6 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | - (niekompatybilny), QSFP28-100G-SR4 (kompatybilny) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | QSFP-100G-CWDM4 (warunkowo) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 407-BCDH (kompatybilny), 407-BCDH-I (kompatybilny), QSFP28-100G-LR4 (nietestowany) |

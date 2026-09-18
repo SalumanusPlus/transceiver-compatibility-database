@@ -1,0 +1,127 @@
+{
+  "id": "100gbase-lr4-otu4-qsfp28",
+  "standard": "100GBASE-LR4 / OTU4 4I1-9D1F",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers listed against the dual-rate Q28DSLOLQE010CGP, which carries OTU4 alongside 100GBASE-LR4 on LAN-WDM optics identical to the single-rate part. This overlaps data/oem-modules/100gbase-lr4-qsfp28.json by PMD and exists separately for one reason: the two modules' registers rest on different evidence. That file is bound to Q28SSLOLQE010CGP and a coding register snapshot, where rows are compatible; this one is bound to a product page list, where every row is untested. Four part numbers appear in both files with different coding status, and that difference is the point rather than an inconsistency. Dell, Edgecore, PacketLight and a third Juniper row appear in this module's register with no part number and so have no row here.",
+  "gbc_modules": [
+    "Q28DSLOLQE010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Compatibility list on the Salumanus product page for Q28DSLOLQE010CGP, read 2026-09-18. No coding register snapshot and no test record backs these rows, so every coding_status is untested."
+  },
+  "modules": [
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-100G-LR4-S",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Extreme",
+      "part_number": "10403",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Fortinet",
+      "part_number": "FN-TRAN-QSFP28-LR",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "OSN010N24",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Huawei",
+      "part_number": "34061478",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-061409 (JNP-QSFP-100G-LR4)",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Juniper",
+      "part_number": "740-073859 (QSFP-100G-LR4-D)",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    },
+    {
+      "vendor": "Nokia",
+      "part_number": "3HE10550AA",
+      "relation": "equivalent",
+      "relation_note": null,
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "SMF",
+      "wavelength": "LAN-WDM (1295.56/1300.05/1304.58/1309.14nm)",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Part number taken from the vendor published compatibility list; OEM datasheet not yet linked."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

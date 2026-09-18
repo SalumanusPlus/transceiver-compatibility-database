@@ -8,6 +8,7 @@
 
 | Moduł | Status | Numer części OEM |
 |---|---|---|
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nietestowany | 740-061409 (JNP-QSFP-100G-LR4) (nietestowany), 740-073859 (QSFP-100G-LR4-D) (nietestowany), - (nietestowany) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ⚠️ warunkowo | - (warunkowo) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | JNP-QSFP-100G-SR4 (kompatybilny), QSFP-100GBASE-SR4 (kompatybilny) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ✅ kompatybilny | - (kompatybilny) |

@@ -99,7 +99,7 @@ Source: GBC Photonics coding/compatibility register maintained by the vendor eng
 
 ## OEM part numbers: 100GBASE-LR4 QSFP28
 
-OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, LC duplex) and their nearest variants. relation=equivalent means the same IEEE PMD and reach; relation=variant means a different PMD, reach or temperature range and is listed to prevent wrong substitutions.
+OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, LC duplex) and their nearest variants. relation=equivalent means the same IEEE PMD and reach; relation=variant means a different PMD, reach or temperature range and is listed to prevent wrong substitutions. See also data/oem-modules/100gbase-lr4-otu4-qsfp28.json, the same PMD class bound to the dual-rate Q28DSLOLQE010CGP. Four part numbers appear in both files with different coding status: this one rests on a coding register snapshot, that one on a product page list.
 
 | Host vendor | OEM part number | Relation | Coding | Datasheet | Notes |
 |---|---|---|---|---|---|
@@ -139,7 +139,7 @@ OEM part numbers marketed for 100GBASE-LR4 QSFP28 (4 x 25G LAN-WDM, 10 km SMF, L
 | Intel | E100GQSFP28LRX | equivalent | ➖ untested | - | part number known only from the coding register; OEM datasheet not yet linked |
 | Juniper | QSFP-100G-LR | variant | · no coding in register | - | 100GBASE-LR single-lambda PAM4 (IEEE 802.3cu), not LR4; no coding for this exact part number in the register |
 | Juniper | QSFP-100G-LR4-C | equivalent | · no coding in register | - | no coding for this exact part number in the register |
-| Juniper | QSFP-100G-LR4-D (740-073859) | equivalent | ✅ compatible | - | part number known only from the coding register; OEM datasheet not yet linked |
+| Juniper | QSFP-100G-LR4-D (740-073859) | equivalent | ✅ compatible | - | part number known only from the coding register; OEM datasheet not yet linked The dual-rate module lists this same part the other way round, as "740-073859 (QSFP-100G-LR4-D)". Each list is transcribed as printed, so the two spellings index differently and do not match automatically. |
 | Juniper | QSFP-100G-LR4-T2 | variant | · no coding in register | - | vendor temperature/tier suffix, confirm before substituting; no coding for this exact part number in the register |
 | Juniper | QSFP-100GBASE-LR4 | equivalent | · no coding in register | - | no coding for this exact part number in the register |
 | MikroTik | Q28+31DLC10D | equivalent | ➖ untested | - | part number known only from the coding register; OEM datasheet not yet linked |

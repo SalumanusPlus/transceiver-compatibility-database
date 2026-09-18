@@ -3,6 +3,25 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.21.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28DSLOLQE010CGP`, the dual-rate LR4/OTU4 part: 12 host-vendor rows plus the native GBC coding, from the product page list read 2026-09-18. All host rows `untested`.
+- `data/oem-modules/100gbase-lr4-otu4-qsfp28.json`: 8 OEM part numbers.
+- **PacketLight** is new to the dataset, and it fits the module: PacketLight makes optical transport equipment, and this is the part that carries OTU4 — a transport rate rather than an Ethernet one. Huawei's entry here is `OSN010N24`, from the OptiX OSN transport line rather than a switch, where the single-rate sibling's register lists four ordinary Huawei switch optics instead. The dual-rate part's compatibility list leans towards transport platforms in a way the single-rate one does not.
+
+### The same Juniper part, written two ways
+- This list gives `740-073859 (QSFP-100G-LR4-D)`. The single-rate module's register gives `QSFP-100G-LR4-D (740-073859)` — the same two identifiers in the opposite order. Each list is transcribed as printed, per the rule this dataset works by, so the two spellings stand as they are. They do not match automatically: the validator keys a register row on whatever precedes the bracket, so one indexes as `740-073859` and the other as `QSFP-100G-LR4-D`. Recorded on both records and in both OEM class files, because a query across the two registers will otherwise miss it.
+
+### Two OEM class files for one PMD, on purpose
+- `100gbase-lr4-otu4-qsfp28.json` overlaps `100gbase-lr4-qsfp28.json` by PMD and exists separately because the two modules' registers rest on different evidence: a coding register snapshot for the single-rate part, where four shared rows are `compatible`, and a product page list for the dual-rate part, where everything is `untested`. The files cross-reference each other and say so. The difference in status is the finding, not a defect to normalise away.
+
+### Confirmed by the product page
+- Transmission method "Lan-WDM [1295.56, 1300.05, 1304.58, 1309.14 nm]" and throughput "100 GbE; OTU4", both matching the record written from the datasheet in release 0.10.0.
+
+### Still empty
+- Seventeen registers, of 25 modules.
+
 ## [0.20.0] - 2026-09-18
 
 ### Added

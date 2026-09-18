@@ -24,6 +24,19 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Moduł | Producent hosta | Numer części OEM | Status |
 |---|---|---|---|
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | GBC Photonics | - | ✅ kompatybilny |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Cisco | QSFP-100G-LR4-S | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Dell | - | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Edgecore | - | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Extreme | 10403 | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Fortinet | FN-TRAN-QSFP28-LR | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Huawei | OSN010N24 | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Huawei | 34061478 | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Juniper | 740-061409 (JNP-QSFP-100G-LR4) | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Juniper | 740-073859 (QSFP-100G-LR4-D) | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Juniper | - | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Nokia | 3HE10550AA | ➖ nietestowany |
+| [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | PacketLight | - | ➖ nietestowany |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Arista | QSFP-100G-SWDM4 | ✅ kompatybilny |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Aruba (HPE) | - | ⚠️ warunkowo |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | Broadcom | - | ✅ kompatybilny |

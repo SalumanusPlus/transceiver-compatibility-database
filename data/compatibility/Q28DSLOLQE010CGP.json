@@ -1,10 +1,30 @@
 {
   "module": "Q28DSLOLQE010CGP",
   "source": {
-    "type": "none-supplied",
-    "description": "No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. Do not carry the codings of Q28SSLOLQE010CGP across on the strength of the shared optics: coding identifies the part to the host, and these are two part numbers. An empty register is published rather than an assumed one.",
-    "snapshot_date": "2026-09-17"
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03 that backs the first six modules here: no register row ids, no lab or field confirmation, so every host row is status=untested. Eight of the thirteen entries carry a part number. Worth reading against the single-rate sibling Q28SSLOLQE010CGP, whose register is snapshot-backed and shares four of these rows — see the notes on the individual entries and on the transport vendors.",
+    "snapshot_date": "2026-09-18"
   },
-  "records": [],
-  "last_updated": "2026-09-17"
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": null,
+      "status": "compatible",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The product page labels this row 'ex. Cisco&Others' but gives no part number, as on the SWDM4 and LR1 modules here."
+    },
+    { "host_vendor": "Cisco", "oem_pn": "QSFP-100G-LR4-S", "status": "untested", "source": "vendor-published-list", "notes": "Also in the snapshot-backed register of the single-rate Q28SSLOLQE010CGP, where it is compatible. Same part, two modules, two different grades of evidence." },
+    { "host_vendor": "Dell", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed with no Dell part number." },
+    { "host_vendor": "Edgecore", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number." },
+    { "host_vendor": "Extreme", "oem_pn": "10403", "status": "untested", "source": "vendor-published-list", "notes": "Also in the single-rate module's snapshot-backed register, where it is compatible." },
+    { "host_vendor": "Fortinet", "oem_pn": "FN-TRAN-QSFP28-LR", "status": "untested", "source": "vendor-published-list", "notes": "Also in the single-rate module's snapshot-backed register, where it is compatible. Listed for FortiGate platforms." },
+    { "host_vendor": "Huawei", "oem_pn": "OSN010N24", "status": "untested", "source": "vendor-published-list", "notes": "OSN is Huawei's optical transport line, not a switch. It does not appear in the single-rate module's register — see the transport note on this file." },
+    { "host_vendor": "Huawei", "oem_pn": "34061478", "status": "untested", "source": "vendor-published-list", "notes": "Not in the single-rate module's register, which lists four other Huawei parts instead: QSFP28-100G-LR4, 02311KNU, 02311KNU-I and 02312BSS." },
+    { "host_vendor": "Juniper", "oem_pn": "740-061409 (JNP-QSFP-100G-LR4)", "status": "untested", "source": "vendor-published-list", "notes": "Not in the single-rate module's register." },
+    { "host_vendor": "Juniper", "oem_pn": "740-073859 (QSFP-100G-LR4-D)", "status": "untested", "source": "vendor-published-list", "notes": "The same part appears in the single-rate module's register written the other way round, as 'QSFP-100G-LR4-D (740-073859)'. Transcribed as printed on each list. The two spellings do not match automatically: the validator keys a register row on whatever stands before the bracket, so this row indexes as 740-073859 and the other as QSFP-100G-LR4-D. Anyone querying across the two registers has to allow for it." },
+    { "host_vendor": "Juniper", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "A third Juniper row, listed as a generic 100G QSFP28 port with no part number, alongside the two numbered ones above." },
+    { "host_vendor": "Nokia", "oem_pn": "3HE10550AA", "status": "untested", "source": "vendor-published-list", "notes": "Also in the single-rate module's snapshot-backed register, where it is compatible." },
+    { "host_vendor": "PacketLight", "oem_pn": null, "status": "untested", "source": "vendor-published-list", "notes": "PacketLight makes optical transport equipment. First appearance in this dataset, and it fits: this is the dual-rate part that carries OTU4, which is a transport rate rather than an Ethernet one." }
+  ],
+  "last_updated": "2026-09-18"
 }
