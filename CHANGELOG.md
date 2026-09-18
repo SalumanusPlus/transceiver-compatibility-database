@@ -3,6 +3,29 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.43.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL085E025CGP`, channel 85 of the O-band xWDM family: **7 rows**, including Infinera, from the product page list read 2026-09-18. All host rows `untested`, native GBC row carrying this channel's own part number. Replaces the empty register published in 0.30.0.
+
+### Four against three — there is no default form
+- Seven of the eight pages are now read. Channels 81, 85 and 95 carry seven vendors; channels 71, 75, 91 and 105 carry six. The split is close to even, and the six-vendor list was never a family default.
+- The placement still answers to nothing. **Not the grid**: 81 is on a LAN-WDM lane, 85 and 95 are not. **Not a contiguous band**: 81 and 85 are adjacent and both carry the Infinera row, while 91 sits between 85 and 95 and does not. The datasheet gives all eight channels one identical parameter set and explains none of it.
+- Channel 101 is the last unread page. On four-to-three evidence with no discernible rule it is close to a coin toss, and it stays empty.
+- This is the second release in a row to overturn how the family looked. 0.42.0 retired "95 is a lone outlier"; this one retires "the six-vendor form is the norm". Both readings were counts of whichever pages had arrived, and each one would have produced wrong registers had it been used to fill the empty ones.
+
+### The grid label is now wrong more often than right
+- Channel 85 at 1302.31 nm sits midway between two LAN-WDM lanes, 2.26 nm above 1300.05 and 2.27 nm below 1304.58. Its page carries the same "Lan-WDM" row, and here it is false.
+- Across seven read pages: true on 71, 81 and 91, false on 75, 85, 95 and 105. Printed unchanged every time, and now wrong on four pages of seven.
+- The wavelength row again carries no figure, reading "Lan-WDM nm" against 1302.31 nm in the page title. Seventh page in a row.
+
+### Changed
+- `family_list_note` rewritten on all seven read channels; `receiver_note` on all eight now cites seven read pages for the APD detector.
+- The Infinera rows on channels 81 and 95 now name all three channels that carry the vendor.
+
+### Still empty
+- One register of 29 modules: O-band channel 101. `QDDSSMOBQE002CGP` also has no records, but that is a published empty list rather than a missing one — settled in release 0.37.0.
+
 ## [0.42.0] - 2026-09-18
 
 ### Added
