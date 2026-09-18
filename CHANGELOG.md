@@ -3,6 +3,32 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.47.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSL083E025CGP`** — channel 83 of the O-band xWDM family at 1301.18 nm. Thirty-second module, and a **ninth** channel in a family this dataset has been calling eight since release 0.30.0.
+- Its register: 4 rows, all `untested`.
+
+### The datasheet does not list the part it is supplied for
+- The document Salumanus links from this channel's product page is the same family datasheet, `v.220519.01A`, and **its ordering table has no row for `Q28SSL083E025CGP`**. Eight channels are listed; this is not one of them.
+- 1301.18 nm is nevertheless a real grid channel: the midpoint of channels 81 and 85 computes to 1301.18000 nm exactly, and each half-step is 200.3 and 199.9 GHz — **the 200 GHz spacing the datasheet's own feature list names**. The ordering table enumerates every second channel of that grid; this one sits on a skipped slot.
+- So the ordering table is not the catalogue, and **other intermediate channels may exist that nothing here has seen.** Recorded as `datasheet.coverage_note`.
+- One consequence had to be handled carefully. The optical table prints "See Ordering Information" for the centre wavelength, and this part is not in that table — so **the datasheet gives no wavelength for this module at all**. 1301.18 nm rests on the product page title alone, and `wavelengths_note` says so. Every other figure is applied from a family document that states one parameter set for the family, which is defensible; that one is not.
+
+### A fourth list form, and the first list with no manufacturer
+- Channel 83 lists four hosts: Ciena, Cisco, Edgecore, Huawei. **No Juniper row, and no native GBC Photonics row.** Every other page in the family carries a native row and eight of nine name the module's own part number in it.
+- This is the only list in the whole dataset that names host vendors and omits its own manufacturer. No native row was invented for it; the absence is recorded as a note on the register instead.
+- The family's nine lists now take four forms: six vendors (71, 75, 91, 105), plus Infinera (81, 85, 95), plus Arista (101), and this one. **Channels 81, 83 and 85 are three consecutive 200 GHz channels carrying three different forms.**
+- Release 0.45.0 called the family settled at three forms on a closed set of eight. It was neither settled nor closed. That is the fifth time the reading of this family has changed as pages arrived, and the reason every register here is filled from its own page or left alone.
+
+### The grid label, with nine pages
+- Channel 83 is 1.13 nm above the LAN-WDM lane at 1300.05 nm — the closest miss in the family, and still a whole 200 GHz channel away, so its page's "Lan-WDM" row is false.
+- Tally across nine pages: true on the four on-grid channels (71, 81, 91, 101), false on the five off-grid ones (75, 83, 85, 95, 105). The wavelength row carried no figure on all nine.
+
+### Changed
+- `wdm_family`, `family_list_note`, `receiver_note`, `derived.channel_grid_note` and the per-channel `product_page_conflict` notes rewritten across all nine records.
+- `reference/gbc-part-number-scheme.md`: decode row extended, and a note that the three-digit bandwidth field took `083` exactly as it takes `081` — the scheme accommodated a channel its own datasheet's ordering table does not. **An ordering table is not a catalogue.**
+
 ## [0.46.0] - 2026-09-18
 
 ### Added

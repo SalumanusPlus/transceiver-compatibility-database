@@ -2,7 +2,7 @@
   "module": "Q28SSL101E025CGP",
   "source": {
     "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list adds Arista — the only page in the family to name Arista at all, and the only seven-vendor page without Infinera. It is a third form of the list, found on the last of the eight pages to be read. All eight pages of the family have now been read and they take three distinct forms: four channels list six vendors (71, 75, 91, 105), three add Infinera (81, 85, 95), and one adds Arista instead (101). Nothing about the channels predicts which. See family_list_note on the module record.",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list adds Arista — the only page in the family to name Arista at all, and the only seven-vendor page without Infinera. Nine pages of the family have been read and they take four distinct forms: four channels list six vendors (71, 75, 91, 105), three add Infinera (81, 85, 95), one adds Arista instead (101), and channel 83 lists four hosts with no native GBC row at all. Nothing about the channels predicts which. See family_list_note on the module record.",
     "snapshot_date": "2026-09-18"
   },
   "records": [
@@ -18,7 +18,7 @@
       "oem_pn": null,
       "status": "untested",
       "source": "vendor-published-list",
-      "notes": "Listed as a generic 100G QSFP28 port with no separate Arista part number. This is the only page in the eight-channel family to name Arista — the three other seven-vendor pages, channels 81, 85 and 95, add Infinera instead, and this page does not list Infinera. A third distinct form of the list, on the last page of the family to be read."
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Arista part number. This is the only page in the family to name Arista — the three other seven-vendor pages, channels 81, 85 and 95, add Infinera instead, and this page does not list Infinera. One of four distinct forms the family's lists take."
     },
     {
       "host_vendor": "Ciena",

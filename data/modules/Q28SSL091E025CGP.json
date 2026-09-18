@@ -15,7 +15,7 @@
   "transmitter": "EML",
   "transmitter_note": "The part description says EML while the feature list names an nCP4 silicon photonics optical engine. Electro-absorption modulators can be built in silicon photonics, so the two are not necessarily in conflict, and neither is elaborated. Both are recorded without a claim either way.",
   "receiver": "APD",
-  "receiver_note": "Named APD on the Salumanus product pages for this family, read 2026-09-18. All eight channel pages have been read and all eight print the same detector row. The datasheet, which covers all eight channels with one set of parameters, names no detector at all. An APD is consistent with everything the datasheet does say: a 25 km O-band link with integrated FEC and an average-power sensitivity of -15 dBm. Recorded from the pages and labelled as such, because it is the vendor filling a gap its own datasheet left, not a second source confirming it. Applied to all eight channels because a detector type is a property of the family, not of a channel.",
+  "receiver_note": "Named APD on the Salumanus product pages for this family, read 2026-09-18. All nine known channel pages have been read and all nine print the same detector row. The datasheet, which states one set of parameters for the family, names no detector at all. An APD is consistent with everything the datasheet does say: a 25 km O-band link with integrated FEC and an average-power sensitivity of -15 dBm. Recorded from the pages and labelled as such, because it is the vendor filling a gap its own datasheet left, not a second source confirming it. Applied to all nine because a detector type is a property of the family, not of a channel.",
   "wdm": "O-band xWDM",
   "wdm_channel": {
     "channel": 91,
@@ -28,6 +28,7 @@
       "Q28SSL071E025CGP",
       "Q28SSL075E025CGP",
       "Q28SSL081E025CGP",
+      "Q28SSL083E025CGP",
       "Q28SSL085E025CGP",
       "Q28SSL091E025CGP",
       "Q28SSL095E025CGP",
@@ -39,12 +40,13 @@
       "Q28SSL071E025CGP",
       "Q28SSL075E025CGP",
       "Q28SSL081E025CGP",
+      "Q28SSL083E025CGP",
       "Q28SSL085E025CGP",
       "Q28SSL095E025CGP",
       "Q28SSL101E025CGP",
       "Q28SSL105E025CGP"
     ],
-    "note": "Eight channels in one datasheet, all sharing every parameter but the wavelength."
+    "note": "Nine channels are now known. The family datasheet's ordering table lists eight — 71, 75, 81, 85, 91, 95, 101, 105 — spaced 400 GHz apart, every second channel of the 200 GHz grid its own feature list names. Channel 83 at 1301.18 nm is sold and has a product page, and the datasheet linked from that page does not list it. So the ordering table is not the catalogue, and other intermediate channels may exist that nothing here has seen. All nine share every datasheet parameter but the wavelength."
   },
   "tunable": false,
   "fec_required": false,
@@ -67,7 +69,7 @@
       "product_page_says": "Lan-WDM, with no figure in the wavelength row",
       "datasheet_says": "O-band xWDM on a 200 GHz grid aligned to the 800 GHz LAN-WDM grid; this channel at 1304.58 nm",
       "resolution": "datasheet",
-      "note": "The wavelength field carries no number — it reads \"Lan-WDM nm\" where the product title of the same page gives 1304.58 nm. Eight pages, eight times. The grid label holds here only by coincidence: 1304.58 nm is a LAN-WDM lane, the same wavelength as lane 2 of every LAN-WDM LR4 module in this dataset. Across all eight pages this row is printed unchanged, and it comes out true on exactly the four channels that sit on a LAN-WDM lane — 71, 81, 91 and 101 — and false on the four that do not — 75, 85, 95 and 105. Four and four. That is what a boilerplate line looks like: it carries no information about the channel actually being sold, and a buyer matching this module to a LAN-WDM multiplexer on the strength of it will be right half the time. Sitting on the grid does not make this module an LR4 lane either: LR4 carries four lanes of 25.78 Gb/s NRZ, this is one lane of 103.125 Gb/s PAM4, and the two do not interoperate on any wavelength."
+      "note": "The wavelength field carries no number — it reads \"Lan-WDM nm\" where the product title of the same page gives 1304.58 nm. Nine pages of this family, nine times. The grid label holds here only by coincidence: 1304.58 nm is a LAN-WDM lane, the same wavelength as lane 2 of every LAN-WDM LR4 module in this dataset. Across the nine read pages this row is printed unchanged and comes out true on the four channels that sit on a LAN-WDM lane — 71, 81, 91 and 101 — and false on the five that do not — 75, 83, 85, 95 and 105. It is boilerplate and carries no information about the channel actually being sold. Sitting on the grid does not make this module an LR4 lane either: LR4 carries four lanes of 25.78 Gb/s NRZ, this is one lane of 103.125 Gb/s PAM4, and the two do not interoperate on any wavelength."
     }
   ],
   "fiber": "SMF G.652",
@@ -238,7 +240,7 @@
       "value": 2.4,
       "formula": "tx.avg_output_power_dbm.min - rx.damage_threshold_dbm_min = 0 - (-2.4). This is a warning, not a budget: the receiver damage threshold of -2.4 dBm sits BELOW this module own minimum launch power of 0 dBm. Connecting two of these modules with a short patch cord destroys the receiver. A back-to-back or short-span link needs at least 2.4 dB of attenuation to survive and at least 3.0 dB to work, rising to 8.0 and 8.6 dB against the 5.6 dBm maximum launch. Every other module in this dataset has a damage threshold between +3 and +5.5 dBm and tolerates its own output directly."
     },
-    "channel_grid_note": "The datasheet describes a 200 GHz grid aligned to the 800 GHz LAN-WDM grid. The eight catalogue channels are 400 GHz apart, computed from the stated wavelengths — every second channel of that grid. Four of them, 71, 81, 91 and 101, fall exactly on the LAN-WDM lanes this dataset already holds for the LR4 modules (1295.56, 1300.05, 1304.58 and 1309.14 nm); the other four sit midway between them.",
+    "channel_grid_note": "The datasheet describes a 200 GHz grid aligned to the 800 GHz LAN-WDM grid. Its ordering table lists eight channels 400 GHz apart — every second channel of that grid — and channel 83 at 1301.18 nm, which is sold and is not in that table, sits exactly on one of the skipped 200 GHz slots: the midpoint of 1300.05 and 1302.31 computes to 1301.18000 nm. So the intermediate channels are real products, and the ordering table understates the range. Four of the nine known channels — 71, 81, 91 and 101 — fall exactly on the LAN-WDM lanes this dataset already holds for the LR4 modules (1295.56, 1300.05, 1304.58 and 1309.14 nm). The other five do not, and channel 83 is the closest miss at 1.13 nm, which is still a full 200 GHz channel away.",
     "msa_channel_insertion_loss_db": {
       "value": null,
       "source": "No MSA or standard covers this interface, so there is no document to cite for a channel allowance and nothing is filled in. The 15 dB figure above has to carry the multiplexer loss as well as the fibre."
@@ -255,6 +257,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17",
-  "family_list_note": "The eight channels of this family do not share one compatibility list. All eight pages have now been read and they take three distinct forms. Four channels — 71, 75, 91 and 105 — list six vendors: Ciena, Cisco, Edgecore, GBC Photonics, Huawei and Juniper. Three — 81, 85 and 95 — add Infinera. One, 101, adds Arista instead, and is the only page in the family to name Arista at all. Nothing about the channels predicts which form a page takes. It is not the grid: 81 and 101 sit on LAN-WDM lanes, 85 and 95 do not, and both groups appear in both seven-vendor forms and the six-vendor one. It is not a contiguous band: 81 and 85 are adjacent and both add Infinera, while 91 sits between 85 and 95 and adds nothing. The datasheet gives all eight channels one identical set of parameters and explains none of it. The reading of this family changed three times as pages arrived — releases 0.40.0 and 0.41.0 called channel 95 a lone outlier, 0.43.0 called the split four against three, and the last page read turned out to carry a form no other page has. That is the whole case for never filling a register by extrapolation: every majority this family showed along the way would have produced a wrong record. Whether the differences are real coding coverage or uneven page maintenance, no source here says."
+  "last_updated": "2026-09-18",
+  "family_list_note": "The channels of this family do not share one compatibility list. Nine pages have been read and they take four distinct forms. Four channels — 71, 75, 91 and 105 — list six vendors: Ciena, Cisco, Edgecore, GBC Photonics, Huawei and Juniper. Three — 81, 85 and 95 — add Infinera. One, 101, adds Arista instead and is the only page in the family to name Arista. And channel 83 lists four: Ciena, Cisco, Edgecore and Huawei, with no Juniper row and **no native GBC Photonics row at all** — the only page here that omits its own manufacturer. Nothing about the channels predicts which form a page takes. It is not the grid: 81 and 101 sit on LAN-WDM lanes, 83, 85 and 95 do not, and both groups appear across the forms. It is not a contiguous band: 81, 83 and 85 are three consecutive 200 GHz channels and they take three different forms. The datasheet gives every channel one identical set of parameters and explains none of it. The reading of this family changed four times as pages arrived — 0.33.0 suggested one shared list, 0.40.0 and 0.41.0 called 95 a lone outlier, 0.43.0 called the split four against three, 0.45.0 called it settled at three forms on a closed set of eight. Each was a count of whichever pages had turned up. Nothing here should be filled by extrapolation, and the set is not closed."
 }

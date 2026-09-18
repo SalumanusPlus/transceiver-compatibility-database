@@ -85,7 +85,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLBBWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi B-side** | 1 | EML | 40 km |
 | `Q28SSLABWE040CGP` | 100G-ER1-40 | QSFP28 | single-mode | LC/UPC | **BiDi A-side** | 1 | EML | 40 km |
 | `Q28DSLOLQE010CGP` | 100GBASE-LR4 / OTU4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
-| `Q28SSL071E025CGP` … `Q28SSL105E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
+| `Q28SSL071E025CGP` … `Q28SSL105E025CGP`, incl. `Q28SSL083E025CGP` | 100G O-band xWDM | QSFP28 | single-mode | LC/UPC | **channel number** | 1 | EML | 25 km |
 | `Q28SSLOBSE0-5CGP` | 100GBASE-DR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **500 m** |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
@@ -258,6 +258,14 @@ channels sit exactly on the LAN-WDM lanes the LR4 modules use; the other four fa
 them. A link needs two modules of the same channel, and a multi-channel system needs one part
 number per channel plus a passive multiplexer — none of which the part number hints at beyond the
 three digits.
+
+A third correction, 2026-09-18: the family is not eight parts. `Q28SSL083E025CGP`, channel 83 at
+1301.18 nm, is sold and has a product page, and the datasheet linked from that page does not list
+it — the ordering table enumerates eight channels 400 GHz apart and this one sits on a skipped
+200 GHz slot exactly midway between channels 81 and 85. The three-digit bandwidth field takes it
+without trouble, `083` decoding exactly as `081` does, so the scheme accommodated a channel the
+datasheet does not. **An ordering table is not a catalogue.** Other intermediate channels may exist
+that nothing here has seen.
 
 Two corrections to the sentence above, from reading all eight product pages on 2026-09-18. Three of
 the other four channels fall midway between LAN-WDM lanes; the fourth, `105` at 1311.43 nm, sits
