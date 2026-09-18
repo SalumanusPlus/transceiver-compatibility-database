@@ -130,7 +130,7 @@
     "programmable": true
   },
   "product_url": "https://gbcphotonics.com/en/qsfp28-100g/2143-qsfp28-lr4.html",
-  "last_updated": "2026-09-17",
+  "last_updated": "2026-09-18",
   "reviewed_by": [
     {
       "by": "Maciej Pałka",
@@ -138,5 +138,6 @@
       "date": "2026-09-17",
       "scope": "datasheet transcription and coding register"
     }
-  ]
+  ],
+  "sibling_note": "Q28SSLOLQD010CGP, added in release 0.55.0, differs from this part in **exactly one character**: position 10, the laser field — D for DFB/DML where this part has E for EML. Both are 100GBASE-LR4 at 10 km on the same four LAN-WDM lanes, and every optical figure the two datasheets share is identical, including the 7.3 dB unstressed and 5.5 dB stressed OMA budgets. Three things differ: that part draws 3.5 W against this one's 4.0 W, its extinction ratio minimum is 3.5 dB against this one's 4.0 dB, and its LOS thresholds sit 1 dB apart from these. On the published evidence the choice is power and price, not reach or margin. Their compatibility evidence is not equivalent: this record is backed by the vendor register with thirty graded rows including two incompatible findings, that one by a published list of nineteen rows that can express no such finding."
 }

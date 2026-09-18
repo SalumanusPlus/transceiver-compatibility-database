@@ -15,6 +15,7 @@
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | ⚠️ warunkowo | - (warunkowo) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | 100G-QSFP28-CWDM4-2KM (kompatybilny) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ nietestowany | 10403 (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 10403 (kompatybilny) |
 | [Q28SSLOLQE020CGP](../modules/Q28SSLOLQE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 

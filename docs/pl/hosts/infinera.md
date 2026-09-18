@@ -14,6 +14,7 @@
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOCQD002CGE](../modules/Q28SSLOCQD002CGE.md) | ➖ nietestowany | TOM-100G-Q-CWDM4 (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | TOM-100G-Q-CWDM4 (kompatybilny) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ nietestowany | TOM-100G-Q-LR4 (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | TOM-100G-Q-LR4 (kompatybilny) |
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ nietestowany | ZXS-QDF4ZZZZ-00 (nietestowany) |
 | [QDDSSLOCQE010CGP](../modules/QDDSSLOCQE010CGP.md) | ➖ nietestowany | ZXS-QDL4ZZZZ-00 (nietestowany) |

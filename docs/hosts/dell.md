@@ -13,6 +13,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | ➖ untested | - (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ conditional | QSFP-100G-CWDM4 (conditional) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ untested | QSFP28-100G-LR4 (untested), 407-BCDH (untested), 407-BCDH-I (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | 407-BCDH (compatible), 407-BCDH-I (compatible), QSFP28-100G-LR4 (untested) |
 
 ## Test records

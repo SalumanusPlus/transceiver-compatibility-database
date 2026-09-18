@@ -204,6 +204,25 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | MikroTik | Q28+IRDLC2D | ✅ kompatibel |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | Nokia | - | ⚠️ bedingt kompatibel |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | NVIDIA / Mellanox | MMA1L30-CM | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | GBC Photonics | Q28SSLOLQD010CGP | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Arista | QSFP-100G-LR4 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Ciena | XCVR-Q10V31 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Cisco | QSFP-100G-LR4-S | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Cisco | QSFP28-100G-LR4 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Dell | QSFP28-100G-LR4 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Dell | 407-BCDH | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Dell | 407-BCDH-I | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Edgecore | ET7402-LR4 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Edgecore | - | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Extreme | 10403 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Fortinet | FN-TRAN-QSFP28-LR | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Huawei | 02311KNU | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Huawei | 02312BSS | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Huawei | 02312KDM | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Infinera | TOM-100G-Q-LR4 | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | Juniper | 740-073859 (QSFP-100G-LR4-D) | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | MikroTik | Q28+31DLC10D | ➖ nicht getestet |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | PacketLight | - | ➖ nicht getestet |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Alcatel-Lucent | QSFP-100G-LR4 (903878-90) | ✅ kompatibel |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Arista | QSFP-100G-LR4 | ✅ kompatibel |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | Aruba (HPE) | JL310A | ⚠️ bedingt kompatibel |

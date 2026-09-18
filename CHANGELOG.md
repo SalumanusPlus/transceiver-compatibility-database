@@ -3,6 +3,40 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.55.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSLOLQD010CGP`** — QSFP28 100GBASE-LR4, four LAN-WDM lanes at 25.78 Gb/s NRZ, LC duplex, 10 km, **DFB/DML transmitter**. Fortieth module.
+- Its register: **19 rows**, the longest published list in this dataset and the only one that approaches a vendor register in size.
+
+### One character apart, and the character is position 10
+- `Q28SSLOLQD010CGP` and `Q28SSLOLQE010CGP` differ in **exactly one character** — `D` for DFB/DML against `E` for EML. Both are 100GBASE-LR4 at 10 km on the same four LAN-WDM lanes. **Two orderable products at two prices, and nothing else in the sixteen characters distinguishes them.**
+- **Every optical figure the two datasheets share is identical**: total output 10.5 dBm, per-lane launch -4.3 to 4.5 dBm, OMA -1.3 to 4.5 dBm, OMA-minus-TDP -2.3 dBm, TDP 2.2 dB, SMSR 30 dB, the same six eye-mask coordinates, sensitivity -8.6 dBm, stressed sensitivity -6.8 dBm, damage threshold 5.5 dBm, VECP/J2/J9. **Both give 7.3 dB unstressed and 5.5 dB stressed.**
+- **What the field buys is half a watt**: 3.5 W against 4.0 W. Plus half a decibel of extinction ratio given back (3.5 against 4.0 dB) and LOS thresholds 1 dB apart. On the published evidence the choice is power and price, not reach or margin.
+- `reference/gbc-part-number-scheme.md` has warned since it was written not to trust position 10 without the datasheet, on two instances where the printed code contradicts the document. **The other half of the story is now recorded**: position 10 is also the field that decides which of two real products you receive. Those facts compound rather than cancel — reading it and believing it can give you the wrong module, and so can ignoring it. New section, with the rule that follows.
+
+### An open question since 0.30.0 is resolved
+- Releases 0.30.0, 0.49.0 and 0.54.0 recorded that the two QSFP28 single-lambda **PAM4** sheets annotate their receiver eye figures "@TP4, all 3 PAM4 eyes" while giving **0.57 UI and 228 mV**, and could not settle which half had been carried over.
+- **This sheet gives the same 0.57 UI and 228 mV on an NRZ module with no PAM4 annotation at all**, joining SR4 and SWDM4 which do the same. Against that, all four QSFP-DD PAM4 sheets give 0.265 UI and 70 mV under the annotation.
+- Direction settled: **0.57 UI and 228 mV are GBC's NRZ figures, and it is the values rather than the annotation that were carried onto the two PAM4 sheets.** The annotation is right for those modules; the numbers beneath it are not. Both records updated. The conclusion rests on the documents here, not on any statement from GBC, and the figures stay recorded as printed with the reading attached.
+
+### The register and the published list disagree in both directions
+- The EML sibling's **vendor register** carries nine vendors this page does not (Alcatel-Lucent, Aruba, Emerge, H3C, Intel, NVIDIA / Mellanox, Nokia, Palo Alto Networks, UfiSpace) and — the part that matters for a buyer — **two incompatible findings**, Ciena `XCVR-Q10V01` and H3C `JL275A`, which a published list has no way of expressing.
+- This page carries three the register does not: a **Cisco ASR** part number, Huawei `02312KDM`, and PacketLight.
+- The Cisco ASR row is recorded under the canonical vendor name `Cisco` with the platform distinction kept in the note: ASR-family routers are offered `QSFP28-100G-LR4` where the plain Cisco row offers `QSFP-100G-LR4-S`. That is a real coding distinction, not a duplicate.
+- `100gbase-lr4-qsfp28` now states its gradings come from the EML register and apply to that part only. The new module is deliberately **not** added to its `gbc_modules`.
+
+### The page gets the wavelengths right, once
+- "Długość fali TX: 1310 nm" is wrong as usual — none of the four lanes is at 1310 nm. But **two rows below, the transmission-method row reads "Lan-WDM [1295.56, 1300.05, 1304.58, 1309.14 nm]", spelling out all four.** This is the only page in this dataset that states a full lane list, and it contradicts its own wavelength row. The ER8 page, for a module with eight lanes, states neither.
+- "Duplex" is correct here — this genuinely is a two-fibre link.
+
+### Smaller findings
+- The electrical table labels two rows "Input/Output Impedance (Differential)" with symbols Zin and Zout and gives each a maximum of **10 %**. An impedance is not a percentage; the quantity is the differential termination **mismatch**, which the SR8 and ER8 sheets state correctly at the same 10 %.
+- "Power dissipation < 3.5W" against a table maximum of 3.5 W — fourth GBC sheet with that mismatch.
+- Optical return loss printed as a maximum of -26 dB where the EML sibling's record holds it as a minimum of 26 dB. Same figure, opposite convention on two sheets for the same interface.
+- Revision `v.200903.01` — the **oldest** document in this dataset and the only one with no letter suffix. The EML sibling's is the newest, `v.221114.01H`, over two years later.
+- Fourth GBC datasheet that does not contradict itself on the damage threshold.
+
 ## [0.54.0] - 2026-09-18
 
 ### Added

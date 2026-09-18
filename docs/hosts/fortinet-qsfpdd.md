@@ -8,6 +8,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 |---|---|---|
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ untested | FN-TRAN-QSFP28-LR (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | FN-TRAN-QSFP28-CWDM4 (compatible) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ untested | FN-TRAN-QSFP28-LR (untested) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | FN-TRAN-QSFP28-LR (compatible) |
 
 ## Test records

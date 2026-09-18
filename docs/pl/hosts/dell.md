@@ -15,6 +15,7 @@
 | [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLBBWE040CGP](../modules/Q28SSLBBWE040CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ⚠️ warunkowo | QSFP-100G-CWDM4 (warunkowo) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ nietestowany | QSFP28-100G-LR4 (nietestowany), 407-BCDH (nietestowany), 407-BCDH-I (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | 407-BCDH (kompatybilny), 407-BCDH-I (kompatybilny), QSFP28-100G-LR4 (nietestowany) |
 
 ## Rekordy testów

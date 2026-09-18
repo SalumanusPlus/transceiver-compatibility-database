@@ -9,6 +9,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatibel | Q28+IRDLC2D (kompatibel) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ nicht getestet | Q28+31DLC10D (nicht getestet) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ➖ nicht getestet | Q28+31DLC10D (nicht getestet) |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nicht getestet | Q28+31DLC40D (nicht getestet) |
 

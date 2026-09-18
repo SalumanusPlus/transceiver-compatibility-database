@@ -10,6 +10,7 @@
 |---|---|---|
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nietestowany | FN-TRAN-QSFP28-LR (nietestowany) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | FN-TRAN-QSFP28-CWDM4 (kompatybilny) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ nietestowany | FN-TRAN-QSFP28-LR (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ kompatybilny | FN-TRAN-QSFP28-LR (kompatybilny) |
 
 ## Rekordy testów

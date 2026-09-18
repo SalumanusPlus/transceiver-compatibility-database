@@ -1,0 +1,144 @@
+{
+  "module": "Q28SSLOLQD010CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Nineteen entries, most with real OEM part numbers — the longest published list in this dataset and the only one that approaches a vendor register in size. It is still not one: no register row ids, no lab or field confirmation, so every host row is status=untested. **Do not read the EML sibling's register across.** Q28SSLOLQE010CGP is backed by the GBC coding register with thirty graded rows, and the two lists differ in both directions. The register carries nine vendors this page does not (Alcatel-Lucent, Aruba, Emerge, H3C, Intel, NVIDIA / Mellanox, Nokia, Palo Alto Networks, UfiSpace) and — more important for a buyer — it carries **two incompatible findings**, Ciena XCVR-Q10V01 and H3C JL275A, which a published list has no way of expressing. This page carries three entries the register does not: a Cisco ASR part number, Huawei 02312KDM and PacketLight. The page's raw text also contains the word \"Ukryj\", the Polish label of its own show/hide control. It is a user-interface artefact and is not a vendor; it is recorded here so that a later reader of the extract does not mistake it for one.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": "Q28SSLOLQD010CGP",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. This row carries the module's own part number — the DML variant's, not the EML sibling's."
+    },
+    {
+      "host_vendor": "Arista",
+      "oem_pn": "QSFP-100G-LR4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's vendor register, graded compatible there."
+    },
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": "XCVR-Q10V31",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible. Note that the register additionally carries Ciena XCVR-Q10V01 as **incompatible**; this published list names only the working part, so it warns of nothing."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-100G-LR4-S",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP28-100G-LR4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The page lists this under a separate CISCO ASR heading, not under CISCO. Recorded under the canonical vendor name with the platform distinction kept here: ASR-family routers are being offered a different part number from the QSFP-100G-LR4-S row above, which is a real coding distinction and not a duplicate. This part number does not appear against Cisco in the EML sibling's register at all."
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "QSFP28-100G-LR4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded untested there as well."
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "407-BCDH",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Dell",
+      "oem_pn": "407-BCDH-I",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible. The -I suffix is Dell's industrial-temperature variant; this module is commercial-temperature only, so the coding may exist while the temperature grade does not match."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": "ET7402-LR4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number. A second Edgecore row alongside the named part above."
+    },
+    {
+      "host_vendor": "Extreme",
+      "oem_pn": "10403",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Fortinet",
+      "oem_pn": "FN-TRAN-QSFP28-LR",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "The page writes the vendor as FORTINET [FORTIGATE]; the bracket is the platform family, not part of the vendor name. Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02311KNU",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02312BSS",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": "02312KDM",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "**Not in the EML sibling's register.** A Huawei part number this published list carries and the register does not."
+    },
+    {
+      "host_vendor": "Infinera",
+      "oem_pn": "TOM-100G-Q-LR4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded compatible."
+    },
+    {
+      "host_vendor": "Juniper",
+      "oem_pn": "740-073859 (QSFP-100G-LR4-D)",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Both Juniper identifiers. The EML sibling's register carries the same pair written the other way round, as QSFP-100G-LR4-D (740-073859), and grades it compatible."
+    },
+    {
+      "host_vendor": "MikroTik",
+      "oem_pn": "Q28+31DLC10D",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Also in the EML sibling's register, graded untested there as well."
+    },
+    {
+      "host_vendor": "PacketLight",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no PacketLight part number. **Not in the EML sibling's register.** PacketLight appears only once elsewhere in this dataset."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

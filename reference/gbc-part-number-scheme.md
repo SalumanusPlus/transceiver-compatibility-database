@@ -104,6 +104,7 @@ without qualification; it no longer can.
 | `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |
 | `Q28SSLOLQE010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 10 km |
+| `Q28SSLOLQ**D**010CGP` | 100GBASE-LR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **DFB/DML** | 10 km |
 | `QDDSSLOCQE002CGP` | 400G-FR4 | QSFP-DD | single-mode | LC/UPC | CWDM | 4 | EML | 2 km |
 | `QDDSSLOLOE010CGP` | 400GBASE-LR8 | QSFP-DD | single-mode | LC/UPC | LAN-WDM | **8** | EML | 10 km |
 | `QDDSSLOCQE010CGP` | 400G-LR4-10 | QSFP-DD | single-mode | LC/UPC | **CWDM** | 4 | EML | 10 km |
@@ -200,6 +201,25 @@ says.
 any two digits and nothing published — not the page, not the datasheet — enumerates the channels
 GBC will build. For the O-band family the ordering table at least listed eight, and even there two
 more turned out to be sold. Here it lists none.
+
+## The laser field is the one you cannot trust and cannot skip
+
+This file has told readers since it was written not to trust position 10 without the datasheet, on
+two proven instances where the printed code contradicts the document. On 2026-09-18 the other half
+of the story arrived.
+
+`Q28SSLOLQD010CGP` and `Q28SSLOLQE010CGP` differ in **exactly one character**, and it is position 10:
+`D` for DFB/DML against `E` for EML. Both are 100GBASE-LR4 at 10 km on the same four LAN-WDM lanes.
+They are two orderable products at two prices, and nothing else in the sixteen characters
+distinguishes them. Every optical figure the two datasheets share is identical — same launch window,
+same OMA, same TDP, same sensitivities, same 7.3 dB budget — and what the field actually buys is
+**half a watt**: 3.5 W against 4.0 W, plus half a decibel of extinction ratio given back.
+
+So position 10 is the field that is sometimes wrong **and** the field that decides which of two real
+products you receive. Those two facts do not cancel; they compound. Reading it and believing it can
+give you the wrong module; ignoring it can too. The rule that follows is narrow and unavoidable:
+**on any part whose optics matter, confirm position 10 against the datasheet of the part in hand,
+and never infer it from a sibling.**
 
 ## The transmission method field has now been wrong once
 

@@ -9,6 +9,7 @@
 | Moduł | Status | Numer części OEM |
 |---|---|---|
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ kompatybilny | Q28+IRDLC2D (kompatybilny) |
+| [Q28SSLOLQD010CGP](../modules/Q28SSLOLQD010CGP.md) | ➖ nietestowany | Q28+31DLC10D (nietestowany) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ➖ nietestowany | Q28+31DLC10D (nietestowany) |
 | [Q28SSLOLQE040CGP](../modules/Q28SSLOLQE040CGP.md) | ➖ nietestowany | Q28+31DLC40D (nietestowany) |
 
