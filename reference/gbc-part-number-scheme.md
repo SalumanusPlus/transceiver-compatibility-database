@@ -90,6 +90,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOBSE002CGP` | 100G-FR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **2 km** |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
+| `Q28SSLOCQD002CG**E**` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
 | `Q28SSMOBQD002CGP` | 100G PSM | QSFP28 | single-mode | **MPO/MPT** | O-band, 1 λ | 4 | DFB/DML | 2 km |
 | `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
 | `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
@@ -172,6 +173,28 @@ No module record existed at the time, because `module.schema.json` requires a da
 been found — the file name slug is derivable from the pattern the other QSFP-DD parts follow, but the
 three numeric identifiers in it are not, and probing did not turn it up. The part is listed here so
 the eight-laser code is not recorded as unused.
+
+## The vendor field is not decoration
+
+Positions 15-16 have read `GP` on every part in this dataset since it started, and the legend has
+always listed a second value: `GE`, GBC Photonics Ethernet Line. On 2026-09-18 the first part to
+use it arrived. `Q28SSLOCQD002CGE` is `Q28SSLOCQD002CGP` in all fourteen preceding characters —
+same module type, medium, rate, connector, CWDM bandwidth, four lasers, DFB/DML, 2 km, commercial
+— and differs only in that suffix. Both are 100G CWDM4 QSFP28 parts at 2 km from the same maker.
+
+That makes the vendor field the one position where two characters separate two products rather
+than describing one. What it separates is worth knowing before quoting either: the two datasheets
+agree on every transmitter figure they both print and on the unstressed receiver sensitivity, so
+both give a 6.0 dB unstressed budget — but the Ethernet Line sheet publishes no stressed receiver
+sensitivity, no stressed receive eye mask, no VECP, no J2/J4 jitter tolerance, no OMA-minus-TDP
+limit and no electrical characteristics table at all. A stressed budget exists for one part and
+not the other. Their compatibility evidence differs by more: nineteen graded register rows against
+a published list of one. None of that is in the part number, and none of it can be inferred from
+the fourteen characters the two share.
+
+**So the two-character suffix is a product-line boundary, not a brand stamp.** Decoding the other
+fourteen positions of a `GE` part tells you what the interface is and nothing about how well it is
+documented or what it is coded for.
 
 ## What the decoding settles
 

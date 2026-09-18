@@ -182,6 +182,7 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Juniper | - | ✅ compatible |
 | [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | Nokia | - | ✅ compatible |
 | [Q28SSLOBSE010CGP](./modules/Q28SSLOBSE010CGP.md) | NVIDIA / Mellanox | - | ✅ compatible |
+| [Q28SSLOCQD002CGE](./modules/Q28SSLOCQD002CGE.md) | Infinera | TOM-100G-Q-CWDM4 | ➖ untested |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Alcatel-Lucent | QSFP-100G-CWDM4 (903877-90) | ✅ compatible |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Arista | QSFP-100G-CWDM4 | ✅ compatible |
 | [Q28SSLOCQD002CGP](./modules/Q28SSLOCQD002CGP.md) | Aruba (HPE) | R0Z30A | ➖ untested |

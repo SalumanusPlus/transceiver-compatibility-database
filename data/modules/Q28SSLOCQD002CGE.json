@@ -1,0 +1,154 @@
+{
+  "id": "Q28SSLOCQD002CGE",
+  "vendor": "GBC Photonics",
+  "product_line": "GBC Photonics Ethernet Line",
+  "product_line_note": "First module in this dataset whose part number ends GE rather than GP. The part-number legend has always listed both — GP for GBC Photonics, GE for GBC Photonics Ethernet Line — and until now nothing used GE. The document carries an ETHERNET LINE logo beside the GBC mark on every page. What the line means commercially is not stated anywhere; what it means here is set out in line_comparison_note.",
+  "form_factor": "QSFP28",
+  "standard": "100G-CWDM4",
+  "msa": "CWDM4 MSA; QSFP28 MSA",
+  "msa_note": "The feature list claims the QSFP28 MSA form factor. It does not name the CWDM4 MSA in words, but the front page calls the part a CWDM4 transceiver and the receiver wavelength table is the CWDM4 grid.",
+  "ieee": null,
+  "ieee_note": "CWDM4 is a multi-source agreement, not an IEEE 802.3 PMD, so there is no IEEE clause to cite for the optical interface. This datasheet makes no IEEE reference of any kind, where the gen.2 sibling cites IEEE 802.3bm Table 88-13 for applied sinusoidal jitter.",
+  "description": "QSFP28 CWDM4 2km LC SINGLE RATE 100GbE Single Mode DML+PIN Ethernet Line",
+  "sibling_note": "Q28SSLOCQD002CGP and this part are identical in every position of the part number except the last two characters: Q28 | S | S | L | OC | Q | D | 002 | C, then GP against GE. Same form factor, medium, rate, connector, CWDM bandwidth, four lasers, DFB/DML, 2 km, commercial. They are the same interface from the same maker on two product lines. See line_comparison_note for what actually differs.",
+  "line_comparison_note": "Every transmitter figure the two datasheets share is identical: total launch power 8.5 dBm maximum, average launch power per lane -6.5 to 2.5 dBm, OMA per lane -4 to 2.5 dBm, extinction ratio 3.5 dB minimum, SMSR 30 dB minimum, optical return loss tolerance 20 dB, transmitter reflectance -12 dB, and the same transmitter eye mask {0.31, 0.4, 0.45, 0.34, 0.38, 0.4}. Unstressed receiver sensitivity is -10 dBm OMA per lane on both, so both give a 6.0 dB unstressed budget. **What differs is what the Ethernet Line sheet does not say.** The gen.2 sheet publishes a stressed receiver sensitivity of -7.3 dBm OMA, a stressed receive eye mask, VECP, J2 and J4 jitter tolerances, and an OMA-minus-TDP launch limit of -5.0 dBm. This sheet publishes none of them. A stressed budget of 3.3 dB can be formed for the gen.2 part and no stressed budget at all for this one. It adds two figures the gen.2 sheet omits — RIN at -130 dB/Hz and transmit-off power at -30 dBm — which does not make up the difference. This is a documentation difference and nothing here shows the optics are worse; it does mean a buyer cannot assess this part against a stressed receiver, which is the figure that decides whether a real link with a real transmitter closes.",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "The recommended operating conditions table gives 103.125 Gb/s typical as the aggregate; note 3 on the optical table gives 25.78125 Gb/s per lane.",
+  "modulation": "NRZ",
+  "modulation_note": "From the Salumanus product page. The datasheet does not name the modulation; 4 x 25.78125 Gb/s on uncooled DFB lasers at a 5E-5 BER reference is the ordinary NRZ arrangement.",
+  "transmitter": "DML (DFB)",
+  "transmitter_note": "Feature list: \"Transmitter: Uncooled 4x25Gb/s DFB laser\". Uncooled is stated here and not on the gen.2 sheet.",
+  "receiver": "PIN",
+  "receiver_note": "Feature list: \"Receiver: 4x25Gb/s PIN receiver\". The gen.2 sibling says \"PIN and TIA array\"; this one names no TIA.",
+  "wdm": "CWDM",
+  "fec_required": true,
+  "fec_note": "The datasheet never uses the word FEC. Note 3 specifies the receiver against a BER of 5 x 10^-5, which is a pre-FEC reference and the RS-FEC threshold this class of module is graded against; an error-free figure would read 1E-12. So the 2 km reach is a host-FEC figure, recorded true on the BER reference alone. The gen.2 sibling states the condition in words — \"100G CWDM4 applications with FEC\" — where this sheet leaves it to be read off the notes.",
+  "wavelengths_nm": {
+    "lane0": { "min": 1264.5, "typ": 1271.0, "max": 1277.5 },
+    "lane1": { "min": 1284.5, "typ": 1291.0, "max": 1297.5 },
+    "lane2": { "min": 1304.5, "typ": 1311.0, "max": 1317.5 },
+    "lane3": { "min": 1324.5, "typ": 1331.0, "max": 1337.5 }
+  },
+  "wavelengths_note": "These are the RECEIVER wavelength windows. The datasheet's transmitter wavelength table is corrupted and gives no usable figures at all — see datasheet.defects and datasheet.tx.four_lane_wavelength_range_printed_rows. The transmit grid is knowable from the part description (1270/1290/1310/1330 nm), the product page, the CWDM bandwidth code in the part number and the receiver table, and it is the standard CWDM4 grid of 1271/1291/1311/1331 nm as the gen.2 sibling prints it. But this document does not state it, and the figures recorded here are the receiver's.",
+  "fiber": "SMF",
+  "fiber_note": "The datasheet names no fibre grade. The gen.2 sibling says G.652.",
+  "reach_m": { "SMF": 2000 },
+  "connector": "LC duplex",
+  "electrical_interface": "4x25G NRZ",
+  "electrical_interface_note": "The datasheet has NO electrical characteristics table — no input swing, no impedance, no eye figures, no low-speed signal levels. The gen.2 sibling carries one. Second module in this dataset with no electrical table, after Q28SSLOBSE0-5CGP.",
+  "ddm": true,
+  "ddm_note": "Feature list: \"Built in digital diagnostic function\". No memory map or accuracy figures.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": { "min": 0, "max": 85 },
+  "humidity_note": "Printed in the absolute maximum table, so this is a storage limit, and its minimum is 0 % where every other GBC sheet in this dataset gives 5 %. No operating humidity range is given.",
+  "product_page_conflict": [
+    {
+      "field": "interface name",
+      "product_page_says": "CWDM4",
+      "datasheet_says": "the front page says \"QSFP28 CWDM4 Transceiver\" and the ordering table says \"QSFP28 LR4 CWDM (1270/1290/1310/1330nm) 2km\"",
+      "resolution": "product page",
+      "note": "Here the product page is right and the datasheet contradicts itself. The ordering row calls the part LR4. LR4 is a different interface: four LAN-WDM carriers at 1295.56 to 1309.14 nm over 10 km, and this dataset holds two LR4 modules to compare against. This part is CWDM at 1271 to 1331 nm over 2 km. The two share neither the wavelength grid nor the reach, and the OEM class file for CWDM4 already warns that the two are frequently confused in marketing copy. A datasheet ordering row is the last place that confusion should appear."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-cwdm4-2km-lc-single-rate-100g-13885-100000-23105.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-07-21. The revision suffix is S, a letter not seen on any other GBC document in this dataset (E, L, A and H appear elsewhere); whether it marks the Ethernet Line is not stated. Five pages, including the part-number legend.",
+    "revision": "v.210721.01S",
+    "retrieved": "2026-09-18",
+    "defects": [
+      "**The transmitter Four Lane Wavelength Range table is corrupted.** Its four rows read: lambda1 minimum 900 nm, lambda2 maximum 10 nm, lambda3 typical 0.46 nm, lambda4 typical 95 nm. None of those is a wavelength and no two of them belong to the same quantity. The values look like fragments of other tables. Transcribed verbatim under tx.four_lane_wavelength_range_printed_rows and marked unusable; no transmit wavelength is derived from this document. This is the second corrupted table in this dataset, after the LR8 receiver table.",
+      "The ordering table describes the part as \"QSFP28 LR4 CWDM (1270/1290/1310/1330nm) 2km\" while the front page of the same document calls it a QSFP28 CWDM4 transceiver. See product_page_conflict.",
+      "The transmitter eye mask row carries the unit \"mv\". Eye mask coordinates are dimensionless fractions of the unit interval and of the amplitude; the values themselves, 0.31 to 0.45 and 0.34 to 0.4, are consistent with that and identical to the gen.2 sibling's. The unit is wrong, the numbers are not.",
+      "The LOS hysteresis row carries the unit dBm and a range of 0.5 to 6. Hysteresis is a difference and belongs in dB. A 6 dB maximum is also unusually wide — the gen.2 sibling states only a 0.5 dB minimum.",
+      "Return loss is printed as a minimum of -26 dB, where the other GBC sheets in this dataset print receiver reflectance as a maximum of -26 dB. Same magnitude, opposite convention. Recorded as printed."
+    ],
+    "supply_voltage_v": { "min": 3.14, "typ": 3.3, "max": 3.47 },
+    "supply_current_a_max": 1.06,
+    "power_draw_w_max": 3.5,
+    "power_note": "From the feature list, \"Low power dissipation(Max:3.5W)\". The tables give supply current 1.06 A maximum, which against 3.47 V is 3.68 W — above the stated 3.5 W. The two are not reconcilable at the extremes of both; the 3.5 W figure is the one the vendor advertises.",
+    "data_rate_gbps_typ": 103.125,
+    "absolute_maximum": {
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "relative_humidity_pct": { "min": 0, "max": 85 },
+      "rx_damage_threshold_per_lane_dbm_min": 5.5,
+      "note": "This sheet separates the two: a damage threshold of 5.5 dBm per lane here, and an overload of 3.5 dBm per lane in the optical table. The gen.2 sibling's record holds a single figure of 3.5 dBm labelled damage threshold and no overload row. Whether that gen.2 figure is really an overload is a question for that datasheet and is not answered from this one; the two records are left as each document prints them."
+    },
+    "tx": {
+      "four_lane_wavelength_range_printed_rows": [
+        { "label": "λ1", "minimum": 900, "typical": null, "maximum": null, "unit": "nm" },
+        { "label": "λ2", "minimum": null, "typical": null, "maximum": 10, "unit": "nm" },
+        { "label": "λ3", "minimum": null, "typical": 0.46, "maximum": null, "unit": "nm" },
+        { "label": "λ4", "minimum": null, "typical": 95, "maximum": null, "unit": "nm" }
+      ],
+      "four_lane_wavelength_range_note": "Transcribed verbatim and unusable. See datasheet.defects. No transmit wavelength is derived from this table.",
+      "total_launch_power_dbm_max": 8.5,
+      "avg_launch_power_per_lane_dbm": { "min": -6.5, "max": 2.5 },
+      "avg_launch_power_note": "Note 1: the minimum value is informative.",
+      "oma_per_lane_dbm": { "min": -4, "max": 2.5 },
+      "extinction_ratio_db_min": 3.5,
+      "smsr_db_min": 30,
+      "tpd_per_lane_db_max": 3,
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "rin_db_hz_max": -130,
+      "optical_return_loss_tolerance_db_max": 20,
+      "reflectance_db_max": -12,
+      "eye_mask": { "X1": 0.31, "X2": 0.4, "X3": 0.45, "Y1": 0.34, "Y2": 0.38, "Y3": 0.4 },
+      "eye_mask_note": "Note 2: hit ratio 5 x 10^-5. Printed with the unit \"mv\", which is wrong — see defects. The six coordinates are identical to the gen.2 sibling's.",
+      "oma_minus_tdp_per_lane_dbm_min": null,
+      "oma_minus_tdp_note": "Not published on this sheet. The gen.2 sibling gives -5.0 dBm."
+    },
+    "rx": {
+      "four_lane_wavelength_range_nm": {
+        "λ1": { "min": 1264.5, "typ": 1271, "max": 1277.5 },
+        "λ2": { "min": 1284.5, "typ": 1291, "max": 1297.5 },
+        "λ3": { "min": 1304.5, "typ": 1311, "max": 1317.5 },
+        "λ4": { "min": 1324.5, "typ": 1331, "max": 1337.5 }
+      },
+      "overload_per_lane_dbm_min": 3.5,
+      "avg_receive_power_per_lane_dbm": { "min": -11.5, "max": 2.5 },
+      "sensitivity_oma_per_lane_dbm_max": -10,
+      "sensitivity_note": "Note 3: measured with a PRBS 2^31-1 pattern at 25.78125 Gb/s against a BER of 5E-5 or better. Unstressed.",
+      "stressed_sensitivity_oma_per_lane_dbm_max": null,
+      "stressed_sensitivity_note": "Not published on this sheet. The gen.2 sibling gives -7.3 dBm, and publishes a stressed receive eye mask, VECP and J2/J4 jitter tolerances with it. None of that appears here.",
+      "return_loss_db_min": -26,
+      "return_loss_note": "Printed as a minimum. See defects.",
+      "los_deassert_dbm_max": -12,
+      "los_assert_dbm_min": -20,
+      "los_hysteresis_printed": { "min": 0.5, "max": 6, "unit": "dBm" },
+      "los_hysteresis_note": "Printed with the unit dBm; hysteresis belongs in dB. See defects."
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured.",
+    "oma_link_budget_db": {
+      "value": 6.0,
+      "formula": "tx.oma_per_lane_dbm.min - rx.sensitivity_oma_per_lane_dbm_max = -4 - (-10). Identical to the gen.2 sibling's 6.0 dB, from identical figures."
+    },
+    "stressed_oma_link_budget_db": {
+      "value": null,
+      "source": "This datasheet publishes no stressed receiver sensitivity. The gen.2 sibling's 3.3 dB stressed budget has no counterpart here and must not be read across — the two are different product lines and nothing shows they share a receiver."
+    },
+    "back_to_back_note": "Maximum average launch is 2.5 dBm per lane, the overload threshold 3.5 dBm and the damage threshold 5.5 dBm, so two of these on a short patch cord are both safe and within specification — 1 dB of headroom to overload and 3 dB to damage.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "The CWDM4 MSA channel insertion loss allocation is not stated in this datasheet and no copy of the MSA document is held here. Left null rather than filled from memory."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [ "RoHS" ],
+  "compliance_note": "The front page says RoHS Compliant with no grade, where the gen.2 sibling says RoHS-6. No laser safety standard and no safety certification are cited anywhere on this document.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

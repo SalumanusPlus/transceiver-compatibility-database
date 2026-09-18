@@ -1,0 +1,18 @@
+{
+  "module": "Q28SSLOCQD002CGE",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. It has exactly one line: Infinera, with a real Infinera part number. No native GBC Photonics row, and no other host. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row ids, no lab or field confirmation, so the row is status=untested. This is a fifth distinct shape for a published list in this dataset, and the only one where a host row carries a real OEM part number while the native row is absent altogether. The others are: a full vendor register with graded rows; a published list with a native row and five or six hosts; a published list with the native row alone, its part number written N/A (Q28SSMOBQD002CGP); a published list with hosts and no native row, every entry N/A (O-band channels 83 and 93); and a published section with nothing in it at all (QDDSSMOBQE002CGP). What a buyer can take from this one is narrow: one host coding is advertised, nothing is said about any other, and nothing is said about the factory default. Do not read the gen.2 sibling's register across — Q28SSLOCQD002CGP has nineteen graded rows from the vendor register, including four marked conditional and two incompatible, and it is a different product line.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Infinera",
+      "oem_pn": "TOM-100G-Q-CWDM4",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Infinera part number, not a generic port description, and the only row on the page. The same Infinera part number appears against the gen.2 sibling Q28SSLOCQD002CGP, where it is graded compatible from the GBC Photonics coding register. Here it is untested: the part number is the same, the evidence is not. A register row records coding released and in use; a published-list row records only that the vendor advertises it."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

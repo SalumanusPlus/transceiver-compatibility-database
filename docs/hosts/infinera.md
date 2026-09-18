@@ -10,6 +10,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 | [Q28SSL081E025CGP](../modules/Q28SSL081E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL085E025CGP](../modules/Q28SSL085E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ untested | - (untested) |
+| [Q28SSLOCQD002CGE](../modules/Q28SSLOCQD002CGE.md) | ➖ untested | TOM-100G-Q-CWDM4 (untested) |
 | [Q28SSLOCQD002CGP](../modules/Q28SSLOCQD002CGP.md) | ✅ compatible | TOM-100G-Q-CWDM4 (compatible) |
 | [Q28SSLOLQE010CGP](../modules/Q28SSLOLQE010CGP.md) | ✅ compatible | TOM-100G-Q-LR4 (compatible) |
 | [QDDSSLOCQE002CGP](../modules/QDDSSLOCQE002CGP.md) | ➖ untested | ZXS-QDF4ZZZZ-00 (untested) |

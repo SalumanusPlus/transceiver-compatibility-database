@@ -3,6 +3,36 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.50.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSLOCQD002CGE`** — QSFP28 CWDM4, 2 km, LC duplex, NRZ, DML + PIN, host FEC. Thirty-fifth module, and the **first part in this dataset whose number ends `GE`** rather than `GP`.
+- Its register: 1 row.
+
+### The vendor field turns out to separate products, not brand them
+- `Q28SSLOCQD002CGE` is `Q28SSLOCQD002CGP` in all fourteen preceding characters — same module type, medium, rate, connector, CWDM bandwidth, four lasers, DFB/DML, 2 km, commercial. Only the suffix differs: `GP` GBC Photonics against `GE` GBC Photonics Ethernet Line. The legend has listed `GE` since this file began and nothing had used it.
+- **Every transmitter figure the two datasheets share is identical** — total launch 8.5 dBm, per-lane average -6.5 to 2.5 dBm, OMA -4 to 2.5 dBm, ER 3.5 dB, SMSR 30 dB, ORL tolerance 20 dB, reflectance -12 dB, and the same six eye-mask coordinates. Unstressed sensitivity is -10 dBm OMA on both, so both give **6.0 dB** unstressed budget.
+- **The difference is what the Ethernet Line sheet does not say.** No stressed receiver sensitivity, no stressed receive eye mask, no VECP, no J2/J4 jitter, no OMA-minus-TDP limit, and **no electrical characteristics table at all**. The gen.2 part's 3.3 dB stressed budget has no counterpart here and `stressed_oma_link_budget_db` is null with that stated. Nothing here shows the optics are worse — it means the part cannot be assessed against a stressed receiver, which is the figure that decides whether a real link closes.
+- The compatibility evidence differs by more: **nineteen graded register rows against a published list of one.**
+- Recorded as `line_comparison_note` on the new record, `sibling_note` on both, and a new section in `reference/gbc-part-number-scheme.md`. **The two-character suffix is a product-line boundary, not a brand stamp.**
+
+### A second corrupted table
+- **The transmitter Four Lane Wavelength Range table is garbage.** Its four rows read: λ1 minimum **900 nm**, λ2 maximum **10 nm**, λ3 typical **0.46 nm**, λ4 typical **95 nm**. None is a wavelength and no two belong to the same quantity. Transcribed verbatim under `printed_rows`, marked unusable, and **no transmit wavelength is derived from this document**. Second corrupted table here after the LR8 receiver page.
+- The transmit grid is knowable from the part description, the product page, the CWDM code in the part number and the receiver table — but this datasheet does not state it, and `wavelengths_nm` on the record holds the **receiver** windows with that said plainly.
+
+### The datasheet calls a CWDM4 part LR4
+- The ordering row reads "QSFP28 **LR4** CWDM (1270/1290/1310/1330nm) 2km" while the front page of the same document says "QSFP28 CWDM4 Transceiver". LR4 is four LAN-WDM carriers at 1295.56 to 1309.14 nm over 10 km — neither the grid nor the reach. The CWDM4 OEM class file has warned since it was written that the two are confused in marketing copy; here it happens in a vendor ordering row.
+
+### Three more printing defects
+- The transmitter eye mask carries the unit **"mv"**; eye-mask coordinates are dimensionless. The numbers are right and identical to the gen.2 sheet's — only the unit is wrong.
+- **LOS hysteresis is printed in dBm** with a range of 0.5 to 6. Hysteresis is a difference and belongs in dB; 6 dB is also unusually wide against the gen.2 sheet's 0.5 dB minimum.
+- **Return loss is printed as a minimum of -26 dB** where the other GBC sheets print receiver reflectance as a maximum of -26 dB. Same magnitude, opposite convention.
+- Also noted: supply current 1.06 A against 3.47 V is 3.68 W, above the advertised 3.5 W maximum. The two are not reconcilable at the extremes of both.
+
+### Scope kept honest
+- `100gbase-cwdm4-qsfp28` now states that **every `coding_status` in it comes from the gen.2 register and applies to that part only.** The new module is deliberately **not** added to its `gbc_modules`: none of those statuses is evidenced for it, and adding it would have quietly transferred nineteen gradings to a part with a one-row list.
+- The Infinera part `TOM-100G-Q-CWDM4` now appears against both GBC parts — `compatible` for gen.2 from the register, `untested` here from a published list. Same part number, different evidence, different grade.
+
 ## [0.49.0] - 2026-09-18
 
 ### Added
