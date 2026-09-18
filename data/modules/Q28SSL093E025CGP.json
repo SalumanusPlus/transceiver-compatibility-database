@@ -1,0 +1,265 @@
+{
+  "id": "Q28SSL093E025CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G O-band xWDM",
+  "standard_note": "No MSA and no IEEE PMD covers this interface. It is a single-wavelength 100G PAM4 line on an O-band WDM grid, sold per channel, and the datasheet claims compliance only with the QSFP28 MSA and SFF-8636 for form factor and management. Nothing is claimed for the optical line.",
+  "msa": "QSFP28 MSA; SFF-8636",
+  "ieee": null,
+  "ieee_note": "The datasheet makes no IEEE claim.",
+  "description": "QSFP28 O-Band 25km LC SINGLE RATE 100GbE 93ch 1305.72nm Single Mode EML",
+  "lanes": 1,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Datasheet note 1: the optical signal carries the 103.125 Gb/s 100GE rate plus FEC code, and TDECQ and extinction ratio are specified for a 106.25 Gb/s signal. The host side is four CAUI-4 lanes at 25.78125 Gb/s, so the module contains a gearbox as well as the FEC.",
+  "modulation": "PAM4",
+  "transmitter": "EML",
+  "transmitter_note": "The part description says EML while the feature list names an nCP4 silicon photonics optical engine. Electro-absorption modulators can be built in silicon photonics, so the two are not necessarily in conflict, and neither is elaborated. Both are recorded without a claim either way.",
+  "receiver": "APD",
+  "receiver_note": "Named APD on the Salumanus product pages for this family, read 2026-09-18. All ten known channel pages have been read and all ten print the same detector row. The datasheet, which states one set of parameters for the family, names no detector at all. An APD is consistent with everything the datasheet does say: a 25 km O-band link with integrated FEC and an average-power sensitivity of -15 dBm. Recorded from the pages and labelled as such, because it is the vendor filling a gap its own datasheet left, not a second source confirming it. Applied to all ten because a detector type is a property of the family, not of a channel.",
+  "wdm": "O-band xWDM",
+  "wdm_channel": {
+    "channel": 93,
+    "wavelength_nm": 1305.72,
+    "on_lan_wdm_grid": false,
+    "note": "Sold per channel: this part is fixed to 1305.72 nm and cannot be tuned. It is a 200 GHz grid channel between channel 91 at 1304.58 nm and channel 95 at 1306.85 nm — the half-steps compute to 200.6 and 198.5 GHz, the spacing the datasheet's own feature list names. The exact midpoint is 1305.715 nm and the part is sold as 1305.72, rounded up in the last digit. It is 1.14 nm from the nearest LAN-WDM lane and not on it. A WDM link needs a matched pair at the same channel."
+  },
+  "wdm_family": {
+    "members": [
+      "Q28SSL071E025CGP",
+      "Q28SSL075E025CGP",
+      "Q28SSL081E025CGP",
+      "Q28SSL083E025CGP",
+      "Q28SSL085E025CGP",
+      "Q28SSL091E025CGP",
+      "Q28SSL093E025CGP",
+      "Q28SSL095E025CGP",
+      "Q28SSL101E025CGP",
+      "Q28SSL105E025CGP"
+    ],
+    "this_one": "Q28SSL093E025CGP",
+    "others": [
+      "Q28SSL071E025CGP",
+      "Q28SSL075E025CGP",
+      "Q28SSL081E025CGP",
+      "Q28SSL083E025CGP",
+      "Q28SSL085E025CGP",
+      "Q28SSL091E025CGP",
+      "Q28SSL095E025CGP",
+      "Q28SSL101E025CGP",
+      "Q28SSL105E025CGP"
+    ],
+    "note": "Ten channels are now known. The family datasheet's ordering table lists eight — 71, 75, 81, 85, 91, 95, 101, 105 — spaced 400 GHz apart, every second channel of the 200 GHz grid its own feature list names. Channels 83 (1301.18 nm) and 93 (1305.72 nm) are sold, have product pages, and the datasheet linked from those pages lists neither. The document identifiers say when they appeared: the eight catalogue channels carry ids 13975 to 13982 in channel order, and 83 and 93 carry 13983 and 13984, appended after the original run. So the ordering table is not the catalogue and the catalogue is still growing. Five more 200 GHz slots inside the same span are unoccupied by anything seen here — approximately 1296.68, 1298.92, 1303.44, 1307.99 and 1310.29 nm. Whether GBC sells them, nothing in this dataset says; they are arithmetic, not products. All ten known channels share every datasheet parameter but the wavelength."
+  },
+  "family_list_note": "The channels of this family do not share one compatibility list. Ten pages have been read and they take four distinct forms. Four channels — 71, 75, 91 and 105 — list six vendors: Ciena, Cisco, Edgecore, GBC Photonics, Huawei and Juniper. Three — 81, 85 and 95 — add Infinera. One, 101, adds Arista instead and is the only page here to name Arista. And two — 83 and 93 — list four hosts: Ciena, Cisco, Edgecore and Huawei, with no Juniper row and no native GBC Photonics row at all. **One correlation now holds, and it is a hypothesis, not a rule.** The two channels carrying that fourth form are exactly the two that the datasheet's ordering table omits and whose document identifiers were appended after the original eight. Two out of two, and no catalogue channel takes that form. A plausible mechanism is that these pages were built later and less completely. But two points are two points, and the reading of this family has been overturned five times already — 0.33.0 proposed one shared list, 0.40.0 and 0.41.0 called 95 a lone outlier, 0.43.0 called the split four against three, 0.45.0 called it settled at three forms on a closed set of eight, and 0.47.0 found a ninth channel with a fourth form. Nothing here is filled by extrapolation, and that includes any further intermediate channel that may turn up. Among the catalogue channels nothing predicts the form. It is not the grid: 81 and 101 sit on LAN-WDM lanes, 85 and 95 do not. It is not a contiguous band: 81, 83 and 85 are three consecutive 200 GHz channels taking three different forms. The datasheet gives every channel one identical set of parameters and explains none of it.",
+  "tunable": false,
+  "fec_required": false,
+  "fec_note": "FEC is inside the module, not asked of the host — the feature list says \"PAM4 optical signal with integrated FEC\" and note 4 specifies the receiver against a post-FEC BER below 1E-15. This is the first module in this dataset whose FEC is its own: every other PAM4 part here is specified at a pre-FEC error rate and leans on the host PCS. It also means the host sees a plain 4x25.78 Gb/s CAUI-4 interface and needs no FEC configuration for this link.",
+  "wavelengths_nm": {
+    "tx": {
+      "min": 1305.62,
+      "typ": 1305.72,
+      "max": 1305.82
+    },
+    "rx": {
+      "min": 1290,
+      "max": 1325
+    }
+  },
+  "wavelengths_note": "Transmit wavelength is the channel centre with a stability of ±0.1 nm, applied from the family datasheet. The centre itself does NOT come from the datasheet: its optical table prints \"See Ordering Information\" for the centre wavelength, and this part number is not in that ordering table. 1305.72 nm is on the authority of the Salumanus product page title alone. The receiver is broadband, 1290 to 1325 nm, so it accepts any channel of the family — only the transmitter is channel-specific.",
+  "product_page_conflict": [
+    {
+      "field": "transmission grid and transmit wavelength",
+      "product_page_says": "Lan-WDM, with no figure in the wavelength row",
+      "datasheet_says": "O-band xWDM on a 200 GHz grid aligned to the 800 GHz LAN-WDM grid; this channel at 1305.72 nm per the page title, the datasheet not covering it",
+      "resolution": "datasheet",
+      "note": "The wavelength field carries no number — it reads \"Lan-WDM nm\" where the product title of the same page gives 1305.72 nm. Ten pages of this family, ten times. The grid label is false here: at 1305.72 nm this channel sits between two LAN-WDM lanes, 1.14 nm above 1304.58 and 3.42 nm below 1309.14. It is a different channel, not a rounding of either, and a LAN-WDM multiplexer will not pass it. Across the ten read pages this row is printed unchanged and comes out true on the four channels that sit on a LAN-WDM lane — 71, 81, 91 and 101 — and false on the six that do not — 75, 83, 85, 93, 95 and 105. It is boilerplate and carries no information about the channel actually being sold."
+    }
+  ],
+  "fiber": "SMF G.652",
+  "reach_m": {
+    "SMF": 25000
+  },
+  "reach_note": "Datasheet says up to 25 km over G.652. Longest single-mode reach in this dataset after the 40 km BiDi part.",
+  "connector": "LC duplex",
+  "electrical_interface": "4x25.78 Gbps CAUI-4",
+  "ddm": true,
+  "laser_safety": "Class 1 per IEC 60825-1:2014; complies with 21 CFR 1040.10",
+  "laser_safety_note": "The only datasheet in this dataset that cites the laser safety standard with its edition year and the US regulation alongside it.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_typ": 25,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85,
+    "absolute_max_case_min": -5,
+    "absolute_max_case_max": 75
+  },
+  "temperature_note": "The absolute maximum table prints the operating case temperature range as -5 to 75 with the unit V. It is degrees Celsius; the unit is a typo. Recorded as °C with the error noted.",
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
+  "humidity_note": "Stated as non-condensing.",
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-o-band-25km-lc-single-rate-10-13984-100001-33372.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus, linked from this channel's product page. The same family document as the eight channels the ordering table does list, revision v.220519.01A, and it does not list this one. Copyright notice reads 2020 while the revision string is dated 2022-05-19.",
+    "revision": "v.220519.01A",
+    "retrieved": "2026-09-18",
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.47
+    },
+    "power_draw_w_typ": 4.7,
+    "power_draw_w_max": 5.5,
+    "power_note": "Stated with FEC on, which is the only mode there is — the FEC is integrated. The maximum is printed \"5.5.\" with a trailing full stop.",
+    "absolute_maximum": {
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "operating_case_temperature_c": {
+        "min": -5,
+        "max": 75
+      },
+      "supply_voltage_v": {
+        "min": 0,
+        "max": 3.6
+      },
+      "relative_humidity_pct": {
+        "min": 5,
+        "max": 85
+      },
+      "rx_damage_threshold_dbm_min": -2,
+      "esd_sensitivity_v": 500,
+      "note": "The damage threshold is -2 dBm here and -2.4 dBm in the optical table. Both are recorded; the conservative -2.4 dBm applies. This is the third GBC datasheet in this dataset to contradict itself on that one figure."
+    },
+    "tx": {
+      "center_wavelength_nm": 1300.05,
+      "center_wavelength_stability_nm": 0.1,
+      "avg_output_power_dbm": {
+        "min": 0,
+        "max": 5.6
+      },
+      "avg_output_power_note": "Datasheet note 2: specified at beginning of life with a clean fibre connector.",
+      "tdecq_db_max": 3.6,
+      "extinction_ratio_db_min": 6,
+      "extinction_ratio_note": "6 dB minimum, against 3.5 to 4 dB on every other module in this dataset.",
+      "avg_output_power_tx_off_dbm_max": -20,
+      "reflectance_db_max": -26
+    },
+    "rx": {
+      "operating_wavelength_nm": {
+        "min": 1290,
+        "max": 1325
+      },
+      "damage_threshold_dbm_min": -2.4,
+      "overload_avg_power_dbm": -3,
+      "overload_note": "Printed in the Minimum column. An overload threshold is a limit; transcribed as printed.",
+      "sensitivity_avg_power_dbm_typ": -15,
+      "sensitivity_note": "Printed in the Typical column, not Maximum — a typical sensitivity is not a guaranteed limit, and the budget derived from it is weaker evidence than the same figure on any other module here. Datasheet note 4: the overload and sensitivity are for a post-FEC BER below 1E-15 with the integrated FEC, without dispersion, at beginning of life. The symbol printed for this row is RXOMA although the quantity is average power.",
+      "reflectance_db_max": -26,
+      "los_assert_dbm_min": -18,
+      "los_deassert_dbm_max": -15,
+      "los_hysteresis_db_typ": 1
+    },
+    "electrical": {
+      "reference": "Host 4x25.78 Gbps interface complies with CAUI-4",
+      "data_rate_per_lane_gbps_typ": 25.78125,
+      "data_rate_variation_ppm": {
+        "min": -100,
+        "max": 100
+      },
+      "tx": {
+        "input_swing_differential_mv_pp_max": 900,
+        "input_swing_note": "AC coupled.",
+        "input_impedance_differential_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        }
+      },
+      "rx": {
+        "output_swing_differential_mv_pp_max": 900,
+        "output_swing_note": "AC coupled.",
+        "output_impedance_differential_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        }
+      },
+      "low_speed_signals": {
+        "lpmode_rst_modsel": {
+          "vil_v": {
+            "min": -0.3,
+            "max": 0.8
+          },
+          "vih_v": {
+            "min": 2,
+            "max": "Vcc+0.3"
+          }
+        },
+        "modprs_int": {
+          "vol_v": {
+            "min": 0,
+            "max": 0.4
+          },
+          "vol_note": "IOL = 2.0 mA.",
+          "voh_v": {
+            "min": "Vcc-0.5",
+            "max": "Vcc+0.3"
+          }
+        },
+        "scl_sda": {
+          "vil_v": {
+            "min": -0.3,
+            "max": "0.3*Vcc"
+          },
+          "vih_v": {
+            "min": "0.7*Vcc",
+            "max": "Vcc+0.5"
+          },
+          "vol_v": {
+            "min": 0,
+            "max": 0.4
+          },
+          "vol_note": "IOL max = 3.0 mA.",
+          "voh_v": {
+            "min": "Vcc-0.5",
+            "max": "Vcc+0.3"
+          }
+        },
+        "note": "The only datasheet in this dataset that specifies the low speed control signal levels."
+      }
+    },
+    "coverage_note": "**This datasheet does not list this part number.** Its ordering table enumerates eight channels — 71, 75, 81, 85, 91, 95, 101 and 105 — and Q28SSL093E025CGP is not among them, as Q28SSL083E025CGP is not. Every figure in this record other than the centre wavelength is applied from a family document that does not name the part, which is defensible because the document states one set of parameters for the whole family and its feature list names the 200 GHz spacing this channel sits on. The centre wavelength cannot be applied that way: the optical table delegates it to the ordering table, and the ordering table has no row for this part. That figure rests on the product page title alone."
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The sensitivity used below is printed as a typical rather than a maximum, so the budget is softer evidence than the same figure elsewhere in this dataset.",
+    "avg_power_link_budget_db": {
+      "value": 15.0,
+      "formula": "tx.avg_output_power_dbm.min - rx.sensitivity_avg_power_dbm_typ = 0 - (-15). Average power, not OMA, and against a typical sensitivity."
+    },
+    "back_to_back_attenuation_db": {
+      "value": 2.4,
+      "formula": "tx.avg_output_power_dbm.min - rx.damage_threshold_dbm_min = 0 - (-2.4). This is a warning, not a budget: the receiver damage threshold of -2.4 dBm sits BELOW this module own minimum launch power of 0 dBm. Connecting two of these modules with a short patch cord destroys the receiver. A back-to-back or short-span link needs at least 2.4 dB of attenuation to survive and at least 3.0 dB to work, rising to 8.0 and 8.6 dB against the 5.6 dBm maximum launch. Every other module in this dataset has a damage threshold between +3 and +5.5 dBm and tolerates its own output directly."
+    },
+    "channel_grid_note": "The datasheet describes a 200 GHz grid aligned to the 800 GHz LAN-WDM grid. Its ordering table lists eight channels 400 GHz apart — every second channel of that grid — and two of the skipped slots turn out to be real products: channel 83 at 1301.18 nm, the exact midpoint of 1300.05 and 1302.31, and channel 93 at 1305.72 nm, the midpoint of 1304.58 and 1306.85 rounded up in the last digit from 1305.715. Five further slots in the same span are unoccupied by anything seen here, at approximately 1296.68, 1298.92, 1303.44, 1307.99 and 1310.29 nm — arithmetic, not products. Four of the ten known channels — 71, 81, 91 and 101 — fall exactly on the LAN-WDM lanes this dataset holds for the LR4 modules (1295.56, 1300.05, 1304.58 and 1309.14 nm). The other six do not, and channels 83 and 93 are the closest misses at 1.13 and 1.14 nm, each still a full 200 GHz channel away.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No MSA or standard covers this interface, so there is no document to cite for a channel allowance and nothing is filled in. The 15 dB figure above has to carry the multiplexer loss as well as the fibre."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS",
+    "Class 1 laser per IEC 60825-1:2014",
+    "21 CFR 1040.10"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

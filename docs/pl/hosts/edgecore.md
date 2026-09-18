@@ -16,6 +16,7 @@
 | [Q28SSL083E025CGP](../modules/Q28SSL083E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL085E025CGP](../modules/Q28SSL085E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ nietestowany | - (nietestowany) |
+| [Q28SSL093E025CGP](../modules/Q28SSL093E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL101E025CGP](../modules/Q28SSL101E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ nietestowany | - (nietestowany) |

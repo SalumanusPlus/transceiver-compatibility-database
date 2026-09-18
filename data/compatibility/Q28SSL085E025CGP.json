@@ -2,7 +2,7 @@
   "module": "Q28SSL085E025CGP",
   "source": {
     "type": "vendor-published-list",
-    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list adds Infinera, as channels 81 and 95 do. Nine pages of the family have been read and they take four distinct forms: four channels list six vendors (71, 75, 91, 105), three add Infinera (81, 85, 95), one adds Arista instead (101), and channel 83 lists four hosts with no native GBC row at all. Nothing about the channels predicts which. See family_list_note on the module record.",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Seven entries, of which only the native GBC row carries a part number and it carries this channel's own. Seven, not six: this list adds Infinera, as channels 81 and 95 do. Ten pages of the family have been read and they take four distinct forms: four channels list six vendors (71, 75, 91, 105), three add Infinera (81, 85, 95), one adds Arista instead (101), and two list four hosts with no native GBC row (83, 93). Those last two are exactly the channels the datasheet's ordering table omits — a correlation on two points, treated as a hypothesis and not used to fill anything. See family_list_note on the module record.",
     "snapshot_date": "2026-09-18"
   },
   "records": [
@@ -46,7 +46,7 @@
       "oem_pn": null,
       "status": "untested",
       "source": "vendor-published-list",
-      "notes": "Listed with no Infinera part number. The Infinera row is on three of the nine pages of this family — channels 81, 85 and 95 — and on none of the other six. Nothing on any page says why. It is not a grid property: 81 is on a LAN-WDM lane, 85 and 95 are not. It is not a contiguous band: 81, 83 and 85 are three consecutive 200 GHz channels carrying three different forms of the list. Channel 101 is a seven-vendor page whose seventh vendor is Arista, not Infinera. Recorded as read, with no attempt to infer the rule."
+      "notes": "Listed with no Infinera part number. The Infinera row is on three of the ten pages of this family — channels 81, 85 and 95 — and on none of the other seven. Nothing on any page says why. It is not a grid property: 81 is on a LAN-WDM lane, 85 and 95 are not. It is not a contiguous band: 81, 83 and 85 are three consecutive 200 GHz channels carrying three different forms of the list. Channel 101 is a seven-vendor page whose seventh vendor is Arista, not Infinera. Recorded as read, with no attempt to infer the rule."
     },
     {
       "host_vendor": "Juniper",

@@ -1,0 +1,39 @@
+{
+  "module": "Q28SSL093E025CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this channel, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every host row is status=untested. Four entries, and none of them carries a part number. Two rows that every catalogue channel has are missing: Juniper, and the native GBC Photonics row itself. Channel 83 carries the same four-row form, and those two channels are precisely the ones absent from the datasheet's ordering table. Ten pages of the family have been read and they take four distinct forms: four channels list six vendors (71, 75, 91, 105), three add Infinera (81, 85, 95), one adds Arista instead (101), and two list four hosts with no native GBC row (83, 93). Those last two are exactly the channels the datasheet's ordering table omits — a correlation on two points, treated as a hypothesis and not used to fill anything. See family_list_note on the module record. No native GBC Photonics row is published for this channel, so none is recorded. Every catalogue channel carries one and names the module's own part number in it. Its absence is not evidence that the factory default does not work; it is evidence that nothing is published about it, which for a part the manufacturer sells under its own brand is worth querying. Recorded as a note rather than as an invented row.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Ciena",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed with no Ciena part number."
+    },
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Cisco part number."
+    },
+    {
+      "host_vendor": "Edgecore",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Edgecore part number."
+    },
+    {
+      "host_vendor": "Huawei",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Listed as a generic 100G QSFP28 port with no separate Huawei part number."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

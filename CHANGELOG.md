@@ -3,6 +3,28 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.48.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSL093E025CGP`** — channel 93 of the O-band xWDM family at 1305.72 nm. Thirty-third module, and a **tenth** channel in a family the datasheet still describes as eight.
+- Its register: 4 rows, all `untested`, no native row.
+
+### A second channel outside the ordering table, and a correlation worth stating carefully
+- Like channel 83 in 0.47.0, this part is sold, has a product page, and **the datasheet linked from that page does not list it.** 1305.72 nm is the midpoint of channels 91 and 95 — exactly 1305.715, rounded up in the last digit — with half-steps of 200.6 and 198.5 GHz, the spacing the feature list names.
+- **Both non-catalogue channels carry the same reduced list form: four hosts, no Juniper, no native GBC row. No catalogue channel does.** Two out of two.
+- The hosted document identifiers support the obvious mechanism: the eight catalogue channels carry ids 13975 to 13982 **in channel order**, and channels 83 and 93 carry 13983 and 13984 — appended after the original run. These pages were built later, and built thinner.
+- **It is recorded as a hypothesis and used for nothing.** Two points are two points, and this family has overturned its own reading five times: 0.33.0 proposed one shared list, 0.40.0 and 0.41.0 called 95 a lone outlier, 0.43.0 called the split four against three, 0.45.0 called it settled at three forms on a closed set of eight, 0.47.0 found a ninth channel and a fourth form. No register is filled from it.
+
+### Five more grid slots, named as arithmetic
+- The 200 GHz grid across the catalogue span has seven skipped slots. Two are now known products. The other five sit near **1296.68, 1298.92, 1303.44, 1307.99 and 1310.29 nm**, and nothing in this dataset says whether GBC sells them. They are recorded in `channel_grid_note` as arithmetic, explicitly not as products — a list of things to ask GBC about, not to quote.
+
+### Grid label, with ten pages
+- Channel 93 is 1.14 nm above the LAN-WDM lane at 1304.58 nm, so its "Lan-WDM" row is false. Tally across ten pages: true on the four on-grid channels (71, 81, 91, 101), false on the six off-grid ones (75, 83, 85, 93, 95, 105). The wavelength row carried no figure on all ten.
+
+### Changed
+- `wdm_family`, `family_list_note`, `receiver_note`, `derived.channel_grid_note` and the per-channel `product_page_conflict` notes rewritten across all ten records; all ten register descriptions refreshed.
+- `reference/gbc-part-number-scheme.md`: decode row extended, and the ordering-table note rewritten around both non-catalogue channels and the document-id evidence.
+
 ## [0.47.0] - 2026-09-18
 
 ### Added
