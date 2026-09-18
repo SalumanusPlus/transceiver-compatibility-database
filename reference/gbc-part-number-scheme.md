@@ -111,6 +111,24 @@ code field, `...QE080...` in the key features line. Whoever wrote that page hesi
 DFB/DML code and the EML code in exactly the field that has no entry for this module. A part number
 copied from that line is a different sixteen-character code; order against the product code.
 
+## Where the names confuse, the part numbers do not
+
+GBC sells two 400G parts at 2 km that a catalogue name will not tell apart:
+
+- `QDDSSMOBQE002CGP` — `M` MPO, `OB` one wavelength in the O-band: four lanes on four fibre pairs,
+  sold as 4xFR1.
+- `QDDSSLOCQE002CGP` — `L` LC, `OC` CWDM: four wavelengths on one duplex pair, sold as FR4.
+
+Same band, same reach, same modulation, and they do not interoperate — one parallelises, the other
+multiplexes. The part numbers differ in exactly the two fields that decide it, positions 6 and 8:
+connector and wavelength plan. Reading those two characters settles in a second what the product
+names leave ambiguous.
+
+The same family also shows the scheme outperforming the marketing. `QDDSSLOCQE002CGP` and
+`QDDSSLOCQE010CGP` differ only in the distance field and both carry `OC`, CWDM. The 2 km part is sold
+as FR4, which is a CWDM PMD and therefore correct; the 10 km part is sold as LR4, which is not — real
+LR4 is LAN-WDM. One naming is right and one is wrong, and the `OC` in both says so either way.
+
 ## A code seen in use before its module reached the dataset
 
 The transmission method list includes `0` for eight lasers, and until 2026-09-18 nothing in this

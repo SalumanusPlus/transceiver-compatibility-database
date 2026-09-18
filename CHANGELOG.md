@@ -3,6 +3,24 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.35.0] - 2026-09-18
+
+### Correction: 400GBASE-FR4 is CWDM, not LAN-WDM
+- Release 0.17.0 recorded, in `QDDSSMOBQE002CGP` and in its changelog entry, that "400GBASE-FR4 reaches the same 2 km over a duplex LC pair using four **LAN-WDM** wavelengths". **That is wrong.** 400GBASE-FR4 is on the CWDM grid.
+- The conclusion was right for the wrong reason. The 4xFR1 part and a duplex FR4 part do not interoperate — but because one parallelises across eight fibres and the other multiplexes onto a pair, not because they sit on different grids. The module record is corrected and carries the correction in place; the 0.17.0 changelog entry is left as the dated record of what was said, and this entry is what corrects it.
+- The error surfaced because GBC turns out to sell both parts at 2 km, and the FR4 one's product page states CWDM outright.
+
+### A second new module, decoded but not recorded
+- `QDDSSLOCQE002CGP` (GBC Photonics QSFP-DD FR4, CWDM, 1310 nm band, 2 km, LC duplex, 400GbE, EML + PIN) arrived as a product page with no datasheet. **No module record**, for the same reason as `QDDSSLOLOE010CGP` and `Q28SSLBBWE040CGP`: the schema requires a datasheet and none is held.
+- Its compatibility list — Ciena `160-9600-900`, Cisco `QDD-400G-FR4-S`, Infinera `ZXS-QDF4ZZZZ-00`, Juniper `740-085349 (QDD-400G-FR4)`, Huawei as a generic port, and the native GBC coding — is held until the record can be written.
+
+### Where the names confuse, the part numbers do not
+- Two GBC parts at 2 km that no catalogue name separates: `QDDSSMOBQE002CGP` (`M` MPO, `OB` one wavelength, parallel, sold as 4xFR1) and `QDDSSLOCQE002CGP` (`L` LC, `OC` CWDM, multiplexed, sold as FR4). Same band, same reach, same modulation, not interoperable. **The part numbers differ in exactly the two fields that decide it — positions 6 and 8, connector and wavelength plan.**
+- The same family also shows the scheme outperforming the marketing: `QDDSSLOCQE002CGP` and `QDDSSLOCQE010CGP` differ only in the distance field and both carry `OC`, CWDM. The 2 km part is sold as FR4, which is a CWDM PMD and so correct; the 10 km part is sold as LR4, which is not. One name is right, one is wrong, and the `OC` in both says so regardless.
+
+### Still empty
+- Seven registers, of 25 modules. Three datasheets outstanding: `Q28SSLBBWE040CGP`, `QDDSSLOLOE010CGP`, `QDDSSLOCQE002CGP`.
+
 ## [0.34.0] - 2026-09-18
 
 ### A new module, decoded but not recorded
