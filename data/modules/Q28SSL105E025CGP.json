@@ -255,5 +255,6 @@
     "programmable": true
   },
   "product_url": null,
-  "last_updated": "2026-09-17"
+  "last_updated": "2026-09-17",
+  "family_list_note": "The eight channels of this family do not share one compatibility list. Channels 91 and 105 carry six vendors each and are identical to one another; channel 95 carries seven, adding Infinera. Release 0.33.0 recorded the first two matching and suggested the family might share a single list — that suggestion is refuted, and the remaining five channels cannot be filled by extrapolation from any of the three read. Each needs its own page. Whether the difference is real coding coverage or an incomplete page on the other two, the lists do not say."
 }

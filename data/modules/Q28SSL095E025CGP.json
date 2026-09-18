@@ -61,6 +61,16 @@
     }
   },
   "wavelengths_note": "Transmit wavelength is the channel centre with a stability of ±0.1 nm. The receiver is broadband, 1290 to 1325 nm, so it accepts any channel of the family — only the transmitter is channel-specific.",
+  "family_list_note": "The eight channels of this family do not share one compatibility list. Channels 91 and 105 carry six vendors each and are identical to one another; channel 95 carries seven, adding Infinera. Release 0.33.0 recorded the first two matching and suggested the family might share a single list — that suggestion is refuted, and the remaining five channels cannot be filled by extrapolation from any of the three read. Each needs its own page. Whether the difference is real coding coverage or an incomplete page on the other two, the lists do not say.",
+  "product_page_conflict": [
+    {
+      "field": "transmission grid and transmit wavelength",
+      "product_page_says": "Lan-WDM, with no figure in the wavelength row",
+      "datasheet_says": "O-band xWDM on a 200 GHz grid aligned to the 800 GHz LAN-WDM grid; this channel at 1306.85 nm",
+      "resolution": "datasheet",
+      "note": "The grid label is wrong here, as on channel 105 and for the same reason. At 1306.85 nm this channel is 2.27 nm from the nearest LAN-WDM lane at 1304.58 nm — a different channel, not a rounding of one. Two of the three pages read from this family carry the label on a channel where it is false; the third, channel 91, carries it on one where it happens to hold. The wavelength row again gives no figure at all, reading \"Lan-WDM nm\" where the product title of the same page gives 1306.85 nm."
+    }
+  ],
   "fiber": "SMF G.652",
   "reach_m": {
     "SMF": 25000

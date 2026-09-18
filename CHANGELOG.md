@@ -3,6 +3,22 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.39.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL095E025CGP`, channel 95 of the O-band xWDM family: 7 rows from the product page list read 2026-09-18, all host rows `untested`, native GBC row carrying this channel's own part number.
+
+### The family does not share one list, and now we know
+- Release 0.33.0 found the channel 91 and channel 105 lists identical vendor for vendor and suggested the eight channels might share a single list. I offered to close the remaining six registers on that basis if it were confirmed.
+- **Channel 95 refutes it.** Its list carries seven vendors where those two carry six: it includes Infinera, which neither of them lists. Whether that is real coding coverage or an incomplete page on the other two, the lists do not say — but the suggestion is dead either way.
+- The remaining five channels cannot be filled by extrapolation and each needs its own page. Recorded as `family_list_note` on all three read channels, and the two earlier registers have had the "suggests one shared list" wording replaced.
+
+### The grid mislabel, third instance
+- Channel 95 at 1306.85 nm is 2.27 nm from the nearest LAN-WDM lane, and its page carries the same "Lan-WDM" row. Two of the three pages read from this family print that label on a channel where it is false; the third, channel 91, prints it on one where it happens to hold. The wavelength row again gives no figure, reading "Lan-WDM nm" where the title of the same page gives the number.
+
+### Still empty
+- Five registers of 29 modules, all O-band channels: 71, 75, 81, 85 and 101. `QDDSSMOBQE002CGP` also has no records, but that is a published empty list rather than a missing one — settled in release 0.37.0.
+
 ## [0.38.0] - 2026-09-18
 
 ### Added
