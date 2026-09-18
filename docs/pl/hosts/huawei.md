@@ -11,6 +11,7 @@
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nietestowany | OSN010N24 (nietestowany), 34061478 (nietestowany) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatybilny | - (kompatybilny) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatybilny | 02311GBW (kompatybilny), 02313URQ (kompatybilny) |
+| [Q28SSL071E025CGP](../modules/Q28SSL071E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ nietestowany | - (nietestowany) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ nietestowany | - (nietestowany) |

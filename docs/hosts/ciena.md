@@ -6,6 +6,7 @@ Source: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Module | Status | OEM part number |
 |---|---|---|
+| [Q28SSL071E025CGP](../modules/Q28SSL071E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL091E025CGP](../modules/Q28SSL091E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL095E025CGP](../modules/Q28SSL095E025CGP.md) | ➖ untested | - (untested) |
 | [Q28SSL105E025CGP](../modules/Q28SSL105E025CGP.md) | ➖ untested | - (untested) |

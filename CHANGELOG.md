@@ -3,6 +3,29 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.40.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSL071E025CGP`, channel 71 of the O-band xWDM family: 6 rows from the product page list read 2026-09-18, all host rows `untested`, native GBC row carrying this channel's own part number. Replaces the empty register published in 0.30.0.
+
+### Channel 95 is the outlier, not the pattern
+- This is the fourth of eight channel pages read. Channels 71, 91 and 105 now carry identical six-vendor lists; channel 95 alone carries seven, adding Infinera.
+- Release 0.39.0 killed the idea that the family shares one list. Channel 71 narrows what remains: the difference is confined to a single channel out of four read, not spread across the family.
+- **That still does not license filling the four unread channels.** Three agreeing lists are three data points, and 95 is the standing proof that a channel can differ with nothing on the page to explain why. Channels 75, 81, 85 and 101 each need their own page and stay empty.
+- `family_list_note` rewritten on all four read channels; the 91, 95 and 105 register descriptions updated to count four pages instead of three.
+
+### The grid label is boilerplate — settled
+- Channel 71 at 1295.56 nm sits exactly on the lowest LAN-WDM lane, the same wavelength as lane 0 of every LAN-WDM LR4 module in this dataset, so its page's "Lan-WDM" row happens to be true.
+- All four read pages print that row unchanged: true on 71 and 91, false on 95 and 105. Four identical instances across channels where it alternates between right and wrong make it one boilerplate line repeated across the family, not a per-channel statement. Recorded as such on the channel 71 record.
+- Being on the grid does not make this module an LR4 lane either: LR4 is four lanes of 25.78 Gb/s NRZ, this is one lane of 103.125 Gb/s PAM4. Noted on the record, because the coincidence invites exactly that mistake.
+- The wavelength row again carries no figure, reading "Lan-WDM nm" where the title of the same page gives 1295.56 nm. Fourth page in a row.
+
+### Changed
+- `receiver_note` on all eight channels now cites four read pages rather than one for the APD detector. The datasheet still names no detector; this remains the vendor filling a gap its own datasheet left.
+
+### Still empty
+- Four registers of 29 modules, all O-band channels: 75, 81, 85 and 101. `QDDSSMOBQE002CGP` also has no records, but that is a published empty list rather than a missing one — settled in release 0.37.0.
+
 ## [0.39.0] - 2026-09-18
 
 ### Added
