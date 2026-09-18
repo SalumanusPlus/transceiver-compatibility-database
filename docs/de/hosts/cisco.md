@@ -8,6 +8,7 @@ Quelle: [netbox-devicetype-library](https://github.com/netbox-community/devicety
 
 | Modul | Status | OEM-Teilenummer |
 |---|---|---|
+| [Q28DML85DV010CGP](../modules/Q28DML85DV010CGP.md) | ➖ nicht getestet | QSFP-40/100-SRBD (nicht getestet) |
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | ➖ nicht getestet | QSFP-100G-LR4-S (nicht getestet) |
 | [Q28SML85QV010CGP](../modules/Q28SML85QV010CGP.md) | ✅ kompatibel | - (kompatibel) |
 | [Q28SMM85QV010CGP](../modules/Q28SMM85QV010CGP.md) | ✅ kompatibel | QSFP-100G-SM-SR (nicht getestet), QSFP-100G-SR4-S (kompatibel) |

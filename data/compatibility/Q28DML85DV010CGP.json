@@ -1,0 +1,18 @@
+{
+  "module": "Q28DML85DV010CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "Compatibility list published on the Salumanus product page for this module, read 2026-09-18. **One entry: Cisco `QSFP-40/100-SRBD`, and no native GBC Photonics row.** Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part: no register row id, no lab or field confirmation, so the row is status=untested. The single entry is the right one to have if only one is offered — `QSFP-40/100-SRBD` is Cisco's own dual-rate BiDi part and the interface this module is built to face.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "Cisco",
+      "oem_pn": "QSFP-40/100-SRBD",
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "A real Cisco part number and the only entry on the page. Unlike most coding rows in this dataset, this one names the part the module is genuinely equivalent to rather than a neighbouring reach class: Cisco's QSFP-40/100-SRBD is itself a dual-rate 40G/100G BiDi module on 850 and 910 nm over duplex multimode, which is exactly what this is. So a host inventorying the module gets an accurate picture of what is in the cage — which the ZR4 and eLR4 modules in this dataset, coded as 40 km and 10 km parts respectively, do not give."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

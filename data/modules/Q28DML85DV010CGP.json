@@ -1,0 +1,206 @@
+{
+  "id": "Q28DML85DV010CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100GBASE-SR-BiDi / 40GBASE-SR-BiDi",
+  "standard_note": "Neither name is an IEEE PMD. IEEE specifies 100GBASE-SR4 and 40GBASE-SR4 over parallel multimode; the two-wavelength bidirectional duplex-LC arrangement is a vendor design, originally Cisco's, and SR-BiDi is the name that stuck. The applications list writes both as though they were standards. No MSA is claimed for the optical line either — only the QSFP28 MSA for the form factor.",
+  "msa": "QSFP28 MSA",
+  "ieee": null,
+  "ieee_note": "The front page claims compliance with the QSFP28 MSA specification and Class 1 laser safety, and makes no IEEE claim.",
+  "description": "QSFP28 BiDi 850nm 100m LC DUAL RATE 100GbE/40GbE Multi Mode VCSEL+PIN",
+  "part_number_defect": {
+    "field": "position 9, transmission method",
+    "printed": "D",
+    "legend_meaning": "undefined",
+    "note": "**Position 9 reads `D`, and the transmission-method legend printed on page 9 of this very datasheet does not define it.** That legend lists `S` single lambda, `Q` four lasers, `C` CWDM, `T` tunable and `W` WDM (BiDi). The BiDi code is `W`, and the single-mode BiDi parts in this dataset — Q28SSLABWE010CGP and its siblings — use it correctly in that position. This module is BiDi and uses `D`. Whether `D` is an undocumented code for the dual-wavelength arrangement the product description names, or `W` belongs there, the document does not say. This is the second part in this dataset whose transmission-method position contradicts the legend, after QDDSMM85QV010CGP, which reads four lasers on an eight-lane module — but it is the first where the code is not merely wrong for the module, it is **absent from the legend entirely**."
+  },
+  "dual_rate": true,
+  "rates": [
+    { "name": "100GBASE-SR-BiDi", "aggregate_gbps": 106.25, "lane_gbps": 53.125, "lanes": 2, "fec": true },
+    { "name": "40GBASE-SR-BiDi", "aggregate_gbps": 41.25, "lane_gbps": 20.625, "lanes": 2, "fec": false }
+  ],
+  "rate_note": "The optical table specifies only the 100G mode, at 26.5625 GBaud PAM4 per lane. The 40G figures are not given anywhere on the document — the feature list states the 40G reaches and the operating temperature range and nothing else, so no 40G budget can be derived. The 40G rates recorded here follow from backward compatibility with 40GBASE-SR-BiDi and are not printed on this datasheet.",
+  "lanes": 2,
+  "lane_baud_gbd": 26.5625,
+  "lane_rate_gbps": 53.125,
+  "aggregate_rate_gbps": 106.25,
+  "modulation": "PAM4",
+  "modulation_note": "Stated in the feature list — \"PAM4 optical modulation\" — and confirmed by the TDECQ row. The product page does not state it at all, which is unusual: it names the transmitter and receiver but leaves the modulation row out.",
+  "transmitter": "VCSEL",
+  "transmitter_note": "Two VCSELs at different wavelengths. The product description calls it a \"Dual Wavelength VCSEL Bi-Directional Optical Interface\".",
+  "receiver": "PIN",
+  "wdm": "BiDi, 850 / 910 nm",
+  "wdm_note": "**Two fibres, each carrying both directions.** The feature list gives the pair as \"Dual Bi-direction LC receptacles, Tx:850nm/Rx:910nm and Tx:910nm/Rx:850nm\", and the product description says the module integrates four host electrical lanes into two optical lanes over a 2-fibre duplex LC link. So each fibre is bidirectional at two wavelengths, and the link uses an ordinary duplex LC patch cord. This is a different arrangement from the single-mode BiDi parts in this dataset, which put both directions on **one** fibre and are sold as matched A-side and B-side pairs; this module needs no side pairing at all, because each receptacle handles one wavelength each way and the two ends are identical.",
+  "bidi": {
+    "fibres": 2,
+    "wavelengths_nm": [850, 910],
+    "side_pairing_required": false,
+    "note": "No A-side/B-side pairing. Both ends of a link are the same part number, unlike Q28SSLABWE010CGP and its B-side counterpart."
+  },
+  "fec_required": true,
+  "fec_note": "**The datasheet contradicts itself on where the FEC lives and the record resolves it toward the host.** The feature list says \"Onboard forward error correction\". Note 1 under the recommended operating conditions says \"FEC provided by host system\", note 2 says \"FEC required on host system to support maximum distance\", and the same table states a pre-FEC bit error ratio of 2.4E-4 and a post-FEC ratio of 1E-12 as operating conditions. The optical table is headed \"KP4 FEC Mode\". Three of those four point at the host, and a module with integrated FEC would specify its receiver against a post-FEC figure rather than publishing a pre-FEC operating condition — which is exactly how the O-band xWDM family in this dataset, whose FEC really is onboard, presents itself. Recorded as host FEC with the feature line flagged. **A buyer should not read \"onboard FEC\" as meaning the host needs no FEC configuration.**",
+  "wavelengths_nm": {
+    "lane0": { "min": 844, "typ": 850, "max": 863 },
+    "lane1": { "min": 900, "typ": 910, "max": 918 }
+  },
+  "wavelengths_note": "The transmit and receive tables give identical windows, which is what a bidirectional module needs — each end transmits on one and receives on the other. RMS spectral width is capped at 0.6 nm on the 850 nm lane and 0.65 nm on the 910 nm one.",
+  "fiber": "MMF OM3 / OM4 / OM5",
+  "fiber_note": "**OM5 genuinely helps this module**, unlike the SR8 in this dataset. OM5 is the wideband multimode grade, specified for the 850 to 953 nm range, and this module uses 850 and 910 nm — precisely the case OM5 exists for. The recommended operating conditions table gives it 150 m at 100G against OM4's 100 m. The SR8's record notes that OM5 buys it nothing, and that is right there: a single-wavelength parallel module gains nothing from wideband grading.",
+  "reach_m": { "OM3": 70, "OM4": 100, "OM5": 150 },
+  "reach_note": "At 100G, with host FEC (note 2 on the operating conditions table). The feature list gives the 40G reaches as 100 m on OM3 and 150 m on OM4 and states no OM5 figure for 40G. The 40G mode reaches further because it runs at half the baud rate.",
+  "reach_m_40g": { "OM3": 100, "OM4": 150 },
+  "connector": "LC duplex",
+  "connector_note": "Two LC receptacles, each bidirectional. An ordinary duplex LC patch cord serves, which is the commercial point of the part — it upgrades an existing 10G SR or 40G BiDi duplex plant to 100G without recabling.",
+  "electrical_interface": "4x25G",
+  "electrical_interface_note": "Four host electrical lanes multiplexed into two optical lanes, so there is a gearbox inside. The pin table gives all 38 QSFP28 pads — the only GBC datasheet in this dataset that prints a full pin-out.",
+  "ddm": true,
+  "ddm_note": "I2C with integrated digital diagnostics, and **this is the only module in this dataset whose datasheet publishes DMI accuracy figures**: temperature ±3 °C, supply voltage ±0.15 V, channel RX and TX power ±2 dB, bias current ±10 %. A note adds that multimode measurement variation can add ±1 dB, giving ±3 dB total on the optical power readings. Anyone building alarm thresholds on DDM values from this part should use the ±3 dB figure, not the ±2 dB one.",
+  "temperature_c": {
+    "case_min": 10,
+    "case_max": 60,
+    "case_max_40g": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "temperature_note": "**This module does not operate below +10 °C, and its part number says commercial.** Position 14 reads `C`, which the legend defines as Commercial and which on every other module in this dataset means 0 to 70 °C. Here the feature list gives +10 to +60 °C at 100G and +10 to +70 °C at 40G, the absolute maximum table gives an operating case range of 10 to 70 °C, and the recommended operating conditions table gives 10 to 60 °C. Two consequences worth stating plainly. A cold start in an unheated cabinet or a cold aisle in winter is outside specification, which no other commercial-coded module here would be. And **running the module at 100G costs 10 °C of thermal headroom** against running the same module at 40G — the 100G ceiling is 60 °C where the 40G ceiling is 70 °C, so a chassis that is marginal on cooling may hold 40G and not 100G.",
+  "product_page_conflict": [
+    {
+      "field": "transmission type",
+      "product_page_says": "Typ transmisji: Simplex",
+      "datasheet_says": "2-fibre duplex LC, two bidirectional receptacles",
+      "resolution": "datasheet",
+      "note": "**The page understates the fibre count, which is the opposite of the error it usually makes.** Six parallel modules in this dataset carry \"Duplex\" on their pages where they need eight, twelve or sixteen fibres. Here the page says Simplex — a single fibre — for a module that uses an ordinary two-fibre duplex LC cord. Simplex would be right for the single-mode BiDi parts in this dataset, which do put both directions on one fibre; it is wrong for this one. A buyer reading the row and ordering simplex patch cords cannot connect the module. The \"Typ modułu: BiDi (WDM)\" row above it is correct."
+    },
+    {
+      "field": "modulation",
+      "product_page_says": "row absent",
+      "datasheet_says": "PAM4 optical modulation",
+      "resolution": "datasheet",
+      "note": "The page names the transmitter and the receiver and omits the modulation row entirely, which it carries on every other module page in this dataset. PAM4 on a 100G BiDi is worth stating: it is what makes the two-lane arrangement possible and what makes host FEC necessary."
+    },
+    {
+      "field": "operating temperature",
+      "product_page_says": "row absent",
+      "datasheet_says": "+10 to +60 °C at 100G, +10 to +70 °C at 40G",
+      "resolution": "datasheet",
+      "note": "**The page has no operating temperature row at all**, where every other module page in this dataset prints one — and this is the one module whose range is unusual enough to matter. See temperature_note."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-q28dml85dv010cgp-qsfp28-bidi-850nm-100m-lc-dual-rat-14318-100000-33466.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. **The copyright notice reads 2025 and the revision string is dated 2022-06-08** — the only document in this dataset whose copyright is newer than its revision, and the only one not stamped 2020. Nine pages, the longest GBC document here, including a full 38-pin pad layout and a digital diagnostics accuracy table that no other GBC sheet carries.",
+    "revision": "v.220608.01F",
+    "retrieved": "2026-09-18",
+    "defects": [
+      "The feature list says \"Onboard forward error correction\" while two notes say the FEC is provided by and required on the host system, and the operating conditions table publishes a pre-FEC bit error ratio. See fec_note — this is the one defect on the document with an operational consequence.",
+      "The receiver sensitivity formula is printed as **Max (-6.6, SEQC - 8)**. The symbol is SECQ, stressed eye closure for PAM4, and it is spelled correctly nowhere on this page. Recorded as SECQ.",
+      "Note 1 under the optical table refers to **mTDEC** where the table itself gives TDECQ. Two symbols for one quantity on facing pages.",
+      "The transmitter table gives no signalling speed minimum or maximum and the receiver table none either — only the 26.5625 GBaud typical. Every other PAM4 sheet in this dataset states a tolerance alongside it, and this one states the tolerance separately as a data rate variation row.",
+      "The 40G mode has no optical table. The feature list gives its reaches and its temperature range; no launch power, no sensitivity, no budget."
+    ],
+    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "power_draw_w_max": 4,
+    "supply_current_a_max": 1.21,
+    "current_note": "1.21 A at the nominal 3.3 V is 3.99 W, which matches the stated 4 W maximum. At the 3.465 V maximum it would be 4.19 W, above it. So this sheet derives its current at nominal voltage where the ER8 and the dual-rate ZR4 derive theirs at maximum voltage. Neither convention is wrong; they are not the same convention.",
+    "absolute_maximum": {
+      "storage_temperature_c": { "min": -40, "max": 85 },
+      "operating_case_temperature_c": { "min": 10, "max": 70 },
+      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
+      "operating_relative_humidity_pct": { "min": 0, "max": 85 },
+      "humidity_note": "Non-condensing. Labelled as an operating range inside the absolute maximum table, the same placement problem as on the dual-rate eLR4 sheet.",
+      "damage_threshold_per_lane_dbm_min": 5,
+      "note": "5 dBm here and 5 dBm in the optical table. Sixth GBC datasheet in this dataset that does not contradict itself on the damage threshold."
+    },
+    "recommended_operating_conditions": {
+      "case_temperature_c": { "min": 10, "max": 60 },
+      "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+      "data_rate_accuracy_ppm": { "min": -100, "max": 100 },
+      "pre_fec_ber_max": 2.4e-4,
+      "post_fec_ber_max": 1e-12,
+      "fec_note": "Note 1: FEC provided by host system.",
+      "control_input_voltage_high_v": { "min": 2, "max": "Vcc" },
+      "control_input_voltage_low_v": { "min": 0, "max": 0.8 },
+      "link_distance_100g_m": { "OM3": 70, "OM4": 100, "OM5": 150 },
+      "link_distance_note": "Note 2: FEC required on host system to support maximum distance."
+    },
+    "tx": {
+      "signaling_speed_gbd_typ": 26.5625,
+      "data_rate_variation_ppm": { "min": -100, "max": 100 },
+      "center_wavelength_lane0_nm": { "min": 844, "typ": 850, "max": 863 },
+      "center_wavelength_lane1_nm": { "min": 900, "typ": 910, "max": 918 },
+      "rms_spectral_width_nm_max": { "lane0": 0.6, "lane1": 0.65 },
+      "avg_launch_power_per_lane_dbm": { "min": -6.2, "max": 4 },
+      "oma_per_lane_dbm": { "min": -4.2, "max": 3 },
+      "oma_note": "Note 1: the OMA minimum must be exceeded even when the eye-closure penalty is below 0.9 dB.",
+      "oma_minus_tdp_per_lane_dbm_min": -5.6,
+      "avg_launch_power_off_transmitter_per_lane_dbm_max": -30,
+      "tdecq_db_max": 4.5,
+      "extinction_ratio_db_min": 3.0,
+      "optical_return_loss_tolerance_db_max": 12,
+      "rin12_oma_db_hz_max": -128
+    },
+    "rx": {
+      "signaling_speed_gbd_typ": 26.5625,
+      "center_wavelength_lane0_nm": { "min": 844, "typ": 850, "max": 863 },
+      "center_wavelength_lane1_nm": { "min": 900, "typ": 910, "max": 918 },
+      "avg_receive_power_per_lane_dbm_min": -8.2,
+      "avg_receive_power_note": "Note 2: the minimum is informative and not the principal indicator of signal strength.",
+      "overload_avg_power_per_lane_dbm_max": 4,
+      "damage_threshold_per_lane_dbm_min": 5,
+      "damage_threshold_note": "Note 3: the receiver must tolerate this power continuously on one lane without damage and does not have to operate correctly at it.",
+      "reflectance_db_max": -12,
+      "sensitivity_oma_outer_per_lane_dbm_max": "Max(-6.6, SECQ - 8)",
+      "sensitivity_note": "Printed as Max (-6.6, SEQC - 8); SEQC is a misspelling of SECQ. A conditional limit in the same form as the SR8's and the ER8's: -6.6 dBm against a clean transmitter, relaxing as stressed eye closure grows past 1.4 dB.",
+      "los_assert_dbm": { "min": -30, "max": -14.2 },
+      "los_deassert_dbm_max": -11.2,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "tx": {
+        "differential_input_swing_mv_pp": { "min": 300, "max": 900 },
+        "input_impedance_differential_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "input_impedance_note": "Printed in **ohms**, correctly, with a note that Rin exceeds 100 kohms at DC. Worth recording because two other sheets in this dataset — Q28SSLOLQD010CGP and Q28DSLOLQE025CGP — label the same row \"Input Impedance (Differential)\" and give it a maximum of 10 %, which is a termination mismatch and not an impedance. This sheet and the dual-rate ZR4 between them show GBC stating both quantities correctly elsewhere."
+      },
+      "rx": {
+        "output_amplitude_differential_mv_pp": { "min": 300, "max": 900 },
+        "output_impedance_differential_ohm": { "min": 90, "typ": 100, "max": 110 }
+      },
+      "note": "No eye width or eye height figures on this sheet at all, so the 0.57 UI and 228 mV pair that appears on six NRZ sheets here does not arise."
+    },
+    "digital_diagnostics": {
+      "temperature_accuracy_c": { "min": -3, "max": 3 },
+      "supply_voltage_accuracy_v": { "min": -0.15, "max": 0.15 },
+      "rx_power_accuracy_db": { "min": -2, "max": 2 },
+      "tx_power_accuracy_db": { "min": -2, "max": 2 },
+      "bias_current_accuracy_pct": { "min": -10, "max": 10 },
+      "note": "The only DMI accuracy table in this dataset. A footnote adds that measurement variation across different multimode fibres can contribute a further ±1 dB, for ±3 dB total on the optical power readings — use that figure when setting alarm thresholds, not the ±2 dB."
+    },
+    "pin_layout_note": "The document prints the full 38-pin QSFP28 pad layout with logic type, symbol, description and plug sequence for every pin. No other GBC datasheet in this dataset does."
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. The sensitivity is a conditional formula, so only the clean-transmitter branch is published as a budget — see conditional_sensitivity_note. Nothing at all can be derived for the 40G mode.",
+    "oma_link_budget_clean_transmitter_db": {
+      "value": 2.4,
+      "formula": "tx.oma_per_lane_dbm.min - (-6.6) = -4.2 - (-6.6). Valid where the transmitter's stressed eye closure is 1.4 dB or less, the branch of the Max() in which the sensitivity limit is -6.6 dBm. This is what has to carry 100 m of OM4 and both connector pairs."
+    },
+    "conditional_sensitivity_note": "The limit is Max(-6.6, SECQ - 8) dBm OMAouter, so it moves with the transmitter. Against a transmitter at the 4.5 dB TDECQ ceiling it becomes -3.5 dBm and subtracting that from the -4.2 dBm minimum OMA gives a negative number. **That subtraction is not a budget and is not published as one**, for the same reason as on the SR8: a transmitter sitting at the minimum OMA cannot also carry 4.5 dB of eye closure, because the OMA-minus-TDP floor of -5.6 dBm caps it at 1.4 dB. The worst launch and the worst eye do not occur together in a compliant part.",
+    "no_40g_budget_note": "The 40G mode has no optical specification on this document — no launch power, no sensitivity, no eye closure. Only its reaches and its temperature range are stated. So nothing is derived for it, and a 40G link should be planned on the 40GBASE-SR-BiDi specification of whatever it is talking to rather than on this datasheet.",
+    "back_to_back_note": "Maximum average launch is 4 dBm per lane, the overload threshold 4 dBm and the damage threshold 5 dBm, so two of these on a short patch cord sit exactly at the overload limit and 1 dB below damage. Safe, and at the edge of specification — a short link is better attenuated.",
+    "comparison_note": "Q28SML85QV010CGP is the other 850 nm multimode 100G module in this dataset and the two solve the same problem differently. That one is SWDM4 — four wavelengths, each fibre carrying one direction, 75 m on OM3 and 100 m on OM4. This one is BiDi — two wavelengths, each fibre carrying both directions, 70 m on OM3 and 100 m on OM4. Both run over a duplex LC cord, both reach about the same distance, and the difference that matters commercially is the far end: this part is dual rate and backward compatible with 40G QSFP+ BiDi, so it can face existing 40G BiDi optics during an upgrade, and the SWDM4 cannot.",
+    "ieee_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No IEEE PMD and no MSA covers this interface, so there is no document to cite for a channel allowance. The 2.4 dB above has to carry the fibre and both connector pairs."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "Class 1 laser safety (as stated on the front page, no standard cited)"
+  ],
+  "compliance_note": "The front page claims Class 1 laser safety compliance and names no standard — no IEC 60825-1, no 21 CFR 1040.10. **No RoHS statement appears anywhere on the document**, which makes it the only GBC datasheet in this dataset that does not mention RoHS in some form.",
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

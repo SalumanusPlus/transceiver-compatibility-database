@@ -1,0 +1,29 @@
+{
+  "id": "100gbase-sr-bidi-qsfp28",
+  "standard": "100GBASE-SR-BiDi",
+  "form_factor": "QSFP28",
+  "description": "OEM part numbers for dual-rate 40G/100G BiDi over duplex multimode fibre — two wavelengths, 850 and 910 nm, each fibre of the duplex pair carrying both directions, 26.5625 GBaud PAM4 per optical lane, host FEC required at 100G. **Neither 100GBASE-SR-BiDi nor 40GBASE-SR-BiDi is an IEEE PMD**; the arrangement is a vendor design, originally Cisco's, and the names are industry usage. relation=equivalent means the same two-wavelength bidirectional duplex interface and reach class. The single row below is untested: it comes from a published product-page list, not from the coding register. Do not substitute against SR4 or SWDM4 parts — SR4 needs eight fibres on an MPO and SWDM4 uses four wavelengths unidirectionally, and neither will talk to this. The commercial point of the class is that it faces existing 40G BiDi optics during an upgrade, so both ends of a mixed-rate link can be planned around it.",
+  "gbc_modules": [
+    "Q28DML85DV010CGP"
+  ],
+  "sources": {
+    "vendor-published-list": "Salumanus product page for Q28DML85DV010CGP, read 2026-09-18"
+  },
+  "modules": [
+    {
+      "vendor": "Cisco",
+      "part_number": "QSFP-40/100-SRBD",
+      "relation": "equivalent",
+      "relation_note": "Cisco's own dual-rate 40G/100G BiDi module, 850 and 910 nm over duplex multimode. The interface this class is built around.",
+      "form_factor": "QSFP28",
+      "speed_g": 100.0,
+      "media": "MMF",
+      "wavelength": "850/910nm BiDi",
+      "datasheet_url": null,
+      "source": "vendor-published-list",
+      "coding_status": "untested",
+      "coding_note": "Named on the published list. No register row, no lab or field confirmation."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

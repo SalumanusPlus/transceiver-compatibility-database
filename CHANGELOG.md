@@ -3,6 +3,48 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.59.0] - 2026-09-18
+
+### Added
+- **New module `Q28DML85DV010CGP`** — QSFP28 dual-rate 100GBASE-SR-BiDi / 40GBASE-SR-BiDi, two wavelengths (850 and 910 nm) bidirectional over a **duplex** multimode pair, 26.5625 GBaud PAM4, LC duplex, 100 m OM4. Forty-fourth module.
+- Its register: 1 row — Cisco `QSFP-40/100-SRBD`. New OEM class `100gbase-sr-bidi-qsfp28`.
+
+### The part number uses a code its own datasheet's legend does not define
+- Position 9 reads **`D`**. The transmission-method legend printed on **page 9 of this very document** lists `S`, `Q`, `C`, `T` and `W` — and `W` is the BiDi code, which the single-mode BiDi parts in this dataset use correctly. This module is BiDi and uses `D`.
+- Second position-9 finding after the SR8's `Q` on an eight-lane module, and the first where the character is **absent from the legend entirely** rather than wrong for the module.
+
+### It will not start below +10 °C, and its part number says commercial
+- Position 14 reads `C`, Commercial, which on every other module here means 0 to 70 °C. This one gives **+10 to +60 °C at 100G** and +10 to +70 °C at 40G.
+- **A cold start in an unheated cabinet or a cold aisle in winter is outside specification.** No other commercial-coded module in this dataset has that constraint.
+- And **running it at 100G costs 10 °C of thermal headroom** against running the same module at 40G — 60 °C against 70 °C. A chassis marginal on cooling may hold 40G and not 100G.
+- **The product page has no operating temperature row at all**, where every other module page here prints one. Of all the pages to omit it, this is the module where it matters.
+
+### The datasheet contradicts itself on where the FEC lives
+- The feature list says "**Onboard** forward error correction". Note 1 says "FEC provided by **host** system", note 2 says "FEC required on **host** system to support maximum distance", and the operating conditions table publishes a **pre-FEC** BER of 2.4E-4 with a post-FEC 1E-12.
+- Three of four point at the host, and a module with integrated FEC specifies its receiver against a post-FEC figure — which is exactly how the O-band xWDM family here, whose FEC really is onboard, presents itself. Recorded as **host FEC** with the feature line flagged. **A buyer must not read "onboard FEC" as meaning the host needs no FEC configuration.**
+
+### The product page understates the fibre count — the opposite of its usual error
+- It says "Typ transmisji: **Simplex**" for a module that uses an ordinary **two-fibre duplex LC** cord. Six parallel modules in this dataset carry "Duplex" where they need eight, twelve or sixteen fibres; this is the first page to err the other way. Simplex would be right for the single-mode BiDi parts here, which do put both directions on one fibre. **A buyer ordering simplex patch cords cannot connect this module.**
+- The page also omits the modulation row, which it carries on every other module page.
+
+### OM5 earns its keep here
+- 150 m at 100G against OM4's 100 m. OM5 is the wideband grade for 850–953 nm and this module uses 850 and 910 nm — precisely the case it exists for. Contrast the SR8 record, which notes OM5 buys a single-wavelength parallel module nothing.
+
+### Firsts on the document
+- **The only DMI accuracy table in this dataset**: temperature ±3 °C, supply ±0.15 V, RX and TX power ±2 dB, bias ±10 %, with a footnote adding ±1 dB of multimode measurement variation for **±3 dB total**. Use the ±3 dB figure when setting alarm thresholds.
+- The only GBC datasheet here that prints a **full 38-pin pad layout**.
+- The only one whose **copyright (2025) is newer than its revision** (v.220608.01F, 2022) — and the only one not stamped 2020.
+- The only one with **no RoHS statement anywhere**.
+- Its `Zin`/`Zout` rows are correctly in **ohms**, which together with the dual-rate ZR4's correctly-named termination mismatch shows GBC stating both quantities properly elsewhere while two sheets conflate them.
+
+### Smaller findings
+- The receiver sensitivity formula is printed **`Max (-6.6, SEQC - 8)`** — SEQC for SECQ, and the symbol is spelled correctly nowhere on the page.
+- Note 1 refers to **mTDEC** where the table gives **TDECQ**.
+- **The 40G mode has no optical table at all** — only reaches and a temperature range. No 40G budget is derived, and a 40G link should be planned on the far end's specification.
+- Only the clean-transmitter budget is published, **2.4 dB**; the worst-case subtraction goes negative and is not a budget, for the same reason as on the SR8 — the OMA-minus-TDP floor caps a minimum-OMA transmitter's eye closure at 1.4 dB.
+- Supply current is derived at **nominal** voltage here (1.21 A × 3.3 V = 3.99 W) where the ER8 and dual-rate ZR4 derive theirs at **maximum** voltage. Different conventions, neither wrong.
+- Sixth GBC datasheet that does not contradict itself on the damage threshold.
+
 ## [0.58.0] - 2026-09-18
 
 ### Added

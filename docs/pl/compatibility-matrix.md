@@ -24,6 +24,7 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 
 | Moduł | Producent hosta | Numer części OEM | Status |
 |---|---|---|---|
+| [Q28DML85DV010CGP](../modules/Q28DML85DV010CGP.md) | Cisco | QSFP-40/100-SRBD | ➖ nietestowany |
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | GBC Photonics | - | ✅ kompatybilny |
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Cisco | QSFP-100G-LR4-S | ➖ nietestowany |
 | [Q28DSLOLQE010CGP](../modules/Q28DSLOLQE010CGP.md) | Dell | - | ➖ nietestowany |

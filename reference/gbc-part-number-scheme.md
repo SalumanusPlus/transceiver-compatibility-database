@@ -82,6 +82,7 @@ without qualification; it no longer can.
 |---|---|---|---|---|---|---|---|---|
 | `QDDSSL75TEDSHCGP` | 400ZR | QSFP-DD | single-mode | LC/UPC | **DWDM tunable 75 GHz** | tunable | EML* | DCO short haul |
 | `Q28SML85QV010CGP` | 100G-SWDM4 | QSFP28 | multimode | LC/UPC | 850 nm | 4 | VCSEL | 100 m |
+| `Q28DML85DV010CGP` | 100G/40G SR-BiDi | QSFP28 | multimode | LC/UPC | 850 nm | **D — not in the legend** | VCSEL | 100 m |
 | `Q28SMM85QV010CGP` | 100GBASE-SR4 | QSFP28 | multimode | MPO/MPT | 850 nm | 4 | VCSEL | 100 m |
 | `QDDSMM85QV010CGP` | 400GBASE-SR8 | QSFP-DD | multimode | MPO-16/APC | 850 nm | **4 — wrong, is 8** | VCSEL | 100 m |
 | `QDDSSLOLOE040CGP` | 400GBASE-ER8 | QSFP-DD | single-mode | LC/UPC | LAN-WDM | 8 | EML | **40 km** |
@@ -273,7 +274,15 @@ Two consequences for anyone decoding a GBC part. The scheme cannot distinguish S
 through the form-factor field, so a reader who looks at position 9 to count lanes gets the wrong
 answer on this part. And the earlier finding about position 10 is no longer a special case: **two
 of the sixteen positions have now been caught carrying a value contradicted by the datasheet, and
-both are in the four characters that describe the optics.** Decode the form factor, medium,
+both are in the four characters that describe the optics.**
+
+**A second position-9 finding, and this one is not a wrong code but a missing one.**
+`Q28DML85DV010CGP` reads `D` in the transmission-method position, and the legend printed on page 9
+of that module's own datasheet does not define `D` there at all — it lists `S`, `Q`, `C`, `T` and
+`W`, and `W` is the BiDi code the single-mode BiDi parts here use correctly. The module is BiDi.
+Whether `D` is an undocumented code for its dual-wavelength arrangement or `W` belongs in the slot,
+no document held here says. So position 9 can be wrong for the module and it can also carry a
+character the legend never explains. Decode the form factor, medium,
 connector, bandwidth, distance and temperature with confidence. Check positions 9 and 10 against
 the datasheet every time.
 
