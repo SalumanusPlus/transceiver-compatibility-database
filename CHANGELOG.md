@@ -3,6 +3,17 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.19.2] - 2026-09-18
+
+### Fixed — found by auditing this dataset against its own earlier releases
+- `QDDSSMOBQE0-5CGP` had no `fec_required` field and no mention of FEC at all, while every other PAM4 module here carries one with its basis written out. Added, true, on the same footing as the rest: the datasheet states no requirement in words but specifies stressed sensitivity against the BER of IEEE Std 802.3bs clause 124.1.1, a pre-FEC reference.
+- `QDDSSMOBQE002CGP` claimed its FEC reasoning was "the same reasoning as the 500 m sibling". The sibling carried no such reasoning, so the cross-reference pointed at nothing. It now names the clause each datasheet actually cites — 802.3bs 124.1.1 there against 802.3cd 140.1.1 here.
+
+### Known and not fixed
+- `Q28SSLOLQE010CGP` still has no `fec_required`. That record predates this work and carries a `reviewed_by` attribution. Its own datasheet, v.221114.01H, is not held here; the dual-rate sibling's document has a numerically identical 100GBASE-LR4 table stating BER 1E-12 without FEC, which would make the answer false, but that is an inference across two documents onto a reviewed record and is left for its owner.
+- Field names for the same physical quantity differ across records — five spellings for transmit OMA, seven for receiver sensitivity, four for the damage threshold. Each record follows the wording of its own datasheet, which is deliberate and keeps transcription honest, but it makes querying across records by hand-matching rather than by key. Left as is pending a decision on whether to add normalised aliases alongside the as-printed names.
+- Coding registers and OEM cross-reference files exist only for the first six modules. That follows the input: those six arrived with compatibility lists, the other nineteen did not.
+
 ## [0.19.1] - 2026-09-18
 
 ### Fixed

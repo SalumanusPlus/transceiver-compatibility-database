@@ -22,17 +22,28 @@
   "wdm_note": "Parallel optics, not WDM. Four lanes all at 1311 nm on separate fibres in one MPO-12; DR4 uses eight of its twelve positions.",
   "breakout": {
     "supported": true,
-    "modes": ["1 x 400GBASE-DR4", "4 x 100G-DR"],
+    "modes": [
+      "1 x 400GBASE-DR4",
+      "4 x 100G-DR"
+    ],
     "note": "The datasheet part description says 'SINGLE RATE 400GbE'; its feature list says 'Single-Mode 4x100G 500m' and its applications say '4 x 100G-DR applications'. Both describe the same hardware in different operating modes. Whether a given host can run the 4 x 100G mode is a property of the host and its software, not of this module, and it is not answered by the coding register. A port that accepts the module can still refuse to break it out."
   },
   "applications_note": "Datasheet lists data centre and Infiniband interconnects alongside 4 x 100G-DR Ethernet.",
+  "fec_required": true,
+  "fec_note": "The datasheet does not state the requirement in words. It specifies the stressed receiver sensitivity against \"the BER specified in IEEE Std 802.3bs clause 124.1.1\" rather than an error-free figure, which is a pre-FEC reference, and 400GbE carries RS-FEC in the host PCS. Recorded as true on that basis, with the basis stated. Added in release 0.19.2: the field was missing from this record while every other PAM4 module here carried it, and the 2 km sibling QDDSSMOBQE002CGP pointed at reasoning that was not actually written down anywhere.",
   "wavelengths_nm": {
-    "lane_all": { "min": 1304.5, "typ": 1311, "max": 1317.5 }
+    "lane_all": {
+      "min": 1304.5,
+      "typ": 1311,
+      "max": 1317.5
+    }
   },
   "wavelengths_note": "All four lanes share one 1311 nm window; the datasheet gives the same range for transmitter and receiver.",
   "fiber": "SMF",
   "fiber_note": "Datasheet says only 'Up to 500m over SMF' and names no fibre grade.",
-  "reach_m": { "SMF": 500 },
+  "reach_m": {
+    "SMF": 500
+  },
   "connector": "MPO-12",
   "electrical_interface": "8x53.125G PAM4",
   "ddm": true,
@@ -42,25 +53,48 @@
     "storage_min": -40,
     "storage_max": 85
   },
-  "humidity_pct": { "min": 5, "max": 85 },
+  "humidity_pct": {
+    "min": 5,
+    "max": 85
+  },
   "datasheet": {
     "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-dr4-1310nm-500m-mpo-single-r-3537-100000-23117.pdf",
     "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice on the document reads 2020 while the revision string is dated 2021-09-07.",
     "revision": "v.210907.02E",
     "retrieved": "2026-09-17",
-    "supply_voltage_v": { "min": 3.135, "typ": 3.3, "max": 3.465 },
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
     "power_draw_w_max": 10.0,
     "absolute_maximum": {
-      "supply_voltage_v": { "min": -0.5, "max": 3.6 },
-      "storage_temperature_c": { "min": -40, "max": 85 },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 3.6
+      },
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
       "rx_damage_threshold_per_lane_dbm_min": 5.0
     },
     "tx": {
       "signaling_speed_gbd_typ": 53.125,
-      "center_wavelength_nm": { "min": 1304.5, "typ": 1311, "max": 1317.5 },
+      "center_wavelength_nm": {
+        "min": 1304.5,
+        "typ": 1311,
+        "max": 1317.5
+      },
       "smsr_db_min": 30,
-      "avg_launch_power_per_lane_dbm": { "min": -2.9, "max": 4.0 },
-      "oma_outer_per_lane_dbm": { "min": -0.8, "max": 4.2 },
+      "avg_launch_power_per_lane_dbm": {
+        "min": -2.9,
+        "max": 4.0
+      },
+      "oma_outer_per_lane_dbm": {
+        "min": -0.8,
+        "max": 4.2
+      },
       "oma_outer_minus_tdecq_per_lane_dbm_min": -2.2,
       "tdecq_db_max": 3.4,
       "avg_launch_power_off_transmitter_dbm_max": -15,
@@ -72,9 +106,16 @@
     },
     "rx": {
       "signaling_speed_gbd_typ": 53.125,
-      "center_wavelength_nm": { "min": 1304.5, "typ": 1311, "max": 1317.5 },
+      "center_wavelength_nm": {
+        "min": 1304.5,
+        "typ": 1311,
+        "max": 1317.5
+      },
       "damage_threshold_per_lane_dbm_min": 5.0,
-      "avg_receive_power_per_lane_dbm": { "min": -5.9, "max": 4.0 },
+      "avg_receive_power_per_lane_dbm": {
+        "min": -5.9,
+        "max": 4.0
+      },
       "receive_power_oma_outer_per_lane_dbm_max": 4.2,
       "reflectance_db_max": -26,
       "sensitivity_oma_outer_per_lane_dbm_max": -4.4,
@@ -92,15 +133,26 @@
     "electrical": {
       "tx": {
         "differential_input_swing_mv_pp_typ": 900,
-        "differential_input_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "differential_input_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
         "stressed_eye_width_ui_min": 0.265,
         "stressed_eye_note": "At TP4, all three PAM4 eyes, 1E-5.",
-        "dc_common_mode_voltage_mv": { "min": -350, "max": 2850 },
+        "dc_common_mode_voltage_mv": {
+          "min": -350,
+          "max": 2850
+        },
         "note": "Datasheet note 1: with the exception to IEEE 802.3bs 120E.3.1.2 that the pattern is PRBS31Q or scrambled idle. Note 2: the DC common mode voltage is generated by the host and the specification includes ground offset effects."
       },
       "rx": {
         "differential_output_amplitude_mv_pp_max": 900,
-        "differential_output_impedance_ohm": { "min": 90, "typ": 100, "max": 110 },
+        "differential_output_impedance_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
         "output_rise_fall_time_ps_min": 9.5,
         "output_rise_fall_note": "20% to 80%",
         "eye_width_ui_min": 0.265,

@@ -55,7 +55,7 @@
     "max": 85
   },
   "fec_required": true,
-  "fec_note": "The datasheet does not state the requirement in words. It specifies the stressed receiver sensitivity against 'the BER specified in IEEE Std 802.3cd clause 140.1.1' rather than an error-free figure, which is a pre-FEC reference, and 400GbE carries RS-FEC in the host PCS. Recorded as true on that basis, with the basis stated — the same reasoning as the 500 m sibling.",
+  "fec_note": "The datasheet does not state the requirement in words. It specifies the stressed receiver sensitivity against 'the BER specified in IEEE Std 802.3cd clause 140.1.1' rather than an error-free figure, which is a pre-FEC reference, and 400GbE carries RS-FEC in the host PCS. Recorded as true on that basis, with the basis stated — the same reasoning as the 500 m sibling, which cites IEEE Std 802.3bs clause 124.1.1 where this one cites 802.3cd clause 140.1.1.",
   "datasheet": {
     "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-4xfr1-1310nm-2km-mpo-single-13902-100000-22998.pdf",
     "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2021-02-18.",
