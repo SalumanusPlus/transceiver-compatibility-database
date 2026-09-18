@@ -1,0 +1,18 @@
+{
+  "module": "Q28SSMOBQD002CGP",
+  "source": {
+    "type": "vendor-published-list",
+    "description": "The product page for this module carries a compatibility section with exactly one line in it: the native GBC Photonics row, and that row reads N/A rather than the module's own part number. Read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03, which does not cover this part. This is a third state, distinct from both of the others in this dataset. A full list names six or seven host vendors. QDDSSMOBQE002CGP publishes a compatibility section with nothing in it at all, not even a native row — settled in release 0.37.0 as a published empty list. This one publishes the native row and withholds the part number from it. What it tells a buyer is narrow but real: GBC advertises no coding for any named host, and does not even quote a code for its own default. Whether coding exists and is simply not published, the page does not say. A buyer cannot order this part coded for a named host on published information and has to ask.",
+    "snapshot_date": "2026-09-18"
+  },
+  "records": [
+    {
+      "host_vendor": "GBC Photonics",
+      "oem_pn": null,
+      "status": "untested",
+      "source": "vendor-published-list",
+      "notes": "Native coding, factory default. The page prints N/A where every filled list in this dataset prints either the module's own part number or, on the older pages, a bare N/A. Status is untested rather than compatible: on the other lists the native row is graded compatible because it names the part it codes for, and this one names nothing. The factory default presumably works — it is the factory default — but nothing published here says so."
+    }
+  ],
+  "last_updated": "2026-09-18"
+}

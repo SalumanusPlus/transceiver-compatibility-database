@@ -1,0 +1,197 @@
+{
+  "id": "Q28SSMOBQD002CGP",
+  "vendor": "GBC Photonics",
+  "form_factor": "QSFP28",
+  "standard": "100G PSM",
+  "standard_note": "Four parallel single-mode lanes at 1310 nm on an MPO ferrule. The industry name for that arrangement is PSM4, specified by the 100G PSM4 MSA — and that MSA is a 500 m specification. This part claims 2 km, four times the reach, so it is not a PSM4 MSA module even though the market word for its shape is PSM4. No IEEE 802.3 PMD covers parallel single-mode 100G at any reach as far as this dataset knows: IEEE's single-lambda 100G part is 100GBASE-DR at 500 m over one fibre pair. Recorded as a vendor specification. The practical consequence is that pairing this module with another vendor's 500 m PSM4 part over 2 km is not underwritten by any document — see ieee_note.",
+  "msa": "QSFP28 MSA",
+  "msa_note": "The datasheet claims the QSFP28 MSA for the form factor and names no revision. It does not claim the 100G PSM4 MSA, which would be the document for this optical arrangement.",
+  "ieee": null,
+  "ieee_note": "The feature list reads \"Compliant to IEEE 802.3bm 100GBASE PSM IR4\". That string does not name anything this dataset can verify, and it is recorded as printed rather than accepted. Three problems with it. IEEE 802.3bm-2015 is the amendment that specifies 100GBASE-SR4 over multimode fibre; no copy is held here, so the claim is not called false on the clause, but no module in this dataset cites an 802.3bm PMD for single-mode fibre. There is no IEEE PMD named PSM — parallel single-mode 100G at 1310 nm is an MSA arrangement, not an IEEE one. And IR4 is not an IEEE 100G designation in anything this dataset holds. The three names do not go together, and the reach claimed (2 km) is beyond the 500 m of the MSA the shape belongs to. Worth asking GBC Photonics what the intended reference is before quoting it to a customer.",
+  "description": "QSFP28 PSM 1310nm 2km MPO SINGLE RATE 100GbE Single Mode DML+PIN",
+  "lanes": 4,
+  "lane_rate_gbps": 25.78125,
+  "aggregate_rate_gbps": 103.125,
+  "rate_note": "Four electrical lanes and four optical lanes, one for one — no gearbox. 4 x 25.78125 Gb/s NRZ gives 103.125 Gb/s of line rate carrying 100 Gb/s of payload plus FEC overhead.",
+  "modulation": "NRZ",
+  "modulation_note": "From the product page. The datasheet does not name the modulation, but 25.78125 Gb/s per lane on a DML with a 5E-5 BER reference is the ordinary NRZ arrangement, and PAM4 is not suggested anywhere on the document.",
+  "transmitter": "DML",
+  "receiver": "PIN",
+  "receiver_note": "Feature list: \"4 channels PIN photo detector\". The product page agrees. This is the first module in this dataset whose detector is stated on both the datasheet and the page.",
+  "wdm": null,
+  "wdm_note": "Not a WDM module. All four lanes run at the same 1310 nm nominal wavelength on separate fibres — parallel, not multiplexed. This is the whole difference from the CWDM4 sibling: same 2 km, same rate, same DML and PIN, four wavelengths on one fibre pair there against one wavelength on eight fibres here. See interoperability_note.",
+  "parallel": true,
+  "interoperability_note": "Three GBC parts in this dataset reach 2 km at 100G or 400G and none of them interoperates with another. Q28SSLOCQD002CGP is 100G CWDM4 on an LC duplex pair, four wavelengths multiplexed. This module is 100G parallel on an MPO, one wavelength on eight fibres. QDDSSMOBQE002CGP is 400G DR4, also parallel on an MPO. The part numbers say so plainly: this one and the CWDM4 differ only at the connector position (M against L) and the bandwidth field (OB against OC); this one and the DR4 differ only at the module type (Q28 against QDD) and the laser type (D against E). Choosing between them is a fibre-plant decision taken before the module is ordered, not a preference.",
+  "fec_required": true,
+  "fec_note": "The datasheet never uses the word FEC. It specifies launch power and receiver sensitivity at a BER of 5 x 10^-5 (note 1), which is a pre-FEC reference and the RS-FEC threshold the CWDM4 and SR4 class of module is graded against; an error-free figure would read 1E-12. So the 2 km reach is a host-FEC figure, recorded true on the BER reference alone. The CWDM4 sibling states the condition in words — \"100G CWDM4 applications with FEC\" — where this datasheet leaves it to be read off the BER column.",
+  "wavelengths_nm": {
+    "per_lane": {
+      "min": 1295,
+      "typ": 1310,
+      "max": 1325
+    }
+  },
+  "wavelengths_note": "All four lanes share one nominal wavelength and one range; the datasheet gives a single row for the centre wavelength, not four. The receiver range is identical, 1295 to 1325 nm.",
+  "fiber": "SMF",
+  "fiber_note": "Datasheet says \"Up to 2km on SMF\" and names no fibre grade.",
+  "reach_m": {
+    "SMF": 2000
+  },
+  "connector": "MPO",
+  "connector_note": "The datasheet says MPO and no more: no ferrule count, no polarity, no APC or UPC. Four lanes each way occupy eight fibres, which in practice means an MPO-12 with the middle four unused, but the document does not say so and it is not asserted here. The product page compounds it by printing \"Typ modułu: Duplex\" and \"Typ transmisji: Duplex\" for a parallel module — see product_page_conflict.",
+  "electrical_interface": "4x25G NRZ",
+  "ddm": true,
+  "ddm_note": "Implied by the QSFP28 MSA claim. Unlike most GBC datasheets here, this one has no feature line for digital diagnostics and no memory map section; the product page does not mention them either. Recorded true on the MSA claim alone, which is weaker evidence than the other records in this dataset carry.",
+  "temperature_c": {
+    "case_min": 0,
+    "case_typ": 25,
+    "case_max": 70,
+    "storage_min": -40,
+    "storage_max": 85
+  },
+  "humidity_pct": {
+    "min": 5,
+    "max": 95
+  },
+  "humidity_note": "Printed in the absolute maximum table, so this is the storage limit. No operating humidity range is given, where the O-band family datasheet gives 5 to 85 % non-condensing for operation. Do not read 95 % as an operating figure.",
+  "product_page_conflict": [
+    {
+      "field": "module type and transmission type",
+      "product_page_says": "Typ modułu: Duplex; Typ transmisji: Duplex",
+      "datasheet_says": "4 parallel lanes design; MPO connector",
+      "resolution": "datasheet",
+      "note": "Both rows are wrong and wrong in the same way. This is a parallel module: four fibres out, four fibres in, on one MPO ferrule. Duplex means a two-fibre link, which is what the CWDM4 sibling is and this is not. A buyer reading those two rows and ordering LC patch cords gets a module that cannot be connected. The connector row on the same page is correct — it says MPO — so the page contradicts itself two rows apart. This is the same defect recorded on the 400G DR4 and SR4 pages in this dataset, which is now four twelve-fibre parts labelled Duplex."
+    },
+    {
+      "field": "transmission method",
+      "product_page_says": "Sposób transmisji: 1310 nm",
+      "datasheet_says": "four parallel lanes at one wavelength",
+      "resolution": "datasheet",
+      "note": "The row is meant to carry the transmission method — the part number encodes it as Q, four lasers — and instead repeats the wavelength already given in the row above. Minor beside the Duplex rows, but it means the page never states anywhere that this is a parallel module."
+    }
+  ],
+  "datasheet": {
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-psm-1310nm-2km-mpo-single-rat-13999-100001-33373.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. Copyright notice reads 2020 while the revision string is dated 2022-10-26. Five pages: features, ratings and electrical, optical, mechanical drawing, and the part-number legend.",
+    "revision": "v.221026.01L",
+    "retrieved": "2026-09-18",
+    "defects": [
+      "The transmitter eye mask row prints its placeholder symbols instead of values: the cell reads \"{X1,X2,X3,Y1,Y2,Y3}\" where six numbers belong. The mask is unspecified, so a transmitter cannot be assessed against it.",
+      "The extinction ratio row carries a superscript reference to note 2, and there is no note 2 on the page — only note 1 is printed. Second orphaned note reference in this dataset, after the LR1 datasheet's note 4.",
+      "The applications list claims \"Infiniband QDR and DDR\". Those are 40 Gb/s and 20 Gb/s QSFP-generation rates; this is a QSFP28 running 25.78125 Gb/s per lane, and the recommended operating conditions table gives that one rate and no other. Nothing on the document supports the claim, which reads as carried over from a QSFP+ datasheet.",
+      "No receiver overload or saturation figure is given. Only the damage threshold is, at +3.0 dBm. See derived.back_to_back_note."
+    ],
+    "supply_voltage_v": {
+      "min": 3.135,
+      "typ": 3.3,
+      "max": 3.465
+    },
+    "supply_current_ma_max": 1100,
+    "power_draw_w_max": 3.5,
+    "power_note": "Printed as 3500 mW.",
+    "absolute_maximum": {
+      "storage_temperature_c": {
+        "min": -40,
+        "max": 85
+      },
+      "relative_humidity_pct": {
+        "min": 5,
+        "max": 95
+      },
+      "supply_voltage_v": {
+        "min": -0.5,
+        "max": 4.0
+      }
+    },
+    "tx": {
+      "launch_power_per_lane_dbm": {
+        "min": -4,
+        "max": 2
+      },
+      "launch_power_note": "The row is labelled \"Launch Optical Power per lane\" with no qualifier — not average, not OMA. Every other four-lane module in this dataset states which. Note 1: measured with a PRBS 2^31-1 pattern at 25.78125 Gb/s against a BER of 5 x 10^-5, marked informative.",
+      "smsr_db_min": 30,
+      "center_wavelength_nm": {
+        "min": 1295,
+        "typ": 1310,
+        "max": 1325
+      },
+      "extinction_ratio_db_min": 3.5,
+      "extinction_ratio_note": "Carries a superscript 2 pointing at a note that does not exist on the page.",
+      "optical_return_loss_tolerance_db_max": 12,
+      "avg_output_power_tx_disable_dbm_max": -30,
+      "eye_mask": null,
+      "eye_mask_note": "The row prints \"{X1,X2,X3,Y1,Y2,Y3}\" — the placeholder, not the values. Recorded null."
+    },
+    "rx": {
+      "center_wavelength_nm": {
+        "min": 1295,
+        "max": 1325
+      },
+      "sensitivity_dbm_max": -12.0,
+      "sensitivity_note": "Unqualified, like the launch power row: not stated as average or OMA. Note 1 applies, so this is a 5 x 10^-5 pre-FEC figure.",
+      "damage_threshold_dbm_min": 3.0,
+      "overload_dbm": null,
+      "overload_note": "No overload or saturation row on the datasheet.",
+      "los_deassert_dbm_max": -12.5,
+      "los_assert_dbm_min": -24,
+      "los_hysteresis_db_min": 0.5
+    },
+    "electrical": {
+      "data_rate_per_channel_gbps_typ": 25.78125,
+      "tx": {
+        "input_impedance_differential_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "input_swing_differential_mv_pp": {
+          "min": 190,
+          "max": 700
+        },
+        "ac_common_mode_input_voltage_tolerance_mv_min": 15
+      },
+      "rx": {
+        "output_impedance_differential_ohm": {
+          "min": 90,
+          "typ": 100,
+          "max": 110
+        },
+        "output_swing_differential_mv_pp": {
+          "min": 300,
+          "max": 850
+        },
+        "output_swing_note": "Datasheet note 1 on this table: internally AC coupled, but requires an external 100 ohm differential load termination.",
+        "ac_common_mode_output_voltage_mv_max": 7.5,
+        "single_ended_output_voltage_v": {
+          "min": -0.3,
+          "max": 4
+        }
+      }
+    }
+  },
+  "derived": {
+    "note": "Calculated from datasheet limits, not measured. Both figures used below are printed without a qualifier — neither is stated as average power or as OMA — so the subtraction is only valid if the two mean the same quantity, which the datasheet does not say. Weaker evidence than the same arithmetic on the CWDM4 sibling, where both rows are labelled OMA.",
+    "link_budget_per_lane_db": {
+      "value": 8.0,
+      "formula": "tx.launch_power_per_lane_dbm.min - rx.sensitivity_dbm_max = -4 - (-12.0). Per lane, at a 5E-5 pre-FEC BER."
+    },
+    "comparison_note": "The CWDM4 sibling Q28SSLOCQD002CGP reaches the same 2 km with a 6.0 dB unstressed OMA budget and 3.3 dB stressed. This part shows 8.0 dB on unqualified figures and publishes no stressed sensitivity at all, so the two numbers are not comparable and the apparent 2 dB advantage should not be quoted. What is comparable: the CWDM4 needs one fibre pair and a CWDM-grade transmitter, this needs eight fibres and four identical 1310 nm DMLs.",
+    "back_to_back_note": "Maximum launch is +2 dBm and the receiver damage threshold is +3.0 dBm, so two of these modules on a short patch cord will not destroy each other — 1 dB of headroom. That is the opposite of the O-band xWDM family here, whose damage threshold sits below its own minimum launch. But no overload figure is published, so the shortest workable link is unspecified: the receiver is guaranteed not to be damaged up to +3.0 dBm and guaranteed to work only down at -12.0 dBm, with nothing said about the range between. A short link needs attenuation of an amount the datasheet does not state.",
+    "los_note": "LOS de-asserts at -12.5 dBm or below while sensitivity is guaranteed only to -12.0 dBm. The ordering is the usual one and not a fault — LOS should clear before the receiver gives up — but it means a cleared LOS is not a statement that the link is inside its specified range. There is a 0.5 dB window where the module reports signal present and is not guaranteed to receive it.",
+    "msa_channel_insertion_loss_db": {
+      "value": null,
+      "source": "No MSA is claimed for the optical interface and the 100G PSM4 MSA does not cover 2 km in any case, so there is no document to cite for a channel allowance. The 8.0 dB above has to carry the fibre, both MPO ferrules and any patch panel."
+    }
+  },
+  "measured_batches": [],
+  "compliance": [
+    "RoHS 6/6",
+    "Class 1 laser safety certified (as stated on the datasheet, no standard cited)"
+  ],
+  "coding": {
+    "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
+    "programmable": true
+  },
+  "product_url": null,
+  "last_updated": "2026-09-18"
+}

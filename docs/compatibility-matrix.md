@@ -243,6 +243,7 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLOLQE040CGP](./modules/Q28SSLOLQE040CGP.md) | Viavi | - | ➖ untested |
 | [Q28SSLOLQL080CGP](./modules/Q28SSLOLQL080CGP.md) | GBC Photonics | Q28SSLOLQL080CGP | ✅ compatible |
 | [Q28SSLOLQL080CGP](./modules/Q28SSLOLQL080CGP.md) | Cisco | - | ➖ untested |
+| [Q28SSMOBQD002CGP](./modules/Q28SSMOBQD002CGP.md) | GBC Photonics | - | ➖ untested |
 | [QDDSSL75TEDSHCGP](./modules/QDDSSL75TEDSHCGP.md) | Cisco | QDD-400G-ZR-S | ➖ untested |
 | [QDDSSLOCQE002CGP](./modules/QDDSSLOCQE002CGP.md) | GBC Photonics | QDDSSLOCQE002CGP | ✅ compatible |
 | [QDDSSLOCQE002CGP](./modules/QDDSSLOCQE002CGP.md) | Ciena | 160-9600-900 | ➖ untested |

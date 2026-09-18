@@ -28,7 +28,7 @@ Sixteen characters, in this order:
 | 4 | Data rate | `S` single rate — 400GbE or 200GbE or 100GbE or 40GbE or 25GbE · `D` dual rate — 400GbE/200GbE, 100GbE/OTU4, 40GbE/OTU3, or 10/25GbE · `M` multi rate |
 | 5 | Medium type | `S` single-mode · `M` multimode · `U` universal (MM/SM) · `C` copper |
 | 6 | Connector type | `L` LC/UPC · `S` SC/UPC · `M` MPO/MPT · `R` RJ45 · `F` fixed · `C` CS |
-| 7-8 | Bandwidth | `85` 850 nm · `OC` CWDM (1271, 1291, 1311, 1331 nm) · `OL` LAN-WDM (1295.56, 1300.05, 1304.58, 1309.14 nm) · `OB` one wavelength in the O-band (1260-1360 nm) · `AL`/`BL` 4WDM-20 BiDi A/B side · `AB`/`BB` single lambda BiDi A/B side · `xx` CWDM single lambda · DWDM tunable codes `06`, `12`, `25`, `50`, `00` · WDM `27` 1270 nm, `33` 1330 nm |
+| 7-8 | Bandwidth | `85` 850 nm · `OC` CWDM (1271, 1291, 1311, 1331 nm) · `OL` LAN-WDM (1295.56, 1300.05, 1304.58, 1309.14 nm) · `OB` one wavelength in the O-band (1260-1360 nm) · `AL`/`BL` 4WDM-20 BiDi A/B side · `AB`/`BB` single lambda BiDi A/B side · `xx` CWDM single lambda · DWDM tunable codes `06`, `12`, `25`, `50`, `75`, `00` · WDM `27` 1270 nm, `33` 1330 nm |
 | 9 | Transmission method | `S` single lambda · `Q` 4 lasers · `C` CWDM · `T` tunable · `W` WDM |
 | 10 | Laser type | `V` VCSEL · `E` EML · `D` DFB/DML · `H` high power · `L` low power consumption · `0` no laser |
 | 11-13 | Distance | multimode: `007` 70 m, `010` 100 m, `015` 150 m, `030` 300 m — single-mode: `0.5` 500 m, `002` 2 km, `010` 10 km, `020` 20 km, `025` 25 km, `040` 40 km, `080` 80 km — cables: `0.5` to `030` in metres — ACO/DCO: `DLH`, `DSH`, `AMH`, `ASH` |
@@ -54,6 +54,20 @@ list, and each appears to enumerate the range its own series covers. So a code a
 one page is not evidence that it is unused — check the legend on the datasheet of the part
 in hand before concluding that a field is invalid.
 
+The QSFP28 datasheet v.221026.01L settles that last point with a direct counter-example from
+the same series. Its distance list carries `0.5` (500 m), `007` (70 m) and `020` (20 km) — the
+three codes v.201029.02H omits — so the omission belongs to that one older revision and not to
+the QSFP28 series. Its module-type list also adds three breakout codes absent from the table
+above: **`Q05`** QSFP-DD 400G to 2x QSFP56 200G, **`Q55`** QSFP-DD 400G to 8x SFP56 50G, and
+**`QQ2`** QSFP-DD 200G to 2x QSFP28 100G. No part in this dataset uses any of them.
+
+**Codes read differently across revisions, unresolved.** The legend is a small graphic and
+three entries do not read the same way on every copy: the QSFP-DD 2x100G and 2x200G module
+types appear as `Q0D`/`Q4D` on one page and `Q2D`/`4QD` on another, and the 100 GHz tunable
+spacing appears as `00` on one and `80` on another. Nothing in `data/modules/` uses any of
+these six codes, so no record depends on which reading is right. They are flagged rather than
+picked, and the table above keeps the earlier reading.
+
 ## Decoded against the dataset
 
 Every module in `data/modules/` decodes without contradiction. Checked
@@ -75,6 +89,7 @@ Every module in `data/modules/` decodes without contradiction. Checked
 | `Q28SSLOBSE0-5CGP` | 100GBASE-DR | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | **500 m** |
 | `Q28SSLOBSE010CGP` | 100G-LR1 | QSFP28 | single-mode | LC/UPC | O-band, 1 λ | single lambda | EML | 10 km |
 | `Q28SSLOCQD002CGP` | 100G-CWDM4 | QSFP28 | single-mode | LC/UPC | CWDM | 4 | DFB/DML | 2 km |
+| `Q28SSMOBQD002CGP` | 100G PSM | QSFP28 | single-mode | **MPO/MPT** | O-band, 1 λ | 4 | DFB/DML | 2 km |
 | `Q28SSLOLQL080CGP` | 100G-ZR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | **L*** | 80 km |
 | `Q28SSLOLQE040CGP` | 100G-4WDM-40 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 40 km |
 | `Q28SSLOLQE020CGP` | 100G-eLR4 | QSFP28 | single-mode | LC/UPC | LAN-WDM | 4 | EML | 20 km |

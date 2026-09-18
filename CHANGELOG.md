@@ -3,6 +3,40 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.46.0] - 2026-09-18
+
+### Added
+- **New module `Q28SSMOBQD002CGP`** — QSFP28 parallel single-mode, four lanes at 1310 nm on MPO, 2 km, NRZ, DML + PIN, host FEC required. Thirty-first module.
+- Its register: one row. No OEM class file — the list names no part numbers at all.
+
+### A third state for a published list
+- A full list here names six or seven host vendors. `QDDSSMOBQE002CGP` publishes a compatibility section with nothing in it, not even a native row — settled in 0.37.0 as a published empty list. **This page publishes the native GBC row and writes N/A where the part number goes.**
+- The native row is graded `untested`, not `compatible`. On every other list the native row earns `compatible` by naming the part it codes for; this one names nothing. The factory default presumably works — it is the factory default — but nothing published says so, and the register should not claim more than the page does.
+
+### The standards claim does not resolve
+- The feature list reads "Compliant to IEEE 802.3bm 100GBASE PSM IR4". **That string does not name anything this dataset can verify.** IEEE 802.3bm is the multimode 100GBASE-SR4 amendment; there is no IEEE PMD named PSM, parallel single-mode 100G being an MSA arrangement; and IR4 is not an IEEE 100G designation in anything held here.
+- The reach compounds it. The 100G PSM4 MSA — the document this module's shape belongs to — is a **500 m** specification, and this part claims 2 km. So it is not a PSM4 MSA module either, whatever the market calls the shape.
+- Recorded as printed, `ieee` left null, with the reasoning stated. The practical consequence for a buyer: pairing this with another vendor's 500 m PSM4 part over 2 km is underwritten by no document. Worth asking GBC what the intended reference is before quoting it.
+
+### Four datasheet defects
+- The **transmitter eye mask row prints its own placeholder**: the cell reads `{X1,X2,X3,Y1,Y2,Y3}` where six numbers belong. The mask is unspecified. Recorded null.
+- The extinction ratio row **points at a note 2 that does not exist** — only note 1 is printed. Second orphaned note reference here, after the LR1 sheet's note 4.
+- The applications list claims **InfiniBand QDR and DDR**, which are 40 Gb/s and 20 Gb/s QSFP-generation rates. This is a QSFP28 at 25.78125 Gb/s per lane and the operating conditions table gives that one rate. Reads as carried over from a QSFP+ document.
+- **No receiver overload figure.** The receiver is guaranteed undamaged to +3.0 dBm and guaranteed to work at -12.0 dBm, with nothing said between. The shortest workable link is unspecified.
+
+### Product page: the Duplex label again
+- The page prints "Typ modułu: Duplex" and "Typ transmisji: Duplex" for a four-lane parallel module, two rows above a connector row that correctly says MPO. A buyer reading those rows and ordering LC patch cords gets a module that cannot be connected. **Fourth parallel part in this dataset labelled Duplex**, after the DR4 and SR4 pages.
+
+### Three 2 km parts, none interoperable
+- `Q28SSLOCQD002CGP` is CWDM4 on an LC pair, four wavelengths multiplexed. This module is one wavelength on eight fibres. `QDDSSMOBQE002CGP` is 400G DR4, also parallel MPO. The part numbers say it: this one and the CWDM4 differ only at the connector position (`M` against `L`) and the bandwidth field (`OB` against `OC`); this one and the DR4 differ only at module type (`Q28` against `QDD`) and laser type (`D` against `E`). Recorded as `interoperability_note`.
+- The 8.0 dB budget derived here is **not** comparable with the CWDM4's 6.0 dB: both of this datasheet's power figures are printed without a qualifier — neither says average or OMA — where the CWDM4's are labelled OMA. The apparent 2 dB advantage should not be quoted.
+
+### Reference file
+- New legend revision `v.221026.01L` recorded. It settles an open point: its distance list carries `0.5`, `007` and `020`, the three codes `v.201029.02H` omits, so that omission belongs to one revision and not to the QSFP28 series.
+- Three breakout module-type codes added: `Q05`, `Q55`, `QQ2`. No part here uses them.
+- Fixed an inconsistency in this file: the Bandwidth row of the fields table omitted the `75` GHz tunable code that the tunable section discusses and `QDDSSL75TEDSHCGP` actually uses.
+- Flagged six codes that read differently across legend copies (`Q0D`/`Q2D`, `Q4D`/`4QD`, `00`/`80`). No module depends on which reading is right, so they are flagged rather than picked.
+
 ## [0.45.0] - 2026-09-18
 
 ### Added
