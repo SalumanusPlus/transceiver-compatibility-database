@@ -14,6 +14,7 @@ QSFP28 BiDi TX: 1331nm 20km LC SINGLE RATE 100GbE Single Mode EML+PIN
 | Lanes x rate | 1 x 106.25 Gb/s (PAM4) |
 | Transmitter / receiver | EML / PIN |
 | Product page conflict | transmit wavelength — page says 1310 nm, datasheet says 1331 nm; the datasheet is followed |
+| Product page conflict | operating case temperature — page says -5 to 75 C, datasheet says 0 to 70 C; the datasheet is followed |
 | BiDi | side B · TX 1331.0 nm · RX 1271.0 nm · pairs with Q28SSLABWE020CGP |
 | Fiber / reach | SMF 9/125 um / SMF 20000 m |
 | Connector | LC simplex |
@@ -65,17 +66,25 @@ No measured batches published yet. Values below are datasheet limits.
 
 ## Coding compatibility register
 
-Source: No coding data is held for this module. It arrived with a datasheet and no compatibility list, and it is not in the GBC Photonics coding register snapshot of 2026-07-03. An empty register is published rather than an assumed one. Snapshot 2026-09-17.
+Source: Compatibility list published on the Salumanus product page for this module, read 2026-09-18. Not the GBC Photonics coding register snapshot of 2026-07-03: no register row ids, no lab or field confirmation, so every row is status=untested. Four entries, none carrying a part number, and no GBC Photonics native row — the second register in this dataset without one, after the 40 km BiDi A-side. Read this list against the A-side's: they differ, and for a BiDi part that matters. See pair_coverage_note on the module record. Snapshot 2026-09-18.
 
 | Host vendor | OEM part number | Status | Notes |
 |---|---|---|---|
+| Cisco | - | ➖ untested | Listed with no Cisco part number. |
+| Dell | - | ➖ untested | Listed with no Dell part number. |
+| Extreme | - | ➖ untested | Listed with no Extreme part number. |
+| Huawei | - | ➖ untested | Listed as a generic 100G QSFP28 port with no separate Huawei part number. |
 
 ## Host models with matching ports
 
-Models whose device-type definition lists QSFP28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
+Models whose device-type definition lists 100gbase-x-qsfp28 ports (netbox devicetype-library). A row means: port type matches and a coding for this vendor exists in the register. It is not a test result; tested models are in the test records.
 
 | Host vendor | Coding | Models | Ports | Tested |
 |---|---|---|---|---|
+| [Cisco](../hosts/cisco.md) | ➖ untested | 54 | 814 | - |
+| [Dell](../hosts/dell.md) | ➖ untested | 11 | 99 | - |
+| [Extreme Networks](../hosts/extreme.md) | ➖ untested | 34 | 336 | - |
+| [Huawei](../hosts/huawei.md) | ➖ untested | 20 | 192 | - |
 
 ## Test records
 

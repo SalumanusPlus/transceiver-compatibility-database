@@ -3,6 +3,23 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.25.0] - 2026-09-18
+
+### Added
+- Coding register for `Q28SSLBBWE020CGP`, the 20 km BiDi B-side: 4 rows from the product page list read 2026-09-18, all `untested`, none carrying a part number, and no GBC Photonics native row — the second register here without one. The 20 km BiDi pair is now complete in the dataset, records and registers both.
+
+### The two halves of one pair are listed against different hosts
+- The A-side names Arista, Cisco, Dell, Extreme, Huawei and a native GBC row. The B-side names Cisco, Dell, Extreme and Huawei. **A BiDi link needs one module of each side, so the coding that counts is the coding both halves have** — and on the published evidence an Arista-coded pair cannot be completed, because only one half of it is listed as coded.
+- Absence from a list is not proof a coding does not exist; the lists simply do not say. But a buyer working from them should order against the intersection — Cisco, Dell, Extreme, Huawei — and ask about Arista before committing. Neither page carries this comparison. It is visible only with both halves in one dataset, which is what this dataset is for.
+- Recorded as `pair_coverage_note` on both records.
+
+### The page revision reached both halves, identically
+- Release 0.24.0 asked whether the revision seen on the A-side page had reached the B-side. It had, on the same day and in the same three ways: module type and transmission type corrected from "Duplex" to "BiDi (WDM)" and "Simplex"; operating case temperature changed from a correct 0 to 70 C to an incorrect **-5 to 75 C**; transmit wavelength left at 1310 nm against a datasheet 1331 nm.
+- Two fixes, one regression and the link-stopping error untouched — on both halves, in one edit. Whoever revised these pages had them open together and did not reach the wavelength row.
+
+### Still empty
+- Fourteen registers, of 25 modules.
+
 ## [0.24.0] - 2026-09-18
 
 ### Added

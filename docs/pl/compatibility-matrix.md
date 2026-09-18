@@ -85,6 +85,10 @@ Vendor-declared coding status per module (not a test result). Details and notes 
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Huawei | - | ➖ nietestowany |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Juniper | 740-173676 (QSFP-100G-ERBD-U) | ➖ nietestowany |
 | [Q28SSLABWE040CGP](../modules/Q28SSLABWE040CGP.md) | Nokia | - | ➖ nietestowany |
+| [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Cisco | - | ➖ nietestowany |
+| [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Dell | - | ➖ nietestowany |
+| [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Extreme | - | ➖ nietestowany |
+| [Q28SSLBBWE020CGP](../modules/Q28SSLBBWE020CGP.md) | Huawei | - | ➖ nietestowany |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Ciena | 160-9433-900 | ✅ kompatybilny |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Cisco | QSFP-100G-LR-S | ✅ kompatybilny |
 | [Q28SSLOBSE010CGP](../modules/Q28SSLOBSE010CGP.md) | Edgecore | - | ✅ kompatybilny |
