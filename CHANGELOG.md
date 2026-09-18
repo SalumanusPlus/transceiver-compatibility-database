@@ -3,6 +3,16 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [0.19.1] - 2026-09-18
+
+### Fixed
+- Each of the eight O-band xWDM channel records now cites the datasheet copy linked from its own product page. All eight were citing the 91 ch copy, because that was the page which reached this dataset first.
+- Salumanus hosts the one document eight times, once per channel page. All eight copies verified byte-identical on 2026-09-18: 309689 bytes, SHA-256 `b769cb05251d8e90…`. The source note on each record says so, so a reader comparing two URLs does not go looking for a difference that is not there.
+- Six of the eight URLs were derived from the two that were known — the numeric identifiers advance by one per channel in catalogue order, with a constant offset of 19382 between the two numbers — and the remaining two were found by search: the first two channels carry `-100000-` where the rest carry `-100001-`. Every one was fetched and checked rather than assumed.
+
+### Not changed
+- No parameter moved. `Q28SSL105E025CGP`, the channel this release was prompted by, was already recorded in 0.18.0 together with the other seven; its datasheet is the same document under a different URL.
+
 ## [0.19.0] - 2026-09-18
 
 ### Added

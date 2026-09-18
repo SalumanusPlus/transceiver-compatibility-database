@@ -87,8 +87,8 @@
   },
   "humidity_note": "Stated as non-condensing.",
   "datasheet": {
-    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-o-band-25km-lc-single-rate-10-13979-100001-33361.pdf",
-    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers all eight channels of the family. Copyright notice reads 2020 while the revision string is dated 2022-05-19.",
+    "source": "https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-o-band-25km-lc-single-rate-10-13981-100001-33363.pdf",
+    "source_note": "GBC Photonics datasheet, copy hosted by Salumanus. One document covers all eight channels of the family, and Salumanus hosts it eight times, once under each channel's product page. All eight copies are byte-identical — 309689 bytes, SHA-256 b769cb05251d8e90..., checked 2026-09-18 — and differ only in the numeric identifiers in the file name. Each record cites the copy linked from its own product page. Copyright notice reads 2020 while the revision string is dated 2022-05-19.",
     "revision": "v.220519.01A",
     "retrieved": "2026-09-17",
     "supply_voltage_v": {
