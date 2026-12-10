@@ -4,6 +4,7 @@ QSFP28 SWDM4 850nm 100m LC SINGLE RATE 100GbE Multi Mode VCSEL+PIN
 
 - Source: [`data/modules/Q28SML85QV010CGP.json`](../../data/modules/Q28SML85QV010CGP.json)
 - Datasheet: [v.220809.02F](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-swdm4-850nm-100m-lc-single-ra-13928-100001-33352.pdf) (retrieved 2026-09-17)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/2115-qsfp28-swdm4.html
 
 ## Datasheet
 

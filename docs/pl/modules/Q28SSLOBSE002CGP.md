@@ -6,6 +6,7 @@ QSFP28 SINGLE LAMBDA FR1 1310 nm 2km LC SINGLE RATE 100GbE Single Mode EML
 
 - Źródło: [`data/modules/Q28SSLOBSE002CGP.json`](../../../data/modules/Q28SSLOBSE002CGP.json)
 - Karta katalogowa: [v.201223.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-single-lambda-fr1-1310nm-2km-2523-100000-22982-2.pdf) (retrieved 2026-09-18)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/1645-qsfp28-fr1.html
 
 ## Karta katalogowa
 

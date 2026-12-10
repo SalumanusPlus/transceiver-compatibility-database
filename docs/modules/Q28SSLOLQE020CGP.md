@@ -4,6 +4,7 @@ QSFP28 eLR4 1310nm 20km LC SINGLE RATE 100GbE Single Mode EML+PIN
 
 - Source: [`data/modules/Q28SSLOLQE020CGP.json`](../../data/modules/Q28SSLOLQE020CGP.json)
 - Datasheet: [v.210414.01H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-elr4-1310nm-20km-lc-single-ra-2513-100000-22991.pdf) (retrieved 2026-09-17)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/1649-qsfp28-elr4.html
 
 ## Datasheet
 
