@@ -6,6 +6,7 @@ QSFP-DD ER8 1310nm 40km LC SINGLE RATE 400GbE Single Mode EML
 
 - Źródło: [`data/modules/QDDSSLOLOE040CGP.json`](../../../data/modules/QDDSSLOLOE040CGP.json)
 - Karta katalogowa: [v.210401.01H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-er8-1310nm-40km-lc-single-ra-2516-100000-23001.pdf) (retrieved 2026-09-18)
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp-dd-400g/1658-qsfp-dd-er8.html)
 
 ## Karta katalogowa
 
