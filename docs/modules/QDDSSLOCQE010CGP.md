@@ -4,6 +4,7 @@ QSFP-DD LR4 1310nm 10km LC SINGLE RATE 400GbE Single Mode EML
 
 - Source: [`data/modules/QDDSSLOCQE010CGP.json`](../../data/modules/QDDSSLOCQE010CGP.json)
 - Datasheet: [v.230320.02E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-lr4-1310nm-10km-lc-single-ra-14251-100000-22993.pdf) (retrieved 2026-09-17)
+- [Product page · GBC Photonics](https://gbcphotonics.com/en/qsfp-dd-400g/1650-qsfp-dd-lr4.html)
 
 ## Datasheet
 

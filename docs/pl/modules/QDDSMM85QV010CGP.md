@@ -6,6 +6,7 @@ QSFP-DD SR8 850nm 100m MPO SINGLE RATE 400GbE Multi Mode VCSEL
 
 - Źródło: [`data/modules/QDDSMM85QV010CGP.json`](../../../data/modules/QDDSMM85QV010CGP.json)
 - Karta katalogowa: [v.210331.01H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-sr8-850nm-100m-mpo-single-ra-2514-100000-23000-2.pdf) (retrieved 2026-09-18)
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp-dd-400g/1657-qsfp-dd-sr8.html)
 
 ## Karta katalogowa
 

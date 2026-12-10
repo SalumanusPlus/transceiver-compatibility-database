@@ -6,7 +6,7 @@ QSFP28 LR4 1310nm 10km LC, single rate 100GbE, single-mode, EML transmitter + PI
 
 - Źródło: [`data/modules/Q28SSLOLQE010CGP.json`](../../../data/modules/Q28SSLOLQE010CGP.json)
 - Karta katalogowa: [v.221114.01H](https://gbcphotonics.com/index.php?controller=attachment&id_attachment=499) (retrieved 2026-09-17)
-- Product page: https://gbcphotonics.com/en/qsfp28-100g/2143-qsfp28-lr4.html
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp28-100g/2143-qsfp28-lr4.html)
 - Reviewed by: Maciej Pałka (engineer, SalumanusPlus), 2026-09-17, scope: datasheet transcription and coding register
 
 ## Karta katalogowa

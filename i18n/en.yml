@@ -19,6 +19,7 @@ labels:
   notes: Notes
   source: Source
   datasheet: Datasheet
+  product_page: Product page
   derived: Derived values (calculated, not measured)
   measured_batches: Measured batches
   no_measurements: No measured batches published yet. Values below are datasheet limits.

@@ -200,7 +200,7 @@
     "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
     "programmable": true
   },
-  "product_url": null,
+  "product_url": "https://gbcphotonics.com/en/qsfp-dd-400g/1656-qsfp-dd-lr8.html",
   "last_updated": "2026-09-18",
   "sibling_note": "QDDSSLOLOE040CGP, added in release 0.53.0, differs from this part in **one character** — the distance field, 040 against 010 — and its datasheet is dated one day later, v.210401.01H against v.210331.01H. It carries a receiver table with the same parameter vocabulary as this one and coherent values throughout. One detail localises the fault in this record's table: the literal token RS with its defining note sits on the **Receiver sensitivity** row on that sheet and on the **Receive Power (OMAouter)** row on this one, so the labels and values here are displaced relative to one another rather than the values being individually wrong. **No figure from that document is carried across to this record** — 10 km and 40 km do not share a receiver, and this record still derives no link budget. What it does give is a concrete repair template: GBC Photonics has a coherent sheet of the same family, one day younger, to correct this one against."
 }

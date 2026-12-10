@@ -3,6 +3,13 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [Unreleased]
+
+- Link 12 catalog records to their matching GBC Photonics product pages.
+- Add external references, an evidence review workflow, and a first Cisco
+  Catalyst 9500 lab candidate. Add date and port fields to the community form.
+- Bring the README counts and citation metadata up to the v0.61.0 baseline.
+
 ## [0.61.0] - 2026-09-18
 
 ### Added

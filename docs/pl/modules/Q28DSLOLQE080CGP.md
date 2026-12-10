@@ -6,6 +6,7 @@ QSFP28 ZR4 1310nm 80km LC DUAL RATE 100GbE/OTU4 Single Mode EML+PIN SOA
 
 - Źródło: [`data/modules/Q28DSLOLQE080CGP.json`](../../../data/modules/Q28DSLOLQE080CGP.json)
 - Karta katalogowa: [v.230623.01H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-zr4-1310nm-80km-lc-dual-rate-14274-100000-33410.pdf) (retrieved 2026-09-18)
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp28-100g/2153-qsfp28-zr4.html)
 
 ## Karta katalogowa
 

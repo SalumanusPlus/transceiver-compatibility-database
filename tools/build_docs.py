@@ -120,7 +120,8 @@ def module_page(lang, L, m):
     s += ["", f"{m.get('description', '')}", "",
           f"- {lb['source']}: [`data/modules/{m['id']}.json`]({up}/../data/modules/{m['id']}.json)",
           f"- {lb['datasheet']}: [{m['datasheet']['revision']}]({m['datasheet']['source']}) (retrieved {m['datasheet']['retrieved']})",
-          (f"- Product page: {m['product_url']}" if m.get("product_url") else "")]
+          (f"- {link(lb['product_page'] + ' · ' + m['vendor'], m['product_url'])}"
+           if m.get("product_url") else "")]
     for rv in m.get("reviewed_by", []):
         s.append(f"- Reviewed by: {esc(rv.get('by'))} ({esc(rv.get('role'))}), {rv.get('date')}, scope: {esc(rv.get('scope'))}")
     s.append("")

@@ -6,6 +6,7 @@ QSFP-DD 4xFR1 1310nm 2km MPO SINGLE RATE 4x100GbE Single Mode EML
 
 - Źródło: [`data/modules/QDDSSMOBQE002CGP.json`](../../../data/modules/QDDSSMOBQE002CGP.json)
 - Karta katalogowa: [v.210218.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-4xfr1-1310nm-2km-mpo-single-13902-100000-22998.pdf) (retrieved 2026-09-17)
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp-dd-400g/1655-qsfp-dd-4xfr1.html)
 
 ## Karta katalogowa
 

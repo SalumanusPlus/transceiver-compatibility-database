@@ -19,6 +19,7 @@ labels:
   notes: Anmerkungen
   source: Quelle
   datasheet: Datenblatt
+  product_page: Produktseite
   derived: Abgeleitete Werte (berechnet, nicht gemessen)
   measured_batches: Gemessene Chargen
   no_measurements: Noch keine gemessenen Chargen veröffentlicht. Die Werte unten sind Datenblattgrenzen.

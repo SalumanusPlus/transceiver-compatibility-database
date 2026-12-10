@@ -6,6 +6,7 @@ QSFP28 BiDi TX: 1270nm 10km LC SINGLE RATE 100GbE Single Mode EML+PIN
 
 - Źródło: [`data/modules/Q28SSLABWE010CGP.json`](../../../data/modules/Q28SSLABWE010CGP.json)
 - Karta katalogowa: [v.221006.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-bidi-tx-1270nm-10km-lc-single-14023-100000-33395.pdf) (retrieved 2026-09-17)
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp28-100g/2144-qsfp28-bidi.html)
 
 ## Karta katalogowa
 

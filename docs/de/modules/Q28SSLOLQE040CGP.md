@@ -6,6 +6,7 @@ QSFP28 ER4 4WDM 1310nm 40km LC SINGLE RATE 100GbE Single Mode EML+APD
 
 - Quelle: [`data/modules/Q28SSLOLQE040CGP.json`](../../../data/modules/Q28SSLOLQE040CGP.json)
 - Datenblatt: [v.210316.02H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-er4-4wdm-1310nm-40km-lc-singl-14008-100001-22987.pdf) (retrieved 2026-09-18)
+- [Produktseite · GBC Photonics](https://gbcphotonics.com/en/qsfp28-100g/2142-qsfp28-er4.html)
 
 ## Datenblatt
 

@@ -6,6 +6,7 @@ QSFP28 LR4 1310nm 10km LC SINGLE RATE 100GbE Single Mode DML+PIN
 
 - Quelle: [`data/modules/Q28SSLOLQD010CGP.json`](../../../data/modules/Q28SSLOLQD010CGP.json)
 - Datenblatt: [v.200903.01](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-lr4-1310nm-10km-lc-single-rat-2372-100000-20638.pdf) (retrieved 2026-09-18)
+- [Produktseite · GBC Photonics](https://gbcphotonics.com/en/qsfp28-100g/1472-qsfp28-lr4.html)
 
 ## Datenblatt
 

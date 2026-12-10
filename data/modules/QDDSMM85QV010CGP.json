@@ -173,6 +173,6 @@
     "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
     "programmable": true
   },
-  "product_url": null,
+  "product_url": "https://gbcphotonics.com/en/qsfp-dd-400g/1657-qsfp-dd-sr8.html",
   "last_updated": "2026-09-18"
 }

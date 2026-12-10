@@ -4,6 +4,7 @@ QSFP-DD LR8 1310nm 10km LC SINGLE RATE 400GbE Single Mode EML
 
 - Source: [`data/modules/QDDSSLOLOE010CGP.json`](../../data/modules/QDDSSLOLOE010CGP.json)
 - Datasheet: [v.210331.01H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-lr8-1310nm-10km-lc-single-ra-2515-100000-22999.pdf) (retrieved 2026-09-18)
+- [Product page · GBC Photonics](https://gbcphotonics.com/en/qsfp-dd-400g/1656-qsfp-dd-lr8.html)
 
 ## Datasheet
 

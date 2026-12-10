@@ -177,7 +177,7 @@
     "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
     "programmable": true
   },
-  "product_url": null,
+  "product_url": "https://gbcphotonics.com/en/qsfp28-100g/1503-qsfp28-cwdm4.html",
   "last_updated": "2026-09-18",
   "sibling_note": "Q28SSLOCQD002CGE, added in release 0.50.0, is identical in every position of the part number except the last two characters — GP here, GE there for the Ethernet Line. Same interface, same maker, two product lines. Every transmitter figure the two datasheets share is identical and both give a 6.0 dB unstressed OMA budget. The difference is in what the other document does not publish: no stressed receiver sensitivity, no stressed receive eye mask, no VECP, no J2/J4 jitter, no OMA-minus-TDP limit and no electrical characteristics table at all. The 3.3 dB stressed budget derived on this record has no counterpart there and must not be read across. Nor should this module's nineteen graded register rows: that part has a one-row published list."
 }

@@ -7,7 +7,7 @@ Data licensed CC BY 4.0, tooling MIT.
 
 [![Validate](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml/badge.svg)](https://github.com/SalumanusPlus/transceiver-compatibility-database/actions/workflows/validate.yml)
 
-**Last data update:** 2026-09-17 · **Modules:** 6 · **Platforms:** 9 · **Test records:** 11 · **Coding records:** 101 · **OEM part numbers:** 137 · **Host models:** 560 (20 vendors, QSFP28 and QSFP-DD)
+**Dataset v0.61.0** (2026-09-18) · **Modules:** 46 · **Platforms:** 9 · **Test records:** 11 · **Coding records:** 305 · **OEM part numbers:** 182 · **Host models:** 560 (26 vendor/form-factor files, QSFP28 and QSFP-DD)
 
 ## What is in here
 
@@ -98,14 +98,30 @@ off in `i18n/<lang>.yml`.
 
 See [CITATION.cff](CITATION.cff). Short form:
 
-SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.8.0.
+SalumanusPlus Engineering (2026). Transceiver Compatibility Database, v0.61.0.
 https://github.com/SalumanusPlus/transceiver-compatibility-database
+
+## External references
+
+- **GBC Photonics** provides the manufacturer's catalogs for
+  [100G QSFP28](https://gbcphotonics.com/en/22-qsfp28-100g) and
+  [400G QSFP-DD](https://gbcphotonics.com/en/76-qsfp-dd-400g). Individual
+  module pages link to the matching manufacturer product page when available.
+  Use the cited datasheet revision for the parameters in this dataset.
+- **Fibermarkt** describes its own coding checks and verification workflow for
+  modules sold through its store. The page provides testing context for that
+  catalog. [How Fibermarkt tests optical modules (Polish)](https://fibermarkt.com/pl/jak-testujemy-moduly)
+- **Wikipedia** provides terminology for
+  [pluggable transceiver form factors](https://en.wikipedia.org/wiki/Small_Form-factor_Pluggable)
+  and [100 Gigabit Ethernet](https://en.wikipedia.org/wiki/100_Gigabit_Ethernet).
+  Follow the primary references for specifications and use test records for
+  interoperability claims.
 
 ## Contributing
 
 Compatibility reports from users are welcome through the issue form. They are
 merged as `source: community` and kept separate from our own measurements.
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the weekly evidence review and test intake.
 
 ## Licence
 

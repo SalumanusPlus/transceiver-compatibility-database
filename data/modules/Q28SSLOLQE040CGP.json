@@ -145,6 +145,6 @@
       "note": "The page's product code and the datasheet both read Q28SSLOLQE040CGP, with E. The GBC Photonics row of its own compatibility list reads Q28SSLOLQD040CGP, with D. The difference is at position 10 and nowhere else — the laser field, where E is EML and D is DFB/DML, and the datasheet says EML+APD. This is the second page in this dataset to write this module family's part number two ways in that exact field, after Q28SSLOLQL080CGP, whose key features line says E where its product code says L. Two independent instances in one position make it a pattern rather than a typo. A part number copied from the compatibility row is a different sixteen-character code; order against the product code."
     }
   ],
-  "product_url": null,
+  "product_url": "https://gbcphotonics.com/en/qsfp28-100g/2142-qsfp28-er4.html",
   "last_updated": "2026-09-18"
 }
