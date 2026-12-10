@@ -6,6 +6,7 @@ QSFP-DD FR4 CWDM (1270/1290/1310/1330nm) 2km LC SINGLE RATE 400GbE Single Mode E
 
 - Źródło: [`data/modules/QDDSSLOCQE002CGP.json`](../../../data/modules/QDDSSLOCQE002CGP.json)
 - Karta katalogowa: [v.210105.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-fr4-1310nm-2km-lc-single-rat-2517-100000-22995.pdf) (retrieved 2026-09-18)
+- [Strona produktu · GBC Photonics](https://gbcphotonics.com/en/qsfp-dd-400g/1652-qsfp-dd-fr4.html)
 
 ## Karta katalogowa
 

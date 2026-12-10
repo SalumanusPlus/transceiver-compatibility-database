@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. Reports are added as `source: community` records. Please paste raw CLI output; it is the part that makes the record usable.
+        Reports are reviewed as `source: community` records. Paste the actual CLI output and redact customer names, credentials, management addresses, and device identifiers that are private.
   - type: input
     id: module
     attributes:
@@ -35,12 +35,22 @@ body:
       placeholder: IOS-XE 17.12.3
     validations:
       required: true
+  - type: input
+    id: test_date
+    attributes:
+      label: Date observed
+      placeholder: YYYY-MM-DD or YYYY-MM if only the month is known
+  - type: input
+    id: port
+    attributes:
+      label: Port and port mode, if known
+      placeholder: Port identifier, standalone or breakout, and configured speed
   - type: dropdown
     id: result
     attributes:
       label: Result
       options:
-        - pass (link up, DDM readable, no errors)
+        - pass (link up, DDM readable, no errors observed)
         - partial (link up, but something is off, explain below)
         - fail (no link or module rejected)
     validations:
@@ -57,7 +67,7 @@ body:
     id: notes
     attributes:
       label: Notes
-      description: Peer device, fibre length, any non-default configuration, how long the link was observed.
+      description: Include the peer optics, fiber type and length, any non-default configuration, and how long you observed the link.
   - type: checkboxes
     id: consent
     attributes:

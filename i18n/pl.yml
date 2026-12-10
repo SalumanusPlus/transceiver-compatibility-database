@@ -19,6 +19,7 @@ labels:
   notes: Uwagi
   source: Źródło
   datasheet: Karta katalogowa
+  product_page: Strona produktu
   derived: Wartości wyliczone (nie zmierzone)
   measured_batches: Zmierzone partie
   no_measurements: Brak opublikowanych pomiarów partii. Poniższe wartości to limity z karty katalogowej.
