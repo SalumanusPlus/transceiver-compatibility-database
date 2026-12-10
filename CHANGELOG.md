@@ -3,6 +3,10 @@
 All notable changes to the dataset. Format follows Keep a Changelog; versions
 follow SemVer (major = schema break, minor = new records, patch = corrections).
 
+## [Unreleased]
+
+- Add verified GBC Photonics catalog links for `Q28SML85QV010CGP`, `Q28SSLOLQE020CGP`, `Q28SSLOBSE002CGP`, `Q28DSLOLQE010CGP`, `Q28DSLOLQE025CGP`.
+
 ## [0.61.0] - 2026-09-18
 
 ### Added

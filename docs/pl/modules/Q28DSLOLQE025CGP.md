@@ -6,6 +6,7 @@ QSFP28 eLR4 1310nm 25km LC DUAL RATE 100GbE/OTU4 Single Mode EML+PIN
 
 - Źródło: [`data/modules/Q28DSLOLQE025CGP.json`](../../../data/modules/Q28DSLOLQE025CGP.json)
 - Karta katalogowa: [v.200917.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-elr4-1310nm-25km-lc-dual-rate-2332-100000-22334.pdf) (retrieved 2026-09-18)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/1505-qsfp28-elr4.html
 
 ## Karta katalogowa
 
