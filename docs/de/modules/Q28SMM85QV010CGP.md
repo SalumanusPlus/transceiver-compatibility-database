@@ -6,6 +6,7 @@ QSFP28 SR4 850nm 100m MPO SINGLE RATE 100GbE Multi Mode VCSEL+PIN
 
 - Quelle: [`data/modules/Q28SMM85QV010CGP.json`](../../../data/modules/Q28SMM85QV010CGP.json)
 - Datenblatt: [v.200903.01](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-sr4-850nm-100m-mpo-single-rat-2371-100000-20582.pdf) (retrieved 2026-09-17)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/1418-qsfp28-sr4.html
 
 ## Datenblatt
 
