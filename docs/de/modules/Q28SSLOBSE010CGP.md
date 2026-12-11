@@ -6,6 +6,7 @@ QSFP28 SINGLE LAMBDA LR1 1310 nm 10km LC SINGLE RATE 100GbE Single Mode EML
 
 - Quelle: [`data/modules/Q28SSLOBSE010CGP.json`](../../../data/modules/Q28SSLOBSE010CGP.json)
 - Datenblatt: [v.210401.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-single-lambda-lr1-1310-nm-10k-3077-100000-22984.pdf) (retrieved 2026-09-17)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/1647-q28sslobse010cgp.html
 
 ## Datenblatt
 

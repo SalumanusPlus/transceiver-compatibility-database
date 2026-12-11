@@ -6,6 +6,7 @@ QSFP28 CWDM4 2km LC SINGLE RATE 100GbE Single Mode DML+PIN Ethernet Line
 
 - Źródło: [`data/modules/Q28SSLOCQD002CGE.json`](../../../data/modules/Q28SSLOCQD002CGE.json)
 - Karta katalogowa: [v.210721.01S](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-cwdm4-2km-lc-single-rate-100g-13885-100000-23105.pdf) (retrieved 2026-09-18)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/1725-qsfp28-cwdm4.html
 
 ## Karta katalogowa
 

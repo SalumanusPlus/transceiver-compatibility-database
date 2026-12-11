@@ -171,7 +171,7 @@
     "note": "Module is shipped programmed for a specific host vendor (see data/compatibility/). Native GBC Photonics coding is the factory default.",
     "programmable": true
   },
-  "product_url": null,
+  "product_url": "https://gbcphotonics.com/en/qsfp28-100g/1647-q28sslobse010cgp.html",
   "last_updated": "2026-09-18",
   "interoperability_note": "QDDSSMOBQE010CGP, added in release 0.54.0, is a QSFP-DD carrying four independent 100G-LR lanes, and per lane its optics match this part across **thirteen figures**: the transmit OMAouter window, the average launch window, both OMAouter-minus-TDECQ limits, the TDECQ ceiling, SMSR, extinction ratio, optical return loss tolerance, damage threshold, receive OMAouter maximum, average receive window, receiver reflectance and LOS hysteresis. The sensitivity floors agree too: this record states a flat -6.1 dBm and that one states Max(-6.1, SECQ - 7.5), the same floor made conditional. Three things differ and none prevents a link — 1311 nm nominal against this module's 1310 nm, both inside the shared 1304.5 to 1317.5 nm window, and the two LOS thresholds. A 400G QSFP-DD at one end and four of these at the other is a link both datasheets support, with two conditions: an MPO-12 to four LC duplex breakout harness, and budgeting on the breakout's stressed -4.1 dBm OMAouter rather than this record's unstressed -6.1 dBm, since this datasheet publishes no stressed sensitivity. The same relationship holds at 2 km between Q28SSLOBSE002CGP and QDDSSMOBQE002CGP."
 }
