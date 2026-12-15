@@ -4,6 +4,7 @@ QSFP-DD 4xLR1 1310nm 10km MPO SINGLE RATE 4x100GbE Single Mode EML
 
 - Source: [`data/modules/QDDSSMOBQE010CGP.json`](../../data/modules/QDDSSMOBQE010CGP.json)
 - Datasheet: [v.210218.01E](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-4xlr1-1310nm-10km-mpo-single-13908-100000-23002.pdf) (retrieved 2026-09-18)
+- Product page: https://gbcphotonics.com/en/qsfp-dd-400g/1659-qsfp-dd-4xlr1.html
 
 ## Datasheet
 
