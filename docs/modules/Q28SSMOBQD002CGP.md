@@ -4,6 +4,7 @@ QSFP28 PSM 1310nm 2km MPO SINGLE RATE 100GbE Single Mode DML+PIN
 
 - Source: [`data/modules/Q28SSMOBQD002CGP.json`](../../data/modules/Q28SSMOBQD002CGP.json)
 - Datasheet: [v.221026.01L](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp28-psm-1310nm-2km-mpo-single-rat-13999-100001-33373.pdf) (retrieved 2026-09-18)
+- Product page: https://gbcphotonics.com/en/qsfp28-100g/2137-qsfp28-psm.html
 
 ## Datasheet
 

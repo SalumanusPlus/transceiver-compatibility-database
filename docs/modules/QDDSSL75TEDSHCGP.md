@@ -4,6 +4,7 @@ QSFP-DD Coherent DWDM ZR 75/100GHz DCO Short Haul LC SINGLE RATE 400GbE Single M
 
 - Source: [`data/modules/QDDSSL75TEDSHCGP.json`](../../data/modules/QDDSSL75TEDSHCGP.json)
 - Datasheet: [v.210713.01H](https://salumanusplus.com/img/Produkty_Dokumenty/modul-optyczny-gbcphotonics-modul-optyczny-qsfp-dd-coherent-dwdm-zr-75100ghz-dc-13684-100001-33181.pdf) (retrieved 2026-09-17)
+- Product page: https://gbcphotonics.com/en/qsfp-dd-400g/2080-qsfp-dd-oifzr.html
 
 ## Datasheet
 
