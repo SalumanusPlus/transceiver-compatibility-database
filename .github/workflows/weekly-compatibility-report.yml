@@ -1,0 +1,49 @@
+name: Weekly compatibility report
+on:
+  push:
+    paths:
+      - "tools/weekly_report.py"
+      - ".github/workflows/weekly-compatibility-report.yml"
+  schedule:
+    - cron: "17 9 * * 1"
+      timezone: Europe/Warsaw
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Summarize dataset changes
+        run: python tools/weekly_report.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: List open lab tests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          queue=$(gh api --paginate "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" \
+            --jq '.[] | select(has("pull_request") | not) | select(.title | startswith("Lab:")) | "- [#\(.number)](\(.html_url)) <code>\(.title | @html)</code>"')
+          printf '\n## Open laboratory tests\n\n' >> "$GITHUB_STEP_SUMMARY"
+          printf '%s\n' "${queue:-No open lab issues.}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Check GBC Photonics catalog links
+        run: |
+          output="$RUNNER_TEMP/weekly-catalog-check.txt"
+          status=0
+          python tools/check_product_links.py > "$output" 2>&1 || status=$?
+          cat "$output"
+          printf '\n## Manufacturer catalog check\n\n' >> "$GITHUB_STEP_SUMMARY"
+          sed 's/^/    /' "$output" >> "$GITHUB_STEP_SUMMARY"
+          exit "$status"
